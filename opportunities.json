@@ -592,6 +592,40 @@
       "perks": "meals during the program competition day",
       "eligibility": "undergrads 18+ residing in Europe, expected graduation Dec 2028 to June 2030 (you qualify on grad date; residency means applying from Madrid)",
       "notes": "Scout find 2026-11-23: citadelsecurities.com EMEA apply page. Date listed only as 'End of March 2027'. Notified by Feb 5, 2027. Likely overlaps Citadel Securities Spark London (Mar 30-Apr 1) and Jane Street Bridge (Apr 1-3)."
+    },
+    {
+      "id": "hack-nation-global-ai-hackathon-8-2027",
+      "name": "Hack-Nation 8th Global AI Hackathon",
+      "type": "hackathon",
+      "url": "https://hack-nation.ai/",
+      "apply_url": "https://luma.com/9j6zoc6n",
+      "event_date": "2027-02-27",
+      "deadline": null,
+      "location": "Online plus 15+ in-person hubs (named: Harvard, MIT, Stanford, NYC, London, Munich, ETH Zurich)",
+      "format": "hybrid",
+      "season": "spring",
+      "travel": "none stated; join online from Madrid or hop to the London / Munich / Zurich hub",
+      "prizes": "$30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA)",
+      "perks": "top 1% of teams go to the Venture Lab ($1M+ in startup benefits); finalist pitches and awards Sat Mar 6, 2027 (virtual)",
+      "eligibility": "no restriction stated; hub spots are application-only with host approval, no walk-ins",
+      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early. Madrid weekend, no calendar conflict."
+    },
+    {
+      "id": "discover-citadel-us-2027",
+      "name": "Discover Citadel and Citadel Securities (U.S., New York)",
+      "type": "firm-program",
+      "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/",
+      "apply_url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/apply/",
+      "event_date": null,
+      "deadline": "2027-03-05",
+      "location": "In-person in New York, NY",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "roundtrip economy airfare from an airport near your home in the US/Canada, ground transport, 2 nights single hotel (approx. $750 value)",
+      "prizes": "competition day; prizes mentioned but not specified",
+      "perks": "meals during the program competition day",
+      "eligibility": "undergrads 18+ at a US/Canada university, expected graduation Dec 2028 to June 2030 (you qualify, May 2029)",
+      "notes": "Scout find 2026-11-30: citadel.com US apply page (read in browser; page blocks bots). Dates listed only as 'Early April 2027'; notified by March 12, 2027. As a GT student you are only considered for the U.S. event (not the EMEA one already listed). You will be in Madrid; airfare is from a US/Canada home airport, so a Madrid flight may not be covered. Worth it given the Citadel Fall 2027 interview track."
     }
   ]
 }
