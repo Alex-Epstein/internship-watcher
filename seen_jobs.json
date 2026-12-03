@@ -10120,7 +10120,7 @@
     "url": "https://www.hertzfoundation.org/the-fellowship/"
   },
   "pwflap::https://atcoder.jp/contests/": {
-    "n": 8,
+    "n": 9,
     "title": "Competition: AtCoder"
   },
   "pw::https://atcoder.jp/contests/::#c3c56789b66d6e80": {
@@ -11180,102 +11180,102 @@
     "url": "https://www.hackathonradar.com/discover/atlanta"
   },
   "health::https://nreip.asee.org/": {
-    "n": 8,
+    "n": 9,
     "title": "Lab: NREIP (Navy research)",
     "err": "HTTPSConnectionPool(host='nreip.asee.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host="
   },
   "health::https://www.jpl.nasa.gov/careers/internships/": {
-    "n": 8,
+    "n": 9,
     "title": "Lab: JPL internships",
     "err": "404 Client Error: Not Found for url: https://www.jpl.nasa.gov/careers/internships/"
   },
   "health::https://www.mitre.org/careers/student-programs": {
-    "n": 8,
+    "n": 9,
     "title": "Program: MITRE student programs",
     "err": "403 Client Error: Forbidden for url: https://www.mitre.org/careers/student-programs"
   },
   "health::https://neo.substack.com/archive": {
-    "n": 8,
+    "n": 9,
     "title": "Fellowship: Neo Scholars (via Substack archive)",
     "err": "403 Client Error: Forbidden for url: https://neo.substack.com/archive"
   },
   "health::https://nsa-codebreaker.org/": {
-    "n": 8,
+    "n": 9,
     "title": "NatSec: NSA Codebreaker (fall launch)",
     "err": "403 Client Error: Forbidden for url: https://nsa-codebreaker.org/"
   },
   "health::https://www.ll.mit.edu/careers/entry-professionals/internships-cooperative-programs": {
-    "n": 8,
+    "n": 9,
     "title": "Lab: MIT Lincoln Laboratory internships",
     "err": "404 Client Error: Not Found for url: https://www.ll.mit.edu/careers/entry-professionals/internships-cooperative-programs"
   },
   "health::https://readytradergo.optiver.com/": {
-    "n": 8,
+    "n": 9,
     "title": "Competition: Optiver Ready Trader Go",
     "err": "HTTPSConnectionPool(host='readytradergo.optiver.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConne"
   },
   "health::https://devpost.com/hackathons?open_to[]=public": {
-    "n": 8,
+    "n": 9,
     "title": "Hackathon: Devpost featured",
     "err": "406 Client Error: Not Acceptable for url: https://devpost.com/hackathons?open_to%5B%5D=public"
   },
   "health::https://www.citadel.com/careers/investing/citadel-associate-program/apply-for-2026-intercollegiate-stock-pitch-competition/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Citadel Intercollegiate Stock Pitch",
     "err": "403 Client Error: Forbidden for url: https://www.citadel.com/careers/investing/citadel-associate-program/apply-for-2026-intercollegiate-stoc"
   },
   "health::https://www.citadelsecurities.com/careers/programs-and-events/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Citadel Securities programs & events",
     "err": "403 Client Error: Forbidden for url: https://www.citadelsecurities.com/careers/programs-and-events/"
   },
   "health::https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Citadel Securities Trading Invitational",
     "err": "403 Client Error: Forbidden for url: https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/"
   },
   "health::https://traders.studentorg.berkeley.edu/competition.html": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Traders at Berkeley competition",
     "err": "404 Client Error: Not Found for url: https://traders.studentorg.berkeley.edu/competition.html"
   },
   "health::https://datathon.rice.edu/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Rice Datathon",
-    "err": "HTTPSConnectionPool(host='datathon.rice.edu', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"["
+    "err": "HTTPSConnectionPool(host='datathon.rice.edu', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(ho"
   },
   "health::https://www.georgetownquants.com/competition": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Georgetown Quants competition",
     "err": "HTTPSConnectionPool(host='www.georgetownquants.com', port=443): Max retries exceeded with url: /competition (Caused by SSLError(SSLCertVerif"
   },
   "health::https://www.citadel.com/careers/programs-and-events/datathons/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Citadel datathons",
     "err": "403 Client Error: Forbidden for url: https://www.citadel.com/careers/programs-and-events/datathons/"
   },
   "health::https://princetonfintechquant.org/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Princeton Fintech & Quant Conference",
     "err": "HTTPSConnectionPool(host='princetonfintechquant.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConne"
   },
   "health::https://www.hudsonrivertrading.com/careers/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: HRT students",
     "err": "403 Client Error: Forbidden for url: https://www.hudsonrivertrading.com/careers/"
   },
   "health::https://tamids.tamu.edu/student-data-science-competition/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: TAMIDS data science competitions",
     "err": "404 Client Error: Not Found for url: https://tamids.tamu.edu/student-data-science-competition/"
   },
   "health::oldmissioncapital": {
-    "n": 8,
+    "n": 9,
     "title": "Quant: Old Mission",
     "err": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs?content=true"
   },
   "health::plaid": {
-    "n": 8,
+    "n": 9,
     "title": "Quant/Tech: Plaid",
     "err": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/plaid?mode=json"
   },
@@ -11348,7 +11348,7 @@
     "url": "https://www.reddit.com/r/quant/comments/1xkkewm/c_lowlatency_engineering_in_mft_vs_hft_firms_how/"
   },
   "pwflap::https://lablab.ai/event": {
-    "n": 7,
+    "n": 8,
     "title": "Hackathon: lablab.ai AI hackathons"
   },
   "pw::https://lablab.ai/event::#ed45c8bc041fd0b2": {
@@ -11944,17 +11944,17 @@
     "url": "https://www.startupschool.org/"
   },
   "health::https://atlanta.aitinkerers.org/": {
-    "n": 6,
+    "n": 7,
     "title": "Event: AI Tinkerers Atlanta",
     "err": "406 Client Error: Not Acceptable for url: https://atlanta.aitinkerers.org/"
   },
   "health::https://www.gjopen.com/": {
-    "n": 6,
+    "n": 7,
     "title": "Competition: Good Judgment Open (forecasting)",
     "err": "406 Client Error: Not Acceptable for url: https://www.gjopen.com/"
   },
   "health::https://www.startupschool.org/": {
-    "n": 6,
+    "n": 7,
     "title": "Program: YC Startup School",
     "err": "404 Client Error: Not Found for url: https://www.startupschool.org/"
   },
@@ -12243,12 +12243,12 @@
     "url": "https://www.gsacapital.com/careers/gh/?gh_jid=8870173002"
   },
   "health::https://ectf.mitre.org/": {
-    "n": 5,
+    "n": 6,
     "title": "Competition: MITRE eCTF",
     "err": "403 Client Error: Forbidden for url: https://ectf.mitre.org/"
   },
   "health::https://careers.point72.com/": {
-    "n": 5,
+    "n": 6,
     "title": "Event: Point72 (Sophomore Summit etc)",
     "err": "HTTPSConnectionPool(host='careers.point72.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "
   },
@@ -12279,10 +12279,6 @@
   "pw::https://lablab.ai/event::#945f60032c3cac2a": {
     "title": "Page changed - check Hackathon: lablab.ai AI hackathons (may mean applications opened)",
     "url": "https://lablab.ai/event"
-  },
-  "pwflap::https://lu.ma/hackathons": {
-    "n": 4,
-    "title": "Hackathon: Luma hackathons"
   },
   "pw::https://lu.ma/hackathons::#cf7c2545d40ae57d": {
     "title": "Page changed - check Hackathon: Luma hackathons (may mean applications opened)",
@@ -12385,7 +12381,7 @@
     "url": "https://hackcanada.org"
   },
   "health::https://hackprinceton.com/": {
-    "n": 4,
+    "n": 5,
     "title": "Hackathon: HackPrinceton",
     "err": "404 Client Error: Not Found for url: https://hackprinceton.com/"
   },
@@ -12646,7 +12642,7 @@
     "url": "https://atcoder.jp/contests/"
   },
   "pwflap::https://quantchallenges.com/": {
-    "n": 2,
+    "n": 3,
     "title": "Event: QuantChallenges.com (aggregator)"
   },
   "pw::https://quantchallenges.com/::#59c885bd634caa03": {
@@ -12858,43 +12854,201 @@
     "url": "https://connect.events.workday.com/aiaf"
   },
   "health::https://ethglobal.com/events": {
-    "n": 1,
+    "n": 2,
     "title": "Hackathon: ETHGlobal events",
     "err": "403 Client Error: Forbidden for url: https://ethglobal.com/events"
   },
-  "health::https://scp.cc.gatech.edu/scholarships": {
+  "pwflap::https://nationalcyberleague.org/competition": {
     "n": 1,
-    "title": "Scholarship: GT cyber (SCP scholarships)",
-    "err": "HTTPSConnectionPool(host='scp.cc.gatech.edu', port=443): Max retries exceeded with url: /scholarships (Caused by ConnectTimeoutError(<HTTPSC"
+    "title": "Competition: National Cyber League"
   },
-  "health::https://neurips.cc/": {
-    "n": 1,
-    "title": "Conference: NeurIPS",
-    "err": "HTTPSConnectionPool(host='neurips.cc', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='neu"
+  "pw::https://nationalcyberleague.org/competition::#ffcb57104f821466": {
+    "title": "Page changed - check Competition: National Cyber League (may mean applications opened)",
+    "url": "https://nationalcyberleague.org/competition"
   },
-  "health::https://cvpr.thecvf.com/": {
-    "n": 1,
-    "title": "Conference: CVPR",
-    "err": "HTTPSConnectionPool(host='cvpr.thecvf.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host"
+  "pw::https://atcoder.jp/contests/::#48f2421bcffe7da9": {
+    "title": "Page changed - check Competition: AtCoder (may mean applications opened)",
+    "url": "https://atcoder.jp/contests/"
   },
-  "health::https://icml.cc/": {
-    "n": 1,
-    "title": "Conference: ICML",
-    "err": "HTTPSConnectionPool(host='icml.cc', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='icml.c"
+  "pw::https://quantchallenges.com/::#adbe59581f7d670d": {
+    "title": "Page changed - check Event: QuantChallenges.com (aggregator) (may mean applications opened)",
+    "url": "https://quantchallenges.com/"
   },
-  "health::https://iclr.cc/": {
+  "pwflap::https://hackillinois.org/": {
     "n": 1,
-    "title": "Conference: ICLR",
-    "err": "HTTPSConnectionPool(host='iclr.cc', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='iclr.c"
+    "title": "Hackathon: HackIllinois"
   },
-  "health::https://www.cc.gatech.edu/events": {
-    "n": 1,
-    "title": "Event: GT College of Computing events",
-    "err": "HTTPSConnectionPool(host='www.cc.gatech.edu', port=443): Max retries exceeded with url: /events (Caused by ConnectTimeoutError(<HTTPSConnect"
+  "pw::https://hackillinois.org/::#c112c13f3a0e4dfb": {
+    "title": "Page changed - check Hackathon: HackIllinois (may mean applications opened)",
+    "url": "https://hackillinois.org/"
   },
-  "health::https://ml.gatech.edu/events": {
+  "pwflap::https://nwhacks.io/": {
     "n": 1,
-    "title": "Event: ML@GT events",
-    "err": "HTTPSConnectionPool(host='ml.gatech.edu', port=443): Max retries exceeded with url: /events (Caused by ConnectTimeoutError(<HTTPSConnection("
+    "title": "Hackathon: nwHacks (UBC)"
+  },
+  "pw::https://nwhacks.io/::#dcdf3ab688634c29": {
+    "title": "Page changed - check Hackathon: nwHacks (UBC) (may mean applications opened)",
+    "url": "https://nwhacks.io/"
+  },
+  "pw::https://lablab.ai/event::#f39759aacf1513af": {
+    "title": "Page changed - check Hackathon: lablab.ai AI hackathons (may mean applications opened)",
+    "url": "https://lablab.ai/event"
+  },
+  "https://lu.ma/y3cuz2lr": {
+    "title": "cards & care: a holiday cardmaking & charity event",
+    "url": "https://lu.ma/y3cuz2lr"
+  },
+  "https://lu.ma/05ennwg2": {
+    "title": "MadUX - When The Old System Feels Faster",
+    "url": "https://lu.ma/05ennwg2"
+  },
+  "https://lu.ma/y42wmnfh": {
+    "title": "Historias sin filtro Medtech",
+    "url": "https://lu.ma/y42wmnfh"
+  },
+  "https://lu.ma/44afrr6r": {
+    "title": "Breathe, Barre & Breakfast",
+    "url": "https://lu.ma/44afrr6r"
+  },
+  "https://lu.ma/fh6d4yil": {
+    "title": "AI/ML Lecture & Networking @ Intuit",
+    "url": "https://lu.ma/fh6d4yil"
+  },
+  "https://lu.ma/nocountryformothers": {
+    "title": "'No Country For Mothers' Screening with Reshma Saujani & Moms First",
+    "url": "https://lu.ma/nocountryformothers"
+  },
+  "https://lu.ma/3sq7ejef": {
+    "title": "Paper Dolls Day: Become Your Dream",
+    "url": "https://lu.ma/3sq7ejef"
+  },
+  "https://lu.ma/12xc9wku": {
+    "title": "New Defaults: Can AI Learn Without Humans?, by OpenRouter",
+    "url": "https://lu.ma/12xc9wku"
+  },
+  "https://lu.ma/nxxh0piq": {
+    "title": "The 400 Club x Pinterest NYC: Creator Curriculum",
+    "url": "https://lu.ma/nxxh0piq"
+  },
+  "https://lu.ma/another-unon": {
+    "title": "New Earth Dialogues : In Conversation with Laura González Fierro",
+    "url": "https://lu.ma/another-unon"
+  },
+  "https://lu.ma/nyc13": {
+    "title": "NYC AI Demos #13: Unicorns",
+    "url": "https://lu.ma/nyc13"
+  },
+  "https://lu.ma/dd5odcgc": {
+    "title": "Unfiltered: Social Media Wrap 2026 & Unlock 2027",
+    "url": "https://lu.ma/dd5odcgc"
+  },
+  "https://lu.ma/endeavor-bo94": {
+    "title": "Greeking Out in NYC | Postcards from 2030",
+    "url": "https://lu.ma/endeavor-bo94"
+  },
+  "https://lu.ma/aeyoaau8": {
+    "title": "THE OTHER PLANS: Queer Cinema Night - Elsinore",
+    "url": "https://lu.ma/aeyoaau8"
+  },
+  "https://lu.ma/5rjkpruq": {
+    "title": "Backgammon Year End Party",
+    "url": "https://lu.ma/5rjkpruq"
+  },
+  "https://lu.ma/6kwt1ho2": {
+    "title": "KTN's Year-End Party: Secret Santa",
+    "url": "https://lu.ma/6kwt1ho2"
+  },
+  "https://lu.ma/0h48ud0y": {
+    "title": "PRINT IS DEAD. LONG LIVE PRINT.",
+    "url": "https://lu.ma/0h48ud0y"
+  },
+  "https://lu.ma/dkvahcia": {
+    "title": "Curated Speed Dating & Mixer",
+    "url": "https://lu.ma/dkvahcia"
+  },
+  "https://lu.ma/xt0p7q88": {
+    "title": "Open Book Club author talk with Hernan Diaz",
+    "url": "https://lu.ma/xt0p7q88"
+  },
+  "https://lu.ma/reign-4pgx": {
+    "title": "STATE OF THE ART 2",
+    "url": "https://lu.ma/reign-4pgx"
+  },
+  "https://lu.ma/financehack": {
+    "title": "Agentic Finance Hack",
+    "url": "https://lu.ma/financehack"
+  },
+  "prog::https://job-boards.eu.greenhouse.io/imc/jobs/5040483101": {
+    "title": "2027 Launchpad Quant Trading Program",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101"
+  },
+  "dp::32091": {
+    "title": "Econet E-Novate Hackathon 2026",
+    "url": "https://econet-e-novate-hackathon-2026.devpost.com/"
+  },
+  "dp::32307": {
+    "title": "Amherst Flashpoint AI Hackathon 2026",
+    "url": "https://amherst-flashpoint-hackathon.devpost.com/"
+  },
+  "dp::32304": {
+    "title": "ATM: Agents, Trust & Money | Agentic Payments Hackathon Toronto 2.0",
+    "url": "https://atmhackathon.devpost.com/"
+  },
+  "dp::31893": {
+    "title": "Twilio Voice AI Hackathon",
+    "url": "https://twilio.devpost.com/"
+  },
+  "mlh::01a220c0-103b-3810-1593-f2522b21d38c": {
+    "title": "SB Hacks XIII",
+    "url": "https://sbhacks.com/"
+  },
+  "mlh::01a1cc2b-a0fe-102d-d789-d5a782efaca6": {
+    "title": "DataHacks",
+    "url": "https://datahacks.ds3ucsd.com"
+  },
+  "mlh::01a1e61e-8e83-6137-9d89-cbbd27aa510a": {
+    "title": "TechNova",
+    "url": "https://itstechnova.org/"
+  },
+  "mlh::01a1c739-ab84-4663-cf6c-b69aa6d7f30b": {
+    "title": "QHacks",
+    "url": "https://qhacks.io"
+  },
+  "mlh::01a233a5-3586-214a-eb9c-6fa974bd3931": {
+    "title": "Code for Change",
+    "url": "https://code-4-change.com/"
+  },
+  "mlh::01a233ae-6e4a-c3b4-6ba8-07f304ed628b": {
+    "title": "LeedsHack 2027",
+    "url": "https://leedshack.com/"
+  },
+  "mlh::01a11cfd-aa44-69b5-7bfa-f5f150a43ca6": {
+    "title": "ConUHacksXI",
+    "url": "https://www.conuhacks.io/"
+  },
+  "mlh::01a1fa73-3032-89b7-e031-199f99235897": {
+    "title": "Ticket to Hack",
+    "url": "https://ticket-to-hack.vercel.app/"
+  },
+  "mlh::01a067d3-3a1a-1662-8982-d43e9b76e70c": {
+    "title": "RocketHacks",
+    "url": "https://www.rockethacks.org/"
+  },
+  "mlh::01a218d7-fab3-78be-4a82-80fc41919e41": {
+    "title": "Bitcamp",
+    "url": "https://bit.camp/"
+  },
+  "opp::hack-nation-global-ai-hackathon-8-2027": {
+    "title": "Hack-Nation 8th Global AI Hackathon",
+    "url": "https://hack-nation.ai/"
+  },
+  "opp::discover-citadel-us-2027": {
+    "title": "Discover Citadel and Citadel Securities (U.S., New York)",
+    "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/"
+  },
+  "health::https://lu.ma/atlanta": {
+    "n": 1,
+    "title": "Luma: Atlanta",
+    "err": "sequence item 1: expected str instance, NoneType found"
   }
 }
