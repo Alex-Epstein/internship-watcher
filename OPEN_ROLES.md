@@ -1,6 +1,6 @@
 # Open roles right now
 
-_Auto-generated each run; do not hand-edit. Last update: 2026-12-02 16:16 UTC. 23 posting(s) currently open and matching filters._
+_Auto-generated each run; do not hand-edit. Last update: 2026-12-03 18:18 UTC. 23 posting(s) currently open and matching filters._
 
 ## Amazon (AWS / Robotics / all) (1)
 
