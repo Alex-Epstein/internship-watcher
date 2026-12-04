@@ -1976,7 +1976,8 @@ def _hidden_season(o, filters):
     """Hide an IN-PERSON opportunity if Alex won't be in its region on its date
     (filters.whereabouts). Online always visible."""
     fmt = (o.get("format") or "").lower()
-    if fmt == "online":
+    if fmt == "online" or o.get("always_show"):
+        # always_show: Alex will fly back for these (Summer 2028 pipelines)
         return False
     region = _loc_region(o.get("location", ""))
     ok, _ = _event_visible(filters or {}, region, o.get("event_date") or o.get("deadline") or "")
@@ -2148,7 +2149,7 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
     ineligible / calendar-conflict items drop out. Returns sorted dicts with
     a human 'why'."""
     cands = []
-    def add(kind, name, url, place, date, deadline, prize_txt, travel_txt, is_new, applied, elig, conflict, base):
+    def add(kind, name, url, place, date, deadline, prize_txt, travel_txt, is_new, applied, elig, conflict, base, pipe=False):
         if applied or _NOTELIG_RE.search(elig or "") or _NOTELIG_RE.search(travel_txt or ""):
             return
         why, score = [], base
@@ -2172,6 +2173,7 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
         elif d_ev is not None and 0 <= d_ev <= 21:
             score += 8; why.append(f"in {d_ev}d")
         if is_new: score += 8; why.append("new")
+        if pipe: score += 15; why.append("direct pipeline into Summer 2028 recruiting")
         region = _loc_region(place)
         if region != "online":
             import datetime as _dt
@@ -2200,7 +2202,7 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
         add(o.get("type", "event"), o["name"], o.get("apply_url") or o.get("url", ""), o.get("location", ""), o.get("event_date"),
             o.get("deadline"), f"{o.get('prizes','')} {o.get('perks','')}", f"{o.get('travel','')} {o.get('perks','')}",
             o.get("_is_new"), (o.get("status") or "").lower() in ("applied", "done", "skip", "dismissed", "ignore"), o.get("eligibility", "") + " " + o.get("notes", ""),
-            o.get("conflict"), base)
+            o.get("conflict"), base, bool(o.get("pipeline")))
     for pr in programs:
         add("firm-program", f"{pr['company']}: {pr['title']}", pr["url"], pr.get("location", ""), None, None, "", "",
             pr.get("is_new"), False, "", None, 40)
@@ -2364,7 +2366,7 @@ def send_weekly_digest():
     applied = []
     for o in opps:
         status, days = _opp_state(o, today)
-        if (o.get("status") or "").lower() in ("applied", "done"):
+        if (o.get("status") or "").lower() in ("applied", "done", "prepared"):
             applied.append(o); new_seen.setdefault(f"opp::{o.get('id')}", {"title": o.get("name", ""), "url": o.get("url", "")}); continue
         if status == "expired":
             expired.append(o); continue
