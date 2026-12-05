@@ -415,7 +415,7 @@
       "type": "trading-competition",
       "url": "https://www.yutc.org/",
       "event_date": "2027-04-03",
-      "deadline": "2026-11-20",
+      "deadline": "2026-12-04",
       "location": "Omni New Haven Hotel at Yale, New Haven CT",
       "format": "in-person",
       "season": "spring",
@@ -423,7 +423,7 @@
       "prizes": "see page",
       "perks": "decisions early January",
       "eligibility": "undergraduates",
-      "notes": "Apps close Nov 20 11:59pm ET. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back."
+      "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back."
     },
     {
       "id": "good-judgment-open",
@@ -723,7 +723,10 @@
       "prizes": "",
       "perks": "2 days: market-making games, network with traders",
       "eligibility": "graduating Dec 2028 or spring/summer 2029 (fits May 2029); STEM; no finance experience needed",
-      "notes": "Sessions Mar 11-12 OR Apr 1-2, 2027 (Apr 1 clashes with Spark London Mar 30-Apr 1, so pick Mar 11-12). Transcript upload required. Found 2026-12-03 by firm-board sweep."
+      "notes": "Sessions Mar 11-12 OR Apr 1-2, 2027 (Apr 1 clashes with Spark London Mar 30-Apr 1, so pick Mar 11-12). Transcript upload required. Found 2026-12-03 by firm-board sweep.",
+      "status": "applied",
+      "applied_on": "2026-12-04",
+      "tracker_header": "Five Rings QT Connect 2027 - US (NYC) — APPLIED ✅ (2026-12-04)"
     },
     {
       "id": "sig-discovery-qt-qsd-europe-2027",
