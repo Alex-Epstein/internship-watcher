@@ -13,3 +13,6 @@ digest_preview.html
 .pytest_cache/
 __pycache__/
 .backups/
+
+# master recruiting hub (private)
+recruiting/
