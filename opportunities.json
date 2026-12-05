@@ -425,8 +425,9 @@
       "eligibility": "undergraduates",
       "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back. Alex is applying (draft saved 12/4); exception to the no-fly-back-for-comps rule.",
       "always_show": true,
-      "status": "prepared",
-      "tracker_header": "Yale Undergraduate Trading Competition (YUTC) 2027 — PREPARED (2026-12-04)"
+      "status": "applied",
+      "tracker_header": "Yale Undergraduate Trading Competition (YUTC) 2027 — APPLIED ✅ (2026-12-04)",
+      "applied_on": "2026-12-04"
     },
     {
       "id": "good-judgment-open",
