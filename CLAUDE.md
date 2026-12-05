@@ -146,6 +146,19 @@ gitignored); the digest in CI can only see **opportunities.json**. Rules:
    `python3 sync_status.py --push` yourself.
 5. Restore a clobbered tracker from `.backups/applications/<timestamp>.md`.
 
+## Phone alerts (2026-12-04) — the channel Alex actually reads
+
+Alex: "the emails aren't valuable, I never go through them. Text me the SECOND
+something opens; apply-within-a-day is what matters." Free path: **ntfy.sh**
+push (iPhone ntfy app subscribed to the topic in the `NTFY_TOPIC` repo secret).
+`run_alerts()` runs at the end of every hourly sweep: new program posting on a
+top-firm board, new opportunities.json entry, watched Event:/Program: page
+keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items, new Fall
+2027 roles. Once per item via `alert::*` keys; first run per category is a
+silent baseline. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
+window, else ET) via ntfy `Delay`. Max 6 per run, rest batched. The scout runs
+every 2 days; anything it adds gets texted on the next hourly run.
+
 ## Who this is for (drives all filtering)
 
 - Georgia Tech, B.S. Mathematics & Computer Science, **graduating May 2029** (corrected
