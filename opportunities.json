@@ -1033,7 +1033,9 @@
       "notes": "Deep scout 2026-12-05: Application form asks availability Mon Mar 29 to Sat Apr 3, 2027. No deadline on JS pages; aggregator says Jan 3, 2027 (unverified). Treat as a long shot until eligibility is clear.",
       "pipeline": true,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed",
+      "dismissed_reason": "UK/EU-university students only (checked 12/4)"
     },
     {
       "id": "palantir-american-tech-fellowship-2027",
