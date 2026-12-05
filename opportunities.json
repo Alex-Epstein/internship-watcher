@@ -584,7 +584,8 @@
       "prizes": "",
       "perks": "meals, housing and social events; tracks: Strategy and Product or Institutional Sales and Trading",
       "eligibility": "first and second year students who will graduate in 2029 (you qualify, May 2029)",
-      "notes": "Scout find 2026-11-23: janestreet.com Bridge page. Runs April 1-3, 2027. Deadline Sun Jan 3, 2027 11:59pm GMT. Easy hop from Madrid. Overlaps Citadel Securities Spark London (Mar 30-Apr 1) on April 1; pick or stagger."
+      "notes": "Eligible (first/second-years, 2029 grads, travel + housing, due Jan 3) but Alex skipped it: business side (Strategy & Product / Institutional S&T).",
+      "status": "dismissed"
     },
     {
       "id": "discover-citadel-securities-emea-2027",
@@ -989,7 +990,7 @@
       "prizes": "",
       "perks": "Quant talk, networking with quantitative researchers, interview and career prep sessions",
       "eligibility": "First- and second-year undergraduates in quantitative fields. He is a second-year Math+CS student.",
-      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit (no 2027 dates or link posted yet). A Two Sigma careers snippet said the 2026 application ran until April 1. Online, so attendable from Madrid. Contact: m&tcampus@twosigma.com.",
+      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit (no 2027 dates or link posted yet). A Two Sigma careers snippet said the 2026 application ran until April 1. Online, so attendable from Madrid. Contact: m&tcampus@twosigma.com. Watch only: virtual, first/second-years, usually fall, no 2027 dates (planner 12/5).",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true
@@ -1000,16 +1001,16 @@
       "type": "firm-program",
       "url": "https://www.gresearch.com/spring-into-quant-finance/",
       "apply_url": "https://share-eu1.hsforms.com/1qFW2JfcDTJaigse62e0paw2b8apt",
-      "event_date": null,
+      "event_date": "2027-04-04",
       "deadline": null,
-      "location": "Overseas residential programme (venue not named on the page)",
+      "location": "French Riviera, France",
       "format": "in-person",
       "season": "spring",
       "travel": "Fully funded: travel and accommodation covered plus a stipend",
       "prizes": "",
       "perks": "Residential quant finance programme around the Easter holidays",
-      "eligibility": "Students in technical or quantitative subjects (math, ML, CS, etc.); international students welcome; page says eligibility may depend on programme year. No UK-only wording. He is in Europe (Madrid) at Easter 2027.",
-      "notes": "Deep scout 2026-12-05: gresearch.com page: 2026 closed, 2027 details confirmed when applications open; the apply_url is the register-interest form. Aggregator quantvault.org says French Riviera, not on G-Research's page. High value from Madrid.",
+      "eligibility": "Official page: register interest for 2027, eligibility set when apps open. Gradcracker: Bachelor's must graduate 2028. Alex is May 2029 (Akuna used May 2028): decide which to use.",
+      "notes": "Deep scout 2026-12-05: gresearch.com page: 2026 closed, 2027 details confirmed when applications open; the apply_url is the register-interest form. Aggregator quantvault.org says French Riviera, not on G-Research's page. High value from Madrid. Planner 12/5: Sun Apr 4 - Fri Apr 9, may close early. Clashes with Optiver FutureFocus Apr 5-9.",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true
