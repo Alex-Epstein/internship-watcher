@@ -12,3 +12,4 @@ WATCHLIST.md
 digest_preview.html
 .pytest_cache/
 __pycache__/
+.backups/

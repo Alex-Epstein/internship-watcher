@@ -125,6 +125,27 @@ before 2026-08-03 — a watcher fires **exactly once, ever**, then goes silent, 
 avoids colliding with job URLs that contain `#` fragments. A URL with no recorded
 hash yet is baselined **silently**, so a keying change can't flood the first email.
 
+## Multi-session protocol (2026-12-04) — READ if you edit applications.md / opportunities.json
+
+Several Claude sessions work this repo at once (this tracker chat, the Resume
+Maker chat, the Monday scout). Status lives in **applications.md** (private,
+gitignored); the digest in CI can only see **opportunities.json**. Rules:
+1. **Edit applications.md with targeted Edit calls only** — never rewrite the
+   whole file (Write / python read-modify-write). Two sessions rewriting it =
+   silent lost updates, and it has no git history.
+2. When you apply / prepare / skip something, put the status in its section
+   header (`— APPLIED ✅ (YYYY-MM-DD)`, `— PREPARED`, `— SKIPPED`). That header
+   is what syncs.
+3. The **PostToolUse hook** (`.claude/settings.json` →
+   `.claude/hooks/sync_on_tracker_edit.sh`) fires on any Edit/Write to either
+   file: it snapshots applications.md to `.backups/applications/`, runs
+   `sync_status.py --push` (copies header status into opportunities.json —
+   url match, or the opp's short name contained in the header; status only
+   moves forward), validates, commits and pushes. Log: `.backups/sync.log`.
+4. If you changed these files through Bash (hook won't fire), run
+   `python3 sync_status.py --push` yourself.
+5. Restore a clobbered tracker from `.backups/applications/<timestamp>.md`.
+
 ## Who this is for (drives all filtering)
 
 - Georgia Tech, B.S. Mathematics & Computer Science, **graduating May 2029** (corrected
