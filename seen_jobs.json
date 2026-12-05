@@ -13839,5 +13839,25 @@
   "alert::gtev::engage-12765518": {
     "title": "Georgia Tech Men’s Basketball vs The Citadel",
     "url": "https://gatech.campuslabs.com/engage/event/12765518"
+  },
+  "alert::opp::etherlaken-sprints-ai-2027": {
+    "title": "ETHERLAKEN Sprints: AI Edition (Interlaken, CHF 2k)",
+    "url": "https://app.sprintd.org/events/etherlaken-ai"
+  },
+  "alert::opp::hack-winterthur-2027": {
+    "title": "Hack Winterthur 2027 (ZHAW, 48h)",
+    "url": "https://www.entrepreneurship.zhaw.ch/de/events/hack-winterthur"
+  },
+  "alert::opp::codeburg-hackathon-2027": {
+    "title": "CODEBURG Hackathon 2027 (Coburg area, EUR 6k)",
+    "url": "https://www.eventbrite.de/e/hackathon-2027-tickets-2004880385202"
+  },
+  "alert::opp::tech-riders-league-final-madrid-2027": {
+    "title": "Tech Riders League Hackathon Final (Madrid)",
+    "url": "https://luma.com/gg7e7g5o"
+  },
+  "alert::opp::developerweek-2027-hackathon": {
+    "title": "DeveloperWeek 2027 Hackathon (online + Santa Clara)",
+    "url": "https://www.developerweek.com/NYC/hackathon/"
   }
 }
