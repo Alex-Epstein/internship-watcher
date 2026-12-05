@@ -1078,8 +1078,7 @@
         "2026",
         "2027"
       ],
-      "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "digest": true
     },
     {
       "name": "NatSec: NSIN X-Force fellowship",

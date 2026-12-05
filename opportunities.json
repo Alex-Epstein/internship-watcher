@@ -1252,9 +1252,7 @@
       "notes": "Deep scout 2026-12-05: nsa-codebreaker.org: runs Sep 25, 2026 to Jan 20, 2027. Still open; tasks are self-paced.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true,
-      "status": "dismissed",
-      "dismissed_reason": "Govt/defense: Alex not interested right now (2026-12-05)"
+      "quiet_add": true
     },
     {
       "id": "mitre-ectf-2027",
