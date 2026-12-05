@@ -130,3 +130,20 @@ def test_digest_source_routing():
     assert w._is_digest_source({"name": "Quant SPA: Y", "ats": "pagewatch", "digest": True})
     assert not w._is_digest_source({"name": "Quant SPA: Y", "ats": "pagewatch"})
     assert not w._is_digest_source({"name": "Hackathon: X", "ats": "pagewatch", "digest": False})
+
+
+# ---------------- luma parsing tolerates nulls (CI caught a None host name 2026-12-05) ----------------
+def test_fetch_luma_tolerates_null_fields(monkeypatch):
+    import json as _j
+    data = {"props": {"pageProps": {"initialData": {"data": {"events": [
+        {"api_id": "x1", "hosts": [{"name": None}, None, {"name": "AI Tinkerers"}],
+         "event": {"api_id": "evt-1", "name": None, "url": "abc", "start_at": "2026-12-10T23:00:00.000Z",
+                   "location_type": "offline", "geo_address_info": None}}]}}}}}
+    html = '<script id="__NEXT_DATA__" type="application/json">' + _j.dumps(data) + "</script>"
+    class R:
+        text = html
+        def raise_for_status(self): pass
+    monkeypatch.setattr(w.requests, "get", lambda *a, **k: R())
+    out = w.fetch_luma({"name": "Luma: Atlanta", "url": "https://lu.ma/atlanta", "region": "us", "city": "Atlanta"})
+    assert len(out) == 1 and out[0]["url"] == "https://lu.ma/abc"
+    assert isinstance(out[0]["company"], str) and isinstance(out[0]["title"], str)

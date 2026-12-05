@@ -151,7 +151,13 @@ gitignored); the digest in CI can only see **opportunities.json**. Rules:
 Alex: "the emails aren't valuable, I never go through them. Text me the SECOND
 something opens; apply-within-a-day is what matters." Free path: **ntfy.sh**
 push (iPhone ntfy app subscribed to the topic in the `NTFY_TOPIC` repo secret).
-`run_alerts()` runs at the end of every hourly sweep: new program posting on a
+`run_alerts()` runs at the end of every hourly sweep AND in a fast
+`ALERTS_ONLY` poll (cron `7,41 * * * *`, own `alerts` concurrency group, ~1-2
+min, no email). It also buzzes MLH in-person hackathons where he'll be (not
+starting within 5 days unless local), Devpost in-person ≥$5k (location must be
+positively US/Canada/Europe) or online ≥$25k, and GT Engage events with top
+firms / hackathons / career fairs. Push a commit tagged `[ntfy-check]` to
+prove the secret end to end. Original categories: new program posting on a
 top-firm board, new opportunities.json entry, watched Event:/Program: page
 keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items, new Fall
 2027 roles. Once per item via `alert::*` keys; first run per category is a

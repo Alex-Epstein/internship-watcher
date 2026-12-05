@@ -624,8 +624,8 @@ def fetch_luma(firm):
         city = geo.get("city") if isinstance(geo, dict) else ""
         out.append({
             "id": f"luma-{e.get('api_id') or it.get('api_id')}", "title": e.get("name", "") or "",
-            "company": ", ".join(h.get("name", "") for h in (it.get("hosts") or [])[:2]) or "lu.ma",
-            "location": (f"{city}, " if city else "") + (geo.get("full_address") or geo.get("address") or "")[:60] if isinstance(geo, dict) else "",
+            "company": ", ".join((h or {}).get("name") or "" for h in (it.get("hosts") or [])[:2]).strip(", ") or "lu.ma",
+            "location": ((f"{city}, " if city else "") + ((geo.get("full_address") or geo.get("address") or "")[:60])) if isinstance(geo, dict) else "",
             "url": "https://lu.ma/" + (e.get("url") or ""), "content": "",
             "starts": (e.get("start_at") or "")[:10], "starts_full": e.get("start_at") or "",
             "online": (e.get("location_type") == "online"), "source": firm.get("name", "Luma").replace("Luma: ", ""),
