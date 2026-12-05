@@ -94,6 +94,7 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           # Digest on the Sunday cron, and on a manual run unless "internships"
           # was explicitly chosen.
           DIGEST_MODE: ${{ (github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && '1' || '0' }}

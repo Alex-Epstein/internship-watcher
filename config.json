@@ -5694,5 +5694,13 @@
         "hackathon"
       ]
     }
-  ]
+  ],
+  "alerts": {
+    "enabled": true,
+    "max_per_run": 6,
+    "page_prefixes": [
+      "Event:",
+      "Program:"
+    ]
+  }
 }

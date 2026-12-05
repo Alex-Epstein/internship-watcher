@@ -2611,6 +2611,174 @@ def send_weekly_digest():
 
 
 # ----------------------------- main ---------------------------------------- #
+# ============================ phone alerts (ntfy) ============================ #
+# Alex (2026-12-04): "the emails aren't valuable, I never go through them. Text
+# me the SECOND something opens." Free path: ntfy.sh push notifications. The
+# hourly job (and the digest job) POSTs to https://ntfy.sh/<NTFY_TOPIC>; the
+# ntfy iPhone app subscribed to that topic buzzes like a text. NTFY_TOPIC is a
+# repo secret (a random string, so nobody else can read/spam the channel).
+# Every alert is keyed in seen_jobs.json (alert::...) so it fires exactly once.
+
+def _local_now(filters):
+    """Alex's local time: Madrid (UTC+1) during the Madrid window, else ET (UTC-5).
+    Close enough for quiet hours; DST error is at most an hour."""
+    import datetime as _dt
+    utc = _dt.datetime.now(_dt.timezone.utc)
+    where, label = _alex_region(filters, utc.date())
+    off = 1 if "madrid" in (label or "").lower() else -5
+    return utc, utc + _dt.timedelta(hours=off), off
+
+
+def notify(title, body, url=None, priority="high", tags="rotating_light", filters=None):
+    """Send one push. Returns True if accepted. Quiet hours (23:00-08:00 local):
+    ntfy holds the message and delivers at 08:30 local instead of buzzing at 3am."""
+    import datetime as _dt
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        print(f"  [alert, NTFY_TOPIC unset, not sent] {title}: {body}")
+        return False
+    if DRY_RUN:
+        print(f"  DRY RUN alert -> {title}: {body} {url or ''}")
+        return True
+    headers = {"Title": title.encode("utf-8"), "Priority": priority, "Tags": tags}
+    if url:
+        headers["Click"] = url
+    utc, local, off = _local_now(filters or {})
+    if local.hour >= 23 or local.hour < 8:
+        wake = local.replace(hour=8, minute=30, second=0, microsecond=0)
+        if local.hour >= 23:
+            wake += _dt.timedelta(days=1)
+        headers["Delay"] = str(int((wake - _dt.timedelta(hours=off)).replace(tzinfo=_dt.timezone.utc).timestamp()))
+    for attempt in (1, 2):
+        try:
+            r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), headers=headers, timeout=20)
+            if r.status_code < 300:
+                print(f"  alert sent: {title}")
+                return True
+            print(f"  ! ntfy {r.status_code}: {r.text[:120]}")
+        except requests.RequestException as e:
+            print(f"  ! ntfy attempt {attempt}: {e}")
+    return False
+
+
+def run_alerts(config, filters, state, new_roles=None):
+    """Decide what deserves a buzz, send it, record it in `state` (mutated).
+
+    1. OPENED: a new program/event posting on any top-firm ATS board
+       (sweep_firm_programs) -- Five Rings LINK, IMC Launchpad, Optiver
+       FutureFocus... the 'apply within a day' tier.
+    2. OPENED: a new opportunities.json entry (added by the scout or a chat).
+    3. MAYBE OPENED: a watched Event:/Program: page whose apply/deadline
+       keywords changed (pagewatch fingerprint), with a 7-day per-page cooldown.
+    4. DEADLINE: unapplied opportunity due in <=3 days and again <=1 day.
+    5. ROLES: new Fall-2027 roles from the hourly sweep.
+    First run of each category is a silent baseline (no flood)."""
+    import datetime as _dt
+    cfg = config.get("alerts", {})
+    if not cfg.get("enabled", True):
+        return
+    cap = int(cfg.get("max_per_run", 6))
+    today = _dt.date.today()
+    queue = []   # (priority_rank, title, body, url, key)
+
+    def baseline(prefix):
+        return not any(k.startswith(prefix) for k in state)
+
+    # 1. firm-board programs
+    try:
+        progs = sweep_firm_programs(config)
+    except Exception as e:  # noqa: BLE001
+        progs = []; print(f"  x alerts: programs sweep failed: {e}")
+    first = baseline("alert::prog::")
+    for p in progs:
+        key = f"alert::prog::{p['url'].lower()}"
+        if key in state:
+            continue
+        state[key] = {"title": p["title"], "url": p["url"]}
+        if not first:
+            queue.append((0, f"OPEN NOW: {p['company']}", f"{p['title']} ({p.get('location') or 'see post'}). "
+                          "Early programs fill in days. Get on your laptop and apply.", p["url"], key))
+
+    # 2. new curated opportunities
+    opps = _load_opps()
+    first = baseline("alert::opp::")
+    for o in opps:
+        key = f"alert::opp::{o.get('id')}"
+        if key in state:
+            continue
+        state[key] = {"title": o.get("name", ""), "url": o.get("url", "")}
+        if first or (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done"):
+            continue
+        if _opp_state(o, today)[0] == "expired" or _hidden_season(o, filters):
+            continue
+        dl = f" Due {o['deadline']}." if o.get("deadline") else ""
+        rank = 0 if o.get("pipeline") or o.get("type") in ("firm-program", "hackathon", "trading-competition") else 2
+        queue.append((rank, f"NEW: {o['name'][:60]}", f"{(o.get('location') or '')[:50]}.{dl} "
+                      f"{(o.get('travel') or '')[:60]}".strip(), o.get("apply_url") or o.get("url"), key))
+
+    # 3. watched firm/event pages that changed (keyword fingerprints)
+    pre = tuple(cfg.get("page_prefixes", ["Event:", "Program:"]))
+    pages = [f for f in config.get("firms", []) if f.get("enabled", True) and f.get("ats") == "pagewatch"
+             and f.get("watch_keywords") and (f.get("name") or "").startswith(pre)]
+    def fp(f):
+        try:
+            return f, fetch_pagewatch(f)[0]["id"]
+        except Exception:  # noqa: BLE001
+            return f, None
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        prints = list(pool.map(fp, pages))
+    for f, h in prints:
+        if not h:
+            continue
+        k = f"alertpw::{f['url'].lower()}"
+        old = (state.get(k) or {}).get("h")
+        last = (state.get(k) or {}).get("sent", "")
+        state[k] = {"h": h, "sent": last, "title": f.get("name", "")}
+        if old and old != h:
+            if last and (today - _dt.date.fromisoformat(last)).days < 7:
+                continue
+            state[k]["sent"] = today.isoformat()
+            queue.append((1, f"Page changed: {re.sub(r'^[^:]+:\\s*', '', f['name'])[:50]}",
+                          "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
+                          f["url"], k))
+
+    # 4. deadline reminders
+    for o in opps:
+        if (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done") or not o.get("deadline"):
+            continue
+        if _hidden_season(o, filters):
+            continue
+        d = _days_to(o["deadline"], today)
+        if d is None or d < 0:
+            continue
+        for thr in (3, 1):
+            if d <= thr:
+                key = f"alert::due{thr}::{o['id']}"
+                if key not in state:
+                    state[key] = {"title": o["name"]}
+                    when = "TODAY" if d == 0 else ("tomorrow" if d == 1 else f"in {d} days")
+                    queue.append((0, f"DUE {when}: {o['name'][:55]}", f"Deadline {o['deadline']}. Not marked applied yet.",
+                                  o.get("apply_url") or o.get("url"), key))
+                break
+
+    # 5. new Fall-2027 roles from the hourly sweep
+    if new_roles:
+        names = ", ".join(sorted({(j.get("company") or "?") for j in new_roles}))[:120]
+        queue.append((1, f"{len(new_roles)} new Fall 2027 role(s)", f"{names}. Details in your email.", None, None))
+
+    if not queue:
+        print("Alerts: nothing new.")
+        return
+    queue.sort(key=lambda q: q[0])
+    send, rest = queue[:cap], queue[cap:]
+    for rank, title, body, url, key in send:
+        notify(title, body, url, priority="urgent" if rank == 0 else "high", filters=filters)
+    if rest:
+        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:300],
+               None, priority="default", tags="bell", filters=filters)
+    print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else ""))
+
+
 def main():
     if os.environ.get("DIGEST_MODE") == "1":
         send_weekly_digest()
@@ -2763,6 +2931,12 @@ def main():
               + ", ".join(f"{k}={v}" for k, v in top[:12]))
         for k, _ in top[:5]:
             print(f"    e.g. {k}: " + " | ".join(DROP_SAMPLES[k]))
+
+    try:
+        run_alerts(config, filters, new_seen,
+                   new_roles=[j for jobs in grouped_new.values() for j in jobs] if not first_run else None)
+    except Exception as e:  # noqa: BLE001 -- an alert bug must never lose the state save
+        print(f"  x alerts failed: {e}")
 
     save_json(SEEN_FILE, new_seen)
     print(f"State saved: {len(new_seen)} known role(s).")
