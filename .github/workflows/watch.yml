@@ -16,6 +16,10 @@ on:
     # :17 not :00 -- GitHub throttles top-of-hour schedules; observed Oct 2026
     # only 5-8 of 24 hourly runs were actually firing per day at :00.
     - cron: "17 * * * *"
+    # Fast phone-alert poll (ALERTS_ONLY, ~1-2 min, own queue so it never waits
+    # behind the 20-min sweep). Twice an hour; GitHub drops some under load, so
+    # in practice every 1-3 h. Added 2026-12-05: "text me the SECOND it opens".
+    - cron: "7,41 * * * *"
   push:
     branches: [main]
     paths: ["watcher.py", "config.json", "opportunities.json", "tests/**", ".github/workflows/watch.yml"]
@@ -37,7 +41,7 @@ permissions:
 concurrency:
   # Digest gets its own group so it never queues behind (or gets replaced by)
   # a 20-minute hourly sweep. GitHub keeps at most one pending run per group.
-  group: ${{ (github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && 'digest' || 'watcher' }}
+  group: ${{ github.event.schedule == '7,41 * * * *' && 'alerts' || ((github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && 'digest' || 'watcher') }}
   cancel-in-progress: false
 
 jobs:
@@ -61,6 +65,15 @@ jobs:
           SMOKE: "1"
           DRY_RUN: "1"
         run: python -m pytest -q tests/test_smoke_digest.py
+      - name: Phone alert end-to-end check (commits tagged [ntfy-check] only)
+        if: contains(github.event.head_commit.message, '[ntfy-check]')
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "::error::NTFY_TOPIC secret is NOT set"; exit 1; fi
+          curl -fsS -H "Title: GitHub to phone link works" -H "Tags: white_check_mark" \
+            -d "Sent by GitHub Actions with the NTFY_TOPIC secret. Buzzes from the watcher look like this." \
+            "https://ntfy.sh/$NTFY_TOPIC" > /dev/null && echo "ntfy check sent"
       - name: Upload digest preview
         if: always()
         uses: actions/upload-artifact@v4
@@ -95,6 +108,7 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ALERTS_ONLY: ${{ github.event.schedule == '7,41 * * * *' && '1' || '0' }}
           # Digest on the Sunday cron, and on a manual run unless "internships"
           # was explicitly chosen.
           DIGEST_MODE: ${{ (github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && '1' || '0' }}

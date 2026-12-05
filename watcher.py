@@ -312,7 +312,8 @@ _NON_TARGET_LOC_RE = re.compile(
     r"india|jaipur|bhopal|coimbatore|chennai|bangalore|hyderabad|mumbai|delhi|pune|"
     r"singapore|malaysia|indonesia|philippines|vietnam|pakistan|bangladesh|nigeria|"
     r"kenya|dubai|saudi|egypt|turkey|china|japan|korea|taiwan|australia|new zealand|"
-    r"brazil|mexico|argentina|chile|colombia", re.I)
+    r"brazil|mexico|argentina|chile|colombia|zimbabwe|harare|south africa|ghana|accra|lagos|nairobi|uganda|"
+    r"rwanda|tanzania|zambia|morocco|tunisia|qatar|doha|kuwait|bahrain|oman|sri lanka|nepal|kathmandu", re.I)
 
 
 # Where Alex physically is, by date (filters.whereabouts). An IN-PERSON event is
@@ -2742,6 +2743,55 @@ def run_alerts(config, filters, state, new_roles=None):
                           "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
                           f["url"], k))
 
+    # 3b. hackathons he'd actually go to (his #1). MLH: in-person where he'll be.
+    #     Devpost: in-person with >= $5k, or online with >= $25k.
+    try:
+        hk = []
+        def soon(start_iso, place):
+            # can't plan a trip to something starting in <5 days (unless it's local)
+            d = _days_to(start_iso, today)
+            return d is not None and d < 5 and not _is_local(filters, place, today)
+        for e in digest_mlh(filters):
+            if not e.get("hidden_spring") and not e["online"] and not soon(e.get("starts"), e["location"]):
+                hk.append(("mlh", e["id"], e["title"], f"{e['dates']}, {e['location']} (MLH, travel often reimbursed)", e["url"]))
+        for h in digest_hackathons(filters):
+            if h.get("hidden_spring") or soon(_dp_start_iso(h), h["location"]):
+                continue
+            # Devpost venues are free text; for a TEXT require positive evidence of
+            # US/Canada/Europe (the digest's 'default to US' guess let Harare through).
+            if not h["online"] and not (_US_HINT_RE.search(h["location"]) or EU_LOC_RE.search(h["location"])):
+                continue
+            if (not h["online"] and h["prize"] >= 5000) or (h["online"] and h["prize"] >= 25000):
+                hk.append(("dp", h["id"], h["title"], f"{h['prize_cur']}{h['prize']:,} prizes, {h['dates']}, {'online' if h['online'] else h['location']}", h["url"]))
+        first = baseline("alert::hack::")
+        for src, hid, title, body, url in hk:
+            key = f"alert::hack::{src}::{hid}"
+            if key in state:
+                continue
+            state[key] = {"title": title, "url": url}
+            if not first:
+                queue.append((1, f"HACKATHON: {title[:55]}", body + ". Apps fill fast.", url, key))
+    except Exception as e:  # noqa: BLE001
+        print(f"  x alerts: hackathon check failed: {e}")
+
+    # 3c. GT Engage events hosted with/for top firms (info sessions, tech talks) or hackathons
+    try:
+        firm_re = re.compile(r"\b(jane street|citadel|hudson river|hrt|two sigma|d\.? ?e\.? shaw|sig\b|susquehanna|optiver|imc\b|"
+                             r"five rings|jump trading|akuna|point72|millennium|google|deepmind|openai|anthropic|nvidia|meta\b|"
+                             r"apple|microsoft|amazon|palantir|hackathon|hack day|datathon|career fair)\b", re.I)
+        first = baseline("alert::gtev::")
+        for e in digest_local_events(config, filters):
+            if not firm_re.search(f"{e['title']} {e.get('company','')}"):
+                continue
+            key = f"alert::gtev::{e['id']}"
+            if key in state:
+                continue
+            state[key] = {"title": e["title"], "url": e["url"]}
+            if not first:
+                queue.append((1, f"Near you: {e['title'][:55]}", f"{e.get('starts_full','')[:16].replace('T',' ')}Z at {e.get('location','')[:40]}.", e["url"], key))
+    except Exception as e:  # noqa: BLE001
+        print(f"  x alerts: local events check failed: {e}")
+
     # 4. deadline reminders
     for o in opps:
         if (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done") or not o.get("deadline"):
@@ -2779,7 +2829,22 @@ def run_alerts(config, filters, state, new_roles=None):
     print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else ""))
 
 
+def alerts_only():
+    """Fast path (~1-2 min) run every ~30 min: poll boards/pages/feeds and text
+    Alex. No internship sweep, no email. State saved like any other run."""
+    config = load_json(CONFIG_FILE, None) or {}
+    filters = config.get("filters", {})
+    state = load_json(SEEN_FILE, {}) or {}
+    run_alerts(config, filters, state)
+    if not DRY_RUN:
+        save_json(SEEN_FILE, state)
+    print(f"Alerts-only run done; state {len(state)} keys.")
+
+
 def main():
+    if os.environ.get("ALERTS_ONLY") == "1":
+        alerts_only()
+        return
     if os.environ.get("DIGEST_MODE") == "1":
         send_weekly_digest()
         return
