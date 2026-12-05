@@ -2708,7 +2708,9 @@ def run_alerts(config, filters, state, new_roles=None):
         if key in state:
             continue
         state[key] = {"title": o.get("name", ""), "url": o.get("url", "")}
-        if first or (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done"):
+        # quiet_add: bulk imports (e.g. a 36-item deep scout) land on the list
+        # without 36 buzzes; deadline reminders still fire for them.
+        if first or o.get("quiet_add") or (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done"):
             continue
         if _opp_state(o, today)[0] == "expired" or _hidden_season(o, filters):
             continue
