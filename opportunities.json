@@ -1252,7 +1252,9 @@
       "notes": "Deep scout 2026-12-05: nsa-codebreaker.org: runs Sep 25, 2026 to Jan 20, 2027. Still open; tasks are self-paced.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed",
+      "dismissed_reason": "Govt/defense: Alex not interested right now (2026-12-05)"
     },
     {
       "id": "mitre-ectf-2027",
@@ -1272,7 +1274,9 @@
       "notes": "Deep scout 2026-12-05: ectf.mitre.org (page bot-blocked for automated reads; dates from the organizer page via search index): kickoff Jan 20, handoff Mar 3, scoreboard closes Apr 14, ceremony Apr 23, last day to register Jan 31. Check whether GT already fields a team.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed",
+      "dismissed_reason": "Govt/defense: Alex not interested right now (2026-12-05)"
     },
     {
       "id": "kaggle-physical-engineerings-last-exam",

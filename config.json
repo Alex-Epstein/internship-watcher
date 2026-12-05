@@ -486,7 +486,8 @@
         "2027",
         "apply"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Lab: Johns Hopkins APL",
@@ -496,7 +497,8 @@
         "2027",
         "apply"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Page: GTRI student assistant roles",
@@ -516,7 +518,8 @@
         "2027",
         "intern"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Flow Traders",
@@ -594,7 +597,8 @@
         "2027",
         "apply"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Lab: Sandia internships",
@@ -604,7 +608,8 @@
         "2027",
         "apply"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Lab: LLNL Data Science Institute",
@@ -614,7 +619,8 @@
         "2027",
         "apply"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Tracker: sndsh404 Summer2027 (quant-heavy)",
@@ -664,7 +670,8 @@
         "fall 2027"
       ],
       "note": "JS-heavy portal; also join their alert list",
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Lab: DOE SULI",
@@ -675,7 +682,8 @@
         "now accepting",
         "application"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Lab: NREIP (Navy research)",
@@ -686,7 +694,8 @@
         "application",
         "now open"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "EXAMPLE Workday firm - EDIT or DELETE",
@@ -789,7 +798,8 @@
         "deadline"
       ],
       "note": "",
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Trackers: underclassmen + research programs (zapplyjobs, JGCL)",
@@ -1068,7 +1078,8 @@
         "2026",
         "2027"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "NatSec: NSIN X-Force fellowship",
@@ -1082,7 +1093,8 @@
         "2026",
         "2027"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "NatSec: CIA student programs",
@@ -1094,7 +1106,8 @@
         "apply",
         "deadline"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "GT: CREATE-X Startup Launch",
@@ -1203,7 +1216,8 @@
         "deadline",
         "2027"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Scholarship: Lockheed STEM (relaunch watch)",
@@ -1216,7 +1230,8 @@
         "deadline",
         "2027"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Scholarship: GT cyber (SCP scholarships)",
@@ -1229,7 +1244,8 @@
         "deadline",
         "2027"
       ],
-      "digest": true
+      "digest": false,
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "GT: VIP research application",
@@ -3915,12 +3931,13 @@
       "name": "Scholarship: DoD SMART",
       "ats": "pagewatch",
       "url": "https://www.smartscholarship.org/smart",
-      "digest": true,
+      "digest": false,
       "watch_keywords": [
         "open",
         "apply",
         "deadline"
-      ]
+      ],
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Fellowship: Hertz (senior year)",
@@ -4246,7 +4263,7 @@
       "name": "Lab: NIST SURF",
       "ats": "pagewatch",
       "url": "https://www.nist.gov/surf",
-      "digest": true,
+      "digest": false,
       "watch_keywords": [
         "apply",
         "application",
@@ -4254,7 +4271,8 @@
         "deadline",
         "2027",
         "2028"
-      ]
+      ],
+      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
     },
     {
       "name": "Competition: AtCoder",
