@@ -423,7 +423,10 @@
       "prizes": "see page",
       "perks": "decisions early January",
       "eligibility": "undergraduates",
-      "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back."
+      "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back. Alex is applying (draft saved 12/4); exception to the no-fly-back-for-comps rule.",
+      "always_show": true,
+      "status": "prepared",
+      "tracker_header": "Yale Undergraduate Trading Competition (YUTC) 2027 — PREPARED (2026-12-04)"
     },
     {
       "id": "good-judgment-open",
@@ -500,14 +503,15 @@
       "apply_url": "https://www.gsacapital.com/careers/gh/?gh_jid=8870173002",
       "event_date": null,
       "deadline": null,
-      "location": "GSA office, London",
+      "location": "GSA Capital, London, UK",
       "format": "in-person",
       "season": "spring",
-      "travel": "accommodation and travel covered (visa case by case)",
+      "travel": "accommodation + travel covered; visa costs case by case",
       "prizes": "",
       "perks": "quant research/tech challenges, 1:1 mentorship",
-      "eligibility": "first-year STEM undergrads at any university globally; second-years considered in certain cases (he is a sophomore, so a stretch). Rolling review.",
-      "notes": "Scout find 2026-11-09: builtinlondon.uk listing, confirmed via GSA's Greenhouse API (job 8870173002, published 2026-10-08). Spring 2027 dates not yet given; he is in Madrid then."
+      "eligibility": "first-year STEM students from ANY university worldwide; second-years considered case by case (you are a 2nd-year, so say why in the app)",
+      "notes": "GENERAL programme, not the women-only one (I had conflated them). Rolling review, so apply early. Spring 2027 in London = easy from Madrid. Verified via reposts of GSA's listing 2026-12-04.",
+      "pipeline": true
     },
     {
       "id": "citadel-securities-spark-2027",
@@ -596,7 +600,8 @@
       "prizes": "competition day; prizes mentioned but not specified",
       "perks": "meals during the program competition day",
       "eligibility": "undergrads 18+ residing in Europe, expected graduation Dec 2028 to June 2030 (you qualify on grad date; residency means applying from Madrid)",
-      "notes": "Scout find 2026-11-23: citadelsecurities.com EMEA apply page. Date listed only as 'End of March 2027'. Notified by Feb 5, 2027. Likely overlaps Citadel Securities Spark London (Mar 30-Apr 1) and Jane Street Bridge (Apr 1-3)."
+      "notes": "Alex filling 12/4. Eligibility: residing in Europe (official page), grad Dec 2028-Jun 2030, due Jan 29, notified Feb 5, London end of March. Apply/finalize after landing in Madrid Jan 20 to be honestly European-resident.",
+      "pipeline": true
     },
     {
       "id": "hack-nation-global-ai-hackathon-8-2027",
@@ -630,9 +635,10 @@
       "prizes": "competition day; prizes mentioned but not specified",
       "perks": "meals during the program competition day",
       "eligibility": "undergrads 18+ at a US/Canada university, expected graduation Dec 2028 to June 2030 (you qualify, May 2029)",
-      "notes": "Scout find 2026-11-30: citadel.com US apply page (read in browser; page blocks bots). Dates listed only as 'Early April 2027'; notified by March 12, 2027. As a GT student you are only considered for the U.S. event (not the EMEA one already listed). You will be in Madrid; airfare is from a US/Canada home airport, so a Madrid flight may not be covered. Worth it given the Citadel Fall 2027 interview track. Early April 2027 NYC, grad Dec 2028-Jun 2030, US/Canada university. Check it doesn't overlap Spark London Mar 30-Apr 1.",
+      "notes": "Chose EMEA instead (Citadel: European-based applicants are only considered for the Europe event). Alex 12/4.",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "status": "dismissed"
     },
     {
       "id": "imc-launchpad-swe-2027",
@@ -816,6 +822,60 @@
       "perks": "market + tech deep dives, simulations, mentoring",
       "eligibility": "undergrad + master's",
       "notes": "Applications historically open ~February. Watch."
+    },
+    {
+      "id": "o4u-business-2027",
+      "name": "Out for Undergrad (O4U) Business Conference 2027",
+      "type": "conference",
+      "pipeline": true,
+      "always_show": true,
+      "url": "https://www.outforundergrad.org/business",
+      "event_date": "2027-09-09",
+      "deadline": null,
+      "location": "New York, NY",
+      "format": "in-person",
+      "season": "fall",
+      "travel": "O4U has historically covered travel + hotel for selected attendees (confirm for 2027)",
+      "prizes": "",
+      "perks": "LGBTQ+ undergrads; career fair with 80+ firms incl. trading/finance; lands right in Summer 2028 recruiting",
+      "eligibility": "LGBTQ+ undergraduates (historically rising juniors/seniors; you'll be a junior in Sept 2027)",
+      "notes": "Sep 9-11, 2027. Apps historically open ~March with rolling rounds (2025: Mar 31 / Apr 28 / May 19), so watch from Feb. Also check O4U Tech + Engineering conferences."
+    },
+    {
+      "id": "o4u-tech-2027",
+      "name": "Out for Undergrad (O4U) Tech Conference 2027",
+      "type": "conference",
+      "pipeline": true,
+      "always_show": true,
+      "url": "https://www.outforundergrad.org/tech",
+      "event_date": null,
+      "deadline": null,
+      "location": "US (city TBA)",
+      "format": "in-person",
+      "season": "fall",
+      "travel": "historically covered for selected attendees (confirm)",
+      "prizes": "",
+      "perks": "LGBTQ+ undergrads; big tech + AI + quant sponsors",
+      "eligibility": "LGBTQ+ undergraduates",
+      "notes": "2027 dates not posted yet. Apps historically open in spring. Watch."
+    },
+    {
+      "id": "de-shaw-momentum-2027",
+      "name": "D. E. Shaw Momentum Fellowship (LGBTQ+ second-years)",
+      "type": "fellowship",
+      "pipeline": true,
+      "always_show": true,
+      "url": "https://fellowships.deshaw.com/",
+      "event_date": null,
+      "deadline": null,
+      "location": "D. E. Shaw HQ, New York, NY",
+      "format": "in-person",
+      "season": "winter",
+      "travel": "travel + accommodation covered, plus a stipend",
+      "prizes": "",
+      "perks": "3 days: case studies, seminars by visiting professors; fellows often fast-tracked to internship interviews",
+      "eligibility": "LGBTQ+ second-year full-time undergrads at a US college (you fit THIS year only)",
+      "notes": "Past cycles closed ~mid-November for January sessions, and no application was live as of Nov 6 or 12/4. Email D. E. Shaw campus recruiting (subject containing 'Campus') to ask whether a 2027 cohort is still taking applications. Worth one email: this is the program you qualify for that you almost missed."
     }
   ]
 }
