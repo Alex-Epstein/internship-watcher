@@ -764,7 +764,7 @@
       "id": "jane-street-portal-2027",
       "name": "Jane Street Portal (weekend program in a non-office city)",
       "type": "firm-program",
-      "pipeline": true,
+      "pipeline": false,
       "always_show": true,
       "url": "https://www.janestreet.com/join-jane-street/programs-and-events/portal/",
       "event_date": null,
@@ -776,7 +776,7 @@
       "prizes": "",
       "perks": "Trading & Research or Software Engineering track; mock trading, lectures, games",
       "eligibility": "university students; no finance knowledge required",
-      "notes": "Accepting applications as of 2026-12-03; session dates/cities are on the application page. Jane Street asks you to apply to only the location nearest you."
+      "notes": "NOT OPEN YET (Resume Maker live check 2026-12-04: no apply button / 'accepting applications' on the page). Jane Street's programs index said accepting, the Portal page itself doesn't. Watching."
     },
     {
       "id": "explore-hrt-2027",
