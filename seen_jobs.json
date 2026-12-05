@@ -13050,5 +13050,794 @@
     "n": 1,
     "title": "Luma: Atlanta",
     "err": "sequence item 1: expected str instance, NoneType found"
+  },
+  "alert::prog::https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610": {
+    "title": "Trading Sneak Peek Program: August 2027",
+    "url": "https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610"
+  },
+  "alert::prog::https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500": {
+    "title": "Trading Sneak Peek Program: January 2027",
+    "url": "https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500"
+  },
+  "alert::prog::https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686": {
+    "title": "Trading Sneak Peek Program: May 2027 (Reaching Women+)",
+    "url": "https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8852093002/?gh_jid=8852093002": {
+    "title": "Career Kickstarter - Tech ",
+    "url": "https://www.optiver.com/join-us/jobs/8852093002/?gh_jid=8852093002"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8859789002/?gh_jid=8859789002": {
+    "title": "Career Kickstarter - Trading 2027",
+    "url": "https://www.optiver.com/join-us/jobs/8859789002/?gh_jid=8859789002"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8745619002/?gh_jid=8745619002": {
+    "title": "FutureFocus: Quants 2027",
+    "url": "https://www.optiver.com/join-us/jobs/8745619002/?gh_jid=8745619002"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002": {
+    "title": "FutureFocus: Quants 2027",
+    "url": "https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002": {
+    "title": "FutureFocus: Tech 2027",
+    "url": "https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002"
+  },
+  "alert::prog::https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002": {
+    "title": "QuantFocus: Performance Research (2027)",
+    "url": "https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/anthropic/jobs/5183044008": {
+    "title": "Anthropic Fellows Program, AI Safety & Security",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/anthropic/jobs/5183051008": {
+    "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/anthropic/jobs/5183053008": {
+    "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008"
+  },
+  "alert::prog::https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0": {
+    "title": "American Tech Fellowship",
+    "url": "https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0"
+  },
+  "alert::prog::https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3": {
+    "title": "Meritocracy Fellowship",
+    "url": "https://jobs.lever.co/palantir/7fa0ceca-c30e-48de-9b27-f98469c374f3"
+  },
+  "alert::prog::https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652": {
+    "title": "Neurodivergent Fellowship",
+    "url": "https://jobs.lever.co/palantir/61eaa54c-e1b7-4064-afad-f7df3d48d652"
+  },
+  "alert::prog::https://jobs.lever.co/palantir/fd952b52-7b9c-4056-a3dd-0bc41fcfe603": {
+    "title": "Neurodivergent Fellowship",
+    "url": "https://jobs.lever.co/palantir/fd952b52-7b9c-4056-a3dd-0bc41fcfe603"
+  },
+  "alert::prog::https://job-boards.eu.greenhouse.io/imc/jobs/5036428101": {
+    "title": "2027 ANZ Chess Academy Interest Form",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5036428101"
+  },
+  "alert::prog::https://job-boards.eu.greenhouse.io/imc/jobs/4940448101": {
+    "title": "2027 EU Campus Programme Talent Community",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4940448101"
+  },
+  "alert::prog::https://job-boards.eu.greenhouse.io/imc/jobs/4981180101": {
+    "title": "2027 EU Chess Academy Interest Form",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4981180101"
+  },
+  "alert::prog::https://job-boards.eu.greenhouse.io/imc/jobs/5040483101": {
+    "title": "2027 Launchpad Quant Trading Program",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101"
+  },
+  "alert::prog::https://job-boards.eu.greenhouse.io/imc/jobs/4974924101": {
+    "title": "2027 US Chess Academy Interest Form",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4974924101"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008": {
+    "title": "LINK 2027: Software Development Intensive Program",
+    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008": {
+    "title": "QT Connect 2027 - EU/UK",
+    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008": {
+    "title": "QT Connect 2027 - US",
+    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008"
+  },
+  "alert::prog::https://boards.greenhouse.io/point72/jobs/8883820002?gh_jid=8883820002": {
+    "title": "Data Research Fellowship",
+    "url": "https://boards.greenhouse.io/point72/jobs/8883820002?gh_jid=8883820002"
+  },
+  "alert::opp::innodata-hackathon-2026": {
+    "title": "Innodata Hackathon 2026 (NYC, one day)",
+    "url": "https://www.innodata.com/innodata-hackathon/"
+  },
+  "alert::opp::five-rings-link-2027": {
+    "title": "Five Rings LINK 2027 — Software Development Intensive",
+    "url": "https://job-boards.greenhouse.io/fiveringsllc"
+  },
+  "alert::opp::cornell-trading-2026": {
+    "title": "Cornell Trading Competition 2026",
+    "url": "https://cornellquantfund.org/competition"
+  },
+  "alert::opp::citadel-stock-pitch-2026": {
+    "title": "Citadel Intercollegiate Stock Pitch Competition 2026",
+    "url": "https://www.citadel.com/careers/investing/citadel-associate-program/apply-for-2026-intercollegiate-stock-pitch-competition/"
+  },
+  "alert::opp::stevens-hftc-2026": {
+    "title": "Stevens High Frequency Trading Competition (HFTC-26)",
+    "url": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition"
+  },
+  "alert::opp::ibm-z-datathon-2026": {
+    "title": "IBM Z Datathon 2026",
+    "url": "https://www.ibm.com/z/datathon"
+  },
+  "alert::opp::uchicago-midwest-trading-2027": {
+    "title": "UChicago Midwest Trading Competition 2027",
+    "url": "https://midwesttrading.uchicago.edu/competition.html"
+  },
+  "alert::opp::traders-at-mit-spring-2027": {
+    "title": "Traders@MIT Intercollegiate Trading Competition (Spring 2027)",
+    "url": "https://traders.mit.edu/competition"
+  },
+  "alert::opp::berkeley-trading-2027": {
+    "title": "Berkeley Trading Competition 2027",
+    "url": "https://traders.studentorg.berkeley.edu/competition.html"
+  },
+  "alert::opp::mig-quant-conference-2027": {
+    "title": "MIG Quant Conference + Competition (Michigan) 2027",
+    "url": "https://www.migconf.com/"
+  },
+  "alert::opp::rice-datathon-2027": {
+    "title": "Rice Datathon 2027",
+    "url": "https://datathon.rice.edu/"
+  },
+  "alert::opp::advent-of-code-2026": {
+    "title": "Advent of Code 2026",
+    "url": "https://adventofcode.com/"
+  },
+  "alert::opp::point72-academy-case-comp-2026": {
+    "title": "Point72 Academy National Case Competition 2026 (stock pitch)",
+    "url": "https://boards.greenhouse.io/point72/jobs/8726366002?gh_jid=8726366002"
+  },
+  "alert::opp::imc-chess-academy-2027": {
+    "title": "IMC US Chess Academy 2027 (interest form)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4974924101"
+  },
+  "alert::opp::anthropic-fellows-2026": {
+    "title": "Anthropic Fellows Program (AI Safety / ML Systems / Economics & Policy)",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008"
+  },
+  "alert::opp::optiver-career-kickstarter-tech": {
+    "title": "Optiver Career Kickstarter: Tech (Amsterdam, all-expenses-paid)",
+    "url": "https://www.optiver.com/join-us/jobs/8626581002/?gh_jid=8626581002"
+  },
+  "alert::opp::start-hack-2027": {
+    "title": "START Hack 2027 (St. Gallen, 600+ hackers, 36h)",
+    "url": "https://www.startglobal.org/start-hack"
+  },
+  "alert::opp::ise-hackathon-barcelona-2027": {
+    "title": "ISE Hackathon 2027 (Barcelona, at ISE trade show)",
+    "url": "https://www.iseurope.org/ise-hackathon"
+  },
+  "alert::opp::barcelona-hackathon-feb-2027": {
+    "title": "Barcelona Hackathon (48h, €10k pool)",
+    "url": "https://hackathonhub.eu/events/barcelona-hackathon-barcelona-2027"
+  },
+  "alert::opp::hackudc-2027": {
+    "title": "HackUDC 2027 (A Coruña, Galicia)",
+    "url": "https://hackudc.com/en/"
+  },
+  "alert::opp::developerweek-ny-hack-2027": {
+    "title": "DeveloperWeek New York Hackathon 2027",
+    "url": "https://www.developerweek.com/newyork/"
+  },
+  "alert::opp::cornell-ai-hackathon-2027": {
+    "title": "Cornell AI Hackathon 2027 (NYC)",
+    "url": "https://hackathon.cornell.edu/ai"
+  },
+  "alert::opp::nyc-agent-a-thon-2027": {
+    "title": "NYC Environmental Agent-a-thon",
+    "url": "https://programearth.org/companies/hackathons/nyc-agent-a-thon"
+  },
+  "alert::opp::atl-ai-hackathon-nov-2026": {
+    "title": "ATL AI Hackathon (Emory)",
+    "url": "https://www.hackathonradar.com/discover/atlanta"
+  },
+  "alert::opp::ai-summit-ny-hackathon-2026": {
+    "title": "The AI Summit New York Hackathon",
+    "url": "https://newyork.theaisummit.com/hackathon/"
+  },
+  "alert::opp::yutc-2027": {
+    "title": "Yale Undergraduate Trading Competition (YUTC) 2027",
+    "url": "https://www.yutc.org/"
+  },
+  "alert::opp::good-judgment-open": {
+    "title": "Good Judgment Open (forecasting tournaments)",
+    "url": "https://www.gjopen.com/"
+  },
+  "alert::opp::yc-startup-school": {
+    "title": "YC Startup School (free online course + co-founder matching)",
+    "url": "https://www.startupschool.org/"
+  },
+  "alert::opp::emory-hacks-2026": {
+    "title": "Emory Hacks 2026 (36h, Emory University)",
+    "url": "https://www.emoryhacks.com"
+  },
+  "alert::opp::optiver-futurefocus-quants-2027": {
+    "title": "Optiver FutureFocus: Quants 2027 (5-day program, Amsterdam)",
+    "url": "https://www.optiver.com/join-us/jobs/8745619002?gh_jid=8745619002"
+  },
+  "alert::opp::gsa-insight-programme-2027": {
+    "title": "GSA General Trading & Technology Insight Programme 2027 (London)",
+    "url": "https://www.gsacapital.com/careers/gh/?gh_jid=8870173002"
+  },
+  "alert::opp::citadel-securities-spark-2027": {
+    "title": "Citadel Securities Spark 2027 (sophomore quant trading program)",
+    "url": "https://www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/"
+  },
+  "alert::opp::nwhacks-2027": {
+    "title": "nwHacks 2027 (UBC, Vancouver)",
+    "url": "https://nwhacks.io/"
+  },
+  "alert::opp::deltahacks-13": {
+    "title": "DeltaHacks 13 (McMaster, Hamilton ON)",
+    "url": "https://deltahacks.com/"
+  },
+  "alert::opp::jane-street-bridge-london-2027": {
+    "title": "Jane Street Bridge (London, first/second-year program)",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/bridge/"
+  },
+  "alert::opp::discover-citadel-securities-emea-2027": {
+    "title": "Discover Citadel Securities (EMEA, London)",
+    "url": "https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/"
+  },
+  "alert::opp::hack-nation-global-ai-hackathon-8-2027": {
+    "title": "Hack-Nation 8th Global AI Hackathon",
+    "url": "https://hack-nation.ai/"
+  },
+  "alert::opp::discover-citadel-us-2027": {
+    "title": "Discover Citadel and Citadel Securities (U.S., New York)",
+    "url": "https://www.citadel.com/careers/programs-and-events/discover-citadel/"
+  },
+  "alert::opp::imc-launchpad-swe-2027": {
+    "title": "IMC Launchpad 2027: Software Engineer (sophomore program, Trading@GT partner link)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101?gh_src=563nf7x2teu"
+  },
+  "alert::opp::optiver-futurefocus-quants-chicago-2027": {
+    "title": "Optiver FutureFocus: Quants 2027 (Chicago)",
+    "url": "https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/"
+  },
+  "alert::opp::sig-ml-discovery-summit-2027": {
+    "title": "SIG Machine Learning Discovery Summit 2027 (NYC)",
+    "url": "https://careers.sig.com/jobs/11692?lang=en-us"
+  },
+  "alert::opp::sig-capital-markets-discovery-2027": {
+    "title": "SIG Discovery Program: Capital Markets 2027 (NYC)",
+    "url": "https://careers.sig.com/jobs/11259?lang=en-us"
+  },
+  "alert::opp::five-rings-qt-connect-2027": {
+    "title": "Five Rings QT Connect 2027 (Quant Trading Discovery, NYC)",
+    "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008"
+  },
+  "alert::opp::sig-discovery-qt-qsd-europe-2027": {
+    "title": "SIG Discovery Programme: Quant Trading & Quant Strategy Dev (Dublin or London)",
+    "url": "https://careers.sig.com/jobs/11203?lang=en-us"
+  },
+  "alert::opp::optiver-futurefocus-tech-chicago-2027": {
+    "title": "Optiver FutureFocus: Tech 2027 (Chicago, 5 days)",
+    "url": "https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002"
+  },
+  "alert::opp::jane-street-portal-2027": {
+    "title": "Jane Street Portal (weekend program in a non-office city)",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/portal/"
+  },
+  "alert::opp::explore-hrt-2027": {
+    "title": "Explore HRT 2027 (sophomore program: NYC, London, Singapore)",
+    "url": "https://www.hudsonrivertrading.com/student-opportunities/"
+  },
+  "alert::opp::meet-millennium-2027": {
+    "title": "Meet Millennium 2027 (insight program)",
+    "url": "https://www.mlp.com/life-at-millennium/inside-meet-millennium/"
+  },
+  "alert::opp::o4u-business-2027": {
+    "title": "Out for Undergrad (O4U) Business Conference 2027",
+    "url": "https://www.outforundergrad.org/business"
+  },
+  "alert::opp::o4u-tech-2027": {
+    "title": "Out for Undergrad (O4U) Tech Conference 2027",
+    "url": "https://www.outforundergrad.org/tech"
+  },
+  "alert::opp::de-shaw-momentum-2027": {
+    "title": "D. E. Shaw Momentum Fellowship (LGBTQ+ second-years)",
+    "url": "https://fellowships.deshaw.com/"
+  },
+  "alert::opp::citadel-fi-macro-central-bank-challenge-nyc-2027": {
+    "title": "Citadel Fixed Income & Macro Central Bank Challenge 2027 (New York)",
+    "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/"
+  },
+  "alert::opp::citadel-fi-macro-central-bank-challenge-london-2027": {
+    "title": "Citadel Fixed Income & Macro Central Bank Challenge 2027 (London)",
+    "url": "https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/"
+  },
+  "alert::opp::citadel-swe-forum-2027": {
+    "title": "Citadel Software Engineering Forum 2027 (sophomores, NYC)",
+    "url": "https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/"
+  },
+  "alert::opp::inside-hrt-2027": {
+    "title": "Inside HRT (first/second-year program, NYC)",
+    "url": "https://www.hudsonrivertrading.com/student-opportunities/"
+  },
+  "alert::opp::optiver-quantfocus-performance-research-2027": {
+    "title": "Optiver QuantFocus: Performance Research 2027 (Chicago)",
+    "url": "https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002"
+  },
+  "alert::opp::two-sigma-new-seekers-summit-2027": {
+    "title": "Two Sigma New Seekers Summit (first/second-year, virtual)",
+    "url": "https://www.twosigma.com/new-seekers-summit/"
+  },
+  "alert::opp::g-research-spring-into-quant-finance-2027": {
+    "title": "G-Research Spring into Quant Finance 2027 (fully funded residential)",
+    "url": "https://www.gresearch.com/spring-into-quant-finance/"
+  },
+  "alert::opp::jane-street-see-london-2027": {
+    "title": "Jane Street SEE (London, Trading & Research or Software Engineering)",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/see/"
+  },
+  "alert::opp::palantir-american-tech-fellowship-2027": {
+    "title": "Palantir American Tech Fellowship (Jan 2027 cohort, virtual)",
+    "url": "https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0"
+  },
+  "alert::opp::citadel-conference-travel-grant": {
+    "title": "Citadel Conference Travel Grant (undergrads eligible)",
+    "url": "https://www.citadel.com/careers/programs-and-events/conference-travel-grant/"
+  },
+  "alert::opp::spar-spring-2027": {
+    "title": "SPAR Spring 2027 (remote AI safety research mentorship)",
+    "url": "https://sparai.org/"
+  },
+  "alert::opp::arena-10-2027": {
+    "title": "ARENA 10.0 (AI safety ML engineering bootcamp, London)",
+    "url": "https://www.arena.education/"
+  },
+  "alert::opp::neo-scholars-2027": {
+    "title": "Neo Scholars 2027",
+    "url": "https://neo.com/scholars"
+  },
+  "alert::opp::z-fellows": {
+    "title": "Z Fellows ($10k + one week with billion-dollar founders)",
+    "url": "https://www.zfellows.com/"
+  },
+  "alert::opp::emergent-ventures": {
+    "title": "Emergent Ventures (Mercatus grants for ambitious projects)",
+    "url": "https://www.mercatus.org/emergent-ventures"
+  },
+  "alert::opp::1517-medici-grant": {
+    "title": "1517 Fund Medici Project ($1k grants for student builders)",
+    "url": "https://www.1517fund.com/medici"
+  },
+  "alert::opp::out-to-innovate-scholarship-2027": {
+    "title": "Out to Innovate LGBTQ+ STEM Scholarship (2027-28)",
+    "url": "https://outtoinnovate.org/scholarships"
+  },
+  "alert::opp::goldwater-scholarship-2027": {
+    "title": "Barry Goldwater Scholarship (2027 cycle, GT nomination)",
+    "url": "https://goldwaterscholarship.gov/"
+  },
+  "alert::opp::nsa-codebreaker-2026": {
+    "title": "NSA Codebreaker Challenge 2026",
+    "url": "https://nsa-codebreaker.org/"
+  },
+  "alert::opp::mitre-ectf-2027": {
+    "title": "MITRE Embedded Capture the Flag (eCTF) 2027",
+    "url": "https://ectf.mitre.org/"
+  },
+  "alert::opp::kaggle-physical-engineerings-last-exam": {
+    "title": "Google: Agent Harness on Physical-Engineering's Last Exam (Kaggle, $400k)",
+    "url": "https://www.kaggle.com/competitions/physical-engineerings-last-exam"
+  },
+  "alert::opp::kaggle-nfl-big-data-bowl-2027": {
+    "title": "NFL Big Data Bowl 2027 (Kaggle, student track)",
+    "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027"
+  },
+  "alert::opp::kaggle-name-that-llm": {
+    "title": "Name That LLM (Kaggle code competition)",
+    "url": "https://www.kaggle.com/competitions/name-that-llm"
+  },
+  "alert::opp::kaggle-google-quantum-circuit-compilation": {
+    "title": "Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)",
+    "url": "https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation"
+  },
+  "alert::opp::kaggle-santa-2026": {
+    "title": "Santa 2026: The Elf Calculator (Kaggle optimization)",
+    "url": "https://www.kaggle.com/competitions/santa-2026"
+  },
+  "alert::opp::kaggle-generalist-gaming-agent": {
+    "title": "Generalist Gaming Agent (Kaggle research competition)",
+    "url": "https://www.kaggle.com/competitions/generalist-gaming-agent"
+  },
+  "alert::opp::kaggle-squares-in-squares": {
+    "title": "Squares in Squares (Kaggle math packing, staged prizes)",
+    "url": "https://www.kaggle.com/competitions/squares-in-squares"
+  },
+  "alert::opp::metaculus-futureeval-bot-fall-2026": {
+    "title": "Metaculus Fall 2026 FutureEval Bot Tournament ($50k)",
+    "url": "https://www.metaculus.com/tournament/fall-futureeval-2026/"
+  },
+  "alert::opp::metaculus-labor-automation-tournament": {
+    "title": "Metaculus Labor Automation Tournament ($35k)",
+    "url": "https://www.metaculus.com/tournament/labor-hub/"
+  },
+  "alert::opp::acx-metaculus-2027": {
+    "title": "ACX/Metaculus Prediction Contest 2027",
+    "url": "https://www.astralcodexten.com/p/suggest-questions-for-the-2027-acxmetaculus"
+  },
+  "alert::opp::imc-prosperity-5": {
+    "title": "IMC Prosperity 5 (global online trading challenge)",
+    "url": "https://www.imc.com/us/prosperity"
+  },
+  "alert::opp::worldquant-iqc-2027": {
+    "title": "WorldQuant BRAIN International Quant Championship (next edition)",
+    "url": "https://www.worldquant.com/iqc/"
+  },
+  "alert::opp::apart-agent-attribution-hackathon-2026": {
+    "title": "Apart Research Agent Attribution Hackathon",
+    "url": "https://apartresearch.com/sprints/agent-attribution-2026"
+  },
+  "alert::opp::hackupc-2027": {
+    "title": "HackUPC 2027 (Barcelona, Europe's biggest student hackathon)",
+    "url": "https://hackupc.com/"
+  },
+  "alert::opp::talent-arena-2027": {
+    "title": "Talent Arena 2027 (Barcelona, alongside MWC, 10 hackathons)",
+    "url": "https://www.mwcbarcelona.com/talent-arena"
+  },
+  "alertpw::https://etap.nsf.gov/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: NSF ETAP (all NSF REUs)"
+  },
+  "alertpw::https://www.pathwaystoscience.org/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Pathways to Science (REU database)"
+  },
+  "alertpw::https://raw.githubusercontent.com/karanwxliaa/research-for-ug-students/main/readme.md": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: karanwxliaa research-for-UG list"
+  },
+  "alertpw::https://www.janestreet.com/join-jane-street/programs-and-events/": {
+    "h": "e17c8d0dd374fdc7",
+    "sent": "",
+    "title": "Program: Jane Street programs & events (INSIGHT/AMP/ETC)"
+  },
+  "alertpw::https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
+    "h": "7809def9801c9553",
+    "sent": "",
+    "title": "Program: NVIDIA Ignite (2-week Oct window!)"
+  },
+  "alertpw::https://www.google.com/about/careers/applications/students/": {
+    "h": "cf519777c02e1c53",
+    "sent": "",
+    "title": "Program: Google students"
+  },
+  "alertpw::https://research.google/careers/": {
+    "h": "5833e8409d166b36",
+    "sent": "",
+    "title": "Program: Google Research careers"
+  },
+  "alertpw::https://www.apple.com/careers/us/students.html": {
+    "h": "cf519777c02e1c53",
+    "sent": "",
+    "title": "Program: Apple students"
+  },
+  "alertpw::https://www.microsoft.com/en-us/research/careers/": {
+    "h": "576d6e63d5b8edbf",
+    "sent": "",
+    "title": "Program: Microsoft Research careers"
+  },
+  "alertpw::https://www.amazon.jobs/en/teams/internships-for-students": {
+    "h": "cf519777c02e1c53",
+    "sent": "",
+    "title": "Program: Amazon student programs"
+  },
+  "alertpw::https://openai.com/residency/": {
+    "h": "cf519777c02e1c53",
+    "sent": "",
+    "title": "Program: OpenAI residency"
+  },
+  "alertpw::https://openai.com/careers/": {
+    "h": "da108f50b623a477",
+    "sent": "",
+    "title": "Program: OpenAI careers"
+  },
+  "alertpw::https://www.anthropic.com/careers": {
+    "h": "a645b001b2afb6f3",
+    "sent": "",
+    "title": "Program: Anthropic careers"
+  },
+  "alertpw::https://deepmind.google/about/careers/": {
+    "h": "5833e8409d166b36",
+    "sent": "",
+    "title": "Program: Google DeepMind careers"
+  },
+  "alertpw::https://deepmind.google/about/education/": {
+    "h": "a7dab68d10d5f5dd",
+    "sent": "",
+    "title": "Program: DeepMind education & scholarships"
+  },
+  "alertpw::https://cohere.com/careers": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Cohere careers"
+  },
+  "alertpw::https://huggingface.co/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Hugging Face jobs"
+  },
+  "alertpw::https://www.matsprogram.org/": {
+    "h": "addaa03ce0a363b2",
+    "sent": "",
+    "title": "Program: MATS (AI alignment research)"
+  },
+  "alertpw::https://cornellquantfund.org/competition": {
+    "h": "000ef30b6027ddd4",
+    "sent": "",
+    "title": "Event: Cornell Trading Competition"
+  },
+  "alertpw::https://cornellquantfund.org/": {
+    "h": "6f18ceb31742d8be",
+    "sent": "",
+    "title": "Event: Cornell Quant Fund (home)"
+  },
+  "alertpw::https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition": {
+    "h": "94e6c4cd0e2b70e6",
+    "sent": "",
+    "title": "Event: Stevens HFT Competition"
+  },
+  "alertpw::https://traders.mit.edu/competition": {
+    "h": "1edc29447504067f",
+    "sent": "",
+    "title": "Event: Traders@MIT competition"
+  },
+  "alertpw::https://midwesttrading.uchicago.edu/competition.html": {
+    "h": "aedc34d47cef4d6b",
+    "sent": "",
+    "title": "Event: UChicago Midwest Trading Competition"
+  },
+  "alertpw::https://www.tradersatmichigan.com/trading-competition/": {
+    "h": "1065713ad2d6e6b5",
+    "sent": "",
+    "title": "Event: Traders at Michigan competition"
+  },
+  "alertpw::https://www.migconf.com/": {
+    "h": "43a739643267a74b",
+    "sent": "",
+    "title": "Event: MIG Quant Conference (Michigan)"
+  },
+  "alertpw::https://www.michiganinvestmentgroup.com/events": {
+    "h": "091a32a7e23ff7c6",
+    "sent": "",
+    "title": "Event: Michigan Investment Group events"
+  },
+  "alertpw::https://cmuquant.com/events.html": {
+    "h": "cc522d9266a0c8cd",
+    "sent": "",
+    "title": "Event: CMU Quant Club events"
+  },
+  "alertpw::https://princeton-quant.com/": {
+    "h": "a35c5427f39e4e6a",
+    "sent": "",
+    "title": "Event: Princeton Quantitative Traders"
+  },
+  "alertpw::https://lmudatathon.com/": {
+    "h": "9f8699568a9cab6b",
+    "sent": "",
+    "title": "Event: LMU Datathon"
+  },
+  "alertpw::https://stat.illinois.edu/datathon": {
+    "h": "154ef4735fc8fc67",
+    "sent": "",
+    "title": "Event: Illinois Statistics Datathon"
+  },
+  "alertpw::https://careers.sig.com/students": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: SIG students (Discovery Day)"
+  },
+  "alertpw::https://careers.imc.com/us/en/students": {
+    "h": "82ee1ff6872b2200",
+    "sent": "",
+    "title": "Event: IMC students (Launchpad)"
+  },
+  "alertpw::https://optiver.com/working-at-optiver/students/": {
+    "h": "fdacdfbf20d49fcc",
+    "sent": "",
+    "title": "Event: Optiver students"
+  },
+  "alertpw::https://drw.com/careers": {
+    "h": "5b90071aea261a5b",
+    "sent": "",
+    "title": "Event: DRW students (Discover DRW)"
+  },
+  "alertpw::https://careers.twosigma.com/": {
+    "h": "b8e1f80bd70ae078",
+    "sent": "",
+    "title": "Event: Two Sigma events"
+  },
+  "alertpw::https://campus.deshaw.com/fellowships": {
+    "h": "45fca77f9d934183",
+    "sent": "",
+    "title": "Event: D.E. Shaw fellowships/Nexus"
+  },
+  "alertpw::https://akunacapital.com/careers": {
+    "h": "1ac7fac5816327ee",
+    "sent": "",
+    "title": "Event: Akuna careers/events"
+  },
+  "alertpw::https://www.oldmissioncapital.com/careers": {
+    "h": "b8e1f80bd70ae078",
+    "sent": "",
+    "title": "Event: Old Mission careers/events"
+  },
+  "alertpw::https://www.belvederetrading.com/careers": {
+    "h": "97a5e41b45ddd2b2",
+    "sent": "",
+    "title": "Event: Belvedere careers/events"
+  },
+  "alertpw::https://www.cc.gatech.edu/events": {
+    "h": "5b993506ac852dfb",
+    "sent": "",
+    "title": "Event: GT College of Computing events"
+  },
+  "alertpw::https://ml.gatech.edu/events": {
+    "h": "8df70ae4f55f0f90",
+    "sent": "",
+    "title": "Event: ML@GT events"
+  },
+  "alertpw::https://math.gatech.edu/seminars-colloquia": {
+    "h": "802c09950cabda43",
+    "sent": "",
+    "title": "Event: GT Math seminars & colloquia"
+  },
+  "alertpw::https://www.scheller.gatech.edu/events/": {
+    "h": "259e011b3aea6db9",
+    "sent": "",
+    "title": "Event: Scheller events"
+  },
+  "alertpw::https://inventureprize.gatech.edu/": {
+    "h": "145ad0b912a7cdd5",
+    "sent": "",
+    "title": "Event: InVenture Prize"
+  },
+  "alertpw::https://startup.exchange/": {
+    "h": "3ccadb6e4e2b36ad",
+    "sent": "",
+    "title": "Event: Startup Exchange"
+  },
+  "alertpw::https://crc.gatech.edu/orgt": {
+    "h": "998747dff0bfe97d",
+    "sent": "",
+    "title": "Event: ORGT outdoor trips"
+  },
+  "alertpw::https://arts.gatech.edu/events": {
+    "h": "22f2f28883cf10ed",
+    "sent": "",
+    "title": "Event: GT Arts / Ferst Center"
+  },
+  "alertpw::https://news.gatech.edu/daily-digest": {
+    "h": "3ccadb6e4e2b36ad",
+    "sent": "",
+    "title": "Event: GT Daily Digest"
+  },
+  "alertpw::https://atlantatechvillage.com/events/": {
+    "h": "bf9455ebaa195b10",
+    "sent": "",
+    "title": "Event: Atlanta Tech Village"
+  },
+  "alertpw::https://www.switchyards.com/events": {
+    "h": "158a323a7ba44870",
+    "sent": "",
+    "title": "Event: Switchyards"
+  },
+  "alertpw::https://www.atlantatechweek.com/": {
+    "h": "d8e6b0e0c7c033e0",
+    "sent": "",
+    "title": "Event: Atlanta Tech Week"
+  },
+  "alertpw::https://high.org/events/": {
+    "h": "3ccadb6e4e2b36ad",
+    "sent": "",
+    "title": "Event: High Museum"
+  },
+  "alertpw::https://esnmadrid.org/": {
+    "h": "b8e1f80bd70ae078",
+    "sent": "",
+    "title": "Event: ESN Madrid"
+  },
+  "alertpw::https://www.campus.co/madrid/": {
+    "h": "97a5e41b45ddd2b2",
+    "sent": "",
+    "title": "Event: Google for Startups Campus Madrid"
+  },
+  "alertpw::https://www.southsummit.io/": {
+    "h": "22f2f28883cf10ed",
+    "sent": "",
+    "title": "Event: South Summit Madrid"
+  },
+  "alertpw::https://campus.deshaw.com/": {
+    "h": "bf9455ebaa195b10",
+    "sent": "",
+    "title": "Program: D. E. Shaw campus"
+  },
+  "alertpw::https://sparai.org/": {
+    "h": "9b1b76b97613668b",
+    "sent": "",
+    "title": "Program: SPAR (AI safety research)"
+  },
+  "alert::hack::mlh::01a1eb17-3f68-91c9-50ae-d0c0402dbc6e": {
+    "title": "Hack Canada 2027",
+    "url": "https://hackcanada.org"
+  },
+  "alert::hack::mlh::01a21426-826c-bf81-ff88-7a006e9b89bf": {
+    "title": "SheHacks+ 11",
+    "url": "https://www.shehacks.ca/"
+  },
+  "alert::hack::mlh::019ec393-69be-a63b-04c3-db014796cd27": {
+    "title": "DeltaHacks",
+    "url": "https://www.deltahacks.com/"
+  },
+  "alert::hack::mlh::01a220c0-103b-3810-1593-f2522b21d38c": {
+    "title": "SB Hacks XIII",
+    "url": "https://sbhacks.com/"
+  },
+  "alert::hack::mlh::019ebdcf-0a9f-874f-6be7-bd6b1ec311be": {
+    "title": "UofTHacks",
+    "url": "https://uofthacks.com/"
+  },
+  "alert::hack::mlh::019efa0f-7a9a-554b-48cf-dfd63de84b85": {
+    "title": "uOttaHack 9",
+    "url": "https://2027.uottahack.ca/"
+  },
+  "alert::hack::mlh::01a1cc2b-a0fe-102d-d789-d5a782efaca6": {
+    "title": "DataHacks",
+    "url": "https://datahacks.ds3ucsd.com"
+  },
+  "alert::hack::mlh::01a1a778-7fed-245a-9c81-2ae2863a623b": {
+    "title": "McHacks 14",
+    "url": "https://mchacks.ca/"
+  },
+  "alert::hack::mlh::019ed5df-8f65-6d9c-3d59-c1ec15fbeff8": {
+    "title": "nwHacks",
+    "url": "https://nwhacks.io/"
+  },
+  "alert::hack::mlh::01a1315e-f6a6-dd0f-237b-3ecdf0027f3c": {
+    "title": "QWER Hacks",
+    "url": "https://www.qwerhacks.com/"
+  },
+  "alert::hack::mlh::01a19e3c-786a-47c1-3cc5-c28a9a8c4429": {
+    "title": "HackBI X",
+    "url": "https://hackbi.org/"
+  },
+  "alert::hack::mlh::01a233ae-6e4a-c3b4-6ba8-07f304ed628b": {
+    "title": "LeedsHack 2027",
+    "url": "https://leedshack.com/"
+  },
+  "alert::hack::mlh::01a1456b-e3fd-791d-2d70-f96efa81449e": {
+    "title": "HackUDC",
+    "url": "https://hackudc.com"
+  },
+  "alert::hack::dp::30455": {
+    "title": "Cosmo Hacks 2026",
+    "url": "https://cosmohacks.devpost.com/"
+  },
+  "alert::gtev::engage-12765518": {
+    "title": "Georgia Tech Men’s Basketball vs The Citadel",
+    "url": "https://gatech.campuslabs.com/engage/event/12765518"
   }
 }
