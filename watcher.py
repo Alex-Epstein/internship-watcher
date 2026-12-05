@@ -2418,11 +2418,15 @@ def send_weekly_digest():
             "<div style='border-left:4px solid #b45309;padding:6px 12px;margin:16px 0;"
             "background:#fffbeb'><h3 style='margin:4px 0'>&#9889; NEW since last send</h3>")
         if n_new:
-            parts.append("<ul>")
+            # Compact: full details are in "Everything currently open" below.
+            # Rendering the full <li> twice pushed the email past Gmail's
+            # 102 KB clip once 45 entries landed at once (2026-12-05).
+            items = []
             for _, o, status, days, is_new in visible:
                 if is_new:
-                    parts.append(_opp_li(o, days, status, True))
-            parts.append("</ul>")
+                    dl = f" ({escape(str(o.get('deadline')))})" if o.get("deadline") else ""
+                    items.append(f"<a href='{escape(o.get('apply_url') or o.get('url',''))}'>{escape(o.get('name',''))}</a>{dl}")
+            parts.append("<p style='margin:4px 0;font-size:13px'>" + " &middot; ".join(items) + "</p>")
         if n_new_prog:
             parts.append("<p style='margin:6px 0 2px'><b>New programs/events on firm job boards</b></p><ul>")
             for pr in programs:
@@ -2579,7 +2583,7 @@ def send_weekly_digest():
 
     html_out = "\n".join(parts)
     # ---- Gmail clips messages over ~102 KB. Shed optional sections, lowest value first. ----
-    for sec in ("discovery", "programs", "devpost-online", "local", "health"):
+    for sec in ("discovery", "devpost-online", "health", "local", "programs"):  # programs last: gotcha #10
         if len(html_out.encode("utf-8")) <= 95_000:
             break
         html_out, n = re.subn(rf"<!--sec:{sec}-->.*?<!--/sec:{sec}-->", "", html_out, flags=re.S)
