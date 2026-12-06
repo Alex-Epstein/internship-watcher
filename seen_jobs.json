@@ -13859,5 +13859,9 @@
   "alert::opp::developerweek-2027-hackathon": {
     "title": "DeveloperWeek 2027 Hackathon (online + Santa Clara)",
     "url": "https://www.developerweek.com/NYC/hackathon/"
+  },
+  "alert::hack::dp::32062": {
+    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+    "url": "https://codethecure-winter-hackathon.devpost.com/"
   }
 }
