@@ -4,8 +4,44 @@ PRODID:-//internship-watcher//opportunities//EN
 X-WR-CALNAME:Opportunities (watcher)
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
+UID:opp-palantir-american-tech-fellowship-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Palantir American Tech Fellowship (Jan 2027 cohort\, virtual)
+DESCRIPTION:Virtual (North America) | N/A | Builders who taught themselves software or similar skills\; not student-specific. He qualifies as a US-based builder with defense-adjacent background.
+URL:https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-palantir-american-tech-fellowship-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:DEADLINE: Palantir American Tech Fellowship (Jan 2027 cohort\, virtual)
+DESCRIPTION:Virtual (North America) | N/A | Builders who taught themselves software or similar skills\; not student-specific. He qualifies as a US-based builder with defense-adjacent background.
+URL:https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-apart-agent-attribution-hackathon-2026@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Apart Research Agent Attribution Hackathon
+DESCRIPTION:Online (local hubs incl. Barcelona\, Nottingham\, Vancouver) | $8\,000 cash across tracks (more TBA)\; $500 Adaption credits per participant\, $1\,000 per winning team member | N/A | Open globally\, no AI safety background required. AI agents work fits his frontier-AI goal.
+URL:https://apartresearch.com/sprints/agent-attribution-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-apart-agent-attribution-hackathon-2026@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:DEADLINE: Apart Research Agent Attribution Hackathon
+DESCRIPTION:Online (local hubs incl. Barcelona\, Nottingham\, Vancouver) | $8\,000 cash across tracks (more TBA)\; $500 Adaption credits per participant\, $1\,000 per winning team member | N/A | Open globally\, no AI safety background required. AI agents work fits his frontier-AI goal.
+URL:https://apartresearch.com/sprints/agent-attribution-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-jane-street-bridge-london-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Jane Street Bridge (London\, first/second-year program)
@@ -14,7 +50,7 @@ URL:https://www.janestreet.com/join-jane-street/programs-and-events/bridge/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jane-street-bridge-london-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DEADLINE: Jane Street Bridge (London\, first/second-year program)
@@ -22,8 +58,170 @@ DESCRIPTION:Jane Street office\, London\, UK | Jane Street provides travel to an
 URL:https://www.janestreet.com/apply-bridge-ldn/
 END:VEVENT
 BEGIN:VEVENT
+UID:dl-kaggle-physical-engineerings-last-exam@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:DEADLINE: Google: Agent Harness on Physical-Engineering's Last Exam (Kaggle\, $400k)
+DESCRIPTION:Online | $400\,000 total prize pool | N/A | Open Kaggle competition. Agent/LLM tooling is squarely in his AI lane.
+URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-nfl-big-data-bowl-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:DEADLINE: NFL Big Data Bowl 2027 (Kaggle\, student track)
+DESCRIPTION:Online | $100\,000 shared prize pool | Finalists present at the 2027 NFL Scouting Combine | Undergraduate/Graduate track requires every team member to be a current student. He qualifies.
+URL:https://www.kaggle.com/competitions/nfl-big-data-bowl-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-spar-spring-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:SPAR Spring 2027 (remote AI safety research mentorship)
+DESCRIPTION:Remote | N/A | Open to undergrads\, grad students and professionals worldwide\, any experience level. Fully remote\, so it works from Madrid. His ML research at Polo Club and EPIC Lab is directly relevant.
+URL:https://sparai.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-spar-spring-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:DEADLINE: SPAR Spring 2027 (remote AI safety research mentorship)
+DESCRIPTION:Remote | N/A | Open to undergrads\, grad students and professionals worldwide\, any experience level. Fully remote\, so it works from Madrid. His ML research at Polo Club and EPIC Lab is directly relevant.
+URL:https://forms.sparai.org/spar/interest
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-citadel-fi-macro-central-bank-challenge-nyc-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+SUMMARY:Citadel Fixed Income & Macro Central Bank Challenge 2027 (New York)
+DESCRIPTION:New York\, NY | Cash prizes for winners | Travel and accommodations covered by Citadel | First- and second-year students in Math\, Econ\, Stats\, CS or other STEM with a deep interest in markets. He is a sophomore in Math+CS on the Trading@GT macro team\, which is exactly this event's theme.
+URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-citadel-fi-macro-central-bank-challenge-nyc-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:DEADLINE: Citadel Fixed Income & Macro Central Bank Challenge 2027 (New York)
+DESCRIPTION:New York\, NY | Cash prizes for winners | Travel and accommodations covered by Citadel | First- and second-year students in Math\, Econ\, Stats\, CS or other STEM with a deep interest in markets. He is a sophomore in Math+CS on the Trading@GT macro team\, which is exactly this event's theme.
+URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-name-that-llm@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:DEADLINE: Name That LLM (Kaggle code competition)
+DESCRIPTION:Online | $50\,000 | N/A | Open Kaggle competition.
+URL:https://www.kaggle.com/competitions/name-that-llm
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-etherlaken-sprints-ai-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:ETHERLAKEN Sprints: AI Edition (Interlaken\, CHF 2k)
+DESCRIPTION:ETHERLAKEN\, Matten bei Interlaken\, Switzerland | CHF 2\,000 in prizes | Not covered | Open to anyone 18+\; teams up to 4. He lands in Madrid Jan 20\, so this is his first weekend in Europe.
+URL:https://app.sprintd.org/events/etherlaken-ai
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-etherlaken-sprints-ai-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:DEADLINE: ETHERLAKEN Sprints: AI Edition (Interlaken\, CHF 2k)
+DESCRIPTION:ETHERLAKEN\, Matten bei Interlaken\, Switzerland | CHF 2\,000 in prizes | Not covered | Open to anyone 18+\; teams up to 4. He lands in Madrid Jan 20\, so this is his first weekend in Europe.
+URL:https://app.sprintd.org/events/etherlaken-ai
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-google-quantum-circuit-compilation@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:DEADLINE: Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)
+DESCRIPTION:Online | $150\,000 ($100k main leaderboard + $50k additional prizes) | N/A | Open Kaggle competition. Math+CS fit.
+URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-nsa-codebreaker-2026@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:NSA Codebreaker Challenge 2026
+DESCRIPTION:Online | Leaderboard recognition (no cash stated) | N/A | US students. With an active Secret clearance he is exactly who NSA wants to see on the leaderboard.
+URL:https://nsa-codebreaker.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-nsa-codebreaker-2026@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:DEADLINE: NSA Codebreaker Challenge 2026
+DESCRIPTION:Online | Leaderboard recognition (no cash stated) | N/A | US students. With an active Secret clearance he is exactly who NSA wants to see on the leaderboard.
+URL:https://nsa-codebreaker.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-optiver-quantfocus-performance-research-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Optiver QuantFocus: Performance Research 2027 (Chicago)
+DESCRIPTION:Chicago\, IL | Not stated on the posting | CS/CompE/EE or related STEM\, graduation by June 2029\, strong computer architecture\, networking and systems foundations\, available to intern or start in 2027. Fits his embedded/Jetson and systems background\; the 2027 internship framing matters for his Fall 2027 hunt.
+URL:https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-optiver-quantfocus-performance-research-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:DEADLINE: Optiver QuantFocus: Performance Research 2027 (Chicago)
+DESCRIPTION:Chicago\, IL | Not stated on the posting | CS/CompE/EE or related STEM\, graduation by June 2029\, strong computer architecture\, networking and systems foundations\, available to intern or start in 2027. Fits his embedded/Jetson and systems background\; the 2027 internship framing matters for his Fall 2027 hunt.
+URL:https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-santa-2026@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:DEADLINE: Santa 2026: The Elf Calculator (Kaggle optimization)
+DESCRIPTION:Online | $50\,000 (includes a $10\,000 Rudolph Prize) | N/A | Open Kaggle competition. Puzzle-style math\, good quant signal.
+URL:https://www.kaggle.com/competitions/santa-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-goldwater-scholarship-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:DEADLINE: Barry Goldwater Scholarship (2027 cycle\, GT nomination)
+DESCRIPTION:US | Award amount not stated on the page | Sophomores and juniors intending research careers in natural sciences\, math or engineering\; nominated by their campus. He is a research-active sophomore (EPIC Lab\, Polo Club).
+URL:https://www.success.gatech.edu/prestigious-fellowships/
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-citadel-fi-macro-central-bank-challenge-london-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Citadel Fixed Income & Macro Central Bank Challenge 2027 (London)
+DESCRIPTION:London\, UK | Cash prizes for winners | Travel and accommodations covered by Citadel | Same page and wording as the NYC edition: first- and second-year STEM students interested in markets. The page does not limit London to European universities\, but confirm before applying. London is a short flight from Madrid.
+URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-citadel-fi-macro-central-bank-challenge-london-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:DEADLINE: Citadel Fixed Income & Macro Central Bank Challenge 2027 (London)
+DESCRIPTION:London\, UK | Cash prizes for winners | Travel and accommodations covered by Citadel | Same page and wording as the NYC edition: first- and second-year STEM students interested in markets. The page does not limit London to European universities\, but confirm before applying. London is a short flight from Madrid.
+URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-central-bank-challenge/
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-discover-citadel-securities-emea-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:DEADLINE: Discover Citadel Securities (EMEA\, London)
@@ -31,8 +229,26 @@ DESCRIPTION:In-person in London\, UK | competition day\; prizes mentioned but no
 URL:https://www.citadelsecurities.com/careers/programs-and-events/discover-citadel-securities/emea-apply/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-mitre-ectf-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:MITRE Embedded Capture the Flag (eCTF) 2027
+DESCRIPTION:Online (university teams) | Award ceremony Apr 23\, 2027 (prize details not captured) | N/A | University teams registered by a faculty advisor. Embedded security matches his EPIC Lab embedded/Jetson work\, and it is remote so it runs from Madrid.
+URL:https://ectf.mitre.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-mitre-ectf-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:DEADLINE: MITRE Embedded Capture the Flag (eCTF) 2027
+DESCRIPTION:Online (university teams) | Award ceremony Apr 23\, 2027 (prize details not captured) | N/A | University teams registered by a faculty advisor. Embedded security matches his EPIC Lab embedded/Jetson work\, and it is remote so it runs from Madrid.
+URL:https://ectf.mitre.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-optiver-futurefocus-quants-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Optiver FutureFocus: Quants 2027 (5-day program\, Amsterdam)
@@ -41,7 +257,7 @@ URL:https://www.optiver.com/join-us/jobs/8745619002?gh_jid=8745619002
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-optiver-futurefocus-quants-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:DEADLINE: Optiver FutureFocus: Quants 2027 (5-day program\, Amsterdam)
@@ -49,26 +265,98 @@ DESCRIPTION:Optiver HQ\, Amsterdam | possible fast-tracked internship offer | fu
 URL:https://www.optiver.com/join-us/jobs/8745619002?gh_jid=8745619002
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-citadel-securities-spark-2027@internship-watcher
-DTSTAMP:20261203T155949Z
-DTSTART;VALUE=DATE:20270330
-DTEND;VALUE=DATE:20270331
-SUMMARY:Citadel Securities Spark 2027 (sophomore quant trading program)
-DESCRIPTION:London\, UK (also U.S. cohorts in New York City / Miami) | direct pathway to the 2028 quantitative trading internship\, with a chance at a fast-tracked offer | travel stipend to and from host location (NYC\, Miami or London) + top-tier paid accommodation | sophomores in math/stats/physics/CS or other quant majors graduating winter 2028 or spring 2029 (you qualify\, May 2029). No finance experience needed.
-URL:https://www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/
+UID:opp-hack-winterthur-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Hack Winterthur 2027 (ZHAW\, 48h)
+DESCRIPTION:ZHAW Hochschulbibliothek\, Winterthur\, Switzerland (near Zurich) | Prizes for the best teams (amount not stated) | Not stated | No restriction stated\; form asks student or company. Event language listed as German.
+URL:https://www.entrepreneurship.zhaw.ch/de/events/hack-winterthur
 END:VEVENT
 BEGIN:VEVENT
-UID:dl-citadel-securities-spark-2027@internship-watcher
-DTSTAMP:20261203T155949Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:DEADLINE: Citadel Securities Spark 2027 (sophomore quant trading program)
-DESCRIPTION:London\, UK (also U.S. cohorts in New York City / Miami) | direct pathway to the 2028 quantitative trading internship\, with a chance at a fast-tracked offer | travel stipend to and from host location (NYC\, Miami or London) + top-tier paid accommodation | sophomores in math/stats/physics/CS or other quant majors graduating winter 2028 or spring 2029 (you qualify\, May 2029). No finance experience needed.
-URL:https://www.citadelsecurities.com/careers/programs-and-events/citadel-securities-spark/
+UID:dl-hack-winterthur-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:DEADLINE: Hack Winterthur 2027 (ZHAW\, 48h)
+DESCRIPTION:ZHAW Hochschulbibliothek\, Winterthur\, Switzerland (near Zurich) | Prizes for the best teams (amount not stated) | Not stated | No restriction stated\; form asks student or company. Event language listed as German.
+URL:https://hackwinterthur.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-developerweek-2027-hackathon@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:DeveloperWeek 2027 Hackathon (online + Santa Clara)
+DESCRIPTION:Online (finals in person at Santa Clara Convention Center Feb 10-11) | $12\,500 in prize value (incl. sponsor challenge with $1\,500 cash 1st) | Not stated | Open to everyone\; Devpost pre-registration required. He can do the online part from Madrid.
+URL:https://www.developerweek.com/NYC/hackathon/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-developerweek-2027-hackathon@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:DEADLINE: DeveloperWeek 2027 Hackathon (online + Santa Clara)
+DESCRIPTION:Online (finals in person at Santa Clara Convention Center Feb 10-11) | $12\,500 in prize value (incl. sponsor challenge with $1\,500 cash 1st) | Not stated | Open to everyone\; Devpost pre-registration required. He can do the online part from Madrid.
+URL:https://developerweek-2027-hackathon.devpost.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-generalist-gaming-agent@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:DEADLINE: Generalist Gaming Agent (Kaggle research competition)
+DESCRIPTION:Online | $50\,000 | N/A | Open Kaggle competition. Fits his RL/agents interest\; doable from Madrid.
+URL:https://www.kaggle.com/competitions/generalist-gaming-agent
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-sig-discovery-qt-qsd-europe-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:DEADLINE: SIG Discovery Programme: Quant Trading & Quant Strategy Dev (Dublin or London)
+DESCRIPTION:Dublin\, Ireland or London\, UK | check posting | second year of a 3- or 4-year degree AND available for Summer 2028 internships (fits). Online maths assessment after resume.
+URL:https://careers.sig.com/jobs/11203?lang=en-us
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-citadel-swe-forum-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:DEADLINE: Citadel Software Engineering Forum 2027 (sophomores\, NYC)
+DESCRIPTION:New York\, NY | Travel and accommodations covered by Citadel | Citadel Securities | Must be a second-year\, December 2028 to June 2029 graduation\; resume with cumulative GPA. He graduates May 2029 and is a second-year CS/Math student. Fits exactly.
+URL:https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-discover-citadel-us-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:DEADLINE: Discover Citadel and Citadel Securities (U.S.\, New York)
+DESCRIPTION:In-person in New York\, NY | competition day\; prizes mentioned but not specified | roundtrip economy airfare from an airport near your home in the US/Canada\, ground transport\, 2 nights single hotel (approx. $750 value) | undergrads 18+ at a US/Canada university\, expected graduation Dec 2028 to June 2030 (you qualify\, May 2029)
+URL:https://www.citadel.com/careers/programs-and-events/discover-citadel/apply/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-kaggle-squares-in-squares@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:DEADLINE: Squares in Squares (Kaggle math packing\, staged prizes)
+DESCRIPTION:Online | $50\,000\, awarded at the 3-\, 6- and 9-month marks | N/A | Open Kaggle competition. Pure math/optimization.
+URL:https://www.kaggle.com/competitions/squares-in-squares
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-arena-10-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARENA 10.0 (AI safety ML engineering bootcamp\, London)
+DESCRIPTION:London\, UK (LISA\, Shoreditch) | Travel to/from London\, visa costs\, full accommodation and meals on programme days covered | Strong Python plus linear algebra\, calculus and probability\, and interest in technical AI safety. No degree requirement. He fits technically.
+URL:https://www.arena.education/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-barcelona-hackathon-feb-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Barcelona Hackathon (48h\, €10k pool)
@@ -76,8 +364,17 @@ DESCRIPTION:Barcelona\, Spain | €10\,000+ | unknown
 URL:https://hackathonhub.eu/events/barcelona-hackathon-barcelona-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-codeburg-hackathon-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:CODEBURG Hackathon 2027 (Coburg area\, EUR 6k)
+DESCRIPTION:Digitale Manufaktur\, Rodental (near Coburg)\, Germany | EUR 6\,000 total prize money | Not stated | Developers\, students and anyone creative\; no university or nationality restriction stated. Challenges TBA.
+URL:https://www.eventbrite.de/e/hackathon-2027-tickets-2004880385202
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-deltahacks-13@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DeltaHacks 13 (McMaster\, Hamilton ON)
@@ -86,7 +383,7 @@ URL:https://deltahacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-developerweek-ny-hack-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:DeveloperWeek New York Hackathon 2027
@@ -94,8 +391,17 @@ DESCRIPTION:Meadowlands Expo Center\, Secaucus NJ (NYC metro) | $12\,500 cash + 
 URL:https://www.developerweek.com/newyork/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-g-research-spring-into-quant-finance-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:G-Research Spring into Quant Finance 2027 (fully funded residential)
+DESCRIPTION:French Riviera\, France | Fully funded: travel and accommodation covered plus a stipend | Official page: register interest for 2027\, eligibility set when apps open. Gradcracker: Bachelor's must graduate 2028. Alex is May 2029 (Akuna used May 2028): decide which to use.
+URL:https://www.gresearch.com/spring-into-quant-finance/
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-hack-nation-global-ai-hackathon-8-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Hack-Nation 8th Global AI Hackathon
@@ -104,7 +410,7 @@ URL:https://hack-nation.ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-ise-hackathon-barcelona-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ISE Hackathon 2027 (Barcelona\, at ISE trade show)
@@ -112,8 +418,44 @@ DESCRIPTION:Fira de Barcelona\, Spain | see page | check page | students\, pre-s
 URL:https://www.iseurope.org/ise-hackathon
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-jane-street-see-london-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Jane Street SEE (London\, Trading & Research or Software Engineering)
+DESCRIPTION:London\, UK | Travel to and from the program\, meals\, housing and social events covered\, plus a daily amount for expenses | Jane Street's pages do not state eligibility\; they say 'apply only to the location nearest you'. From Madrid\, London is nearest. Aggregator quantvault.org claims it is for students at universities in nine European countries\, so his GT/exchange status may not qualify. Confirm first.
+URL:https://www.janestreet.com/join-jane-street/programs-and-events/see/
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-optiver-futurefocus-quants-chicago-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Optiver FutureFocus: Quants 2027 (Chicago)
+DESCRIPTION:Chicago\, IL | fast-tracked internship offer possible | fully covered travel + accommodation | graduating Winter 2028 to Spring 2030 (fits)
+URL:https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-optiver-futurefocus-tech-chicago-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Optiver FutureFocus: Tech 2027 (Chicago\, 5 days)
+DESCRIPTION:Optiver\, Chicago\, IL | fully covered travel + accommodation | graduating Winter 2028 to Spring 2029 (fits)
+URL:https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-o4u-business-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Out for Undergrad (O4U) Business Conference 2027
+DESCRIPTION:New York\, NY | O4U has historically covered travel + hotel for selected attendees (confirm for 2027) | LGBTQ+ undergraduates (historically rising juniors/seniors\; you'll be a junior in Sept 2027)
+URL:https://www.outforundergrad.org/business
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-start-hack-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:START Hack 2027 (St. Gallen\, 600+ hackers\, 36h)
@@ -121,8 +463,26 @@ DESCRIPTION:St. Gallen\, Switzerland | see page | check page | students
 URL:https://www.startglobal.org/start-hack
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-talent-arena-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Talent Arena 2027 (Barcelona\, alongside MWC\, 10 hackathons)
+DESCRIPTION:Barcelona\, Spain (Fira Montjuic\, Hall 8) | Not stated | Not stated | Developers\, students and tech talent. Ticketing and student pricing not stated. He is in Madrid that week.
+URL:https://www.mwcbarcelona.com/talent-arena
+END:VEVENT
+BEGIN:VEVENT
+UID:opp-tech-riders-league-final-madrid-2027@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Tech Riders League Hackathon Final (Madrid)
+DESCRIPTION:Tajamar FP+\, Puente de Vallecas\, Madrid | Prizes promised\, amounts not stated | Local (Madrid) | No restriction stated\; pitched at beginners. Spanish-language event.
+URL:https://luma.com/gg7e7g5o
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-ai-summit-ny-hackathon-2026@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:The AI Summit New York Hackathon
@@ -131,7 +491,7 @@ URL:https://newyork.theaisummit.com/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-nwhacks-2027@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:nwHacks 2027 (UBC\, Vancouver)
@@ -139,17 +499,8 @@ DESCRIPTION:UBC Life Sciences Institute\, Vancouver\, BC\, Canada | page says ev
 URL:https://nwhacks.io/
 END:VEVENT
 BEGIN:VEVENT
-UID:mlh-01a16a32-e904-56ac-4c0e-37892fa37521@internship-watcher
-DTSTAMP:20261203T155949Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Hack Cats (Manhattan\, Kansas)
-DESCRIPTION:MLH hackathon
-URL:https://hackkstate.tech/
-END:VEVENT
-BEGIN:VEVENT
 UID:mlh-01a1eb17-3f68-91c9-50ae-d0c0402dbc6e@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Hack Canada 2027 (Toronto\, Ontario)
@@ -158,7 +509,7 @@ URL:https://hackcanada.org
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a21426-826c-bf81-ff88-7a006e9b89bf@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:SheHacks+ 11 (London\, Ontario)
@@ -167,7 +518,7 @@ URL:https://www.shehacks.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019ec393-69be-a63b-04c3-db014796cd27@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DeltaHacks (Hamilton\, Ontario)
@@ -176,7 +527,7 @@ URL:https://www.deltahacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a220c0-103b-3810-1593-f2522b21d38c@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:SB Hacks XIII (Isla Vista\, CA)
@@ -185,7 +536,7 @@ URL:https://sbhacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019ebdcf-0a9f-874f-6be7-bd6b1ec311be@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:UofTHacks (Toronto\, Ontario)
@@ -194,7 +545,7 @@ URL:https://uofthacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019efa0f-7a9a-554b-48cf-dfd63de84b85@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:uOttaHack 9 (Ottawa\, Ontario )
@@ -203,7 +554,7 @@ URL:https://2027.uottahack.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1cc2b-a0fe-102d-d789-d5a782efaca6@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DataHacks (La Jolla\, California)
@@ -211,8 +562,17 @@ DESCRIPTION:MLH hackathon
 URL:https://datahacks.ds3ucsd.com
 END:VEVENT
 BEGIN:VEVENT
+UID:mlh-01a1a778-7fed-245a-9c81-2ae2863a623b@internship-watcher
+DTSTAMP:20261206T212611Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:McHacks 14 (Montreal\, Quebec)
+DESCRIPTION:MLH hackathon
+URL:https://mchacks.ca/
+END:VEVENT
+BEGIN:VEVENT
 UID:mlh-019ed5df-8f65-6d9c-3d59-c1ec15fbeff8@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:nwHacks (Vancouver\, British Columbia)
@@ -221,7 +581,7 @@ URL:https://nwhacks.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1315e-f6a6-dd0f-237b-3ecdf0027f3c@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:QWER Hacks (Los Angeles\, CA)
@@ -230,7 +590,7 @@ URL:https://www.qwerhacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a19e3c-786a-47c1-3cc5-c28a9a8c4429@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HackBI X (Alexandria\, Virginia)
@@ -239,7 +599,7 @@ URL:https://hackbi.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a233ae-6e4a-c3b4-6ba8-07f304ed628b@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LeedsHack 2027 (Leeds\, West Yorkshire)
@@ -248,7 +608,7 @@ URL:https://leedshack.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1456b-e3fd-791d-2d70-f96efa81449e@internship-watcher
-DTSTAMP:20261203T155949Z
+DTSTAMP:20261206T212611Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:HackUDC (A Coruña\, A Coruña)
