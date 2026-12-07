@@ -1,6 +1,7 @@
 """Pure-function regression tests. No network. Run: python -m pytest -q"""
 import datetime as dt
 import json
+import re
 import os
 import sys
 
@@ -436,3 +437,288 @@ def test_role_baseline_marks_only_boards_this_path_processed(monkeypatch):
               "url": f"https://gh/hrtcampus/{i}", "_cycle": "dated", "content": "x", "_board": b} for i in range(5)]
     w.run_alerts(cfg, FILTERS, state, roles=roles)
     assert sent == [] and b in state["alertbase::boards::role"]["ids"]     # its first real poll: silent
+
+
+# ---------------- OPEN_ROLES.md (2026-12-07: it showed 24 junk entries) ----------------
+# The file Alex's phone push opens listed pagewatch "Page changed - check Quant
+# SPA: AQR..." notices as roles under "## Quant SPA: ..." headings, plus
+# Summer-2027 "2027" interns (Amazon AWS Database, Databricks) from before the
+# target-cycle gate. Only the hourly sweep wrote it, and GitHub barely fires it.
+def _junk_run():
+    page = {"id": "abc", "title": "Page changed - check Quant SPA: AQR Capital Management (may mean applications opened)",
+            "url": "https://careers.aqr.com/jobs/department/university-jobs", "pagewatch": True, "bypass_filters": True,
+            "company": "Quant SPA: AQR Capital Management"}
+    amazon_2027 = {"title": "Software Development Engineer Intern, AWS Database - 2027 (US)", "location": "Seattle, WA",
+                   "url": "https://www.amazon.jobs/en/jobs/10565667", "company": "Amazon (AWS / Robotics / all)"}
+    databricks_2027 = {"title": "Software Engineering Intern (2027)", "location": "San Francisco, California",
+                       "url": "https://databricks.com/x?gh_jid=1", "company": "Databricks"}
+    js = {"title": "Software Engineer Intern - Summer 2028", "location": "New York", "company": "janestreet",
+          "url": "https://job-boards.greenhouse.io/janestreet/jobs/1"}
+    js_board_dup = {"title": "Software Engineer Intern - Summer 2028", "location": "New York", "company": "Quant: Jane Street",
+                    "url": "https://job-boards.greenhouse.io/janestreet/jobs/1"}
+    citadel_undated = {"title": "Software Engineer Intern", "location": "Chicago", "company": "Citadel",
+                       "url": "https://www.citadel.com/careers/details/software-engineer-intern-us/"}
+    not_top = {"title": "Software Engineer Intern - Summer 2028", "company": "Acme Robotics", "url": "https://acme.example/1"}
+    sig_sauer = {"title": "Software Engineering Intern 2028", "company": "SIG SAUER", "url": "https://sigsauer.example/1"}
+    return [page, amazon_2027, databricks_2027, js, js_board_dup, citadel_undated, not_top, sig_sauer]
+
+
+def test_open_roles_lists_only_gated_top_firm_roles():
+    kept = w.open_roles_roles(_junk_run(), FILTERS)
+    titles = {(j["_display"], j["title"]) for j in kept}
+    assert titles == {("Jane Street", "Software Engineer Intern - Summer 2028"), ("Citadel", "Software Engineer Intern")}
+    assert len(kept) == 2   # the board + tracker copies of the Jane Street role collapse to one
+    assert w.DROP_COUNTS.get("not-target-cycle:title-year", 0) >= 2   # the 2027 interns are counted, not silent
+    assert w.DROP_COUNTS.get("open-roles:not-top-firm", 0) >= 2
+
+
+def test_open_roles_layout_has_no_junk(tmp_path):
+    pages = [{"name": "AQR", "url": "https://careers.aqr.com/jobs/department/university-jobs", "changed": "2026-12-06"}]
+    progs = [{"company": "Quant: Jane Street (hidden events board)", "title": "JSIP 2027", "location": "New York",
+              "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/9"}]
+    out = tmp_path / "OPEN_ROLES.md"
+    assert w.write_open_roles(_junk_run(), FILTERS, progs, pages, path=str(out))
+    md = out.read_text()
+    for junk in ("Page changed - check", "Quant SPA:", "Quant:", "Page:", "AWS Database", "Databricks",
+                 "(AWS / Robotics / all)", "Acme", "SIG SAUER", "—"):
+        assert junk not in md, junk
+    assert "### Jane Street (1)" in md and "**Summer 2028**" in md
+    assert "## Programs and events on firm job boards (1)" in md and "**Jane Street**: [JSIP 2027]" in md
+    assert md.index("## Roles with a target term") < md.index("## Programs and events") < md.index("## No year posted")
+    assert md.rstrip().splitlines()[-1].startswith("- [AQR](")   # changed pages last, as a plain list
+    # same content again: not rewritten (the fast poll would commit every run otherwise)
+    assert not w.write_open_roles(_junk_run(), FILTERS, progs, pages, path=str(out))
+
+
+def test_page_change_stamps_only_real_changes():
+    today = dt.date(2026, 12, 7)
+    old = w._pw_key("https://www.bridgewater.com/working-at-bridgewater", "aaaa")
+    new = w._pw_key("https://www.bridgewater.com/working-at-bridgewater", "bbbb")
+    first = w._pw_key("https://peak6.com/careers/", "cccc")
+    job = lambda u: {"title": "Page changed", "url": u, "pagewatch": True}   # noqa: E731
+    current = {new: {"src": "Quant SPA: Bridgewater", "job": job("https://www.bridgewater.com/working-at-bridgewater")},
+               first: {"src": "Quant SPA: Peak6", "job": job("https://peak6.com/careers/")}}
+    seen = {old: {"title": "x", "url": "u"}}
+    new_seen = dict(seen, **{k: {"title": "t", "url": v["job"]["url"]} for k, v in current.items()})
+    assert w._mark_page_changes(current, seen, new_seen, today.isoformat()) == 1   # a first fingerprint is a baseline
+    recent = w._recent_page_changes(new_seen, today)
+    assert [p["name"] for p in recent] == ["Bridgewater"]
+    assert w._recent_page_changes(new_seen, today + dt.timedelta(days=8)) == []
+
+
+def test_canonical_company_and_false_positives():
+    cases = {"Quant SPA: AQR Capital Management": "AQR", "janestreet": "Jane Street", "wehrtyou": "Hudson River Trading",
+             "Amazon (AWS / Robotics / all)": "Amazon", "Big Tech: Google (careers search, US interns)": "Google",
+             "Susquehanna International Group (SIG)": "SIG", "mavensecuritiesholdingltd": "Maven Securities",
+             "Firm SPA: Bloomberg": "Bloomberg", "Page: Microsoft Careers": "Microsoft"}
+    for raw, want in cases.items():
+        assert w._canonical_company(raw) == want, raw
+    for c in ["SIG SAUER", "Apple Bank", "applebank", "Cohere Health", "Coherent", "Sierra Space", "Sierra Nevada Corporation",
+              "Upscale AI", "upscale-ai", "artefactlinkedin", "Windstar Cruises", "Uber Freight"]:
+        assert not w._is_top_firm(c), c
+    for c in ["Sierra", "Cohere", "Apple", "Uber", "Vatic Labs", "Da Vinci Derivatives (Amsterdam quant)"]:
+        assert w._is_top_firm(c), c
+    # an alias list with no short names must not match everything
+    assert not w._firm_matcher(["jane street"])("Acme")
+
+
+# ---------------- non-ATS careers sites added 2026-12-07 (fixtures, no network) ----------------
+class _Resp:
+    def __init__(self, text="", data=None):
+        self.text, self._d = text, data
+    def raise_for_status(self): pass
+    def json(self): return self._d
+
+
+def test_fetch_deshaw_reads_embedded_json_and_skips_internal(monkeypatch):
+    page = ('"regularJobs":[{"data":{"id":5731,"displayName":"Proprietary Trading Intern (New York) \\u2013 Summer 2027",'
+            '"jobUrl":"Proprietary-Trading-Intern-New-York-Summer-2027-5731","activeOnJobsListing":true,"x":1}}],'
+            '"internalJobs":[{"data":{"id":6167,"displayName":"Proprietary Trading Intern (New York) \\u2013 Summer 2028",'
+            '"jobUrl":"Proprietary-Trading-Intern-New-York-Summer-2028-6167","activeOnJobsListing":false}}]')
+    monkeypatch.setattr(w.requests, "get", lambda *a, **k: _Resp(page))
+    out = w.fetch_deshaw({"url": "https://www.deshaw.com/careers"})
+    assert [(j["title"], j["location"]) for j in out] == [("Proprietary Trading Intern (New York) – Summer 2027", "New York")]
+    assert out[0]["url"] == "https://www.deshaw.com/careers/proprietary-trading-intern-new-york-summer-2027-5731"
+
+
+def test_fetch_eightfold_pages_v2_and_pcsx(monkeypatch):
+    calls = []
+
+    def get(url, params=None, **k):
+        calls.append((url, dict(params)))
+        if "pcsx" in url:
+            pos = [{"id": 1, "name": "Research Intern", "locations": ["United States, Washington, Redmond"], "positionUrl": "/careers/job/1"}]
+            return _Resp(data={"data": {"positions": pos if params["start"] == 0 else [], "count": 1}})
+        pos = [{"id": params["start"] + i, "name": f"2028 Quant Intern {i}", "location": "New York",
+                "canonicalPositionUrl": f"https://mlp.eightfold.ai/careers/job/{params['start'] + i}"} for i in range(10)]
+        return _Resp(data={"positions": pos if params["start"] < 20 else [], "count": 20})
+    monkeypatch.setattr(w.requests, "get", get)
+    v2 = w.fetch_eightfold({"host": "mlp.eightfold.ai", "domain": "mlp.com", "microsite": "campus-site"})
+    assert len(v2) == 20 and calls[0][1]["microsite"] == "campus-site" and len(calls) == 2
+    ms = w.fetch_eightfold({"api": "pcsx", "host": "apply.careers.microsoft.com", "domain": "microsoft.com", "query": "intern"})
+    assert ms[0]["url"] == "https://apply.careers.microsoft.com/careers/job/1" and "Redmond" in ms[0]["location"]
+
+
+def test_fetch_icims_and_avature_parse_cards(monkeypatch):
+    card = ('<li class="iCIMS_JobCardItem"><a href="https://careers-x.icims.com/jobs/1694/quant-dev/job?in_iframe=1" class="iCIMS_Anchor">'
+            '<h3 >Quantitative Developer Intern</h3></a><div class="col-xs-12 description">Build things.</div>'
+            '<dd class="iCIMS_JobHeaderData"><span >US-NY-New York</span></dd></li>')
+    seen_ua = []
+    monkeypatch.setattr(w.requests, "get", lambda url, params=None, headers=None, **k:
+                        seen_ua.append(headers["User-Agent"]) or _Resp(card if params["pr"] == 0 else ""))
+    out = w.fetch_icims({"host": "careers-x.icims.com"})
+    assert out == [{"id": "1694", "title": "Quantitative Developer Intern", "location": "US-NY-New York",
+                    "url": "https://careers-x.icims.com/jobs/1694/quant-dev/job", "content": "build things."}]
+    assert "Windows" not in seen_ua[0]   # iCIMS 405s the default Windows UA
+    art = ('<article class="article article--result" id="a1"><h3><a class="link" href="https://careers.twosigma.com/careers/'
+           'JobDetail/New-York-Quantitative-Researcher-Intern-2028-Summer/14500">Quantitative Researcher - Intern [2028 Summer]</a></h3>'
+           '<span class="paragraph_inner-span">United States - NY New York</span></article>')
+    monkeypatch.setattr(w.requests, "get", lambda url, params=None, **k: _Resp(art if not params else art))
+    ts = w.fetch_avature({"url": "https://careers.twosigma.com/careers/OpenRoles"})
+    assert len(ts) == 1 and ts[0]["id"] == "14500" and ts[0]["location"] == "United States - NY New York"
+    assert w._target_cycle(dict(ts[0]), FILTERS)[0] == "dated"
+
+
+def test_offseason_tracker_rows_get_their_season():
+    md = ("| Company | Role | Location | Apply |\n|---|---|---|---|\n"
+          "| **Jane Street** | Software Engineer Fall Co-op | New York | [Apply](https://job-boards.greenhouse.io/janestreet/jobs/1) |\n"
+          "| **Jane Street** | Software Engineer Spring Co-op | New York | [Apply](https://job-boards.greenhouse.io/janestreet/jobs/2) |\n")
+    import types
+    orig = w.requests.get
+    w.requests.get = lambda *a, **k: types.SimpleNamespace(text=md, raise_for_status=lambda: None)
+    try:
+        rows = w.fetch_github_md({"url": "u", "cycle_year": "2027"})
+    finally:
+        w.requests.get = orig
+    assert [r["terms"] for r in rows] == ["fall 2027", "spring 2027"]
+    assert [w._target_cycle(r, FILTERS)[0] for r in rows] == ["dated", None]   # Spring 2027 is Madrid, not a target
+
+
+# ---------------- role keys (2026-12-07): ids that live in the query string ----------------
+def test_role_key_keeps_query_ids_and_shares_greenhouse_amazon_ids():
+    k = lambda u: w._role_key({"url": u})   # noqa: E731
+    # the old key collapsed every Jump / HRT / Squarepoint role into one, so only the first could ever buzz
+    assert k("https://www.jumptrading.com/hr/job?gh_jid=8052338") != k("https://www.jumptrading.com/hr/job?gh_jid=8052339")
+    assert k("https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853") != \
+        k("https://www.squarepoint-capital.com/open-opportunities?id=243854&gh_jid=243854")
+    # one Greenhouse job, three links: board, firm careers page, embed
+    assert k("https://job-boards.greenhouse.io/databricks/jobs/6866538002") == \
+        k("https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002") == \
+        k("https://boards.greenhouse.io/embed/job_app?token=6866538002")
+    # one Amazon job, three links (the OPEN_ROLES preview listed 10529525 twice)
+    assert k("https://www.amazon.jobs/jobs/10529525/apply") == k("https://amazon.jobs/en/jobs/10529525/sde-intern") == \
+        k("https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027")
+    # ids in the path: the query is still ignored
+    assert k("https://www.metacareers.com/jobs/4529244430625751?ref=simplify") == k("https://www.metacareers.com/jobs/4529244430625751")
+
+
+def test_role_key_migration_is_silent_once_per_path(monkeypatch):
+    sent = []
+    monkeypatch.setattr(w, "notify", lambda title, body, url=None, **k: sent.append((title, url)))
+    for name in ("sweep_firm_programs", "_load_opps", "digest_mlh", "digest_hackathons", "digest_local_events", "check_tracker_repos"):
+        monkeypatch.setattr(w, name, lambda *a, **k: [])
+    monkeypatch.setattr(w, "_verify_with_jd", lambda jobs, f, **k: (jobs, []))
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+    job = lambda n: {"title": f"Quant Research Intern, Summer 2028 #{n}", "company": "Jump Trading", "location": "Chicago",  # noqa: E731
+                     "url": f"https://www.jumptrading.com/hr/job?gh_jid={n}", "_cycle": "dated", "content": "x"}
+    # production state before the fix: one collapsed key, a sweep baseline, no migration marker
+    state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alert::role::jumptrading.com/hr/job": {"baseline": True}}
+    w.run_alerts(cfg, FILTERS, state, roles=[job(1), job(2)])
+    assert sent == [] and "alertbase::rolekey2::sweep" in state          # known roles re-keyed, no buzz
+    w.run_alerts(cfg, FILTERS, state, roles=[job(1), job(2), job(3)])
+    assert [u for _, u in sent] == ["https://www.jumptrading.com/hr/job?gh_jid=3"]   # a genuinely new Jump role buzzes now
+
+
+def _md_rows(monkeypatch, md, **cfg):
+    import types
+    monkeypatch.setattr(w.requests, "get", lambda *a, **k: types.SimpleNamespace(text=md, raise_for_status=lambda: None))
+    return w.fetch_github_md(dict({"url": "u"}, **cfg))
+
+
+def test_github_md_maps_columns_by_header_and_term_column(monkeypatch):
+    md = ("| Status | Organization | Role | Location | Application |\n|---|---|---|---|---|\n"
+          "| ✅ **[OPEN]** | Five Rings | LINK 2027 Intensive | New York | [Apply](https://job-boards.greenhouse.io/fiveringsllc/jobs/5) |\n\n"
+          "| Company | Role | Location | Season / Term | Link |\n|---|---|---|---|---|\n"
+          "| Jane Street | SWE Co-op | New York | Winter 2028 | [Apply](https://job-boards.greenhouse.io/janestreet/jobs/6) |\n"
+          "| Jane Street | SWE Co-op | New York | Spring 2027 | [Apply](https://job-boards.greenhouse.io/janestreet/jobs/7) |\n\n"
+          "| Firm | Notes | Timing |\n|---|---|---|\n"
+          "| Citadel | [Discover Citadel](https://www.citadel.com/x) | rolling |\n")
+    rows = _md_rows(monkeypatch, md)
+    assert [(r["company"], r["title"], r["location"], r["terms"]) for r in rows] == [
+        ("Five Rings", "LINK 2027 Intensive", "New York", ""),             # the status cell is no longer the company
+        ("Jane Street", "SWE Co-op", "New York", "winter 2028"),
+        ("Jane Street", "SWE Co-op", "New York", "spring 2027"),
+        ("Citadel", "Discover Citadel", "rolling", "")]                    # unknown header: back to company/title/location
+    assert [w._target_cycle(dict(r), FILTERS)[0] for r in rows[1:3]] == ["dated", None]
+
+
+def test_github_md_sections_heading_terms_and_repeats(monkeypatch):
+    md = ("# List\n## New this week\n| Firm | Role | Location |\n|---|---|---|\n"
+          "| Citadel | Quant Trader | NYC | [a](https://citadel.com/1) |\n"
+          "## Summer 2027 internships\n| Firm | Role | Location | Link |\n|---|---|---|---|\n"
+          "| Citadel | Quant Trader | NYC | [a](https://citadel.com/1) |\n"
+          "## Summer 2028 internships\n| Firm | Role | Location | Link |\n|---|---|---|---|\n"
+          "| Bridgewater | Investment Associate | NYC | [a](https://bw.com/2) |\n"
+          "## Open to sophomores\n| Firm | Role | Location | Link |\n|---|---|---|---|\n"
+          "| Citadel | Quant Trader | NYC | [a](https://citadel.com/1) |\n"
+          "## Full-time roles\n| Firm | Role | Location | Link |\n|---|---|---|---|\n"
+          "| Citadel | Quant Researcher | NYC | [a](https://citadel.com/3) |\n")
+    rows = _md_rows(monkeypatch, md, start_at="^## Summer 2027", stop_at="^## Full-time", heading_terms=True, mark_intern=True)
+    assert [(r["title"], r["terms"]) for r in rows] == [("Quant Trader Internship", "summer 2027"),
+                                                        ("Investment Associate Internship", "summer 2028")]
+
+
+def test_us_gate_catches_latam_balkans_africa():
+    # Databricks "Belgrade" and Uber's Chile / Colombia interns reached OPEN_ROLES before 2026-12-07
+    assert not any(w._is_us_location(x) for x in ["Belgrade, Serbia", "Santiago, Chile", "Medellín, Colombia",
+                                                  "Lima, Peru", "Lagos, Nigeria", "Abu Dhabi"])
+    assert all(w._is_us_location(x) for x in ["Lima, Ohio", "Athens, GA", "Panama City, FL", "Chicago, IL"])
+
+
+def test_fetch_oracle_hcm_pages(monkeypatch):
+    calls = []
+
+    def get(url, params=None, **k):
+        calls.append(params["finder"])
+        off = int(re.search(r"offset=(\d+)", params["finder"]).group(1))
+        reqs = [{"Id": str(off + i), "Title": f"2028 Software Engineering Intern {off + i}", "PrimaryLocation": "San Francisco, CA",
+                 "secondaryLocations": [{"Name": "New York, NY"}]} for i in range(25 if off == 0 else 5)]
+        return _Resp(data={"items": [{"TotalJobsCount": 30, "requisitionList": reqs}]})
+    monkeypatch.setattr(w.requests, "get", get)
+    out = w.fetch_oracle_hcm({"host": "x.fa.ocs.oraclecloud.com", "site": "CX_1", "keyword": "intern"})
+    assert len(out) == 30 and len(calls) == 2 and "keyword=intern" in calls[0]
+    assert out[0]["url"] == "https://x.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/0"
+    assert out[0]["location"] == "San Francisco, CA; New York, NY"
+
+
+# ---------------- SMS via Verizon's email-to-SMS gateway (2026-12-07) ----------------
+def test_sms_text_fits_160_and_keeps_the_link():
+    t = w.sms_text("OPEN: Citadel SWE Intern Fall 2028", "https://www.citadel.com/careers/details/software-engineer-intern-us/")
+    assert t == "OPEN: Citadel SWE Intern Fall 2028 https://www.citadel.com/careers/details/software-engineer-intern-us/"
+    long_url = "https://www.jumptrading.com/hr/job?gh_jid=8052338&gh_src=" + "x" * 150
+    t = w.sms_text("OPEN: Jump Trading Quant Research Intern – Summer 2028", long_url)
+    assert len(t) <= 160 and t.isascii() and t.endswith("boards.greenhouse.io/embed/job_app?token=8052338")
+    t = w.sms_text("PROGRAM OPEN: " + "Very Long Program Name " * 10, "https://careers.example.com/" + "p" * 200)
+    assert len(t) <= 160
+    assert w._short_url("https://www.squarepoint-capital.com/open-opportunities?id=243853&utm=x") == \
+        "squarepoint-capital.com/open-opportunities?id=243853"
+
+
+def test_sms_quiet_hours_hold_then_one_morning_text(monkeypatch):
+    import datetime as _d
+    sent = []
+    monkeypatch.setenv("SMS_TO", "x@vtext.example")
+    monkeypatch.setattr(w, "send_sms", lambda text: sent.append(text) or True)
+    state = {}
+    night, morning = _d.datetime(2026, 12, 8, 2, 0), _d.datetime(2026, 12, 8, 8, 5)
+    w._sms_alerts(state, FILTERS, [("OPEN: Citadel SWE Intern Fall 2028", "https://citadel.com/a")], local=night)
+    w._sms_alerts(state, FILTERS, [("OPEN: Jane Street QR Intern Summer 2028", "https://janestreet.com/b")], local=night)
+    assert sent == [] and len(state[w.SMS_PENDING]["items"]) == 2        # nothing texted at 2am
+    w._sms_alerts(state, FILTERS, [], local=morning)
+    assert len(sent) == 1 and sent[0].startswith("2 overnight alerts: OPEN: Citadel") and len(sent[0]) <= 160
+    assert w.SMS_PENDING not in state
+    w._sms_alerts(state, FILTERS, [("OPEN: HRT Algo Dev Intern Summer 2028", "https://hrt.com/c")], local=morning)
+    assert sent[-1] == "OPEN: HRT Algo Dev Intern Summer 2028 https://hrt.com/c"
+    monkeypatch.delenv("SMS_TO")
+    w._sms_alerts(state, FILTERS, [("x", "y")], local=morning)
+    assert len(sent) == 2                                                  # inert without the secret

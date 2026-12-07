@@ -211,18 +211,36 @@ prove the secret end to end. Original categories: new program posting on a
 top-firm board, new opportunities.json entry, watched Event:/Program: page
 keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items.
 
-**Loud channel (2026-12-07):** Alex wants alerts that can't be missed. Urgent
-(rank-0) alerts also go to Pushover emergency priority via `_pushover_emergency()`
-(repeats every 60 s until acknowledged, up to 30 min; with iOS Critical Alerts on it
-sounds through silent/Focus). Skipped in quiet hours. Inert until the
-`PUSHOVER_TOKEN` + `PUSHOVER_USER` repo secrets are set ($5 one-time iOS app).
+**Loud channel: SMS (2026-12-07, primary).** Alex wants alerts he can't miss
+and has Verizon, so urgent (rank-0) alerts, the same ones ntfy sends at
+priority urgent, also go out as a plain text through Verizon's email-to-SMS
+gateway: `send_sms()` mails `sms_text()` (short title + link, at most 160
+ASCII characters; a long link becomes `_short_url()`, e.g. a Greenhouse job by
+id) to the `SMS_TO` secret (10-digit number + `@vtext.com`) through the
+existing SMTP secrets. The number lives only in that secret (public repo, and
+public Actions logs: it is never printed). Quiet hours 23:00-08:00 local
+(`_local_now`): texts wait in `alert::sms_pending`; the first run after 08:00
+sends them as one batched text (`sms_batch_text`). Inert without `SMS_TO`;
+DRY_RUN prints. The `[ntfy-check]` step also sends a test text.
+**Pushover (optional, parked):** urgent alerts also go to Pushover emergency
+priority via `_pushover_emergency()` (repeats every 60 s until acknowledged)
+when the `PUSHOVER_TOKEN` + `PUSHOVER_USER` secrets are set ($5 iOS app).
+Skipped in quiet hours. SMS replaced it as the main loud channel.
 
 **Role pushes (2026-12-06):** ntfy priority 5 (`urgent`) with tags, a short
 title from `_short_alert_title()` ("OPEN: Citadel SWE Intern Fall 2028";
 programs say "PROGRAM OPEN: ..."), the full title and location in the body,
 and `Click=<posting url>`. Alex didn't notice the first pushes, so the
-DISCOVERY-PLAN setup has him turn on Time Sensitive + a custom sound. One per role, keyed `alert::role::<_role_key(url)>` (normalizes Simplify's
-`/apply` and query strings so tracker + board never double-buzz). Only
+DISCOVERY-PLAN setup has him turn on Time Sensitive + a custom sound. One per role, keyed `alert::role::<_role_key(url)>`: Greenhouse and Amazon
+links key by job id (`greenhouse:<id>`, `amazon:<id>`), so the board link, the
+firm's `?gh_jid=` careers link and a tracker's link share one key; other URLs
+drop the query and `/apply`, but keep a job-id query param when the path has
+no id. **Gotcha #14 (2026-12-07):** the old key dropped every query string, so
+all of Jump's (`jumptrading.com/hr/job?gh_jid=`), HRT's and Squarepoint's
+roles shared ONE key and only the first could ever buzz.
+`_role_key_legacy()` keeps the old key for a one-run migration per path
+(`alertbase::rolekey2::<path>`): roles known under the old key are re-keyed
+silently. Only
 top firms (quant sorted first, then big tech). The hourly sweep passes its
 gated roles; the fast poll runs `alerts_role_check()` itself: every top-firm
 board (greenhouse/lever/ashby/workable/smartrecruiters/workday/amazon/google/
@@ -232,7 +250,8 @@ has its own silent baseline marker (`alertbase::role::sweep` / `::fast`)
 because they see different source sets. Undated roles before June 2027 are
 recorded `held` and never buzz; JD-check failures are recorded `dropped`.
 **Tracker probe:** `alerts.tracker_probes` repos (Simplify / vanshb03 /
-speedyapply / NUFT / Ouckah / cvrve 2028) are checked via the GitHub API
+speedyapply / NUFT / zapply / notify-careers / Boardsweep / jobbie / sndsh404
+2028 names; Ouckah and cvrve have no tracker repos as of 2026-12-07) are checked via the GitHub API
 (`GITHUB_TOKEN` in Actions) each alert run; the first 200 pushes "NEW 2028
 TRACKER LIVE" once. Then add that repo as a source.
 **External trigger:** GitHub fires only ~5-10% of scheduled runs (audit
@@ -288,7 +307,7 @@ every 2 days; anything it adds gets texted on the next hourly run.
 | `watcher.py` | All logic. Fetchers → filters → dedup → email |
 | `config.json` | Sources + filters. **Most changes belong here, not in code.** |
 | `seen_jobs.json` | State. Auto-committed each run. Never hand-edit. |
-| `OPEN_ROLES.md` | Auto-generated snapshot of every role currently open, rewritten each full sweep and committed. Never hand-edit. |
+| `OPEN_ROLES.md` | Auto-generated list of gated roles (top firms + big tech, target cycle, US), then programs, then roles with no year, then watched pages that changed in the last 7 days. Written by the hourly sweep AND the fast alert poll (only after a complete role check; only when the content changed). See gotcha #15. Never hand-edit. |
 | `applications.md` | **Private, gitignored** (repo is public!). Alex's application tracker: one section per role — company, status, resume used, notes. Claude edits this directly on request. Never commit it. |
 
 **Secrets (repo → Settings → Secrets → Actions):** `SMTP_USERNAME` (a Gmail
@@ -308,7 +327,8 @@ fetcher in `watcher.py`'s `FETCHERS` dict. Every fetcher returns normalized dict
 | `amazon` | Undocumented `amazon.jobs/en/search.json`. Covers AWS / Robotics / all. |
 | `usajobs` | Federal: NASA, DOE labs, NSA, Army/Navy research, Pathways. Needs a free key. |
 | `github_json` | Tracker repos publishing `listings.json` (vanshb03). |
-| `github_md` | Tracker repos whose data is a markdown **table** (sndsh404, speedyapply). |
+| `github_md` | Tracker repos whose data is a markdown **table** (sndsh404, speedyapply, quant-scraper, sifterfinance...). Columns come from each table's header (Company/Organization/Firm, Role/Position, Location, Season/Term). Options: `cycle_year`, `start_at`/`stop_at` (line regexes bounding the parsed part), `skip_rows`, `mark_intern` (internship-only section), `heading_terms` ("## Summer 2028 ..." labels its rows). A link repeated later in the file keeps its first row. |
+| `eightfold` `avature` `deshaw` `icims` `pinpoint` `oracle_hcm` | Careers sites with no Greenhouse/Lever/Ashby board (2026-12-07): Millennium, Netflix, Microsoft; Two Sigma; D. E. Shaw; GTS; Wolverine; Uber. |
 | `nuft` | Parses the NUFT quant README for board links, then polls them. |
 | `autodiscover` | **The big one.** Harvests every apply URL from all trackers, decodes each company's ATS board, and polls ~211 boards **in parallel**. Self-expanding: any company a tracker adds gets polled from then on. |
 | `pagewatch` | Change-detector for feed-less pages (NASA OSTEM, SULI, Lockheed, JHU APL...). Alerts when watched keywords appear/change. `watch_counts: true` hashes keyword counts instead, for list pages that already contain every keyword (QuantVault insight-programs list). |
@@ -370,6 +390,25 @@ Read the Actions log to see which sources actually resolved.
    Display-only: every posting URL is still tracked individually in
    `seen_jobs.json`, so a role opening in a new city later still alerts.
 
+15. **OPEN_ROLES.md showed junk (2026-12-07).** The file the "+N more" push
+   opens listed pagewatch "Page changed - check Quant SPA: AQR..." notices as
+   roles under "## Quant SPA: ..." headings, plus Summer-2027 "2027" interns.
+   Causes: only the hourly sweep wrote it and GitHub fires that a few times a
+   day, so the 01:58 UTC file came from code that predated the target-cycle
+   gate; and the writer grouped by config source name and treated pagewatch
+   items as roles. Now `open_roles_roles()` re-checks every row (no pagewatch,
+   top firm by `_canonical_company()`, target-cycle gate, dedup by role key),
+   `render_open_roles()` groups by firm display name (no config prefixes), and
+   the fast alert poll rewrites the file too. Changed pages get their own
+   section from `changed` stamps (`_mark_page_changes`); a first fingerprint is
+   a baseline, not a change. Preview with `DRY_RUN=1 OPEN_ROLES_PATH=<scratch
+   file>`; a plain DRY_RUN never writes it.
+16. **Company aliases match other companies.** "sig" matched SIG SAUER,
+   "apple" Apple Bank, "cohere" Cohere Health and Coherent, "sierra" Sierra
+   Space, "headlands" Headlands Research, "virtu" Virtus, "cruise" Windstar
+   Cruises (alias dropped). `_NOT_TOP_COMPACT` excludes them; add to it when a
+   tracker shows a new one.
+
 ## Pending / next upgrades
 
 - **Simplify is wired in (2026-12-06):** `SimplifyJobs/Summer2027-Internships`
@@ -390,14 +429,20 @@ Read the Actions log to see which sources actually resolved.
   `oldmissioncapital` / `optiver` disabled.
 - **SIG is built (2026-12-07):** `ats: "sig"` reads careers.sig.com's own
   JSON API, since `careers-sig.icims.com` serves an AWS WAF page.
-- **TODO, not built (not robust from runners on 2026-12-06):**
-  Microsoft Eightfold `apply.careers.microsoft.com/api/pcsx/search` (HTTP 429
-  from here), Netflix Eightfold (403), Meta (400), Citadel site (Cloudflare),
-  Two Sigma Avature. Simplify + OpenQuant + native job alerts cover them.
+- **Built 2026-12-07 (coverage pass, `recruiting/SOURCE-COVERAGE.md`):**
+  `eightfold` (Millennium campus microsite, Netflix; Microsoft via `api: pcsx`,
+  which 429s bursts, so it pages slowly and is often skipped), `avature` (Two
+  Sigma), `deshaw` (D. E. Shaw's careers page embeds its jobs as JSON),
+  `icims` (GTS; sends a Mac user agent because iCIMS 405s the default one),
+  `pinpoint` (Wolverine), `oracle_hcm` (Uber). Still not feasible: Meta,
+  Citadel site (Cloudflare), Tesla (Akamai), Cursor (Ashby API 404).
+  **Probing etiquette:** a burst of a few thousand 404 token probes got this
+  machine's IP WAF-blocked by Greenhouse (CloudFront 403) for about 20 min, and
+  Workable throttles after a few dozen. Pace probes (a few per second) and stop
+  on the first 403/429.
 - **USAJOBS is configured but inert** until `USAJOBS_API_KEY` / `USAJOBS_EMAIL`
   secrets are set. Free key: <https://developer.usajobs.gov/apirequest/>
-- **iCIMS fetcher** (GD Mission Systems). SIG is covered by the `sig` fetcher.
-- **Eightfold fetcher** — Netflix and others.
+- **iCIMS fetcher** exists now; GD Mission Systems could move to it.
 - **FAANG page-watchers are weak** (JS single-page apps; the static HTML doesn't
   change when a job posts). Set *native* job alerts at Google / Meta / Apple /
   Microsoft / Netflix as the real backup.

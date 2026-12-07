@@ -73,6 +73,12 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+          # SMS through Verizon's email-to-SMS gateway, sent with the SMTP secrets
+          SMS_TO: ${{ secrets.SMS_TO }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
         run: |
           if [ -z "$NTFY_TOPIC" ]; then echo "::error::NTFY_TOPIC secret is NOT set"; exit 1; fi
           curl -fsS -H "Title: TEST: phone alerts work" -H "Tags: rotating_light" -H "Priority: 5" \
@@ -84,6 +90,12 @@ jobs:
               --form-string "title=TEST: loud alert works" --form-string "message=Repeats every 60 s until you tap Acknowledge." \
               --form-string "priority=2" --form-string "retry=60" --form-string "expire=600" --form-string "sound=persistent" \
               https://api.pushover.net/1/messages.json > /dev/null && echo "pushover check sent"
+          fi
+          if [ -n "$SMS_TO" ]; then
+            python -c "import sys, watcher; sys.exit(0 if watcher.send_sms('TEST: SMS alerts work https://github.com/${{ github.repository }}/blob/main/OPEN_ROLES.md') else 1)" \
+              && echo "sms check sent" || echo "::error::SMS_TO is set but the test text failed"
+          else
+            echo "SMS_TO secret not set: SMS channel inactive"
           fi
       - name: Upload digest preview
         if: always()
@@ -119,6 +131,9 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          # Loud channel for urgent alerts: a text via Verizon's email-to-SMS
+          # gateway (<10-digit number>@vtext.com), sent with the SMTP secrets above.
+          SMS_TO: ${{ secrets.SMS_TO }}
           # Optional loud channel for urgent alerts (repeats until acknowledged).
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}

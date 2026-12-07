@@ -547,7 +547,8 @@
         "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
         "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/INTERN_INTL.md",
         "https://raw.githubusercontent.com/northwesternfintech/2027QuantInternships/main/README.md",
-        "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
+        "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+        "https://raw.githubusercontent.com/Boardsweep/summer-2027-internships/main/listings.json"
       ],
       "budget_seconds": 600,
       "max_workers": 10
@@ -658,7 +659,8 @@
       "seasons": [
         "Summer"
       ],
-      "verified": true
+      "verified": true,
+      "note": "2026-12-07: kept Summer-only on purpose. Its rows link through go.vansh.nyc short links, so a Fall row could never dedup against the same role from Simplify or the board and would buzz twice; Simplify carries the Fall 2027 rows with direct links. Season-filter drops are logged (tracker-season-filter)."
     },
     {
       "name": "Tracker: NUFT Quant (auto-discovers open boards)",
@@ -1359,7 +1361,8 @@
     {
       "name": "underclassmen opportunities (deadlines)",
       "ats": "github_md",
-      "url": "https://raw.githubusercontent.com/Jose-Gael-Cruz-Lopez/underclassmen-opportunities/main/README.md"
+      "url": "https://raw.githubusercontent.com/cjxsez/underclassmen-opportunities/main/README.md",
+      "note": "2026-12-07: repo renamed from Jose-Gael-Cruz-Lopez to cjxsez. Its tables are Status | Organization | Role | Location; the parser maps columns by header now (it used to read the status cell as the company)."
     },
     {
       "name": "Quant: 3Red Partners",
@@ -1675,13 +1678,15 @@
     {
       "name": "Quant SPA: Balyasny",
       "ats": "pagewatch",
-      "url": "https://www.bam.com/careers/",
+      "url": "https://www.bamfunds.com/careers/internships",
       "watch_keywords": [
         "intern",
         "2027",
+        "2028",
         "summer",
         "campus"
-      ]
+      ],
+      "note": "2026-12-07: bam.com/careers 404'd; moved to bamfunds.com (no public ATS found)"
     },
     {
       "name": "Quant SPA: Millennium",
@@ -1692,7 +1697,9 @@
         "2027",
         "summer",
         "campus"
-      ]
+      ],
+      "enabled": false,
+      "note": "2026-12-07: careers.mlp.com no longer resolves; replaced by the Eightfold campus source"
     },
     {
       "name": "Quant SPA: Citadel",
@@ -1725,7 +1732,9 @@
         "2027",
         "summer",
         "campus"
-      ]
+      ],
+      "enabled": false,
+      "note": "2026-12-07: careers.twosigma.com/careers/Search 404s; replaced by the Avature source"
     },
     {
       "name": "Quant SPA: Verition",
@@ -1736,7 +1745,9 @@
         "2027",
         "summer",
         "campus"
-      ]
+      ],
+      "enabled": false,
+      "note": "2026-12-07: verition.com/careers 404s; replaced by the Verition Greenhouse boards"
     },
     {
       "name": "Quant SPA: Peak6",
@@ -1791,7 +1802,9 @@
         "2027",
         "summer",
         "campus"
-      ]
+      ],
+      "enabled": false,
+      "note": "2026-12-07: voleon.com/careers 404s; the Voleon Ashby board covers it"
     },
     {
       "name": "Quant SPA: GTS",
@@ -1857,7 +1870,9 @@
         "2027",
         "summer",
         "campus"
-      ]
+      ],
+      "enabled": false,
+      "note": "2026-12-07: radix-trading.com/careers 404s; the radixuniversity Greenhouse board covers it"
     },
     {
       "name": "Quant SPA: Headlands Tech",
@@ -5861,6 +5876,381 @@
         "talk",
         "hackathon"
       ]
+    },
+    {
+      "name": "Big Tech: Stripe",
+      "ats": "greenhouse",
+      "token": "stripe",
+      "verified": true,
+      "note": "2026-12-07: 753 postings, 31 intern titles"
+    },
+    {
+      "name": "Big Tech: Airbnb",
+      "ats": "greenhouse",
+      "token": "airbnb",
+      "verified": true,
+      "note": "2026-12-07: 192 postings"
+    },
+    {
+      "name": "Big Tech: Waymo",
+      "ats": "greenhouse",
+      "token": "waymo",
+      "verified": true,
+      "note": "2026-12-07: 333 postings, 46 intern titles (careers.withwaymo.com is this board)"
+    },
+    {
+      "name": "Big Tech: Roblox",
+      "ats": "greenhouse",
+      "token": "roblox",
+      "verified": true,
+      "note": "2026-12-07: 259 postings"
+    },
+    {
+      "name": "Big Tech: Pinterest",
+      "ats": "greenhouse",
+      "token": "pinterest",
+      "verified": true,
+      "note": "2026-12-07: 145 postings, 15 intern titles"
+    },
+    {
+      "name": "Big Tech: Coinbase",
+      "ats": "greenhouse",
+      "token": "coinbase",
+      "verified": true,
+      "note": "2026-12-07: 259 postings, 22 intern titles"
+    },
+    {
+      "name": "Big Tech: DoorDash",
+      "ats": "greenhouse",
+      "token": "doordashusa",
+      "verified": true,
+      "note": "2026-12-07: 402 postings"
+    },
+    {
+      "name": "Big Tech: Instacart",
+      "ats": "greenhouse",
+      "token": "instacart",
+      "verified": true,
+      "note": "2026-12-07: 104 postings, no interns yet"
+    },
+    {
+      "name": "Big Tech: SpaceX",
+      "ats": "greenhouse",
+      "token": "spacex",
+      "content": false,
+      "verified": true,
+      "note": "2026-12-07: 3,349 postings (38 MB with JDs, so content is off)"
+    },
+    {
+      "name": "Big Tech: Figma",
+      "ats": "greenhouse",
+      "token": "figma",
+      "verified": true,
+      "note": "2026-12-07: 132 postings, 9 intern titles"
+    },
+    {
+      "name": "Big Tech: Lyft",
+      "ats": "greenhouse",
+      "token": "lyft",
+      "verified": true,
+      "note": "2026-12-07: 147 postings, 17 intern titles"
+    },
+    {
+      "name": "Big Tech: Figure AI",
+      "ats": "greenhouse",
+      "token": "figureai",
+      "verified": true,
+      "note": "2026-12-07: 103 postings (Winter 2027 interns)"
+    },
+    {
+      "name": "Big Tech: Snowflake",
+      "ats": "ashby",
+      "token": "snowflake",
+      "verified": true,
+      "note": "2026-12-07: 402 postings"
+    },
+    {
+      "name": "Big Tech: Applied Intuition",
+      "ats": "ashby",
+      "token": "applied",
+      "verified": true,
+      "note": "2026-12-07: 321 postings, 16 intern titles"
+    },
+    {
+      "name": "Big Tech: Mistral AI",
+      "ats": "ashby",
+      "token": "mistral.ai",
+      "verified": true,
+      "note": "2026-12-07: 287 postings"
+    },
+    {
+      "name": "Big Tech: Perplexity",
+      "ats": "ashby",
+      "token": "perplexity",
+      "verified": true,
+      "note": "2026-12-07: 142 postings"
+    },
+    {
+      "name": "Big Tech: LinkedIn",
+      "ats": "smartrecruiters",
+      "token": "LinkedIn3",
+      "max_pages": 5,
+      "verified": true,
+      "note": "2026-12-07: 226 postings (paged)"
+    },
+    {
+      "name": "Big Tech: Snap Inc",
+      "ats": "workday",
+      "host": "wd1.myworkdaysite.com",
+      "tenant": "snapchat",
+      "site": "snap",
+      "link_base": "https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap",
+      "locale": "en-US",
+      "search_text": "intern",
+      "max_pages": 5,
+      "verified": true,
+      "note": "2026-12-07: 107 intern-search hits"
+    },
+    {
+      "name": "Big Tech: Netflix",
+      "ats": "eightfold",
+      "host": "explore.jobs.netflix.net",
+      "domain": "netflix.com",
+      "query": "intern",
+      "verified": true,
+      "note": "2026-12-07: Eightfold v2 API, 6 intern hits (was a disabled pagewatch)"
+    },
+    {
+      "name": "Big Tech: Microsoft (US interns)",
+      "ats": "eightfold",
+      "api": "pcsx",
+      "host": "apply.careers.microsoft.com",
+      "domain": "microsoft.com",
+      "query": "intern",
+      "location": "United States",
+      "max_pages": 8,
+      "page_delay": 1.5,
+      "verified": true,
+      "note": "2026-12-07: Eightfold PCSX, 74 US intern postings. Rate-limits bursts (429): paged slowly; Simplify covers it when blocked"
+    },
+    {
+      "name": "Quant: Verition (internships board)",
+      "ats": "greenhouse",
+      "token": "veritiongroupllcinternships",
+      "verified": true,
+      "note": "2026-12-07: 8 intern postings (2027 AI Associate, investment interns)"
+    },
+    {
+      "name": "Quant: Verition Group",
+      "ats": "greenhouse",
+      "token": "veritiongroupllc",
+      "verified": true,
+      "note": "2026-12-07: 12 postings"
+    },
+    {
+      "name": "Quant: Akuna Capital (on-campus board)",
+      "ats": "greenhouse",
+      "token": "akunacapitaloci",
+      "verified": true,
+      "note": "2026-12-07: 15 postings, per-school intern reqs"
+    },
+    {
+      "name": "Quant: DRW (university board)",
+      "ats": "greenhouse",
+      "token": "drwuniversityjobs",
+      "verified": true,
+      "note": "2026-12-07: 1 posting"
+    },
+    {
+      "name": "Quant: CTC (campus board, external)",
+      "ats": "greenhouse",
+      "token": "ctccampusboard",
+      "company": "Chicago Trading Company",
+      "verified": true,
+      "note": "2026-12-07: 3 postings (Summer 2027 QT and SWE interns)"
+    },
+    {
+      "name": "Quant: Maven Securities (emerging talent)",
+      "ats": "greenhouse",
+      "token": "emergingtalent",
+      "company": "Maven Securities",
+      "verified": true,
+      "note": "2026-12-07: 1 posting"
+    },
+    {
+      "name": "Quant: Millennium (campus, Eightfold)",
+      "ats": "eightfold",
+      "host": "mlp.eightfold.ai",
+      "domain": "mlp.com",
+      "microsite": "campus-site",
+      "verified": true,
+      "note": "2026-12-07: 26 campus postings (2027 QR / QD / AI interns). careers.mlp.com no longer resolves"
+    },
+    {
+      "name": "Quant: Wolverine Trading",
+      "ats": "pinpoint",
+      "token": "wolve",
+      "verified": true,
+      "note": "2026-12-07: Pinpoint postings.json, 17 postings"
+    },
+    {
+      "name": "Quant: D. E. Shaw",
+      "ats": "deshaw",
+      "url": "https://www.deshaw.com/careers",
+      "verified": true,
+      "note": "2026-12-07: 99 public postings embedded as JSON (Summer 2027 interns live; Summer 2028 reqs exist internally)"
+    },
+    {
+      "name": "Quant: GTS",
+      "ats": "icims",
+      "host": "careers-gtsx.icims.com",
+      "verified": true,
+      "note": "2026-12-07: iCIMS search page, 15 postings"
+    },
+    {
+      "name": "Quant: Two Sigma",
+      "ats": "avature",
+      "url": "https://careers.twosigma.com/careers/OpenRoles",
+      "verified": true,
+      "note": "2026-12-07: Avature listing, 67 postings (Summer 2027 interns)"
+    },
+    {
+      "name": "Quant: Peak6",
+      "ats": "workday",
+      "host": "peak6group.wd1.myworkdayjobs.com",
+      "tenant": "peak6group",
+      "site": "PEAK6",
+      "locale": "en-US",
+      "verified": true,
+      "note": "2026-12-07: 9 postings incl. trading internships"
+    },
+    {
+      "name": "Quant: Trexquant",
+      "ats": "workable",
+      "token": "trexquant",
+      "verified": true,
+      "note": "2026-12-07: linked from trexquant.com/careers"
+    },
+    {
+      "name": "Tracker: notify-careers off-season 2027 (US)",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/notify-careers/off-season-2027-internships-us/main/README.md",
+      "cycle_year": "2027",
+      "verified": true,
+      "note": "2026-12-07: ~1,500 Spring/Winter/Fall 2027 rows with direct ATS links; the season in each title + cycle_year makes its term"
+    },
+    {
+      "name": "Quant: Bridgewater (campus recruiting board)",
+      "ats": "greenhouse",
+      "token": "bridgewatercampusrecruiting",
+      "company": "Bridgewater",
+      "verified": true,
+      "note": "2026-12-07: 3 postings, incl. '2028 Investment Associate Intern' and its Hackathon Immersion track"
+    },
+    {
+      "name": "Quant: Bridgewater (alt postings board)",
+      "ats": "greenhouse",
+      "token": "bwaltpostings",
+      "company": "Bridgewater",
+      "verified": true,
+      "note": "2026-12-07: 5 postings (Campus Talent Associate...)"
+    },
+    {
+      "name": "Quant: Maven Securities (events board)",
+      "ats": "greenhouse",
+      "token": "mavensecuritiesevents",
+      "company": "Maven Securities",
+      "program_board": true,
+      "verified": true,
+      "note": "2026-12-07: found by the monthly board probe; Summer Work Experience Programme (London)"
+    },
+    {
+      "name": "Big Tech: Hugging Face",
+      "ats": "workable",
+      "token": "huggingface",
+      "verified": true,
+      "note": "2026-12-07: Workable account (9 postings via the v3 API); no interns open"
+    },
+    {
+      "name": "Tracker: quant-scraper Quant Internships 2027",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/quant-scraper/Quant-Internships-New-Grad-2027/main/README.md",
+      "start_at": "^## Internships",
+      "stop_at": "^## Graduate roles",
+      "mark_intern": true,
+      "verified": true,
+      "note": "2026-12-07: regenerated every 6 h from firm sites, direct links (citadel.com, sig.com, janestreet.com, Greenhouse). Internships section only; it strips '(Summer Internship)' from titles, hence mark_intern. About 50 US top-firm internships no other source had (Citadel 11, SIG 12, Millennium 7). cycle_year 2027: titles carry no year, and a bare one would read as undated",
+      "cycle_year": "2027"
+    },
+    {
+      "name": "Tracker: quant-scraper Big Tech Internships 2027",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/quant-scraper/Big-Tech-Internships-New-Grad-2027/main/README.md",
+      "start_at": "^## Internships",
+      "stop_at": "^## Graduate roles",
+      "mark_intern": true,
+      "verified": true,
+      "note": "2026-12-07: every 6 h, direct links (metacareers, jobs.nvidia, amazon.jobs, jobs.apple). About 100 US top-firm internships no other source had. cycle_year 2027: titles carry no year, and a bare one would read as undated",
+      "cycle_year": "2027"
+    },
+    {
+      "name": "Tracker: sifterfinance finance internships (Summer 2027 + 2028)",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/sifterfinance/finance-internships/main/README.md",
+      "stop_at": "^## Full-time roles",
+      "verified": true,
+      "note": "2026-12-07: daily; the only live list with a Summer 2028 section (237) and a class-of-2029 section. Mostly banking; ~42 top-firm rows. Parsed from the Summer 2027 section on (the 'New this week' and 'Closing soon' sections repeat rows without their term); section headings label the rows",
+      "start_at": "^## Summer 2027 finance internships",
+      "heading_terms": true
+    },
+    {
+      "name": "Tracker: speedyapply 2027 AI (US)",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/speedyapply/2027-AI-College-Jobs/main/README.md",
+      "cycle_year": "2027",
+      "verified": true,
+      "note": "2026-12-07: same format as the SWE list; 825 rows, Meta/Microsoft/NVIDIA heavy"
+    },
+    {
+      "name": "Tracker: jerrylin-23 North America internships",
+      "ats": "github_md",
+      "url": "https://raw.githubusercontent.com/jerrylin-23/North-America-internships/main/README.md",
+      "stop_at": "Closed Postings",
+      "verified": true,
+      "note": "2026-12-07: scans 274 boards every 4 h; ~1,000 active rows. The file also lists closed postings in the same table shape, hence stop_at"
+    },
+    {
+      "name": "Big Tech: Uber",
+      "ats": "oracle_hcm",
+      "host": "iaziqy.fa.ocs.oraclecloud.com",
+      "site": "CX_1",
+      "keyword": "intern",
+      "max_pages": 8,
+      "verified": true,
+      "note": "2026-12-07: Oracle Recruiting Cloud REST search (Uber's careers site); 'intern' matches ~400 reqs, 25 per page"
+    },
+    {
+      "name": "Page: Cursor careers",
+      "ats": "pagewatch",
+      "url": "https://cursor.com/careers",
+      "watch_keywords": [
+        "intern",
+        "internship",
+        "2027",
+        "2028",
+        "university",
+        "new grad"
+      ],
+      "verified": true,
+      "note": "2026-12-07: Cursor (Anysphere) left Ashby (board 404, hosted page empty) and its careers page links no ATS; this watches the page for intern wording until a board turns up"
+    },
+    {
+      "name": "Quant: XTX Markets (private board)",
+      "ats": "greenhouse",
+      "token": "xtxmarketstechnologiesprivate",
+      "company": "XTX Markets",
+      "verified": true,
+      "note": "2026-12-07: found by a paced token probe (2,910 secondary-board guesses); 1 posting (NY), unlisted on the public board"
     }
   ],
   "alerts": {
@@ -5880,7 +6270,12 @@
       "speedyapply/2028-SWE-College-Jobs",
       "northwesternfintech/2028QuantInternships",
       "Ouckah/Summer2028-Internships",
-      "cvrve/Summer2028-Internships"
+      "cvrve/Summer2028-Internships",
+      "zapplyjobs/Internships-2028",
+      "notify-careers/off-season-2028-internships-us",
+      "Boardsweep/summer-2028-internships",
+      "jobbie-bot/Summer-2028-Tech-Internships",
+      "sndsh404/summer-2028-internships"
     ]
   }
 }

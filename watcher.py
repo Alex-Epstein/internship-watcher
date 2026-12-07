@@ -61,7 +61,8 @@ def save_json(path, data):
 
 def fetch_greenhouse(firm):
     token = firm["token"]
-    url = f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs?content=true"
+    # `content: false` for huge boards (SpaceX: 3,300 postings, 38 MB with JDs)
+    url = f"https://boards-api.greenhouse.io/v1/boards/{token}/jobs" + ("?content=true" if firm.get("content", True) else "")
     r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
     out = []
@@ -109,6 +110,8 @@ def fetch_workday(firm):
     site = firm["site"]
     locale = firm.get("locale", "en-US")
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    # myworkdaysite.com tenants (Snap) serve postings under /recruiting/<tenant>/<site>
+    base = firm.get("link_base") or f"https://{host}/{locale}/{site}"
 
     out = []
     offset, limit = 0, 20
@@ -129,7 +132,7 @@ def fetch_workday(firm):
             total = data.get("total", 0)
         for p in postings:
             path = p.get("externalPath", "") or ""
-            link = f"https://{host}/{locale}/{site}{path}" if path else f"https://{host}/{locale}/{site}"
+            link = f"{base}{path}" if path else base
             out.append({
                 "id": path or (p.get("title", "") or ""),
                 "title": p.get("title", "") or "",
@@ -173,6 +176,7 @@ def fetch_github_json(firm):
         season_text = ((" ".join(terms) if isinstance(terms, list) else str(terms))
                        + " " + str(j.get("season") or "")).lower()
         if seasons and not any(s in season_text for s in seasons):
+            _drop("tracker-season-filter", f"{company}: {title}")   # gotcha #2: never silent
             continue
         out.append({
             "id": jid,
@@ -821,18 +825,41 @@ def fetch_amazon(firm):
     return out
 
 
+_MD_COMPANY_HEADS = {"company", "organization", "organisation", "firm", "employer", "org"}
+_MD_TITLE_HEADS = {"role", "position", "title", "job", "job title", "opportunity"}
+_MD_LOC_HEADS = {"location", "locations"}
+_MD_TERM_HEADS = {"season", "term", "terms", "season / term", "season/term", "cycle"}
+_MD_INTERN_RE = re.compile(r"\bintern(ship)?s?\b|\bco-?op\b", re.I)
+
+
 def fetch_github_md(firm):
     """
-    Parse a tracker repo whose data lives in a markdown TABLE (not listings.json).
-    Handles both common shapes:
+    Parse a tracker repo whose data lives in markdown TABLES (not listings.json).
+    Columns come from each table's header row (Company / Organization / Firm,
+    Role / Position, Location, Season / Term); without a recognizable header
+    they default to company, title, location. Handles both common row shapes:
       | Company | Role | Location | [apply](url) | Added |          (sndsh404)
       | <a href=co><b>Co</b></a> | Position | Loc | $/hr | <a href=url><img></a> | Age |  (speedyapply)
-    Config: url (raw README). Optional: cycle_year (injected so year-less titles
-    still pass the year filter, since the whole repo is one cycle).
+    Config: url (raw README). Optional:
+      cycle_year  one-cycle repo: fills the year into term labels (a "Fall Co-op"
+                  row becomes Fall <cycle_year>)
+      start_at / stop_at  regexes on lines: only parse between them (skip a
+                  "Graduate roles" or "Closed Postings" part of the file)
+      skip_rows   regex: rows to ignore (e.g. a CLOSED status cell)
+      mark_intern every row is an internship (the file's internship section),
+                  so titles without the word get " Internship" appended
+      heading_terms  a "## Summer 2028 internships" heading labels the rows under it
     """
     r = requests.get(firm["url"], headers=HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
     cycle_year = str(firm.get("cycle_year", ""))
+    start_re = re.compile(firm["start_at"], re.I | re.M) if firm.get("start_at") else None
+    stop_re = re.compile(firm["stop_at"], re.I) if firm.get("stop_at") else None
+    skip_re = re.compile(firm["skip_rows"], re.I) if firm.get("skip_rows") else None
+    text = r.text
+    if start_re:
+        m = start_re.search(text)
+        text = text[m.start():] if m else ""
 
     def clean(cell):
         cell = re.sub(r"<[^>]+>", " ", cell)                 # strip html tags
@@ -840,33 +867,79 @@ def fetch_github_md(firm):
         cell = re.sub(r"[*`|]", " ", cell)
         return re.sub(r"\s+", " ", cell).strip()
 
+    def season_terms(s, term_cell=False):
+        """A Season / Term cell is kept as written ('Fall 2027', 'Co-op') unless
+        it lacks a year the repo's cycle_year can fill. From a title, only a
+        season is taken, and only with a cycle_year: 'Fall Co-op' -> 'fall 2027'."""
+        s = (s or "").lower().strip()
+        if term_cell and (_ANY_YEAR_RE.search(s) or not cycle_year):
+            return s
+        seas = _TITLE_SEASON_RE.findall(s) if cycle_year else []
+        return f"{seas[0].lower().replace('autumn', 'fall')} {cycle_year}" if seas else ""
+
+    default_col = {"company": 0, "title": 1, "location": 2, "term": None}
+    col = dict(default_col)
     out, last_company = [], ""
-    for line in r.text.splitlines():
+    lines = text.splitlines()
+    sep_re = re.compile(r"^\|[\s\-:|]+\|$")
+    heading_term, seen_links = "", set()
+    for n, line in enumerate(lines):
         line = line.strip()
+        if stop_re and stop_re.search(line):
+            break
+        if line.startswith("#") and firm.get("heading_terms"):
+            hp = _TERM_PAIR_RE.findall(line)
+            heading_term = " ".join(f"{a.lower()} {b}" for a, b in hp)
+            continue
         if not line.startswith("|") or line.count("|") < 4:
             continue
-        if re.match(r"^\|[\s\-:|]+\|$", line):               # separator row
+        if sep_re.match(line):                                # separator row
             continue
         cells = [c for c in line.strip("|").split("|")]
         if len(cells) < 3:
             continue
+        if n + 1 < len(lines) and sep_re.match(lines[n + 1].strip()) and "http" not in line:
+            # a table's header row: map its columns by name, or fall back to
+            # company / title / location so one table's layout never leaks into the next
+            heads = [clean(c).lower() for c in cells]
+            col = dict(default_col)
+            if any(h in _MD_TITLE_HEADS for h in heads) and any(h in _MD_COMPANY_HEADS for h in heads):
+                pick = lambda names, d: next((i for i, h in enumerate(heads) if h in names), d)   # noqa: E731
+                col = {"company": pick(_MD_COMPANY_HEADS, 0), "title": pick(_MD_TITLE_HEADS, 1),
+                       "location": pick(_MD_LOC_HEADS, None), "term": pick(_MD_TERM_HEADS, None)}
+            continue
+        if skip_re and skip_re.search(line):
+            continue
 
-        company = clean(cells[0])
-        title = clean(cells[1])
-        location = clean(cells[2]) if len(cells) > 2 else ""
-        if not title or company.lower() in ("company",) or title.lower() in ("position", "role"):
-            continue                                          # header row
+        def cell(name):
+            i = col[name]
+            return clean(cells[i]) if i is not None and i < len(cells) else ""
+        company, title, location = cell("company"), cell("title"), cell("location")
+        if not title:
+            continue
         if company in ("↳", "->", "") and last_company:       # "same as above" marker
             company = last_company
         last_company = company or last_company
+        if firm.get("mark_intern") and not _MD_INTERN_RE.search(title):
+            title = f"{title} Internship"
 
-        # apply link = a URL from the later cells (cell 0 is the company homepage)
+        # apply link = a URL from any cell but the company's (often its homepage)
         urls = []
-        for c in cells[1:]:
-            urls += re.findall(r"https?://[^\s\"')<>]+", c)
+        for i, c in enumerate(cells):
+            if i != col["company"]:
+                urls += re.findall(r"https?://[^\s\"')<>]+", c)
         if not urls:
             continue
         link = urls[0].rstrip(").,")
+        if link.lower() in seen_links:
+            continue        # a role repeated in a later section ("Open to sophomores") keeps its first, labeled row
+        seen_links.add(link.lower())
+        # A one-cycle repo's "Fall Co-op" row is Fall <cycle_year>, its "Spring
+        # Intern" row Spring <cycle_year>: give the gate the season, not just a
+        # bare year (an off-season repo mixes Spring, Winter and Fall). A
+        # Season / Term column wins over the title.
+        terms = (season_terms(cell("term"), term_cell=True) if col["term"] is not None else "") \
+            or (season_terms(title) if not _ANY_YEAR_RE.search(title) else "") or heading_term or cycle_year
 
         out.append({
             "id": link,
@@ -876,18 +949,27 @@ def fetch_github_md(firm):
             "url": link,
             "content": "",
             "year_text": f"{title} {cycle_year}",
-            "terms": cycle_year,
+            "terms": terms,
         })
     return out
 
 
 def fetch_smartrecruiters(firm):
+    """Paged (100 per page, `max_pages`, default 5): LinkedIn's board has
+    hundreds of postings and page 1 alone missed most of its interns."""
     token = firm["token"]
-    url = f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100"
-    r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
-    r.raise_for_status()
+    q = f"&q={requests.utils.quote(firm['search_text'])}" if firm.get("search_text") else ""
+    rows = []
+    for page in range(int(firm.get("max_pages", 5))):
+        url = f"https://api.smartrecruiters.com/v1/companies/{token}/postings?limit=100&offset={page * 100}{q}"
+        r = requests.get(url, headers=HEADERS, timeout=TIMEOUT)
+        r.raise_for_status()
+        d = r.json()
+        rows += d.get("content", []) or []
+        if not d.get("content") or len(rows) >= int(d.get("totalFound") or 0):
+            break
     out = []
-    for j in r.json().get("content", []):
+    for j in rows:
         loc = j.get("location", {}) or {}
         out.append({
             "id": str(j.get("id", "")),
@@ -1247,6 +1329,182 @@ def fetch_sig(firm):
     return out
 
 
+# ---- careers sites with no Greenhouse/Lever/Ashby board (2026-12-07 coverage pass) ----
+def _html_text(s):
+    import html as _html
+    return re.sub(r"\s+", " ", _html.unescape(re.sub(r"(?s)<[^>]+>", " ", s or ""))).strip()
+
+
+def fetch_eightfold(firm):
+    """Eightfold career sites. `api: v2` (default; Millennium's campus
+    microsite, Netflix): GET https://{host}/api/apply/v2/jobs?domain=..., 10 per
+    page. `api: pcsx` (Microsoft): /api/pcsx/search, also 10 per page, no JD.
+    Optional `query`, `microsite`, `location`, `max_pages` (default 10)."""
+    host, dom = firm["host"], firm["domain"]
+    pcsx = firm.get("api") == "pcsx"
+    out, start = [], 0
+    for _ in range(int(firm.get("max_pages", 10))):
+        params = {"domain": dom, "start": start}
+        for k in ("query", "microsite", "location"):
+            if firm.get(k):
+                params[k] = firm[k]
+        if not pcsx:
+            params["num"] = 10
+        r = requests.get(f"https://{host}/api/{'pcsx/search' if pcsx else 'apply/v2/jobs'}",
+                         params=params, headers=HEADERS, timeout=TIMEOUT)
+        r.raise_for_status()
+        d = r.json()
+        d = (d.get("data") or {}) if pcsx else d
+        pos = d.get("positions") or []
+        for p in pos:
+            url = p.get("canonicalPositionUrl") or p.get("positionUrl") or f"/careers/job/{p.get('id')}"
+            out.append({
+                "id": str(p.get("id", "")),
+                "title": p.get("name") or p.get("posting_name") or "",
+                "location": "; ".join(p.get("locations") or []) or p.get("location") or "",
+                "url": url if url.startswith("http") else f"https://{host}{url}",
+                "content": _html_text(p.get("job_description")).lower(),
+            })
+        start += len(pos)
+        if not pos or start >= int(d.get("count") or 0):
+            break
+        time.sleep(float(firm.get("page_delay", 0)))   # Microsoft 429s a fast burst of pages
+    return out
+
+
+def fetch_pinpoint(firm):
+    """Pinpoint ATS (Wolverine): https://{token}.pinpointhq.com/postings.json."""
+    r = requests.get(f"https://{firm['token']}.pinpointhq.com/postings.json", headers=HEADERS, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for p in r.json().get("data") or []:
+        loc = p.get("location")
+        out.append({
+            "id": str(p.get("id", "")),
+            "title": p.get("title", "") or "",
+            "location": (loc.get("name") if isinstance(loc, dict) else loc) or "",
+            "url": p.get("url") or "",
+            "content": _html_text(" ".join(str(p.get(k) or "") for k in ("description", "key_responsibilities",
+                                                                          "skills_knowledge_expertise"))).lower(),
+        })
+    return out
+
+
+_DESHAW_JOB_RE = re.compile(r'"id":(\d+),"displayName":"((?:[^"\\]|\\.)*)","jobUrl":"((?:[^"\\]|\\.)*)"'
+                            r'(?:,"activeOnJobsListing":(true|false))?')
+
+
+def fetch_deshaw(firm):
+    """D. E. Shaw's careers page embeds every posting as JSON (id, displayName,
+    jobUrl); no ATS API. Summer 2028 interns were live here on 2026-12-07."""
+    import json as _json
+    url = firm.get("url") or "https://www.deshaw.com/careers"
+    r = requests.get(url, headers=dict(HEADERS, Accept="text/html"), timeout=TIMEOUT)
+    r.raise_for_status()
+    out, seen = [], set()
+    for jid, name, slug, active in _DESHAW_JOB_RE.findall(r.text):
+        if jid in seen or active == "false":
+            continue
+        seen.add(jid)
+        title = _json.loads(f'"{name}"')
+        m = re.search(r"\(([^)]*)\)", title)
+        out.append({"id": jid, "title": title, "location": m.group(1) if m else "",
+                    "url": f"https://www.deshaw.com/careers/{_json.loads(chr(34) + slug + chr(34)).lower()}",
+                    "content": ""})
+    if not out:
+        raise RuntimeError("no jobs parsed (page shape changed?)")
+    return out
+
+
+_MAC_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+
+
+def fetch_icims(firm):
+    """iCIMS portals that are not behind a WAF (GTS): the search page's job
+    cards, `in_iframe=1` for the bare listing, paged by `pr`. iCIMS answers 405
+    to the default Windows user agent (2026-12-07), so this sends a Mac one."""
+    host = firm["host"]
+    out, seen = [], set()
+    for page in range(int(firm.get("max_pages", 5))):
+        r = requests.get(f"https://{host}/jobs/search", params={"ss": 1, "in_iframe": 1, "pr": page},
+                         headers={"User-Agent": firm.get("user_agent") or _MAC_UA, "Accept": "text/html"},
+                         timeout=TIMEOUT)
+        r.raise_for_status()
+        if "Human Verification" in r.text:
+            raise RuntimeError("WAF challenge page")
+        new = 0
+        for card in r.text.split("iCIMS_JobCardItem")[1:]:
+            m = re.search(r'href="(https://[^"]+/jobs/(\d+)/[^"]+)"', card)
+            if not m or m.group(2) in seen:
+                continue
+            seen.add(m.group(2))
+            new += 1
+            t = re.search(r"<h3[^>]*>(.*?)</h3>", card, re.S)
+            loc = re.search(r'iCIMS_JobHeaderData"><span[^>]*>(.*?)</span>', card, re.S)
+            desc = re.search(r'class="col-xs-12 description">(.*?)</div>', card, re.S)
+            out.append({"id": m.group(2), "title": _html_text(t.group(1)) if t else "",
+                        "location": _html_text(loc.group(1)) if loc else "",
+                        "url": m.group(1).replace("?in_iframe=1", ""),
+                        "content": _html_text(desc.group(1)).lower() if desc else ""})
+        if not new:
+            break
+    return out
+
+
+def fetch_avature(firm):
+    """Avature career sites (Two Sigma): server-rendered listing at `url`
+    (e.g. careers.twosigma.com/careers/OpenRoles), 10 per page via jobOffset."""
+    base = firm["url"]
+    out, seen = [], set()
+    for page in range(int(firm.get("max_pages", 15))):
+        r = requests.get(base, params={"jobOffset": page * 10} if page else None,
+                         headers=dict(HEADERS, Accept="text/html"), timeout=TIMEOUT)
+        r.raise_for_status()
+        new = 0
+        for art in re.split(r'<article class="article article--result"', r.text)[1:]:
+            m = re.search(r'href="([^"]+/JobDetail/[^"]+?/(\d+))"[^>]*>(.*?)</a>', art, re.S)
+            if not m or m.group(2) in seen:
+                continue
+            seen.add(m.group(2))
+            new += 1
+            loc = re.search(r'paragraph_inner-span">(.*?)</span>', art, re.S)
+            out.append({"id": m.group(2), "title": _html_text(m.group(3)),
+                        "location": _html_text(loc.group(1)) if loc else "", "url": m.group(1), "content": ""})
+        if not new:
+            break
+    return out
+
+
+def fetch_oracle_hcm(firm):
+    """Oracle Recruiting Cloud (Uber): the public hcmRestApi requisition search
+    behind CandidateExperience sites. `host`, `site` (e.g. CX_1), optional
+    `keyword`, `max_pages` (25 per page, default 8)."""
+    host, site = firm["host"], firm["site"]
+    out, seen = [], set()
+    for page in range(int(firm.get("max_pages", 8))):
+        finder = f"findReqs;siteNumber={site},limit=25,offset={page * 25}"
+        if firm.get("keyword"):
+            finder += f",keyword={firm['keyword']}"
+        r = requests.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
+                         params={"onlyData": "true", "expand": "requisitionList.secondaryLocations", "finder": finder},
+                         headers=HEADERS, timeout=TIMEOUT)
+        r.raise_for_status()
+        items = r.json().get("items") or [{}]
+        reqs = items[0].get("requisitionList") or []
+        for q in reqs:
+            jid = str(q.get("Id") or "")
+            if not jid or jid in seen:
+                continue
+            seen.add(jid)
+            locs = [q.get("PrimaryLocation") or ""] + [x.get("Name") or "" for x in (q.get("secondaryLocations") or [])]
+            out.append({"id": jid, "title": q.get("Title") or "", "location": "; ".join(x for x in locs if x),
+                        "url": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{jid}",
+                        "content": _html_text(q.get("ShortDescriptionStr")).lower()})
+        if len(reqs) < 25 or (page + 1) * 25 >= int(items[0].get("TotalJobsCount") or 0):
+            break
+    return out
+
+
 def unescape_html(s):
     import html as _html
     return _html.unescape(s or "").strip()
@@ -1275,6 +1533,12 @@ FETCHERS = {
     "apple_jobs": fetch_apple_jobs,
     "openquant": fetch_openquant,
     "sig": fetch_sig,
+    "eightfold": fetch_eightfold,
+    "pinpoint": fetch_pinpoint,
+    "deshaw": fetch_deshaw,
+    "icims": fetch_icims,
+    "avature": fetch_avature,
+    "oracle_hcm": fetch_oracle_hcm,
 }
 
 
@@ -1389,32 +1653,121 @@ def is_relevant(job, filters):
 # and a SPRING 2028 big-tech co-op. Gates are switched in config.json ->
 # filters: `top_firms_only`, `target_cycle_only` (+ `target_cycle`), and the
 # legacy `fall_2027_only`. Turning any of them off is a config edit.
-QUANT_FIRMS = [
-    "citadel", "jane street", "hudson river", "hrt", "wehrtyou", "jump trading",
-    "two sigma", "drw", "drweng", "drwholdings", "optiver", "imc", "susquehanna", "sig",
-    "five rings", "xtx", "point72", "cubist", "tower research", "d. e. shaw",
-    "d.e. shaw", "deshaw", "de shaw", "pdt partners", "radix", "headlands",
-    "millennium", "balyasny", "squarepoint", "virtu", "akuna", "old mission",
-    "wolverine", "gts", "jane st", "renaissance", "rentec", "aqr",
-    "bridgewater", "man group", "man ahl", "qube", "exoduspoint", "schonfeld",
-    "verition", "walleye", "voleon", "worldquant", "quantlab", "trexquant",
-    "peak6", "belvedere", "geneva trading", "transmarket", "flow traders",
-    "group one", "chicago trading", "ctc", "3red", "allston", "dv trading",
-    "arrowstreet",
-]
+# Display name -> match aliases. The flat QUANT_FIRMS / BIG_TECH lists below
+# are derived from these, so matching is unchanged; the display names are what
+# OPEN_ROLES.md shows ("janestreet", "Quant SPA: Jane Street" -> "Jane Street").
+QUANT_FIRM_NAMES = {
+    "Citadel": ["citadel"],
+    "Jane Street": ["jane street", "jane st"],
+    "Hudson River Trading": ["hudson river", "hrt", "wehrtyou"],
+    "Jump Trading": ["jump trading"],
+    "Two Sigma": ["two sigma"],
+    "DRW": ["drw", "drweng", "drwholdings"],
+    "Optiver": ["optiver"],
+    "IMC": ["imc"],
+    "SIG": ["susquehanna", "sig"],
+    "Five Rings": ["five rings"],
+    "XTX Markets": ["xtx"],
+    "Point72 / Cubist": ["point72", "cubist"],
+    "Tower Research": ["tower research"],
+    "D. E. Shaw": ["d. e. shaw", "d.e. shaw", "deshaw", "de shaw"],
+    "PDT Partners": ["pdt partners"],
+    "Radix": ["radix"],
+    "Headlands": ["headlands"],
+    "Millennium": ["millennium"],
+    "Balyasny": ["balyasny"],
+    "Squarepoint": ["squarepoint"],
+    "Virtu": ["virtu"],
+    "Akuna": ["akuna"],
+    "Old Mission": ["old mission"],
+    "Wolverine": ["wolverine"],
+    "GTS": ["gts"],
+    "Renaissance": ["renaissance", "rentec"],
+    "AQR": ["aqr"],
+    "Bridgewater": ["bridgewater"],
+    "Man Group": ["man group", "man ahl"],
+    "Qube": ["qube"],
+    "ExodusPoint": ["exoduspoint"],
+    "Schonfeld": ["schonfeld"],
+    "Verition": ["verition"],
+    "Walleye": ["walleye"],
+    "Voleon": ["voleon"],
+    "WorldQuant": ["worldquant"],
+    "Quantlab": ["quantlab"],
+    "Trexquant": ["trexquant"],
+    "Peak6": ["peak6"],
+    "Belvedere": ["belvedere"],
+    "Geneva Trading": ["geneva trading"],
+    "Transmarket": ["transmarket"],
+    "Flow Traders": ["flow traders"],
+    "Group One": ["group one"],
+    "CTC": ["chicago trading", "ctc"],
+    "3Red": ["3red"],
+    "Allston": ["allston"],
+    "DV Trading": ["dv trading"],
+    "Arrowstreet": ["arrowstreet"],
+    # added 2026-12-07 (source coverage pass)
+    "Hudson Bay Capital": ["hudson bay capital"],
+    "Maven Securities": ["maven securities"],
+    "Da Vinci": ["da vinci derivatives"],
+    "Vatic Labs": ["vatic labs", "vatic investments"],
+}
 # Big tech + AI labs (added 2026-08-25; Alex leans big tech / AI too). They
 # count as "top" for the sweep AND for per-role phone pushes (Spring 2028
-# co-op target lives here).
-BIG_TECH = [
-    "google", "deepmind", "meta", "facebook", "apple", "microsoft", "amazon",
-    "nvidia", "netflix", "openai", "anthropic", "scale ai", "databricks",
-    "snowflake", "stripe", "figma", "notion", "airbnb", "uber", "lyft",
-    "linkedin", "palantir", "cohere", "mistral", "hugging face", "perplexity",
-    "cursor", "anysphere", "sierra", "ramp", "plaid", "roblox", "pinterest",
-    "snap inc", "coinbase", "doordash", "instacart", "waymo", "cruise",
-    "tesla", "spacex", "anduril", "applied intuition", "figure ai",
-]
+# co-op target lives here). "cruise" dropped 2026-12-07: GM folded Cruise in,
+# and the alias matched "Windstar Cruises".
+BIG_TECH_NAMES = {
+    "Google": ["google", "deepmind"],
+    "Meta": ["meta", "facebook"],
+    "Apple": ["apple"],
+    "Microsoft": ["microsoft"],
+    "Amazon": ["amazon"],
+    "NVIDIA": ["nvidia"],
+    "Netflix": ["netflix"],
+    "OpenAI": ["openai"],
+    "Anthropic": ["anthropic"],
+    "Scale AI": ["scale ai"],
+    "Databricks": ["databricks"],
+    "Snowflake": ["snowflake"],
+    "Stripe": ["stripe"],
+    "Figma": ["figma"],
+    "Notion": ["notion"],
+    "Airbnb": ["airbnb"],
+    "Uber": ["uber"],
+    "Lyft": ["lyft"],
+    "LinkedIn": ["linkedin"],
+    "Palantir": ["palantir"],
+    "Cohere": ["cohere"],
+    "Mistral": ["mistral"],
+    "Hugging Face": ["hugging face"],
+    "Perplexity": ["perplexity"],
+    "Cursor": ["cursor", "anysphere"],
+    "Sierra": ["sierra"],
+    "Ramp": ["ramp"],
+    "Plaid": ["plaid"],
+    "Roblox": ["roblox"],
+    "Pinterest": ["pinterest"],
+    "Snap": ["snap inc"],
+    "Coinbase": ["coinbase"],
+    "DoorDash": ["doordash"],
+    "Instacart": ["instacart"],
+    "Waymo": ["waymo"],
+    "Tesla": ["tesla"],
+    "SpaceX": ["spacex"],
+    "Anduril": ["anduril"],
+    "Applied Intuition": ["applied intuition"],
+    "Figure AI": ["figure ai"],
+}
+QUANT_FIRMS = [a for v in QUANT_FIRM_NAMES.values() for a in v]
+BIG_TECH = [a for v in BIG_TECH_NAMES.values() for a in v]
 TOP_FIRMS = QUANT_FIRMS + BIG_TECH
+# Different companies whose names contain a top-firm alias (seen in Simplify /
+# autodiscover, 2026-12-07): "SIG SAUER", "Apple Bank", "Cohere Health",
+# "Coherent", "Sierra Space", "Upscale AI", the "artefactlinkedin" board...
+# Matched on the compacted name, so board tokens are caught too.
+_NOT_TOP_COMPACT = ("sigsauer", "applebank", "applebee", "coherehealth", "coherent",
+                    "sierraspace", "sierranevada", "uberfreight", "upscale", "artefact",
+                    "snapfinance", "windstar", "headlandsresearch", "virtus", "virtual")
 
 # Fall/autumn/off-cycle signal. \bfall\b deliberately will NOT match
 # "waterfall" (no word boundary), and content is matched only on the tight
@@ -1435,7 +1788,9 @@ def _firm_matcher(names):
         n = n.strip(" ,").lower()
         compact = re.sub(r"[^a-z0-9]", "", n)
         (short if len(compact) <= 4 else long_).append((n, compact))
-    short_rx = re.compile(r"(?<![a-z0-9])(" + "|".join(re.escape(n) for n, _ in short) + r")(?![a-z0-9])")
+    # an empty alternation "()" would match every string
+    short_rx = (re.compile(r"(?<![a-z0-9])(" + "|".join(re.escape(n) for n, _ in short) + r")(?![a-z0-9])")
+                if short else None)
     short_compact = {c for _, c in short}
 
     def match(company):
@@ -1443,7 +1798,9 @@ def _firm_matcher(names):
         if not c:
             return False
         compact = re.sub(r"[^a-z0-9]", "", c)
-        if short_rx.search(c) or compact in short_compact:
+        if any(x in compact for x in _NOT_TOP_COMPACT):
+            return False
+        if (short_rx and short_rx.search(c)) or compact in short_compact:
             return True
         return any(n in c or cp in compact for n, cp in long_)
     return match
@@ -1451,6 +1808,8 @@ def _firm_matcher(names):
 
 _TOP_MATCH = _firm_matcher(TOP_FIRMS)
 _QUANT_MATCH = _firm_matcher(QUANT_FIRMS)
+_NAME_MATCH = [(name, _firm_matcher(al)) for name, al in
+               list(QUANT_FIRM_NAMES.items()) + list(BIG_TECH_NAMES.items())]
 
 
 def _is_top_firm(company):
@@ -1459,6 +1818,27 @@ def _is_top_firm(company):
 
 def _is_quant_firm(company):
     return _QUANT_MATCH(company)
+
+
+# Config-name prefixes ("Quant SPA:", "Page:", "Firm SPA:", "Big Tech:"...)
+# and source-detail parentheticals ("(AWS / Robotics / all)", "(US)") are
+# bookkeeping, not company names.
+_SRC_PREFIX_RE = re.compile(r"^\s*[A-Za-z/ ]{1,24}:\s*")
+_SRC_PAREN_RE = re.compile(r"\s*\([^)]*\)\s*$")
+
+
+def _canonical_company(company):
+    """What Alex sees: the top-firm display name when the company matches one
+    (board tokens included), else the name minus config prefix and trailing
+    parenthetical."""
+    c = (company or "").strip()
+    for name, m in _NAME_MATCH:
+        if m(c):
+            return name
+    c = _SRC_PREFIX_RE.sub("", c)
+    while _SRC_PAREN_RE.search(c):
+        c = _SRC_PAREN_RE.sub("", c)
+    return c.strip() or (company or "").strip()
 
 
 def _is_fall_2027(job):
@@ -1898,14 +2278,22 @@ def send_email(subject, html):
     msg["From"] = user
     msg["To"] = to_addr
     msg.attach(MIMEText(html, "html", "utf-8"))
+    _smtp_deliver(msg, to_addrs)
+    print(f"Email sent to {to_addr}: {subject}")
 
+
+def _smtp_deliver(msg, to_addrs):
+    """Send through the SMTP_* secrets (Gmail by default), 3 tries."""
+    host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
+    port = int(os.environ.get("SMTP_PORT") or "465")
+    user = os.environ.get("SMTP_USERNAME")
+    password = os.environ.get("SMTP_PASSWORD")
     last = None
     for attempt in range(1, 4):   # Gmail SMTP hiccups are transient; retry before failing the run
         try:
             with smtplib.SMTP_SSL(host, port, timeout=TIMEOUT) as server:
                 server.login(user, password)
                 server.sendmail(user, to_addrs, msg.as_string())
-            print(f"Email sent to {to_addr}: {subject}")
             return
         except (smtplib.SMTPException, OSError) as e:  # noqa: PERF203
             last = e
@@ -1918,49 +2306,175 @@ def send_email(subject, html):
 OPEN_ROLES_FILE = "OPEN_ROLES.md"
 
 
-def write_open_roles(current, programs=None):
-    """Regenerate OPEN_ROLES.md every run: a browsable snapshot of every
-    relevant role open right now (not just the new ones that get emailed).
-    Committed alongside seen_jobs.json, so it's always live on GitHub.
-    `programs` (sweep_firm_programs) are listed in their own section, since
-    the batched "+N more" push links here."""
-    by_src = {}
-    for rec in current.values():
-        j = dict(rec["job"])
-        j.setdefault("company", rec["src"])
-        by_src.setdefault(rec["src"], []).append(j)
+OPEN_ROLES_STAMP = "_Last changed: "
+PAGE_CHANGE_DAYS = 7
 
-    def md_line(j):
-        title = j["title"].replace("[", "(").replace("]", ")")
-        company = (j.get("company") or "").replace("[", "(").replace("]", ")")
-        loc = f" — {j['location']}" if j.get("location") else ""
-        tag = " **[2028]**" if j.get("_cycle") == "dated" else ""
-        return f"- [{company} — {title}]({j.get('url', '')}){tag}{loc}"
 
-    stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+def _md(s):
+    return (s or "").replace("[", "(").replace("]", ")").replace("|", "/").strip()
+
+
+def open_roles_roles(roles, filters):
+    """The roles OPEN_ROLES.md may list (pure). Defends the file against
+    anything upstream lets through (2026-12-07: it showed pagewatch "Page
+    changed" notices as roles, under "Quant SPA:" headings, plus Summer-2027
+    "2027" interns that predate the target-cycle gate):
+      - pagewatch / bypass items are never roles (they get their own section);
+      - top firms only (quant + big tech), by the display company;
+      - target cycle only: a role the gate never tagged is run through it now.
+    Every drop is counted (gotcha #2)."""
+    out = []
+    for j in roles or []:
+        if j.get("pagewatch") or j.get("bypass_filters"):
+            continue
+        comp = _canonical_company(_display_company(j))
+        if not _is_top_firm(comp):
+            _drop("open-roles:not-top-firm", f"{comp}: {j.get('title', '')}")
+            continue
+        if filters.get("target_cycle_only") and not j.get("_cycle"):
+            j = dict(j)
+            if not _is_target_cycle(j, filters):
+                continue
+        out.append(dict(j, _display=comp))
+    out = _dedup_prefer_dated(out)
+    # Same role seen through a tracker (dated) and a board (no year): show it
+    # once, under its term.
+    dated = {(j["_display"], (j.get("title") or "").strip().lower()) for j in out if j.get("_cycle") == "dated"}
+    return [j for j in out if j.get("_cycle") == "dated"
+            or (j["_display"], (j.get("title") or "").strip().lower()) not in dated]
+
+
+def _recent_page_changes(state, today, days=PAGE_CHANGE_DAYS):
+    """Watched top-firm pages whose fingerprint changed in the last `days` days
+    (the hourly sweep stamps `changed` on the new key; see _mark_page_changes)."""
+    import datetime as _dt
+    out = []
+    for k, v in (state or {}).items():
+        if not k.startswith(PW_PREFIX) or not isinstance(v, dict) or not v.get("changed"):
+            continue
+        try:
+            age = (today - _dt.date.fromisoformat(v["changed"])).days
+        except ValueError:
+            continue
+        if 0 <= age < days:
+            out.append({"name": v.get("page") or _pw_url(k), "url": v.get("url") or _pw_url(k),
+                        "changed": v["changed"]})
+    return sorted(out, key=lambda p: (p["changed"], p["name"].lower()), reverse=True)
+
+
+def _mark_page_changes(current, seen, new_seen, today_iso):
+    """Stamp `changed` on pagewatch keys whose page had a DIFFERENT fingerprint
+    before (a first-ever fingerprint is a baseline, not a change). Mutates
+    new_seen; returns the number stamped."""
+    old_urls = {_pw_url(k) for k in seen if k.startswith(PW_PREFIX)}
+    n = 0
+    for gkey, rec in current.items():
+        j = rec["job"]
+        if not j.get("pagewatch") or gkey in seen:
+            continue
+        if _pw_url(gkey) in old_urls:
+            new_seen[gkey] = dict(new_seen.get(gkey) or {}, changed=today_iso,
+                                  page=_canonical_company(rec["src"]))
+            n += 1
+    return n
+
+
+def render_open_roles(roles, programs=None, pages=None, stamp=""):
+    """OPEN_ROLES.md body (pure). `roles` must already be open_roles_roles()
+    output. Layout, most actionable first: confirmed target-cycle roles,
+    off-cycle roles with no year, programs (separate, not internships), roles
+    with no year posted, then watched pages that changed."""
+    programs, pages = programs or [], pages or []
+    quant_first = lambda c: (not _is_quant_firm(c), c.lower())   # noqa: E731
+
+    def role_line(j):
+        tag = f" **{j['_term']}**" if j.get("_term") else ""
+        loc = f" · {_md(j['location'])}" if j.get("location") else ""
+        return f"- [{_md(j.get('title'))}]({j.get('url', '')}){tag}{loc}"
+
+    def firm_blocks(items):
+        by = {}
+        for j in items:
+            by.setdefault(j["_display"], []).append(j)
+        out = []
+        for comp in sorted(by, key=quant_first):
+            # collapse same-title postings across cities, but never across terms
+            rows = sorted(_collapse_locations([dict(j, company=f"{comp}|{j.get('_term') or ''}") for j in by[comp]]),
+                          key=lambda j: (j.get("_term") or "~", j.get("title", "").lower()))
+            out += [f"### {comp} ({len(rows)})", ""] + [role_line(j) for j in rows] + [""]
+        return out
+
+    dated = [j for j in roles if j.get("_cycle") == "dated"]
+    offc = [j for j in roles if j.get("_cycle") == "offcycle"]
+    undated = [j for j in roles if j.get("_cycle") not in ("dated", "offcycle")]
     lines = [
         "# Open roles right now",
         "",
-        f"_Auto-generated each run; do not hand-edit. Last update: {stamp}. "
-        f"{len(current)} posting(s) currently open and matching filters._",
+        "Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. "
+        "Auto-generated by the watcher; do not hand-edit.",
+        "",
+        f"{OPEN_ROLES_STAMP}{stamp}. {len(roles)} role(s): {len(dated)} with a target term, "
+        f"{len(offc)} off-cycle with no year, {len(undated)} with no year posted. "
+        f"{len(programs)} program(s)._",
+        "",
+        f"## Roles with a target term ({len(dated)})",
         "",
     ]
+    lines += firm_blocks(dated) or ["_None open right now._", ""]
+    if offc:
+        lines += [f"## Off-cycle or co-op roles, no year posted ({len(offc)})", ""] + firm_blocks(offc)
+    lines += [f"## Programs and events on firm job boards ({len(programs)})", "",
+              "_Not internships: insight days, discovery programs, invitationals. "
+              "These fill in days._", ""]
     if programs:
-        lines += [f"## Programs & events on firm job boards ({len(programs)})", ""]
-        for pr in sorted(programs, key=lambda x: (x["company"].lower(), x["title"])):
-            loc = f" — {pr['location']}" if pr.get("location") else ""
-            t = f"{pr['company']} — {pr['title']}".replace("[", "(").replace("]", ")")
-            lines.append(f"- [{t}]({pr['url']}){loc}")
+        for pr in sorted(programs, key=lambda p: (quant_first(_canonical_company(p.get("company"))), p.get("title", ""))):
+            loc = f" · {_md(pr['location'])}" if pr.get("location") else ""
+            lines.append(f"- **{_md(_canonical_company(pr.get('company')))}**: "
+                         f"[{_md(pr.get('title'))}]({pr.get('url', '')}){loc}")
         lines.append("")
-    for src in sorted(by_src):
-        collapsed = _collapse_locations(by_src[src])
-        lines += [f"## {src} ({len(collapsed)})", ""]
-        lines += [md_line(j) for j in collapsed]
-        lines.append("")
+    else:
+        lines += ["_None open right now._", ""]
+    if undated:
+        lines += [f"## No year posted ({len(undated)})", "",
+                  "_Usually the Summer 2027 cycle until about June 2027; listed so nothing "
+                  "is missed. These don't buzz your phone yet._", ""] + firm_blocks(undated)
+    if pages:
+        lines += [f"## Watched pages that changed (last {PAGE_CHANGE_DAYS} days)", "",
+                  "_A careers page's text changed. Not a role; worth a quick look._", ""]
+        lines += [f"- [{_md(p['name'])}]({p['url']}): changed {p['changed']}" for p in pages] + [""]
+    return "\n".join(lines)
 
-    with open(OPEN_ROLES_FILE, "w", encoding="utf-8") as fh:
-        fh.write("\n".join(lines))
-    print(f"{OPEN_ROLES_FILE} written: {len(current)} open role(s).")
+
+def write_open_roles(roles, filters, programs=None, pages=None, path=None):
+    """Regenerate OPEN_ROLES.md from gated roles. Rewritten only when the
+    content changed (the alert poll runs every few minutes; a stamp-only
+    change would commit every run). Returns True when written."""
+    path = path or OPEN_ROLES_FILE
+    kept = open_roles_roles(roles, filters)
+    stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+    body = render_open_roles(kept, programs, pages, stamp)
+
+    def strip_stamp(text):
+        return "\n".join(ln for ln in text.splitlines() if not ln.startswith(OPEN_ROLES_STAMP)).strip()
+    try:
+        with open(path, encoding="utf-8") as fh:
+            if strip_stamp(fh.read()) == strip_stamp(body):
+                print(f"{path} unchanged ({len(kept)} role(s)).")
+                return False
+    except OSError:
+        pass
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(body.rstrip("\n") + "\n")
+    print(f"{path} written: {len(kept)} role(s), {len(programs or [])} program(s), "
+          f"{len(pages or [])} changed page(s).")
+    return True
+
+
+def _open_roles_path():
+    """OPEN_ROLES.md normally; in DRY_RUN only when OPEN_ROLES_PATH names a
+    scratch file (a dry run must not touch committed files)."""
+    p = os.environ.get("OPEN_ROLES_PATH")
+    return p or (None if DRY_RUN else OPEN_ROLES_FILE)
 
 
 # ----------------------------- top picks ----------------------------------- #
@@ -2036,7 +2550,15 @@ NON_US_RE = re.compile(
     r"madrid|barcelona|spain|milan|rome|italy|"
     r"stockholm|sweden|copenhagen|denmark|oslo|norway|helsinki|finland|"
     r"brussels|belgium|vienna|austria|luxembourg|lisbon|portugal|"
-    r"\beurope\b|\bemea\b|\bapac\b|\blatam\b",
+    r"\beurope\b|\bemea\b|\bapac\b|\blatam\b|"
+    # 2026-12-07: gaps that let "Belgrade, Serbia" (Databricks) and Uber's
+    # Chile / Colombia interns through. No bare city names that are also US
+    # towns (Lima OH, Athens GA, Panama City FL).
+    r"chile\b|colombia|bogot[aá]|medell[ií]n|\bperu\b|ecuador|uruguay|costa rica|guatemala|"
+    r"serbia|belgrade|croatia|zagreb|slovenia|slovakia|czech|prague|hungary|budapest|greece|cyprus|"
+    r"ukraine|kyiv|\bkiev\b|lithuania|vilnius|latvia|\briga\b|estonia|tallinn|"
+    r"nigeria|lagos|kenya|nairobi|ghana|morocco|pakistan|karachi|lahore|bangladesh|dhaka|nepal|"
+    r"qatar|\bdoha\b|\buae\b|abu dhabi|bahrain|kuwait",
     re.I,
 )
 US_LOC_RE = re.compile(
@@ -2156,9 +2678,11 @@ def write_top_picks(current, filters=None):
     picks = []
     for rec in current.values():
         j = rec["job"]
+        if j.get("pagewatch") or j.get("bypass_filters"):
+            continue   # "Page changed" notices are not roles (OPEN_ROLES lists them separately)
         title = j.get("title", "")
         loc = j.get("location", "") or ""
-        comp = j.get("company") or rec["src"]
+        comp = _canonical_company(j.get("company") or rec["src"])
         if not WANT_RE.search(title) or SKIP_RE.search(title):
             continue
         if any(d in (j.get('url','')) for d in DEAD_URLS):
@@ -2372,9 +2896,11 @@ def _is_program_posting(title, meta="", labelled=False):
     return bool(PROGRAM_META_RE.search(m)) and not PROGRAM_META_EXCLUDE_RE.search(m)
 
 
-PROGRAM_ATS = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "sig")
+PROGRAM_ATS = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "sig",
+               "eightfold", "pinpoint", "deshaw", "icims", "avature", "oracle_hcm")
 ROLE_ATS = PROGRAM_ATS + ("workday", "amazon", "google_careers", "apple_jobs", "openquant", "github_json")
 _BOARD_CACHE = {}   # one poll per board per process: programs + role alerts share it
+POLL_TIMEOUTS = {}  # label -> boards that hit the _poll_boards budget this process
 _BOARD_OK = set()   # board ids _poll_boards fetched successfully this process
 _SWEEP_OK = set()   # board ids the hourly sweep loop (main) fetched successfully
 
@@ -2461,6 +2987,7 @@ def _poll_boards(boards, budget=120, workers=12, label="boards"):
             if ok:
                 _BOARD_OK.add(_board_id(f))
         if pending:
+            POLL_TIMEOUTS[label] = POLL_TIMEOUTS.get(label, 0) + len(pending)
             print(f"  ! {label}: {len(pending)} board(s) hit the {budget}s budget, skipped this run")
         pool.shutdown(wait=False, cancel_futures=True)
     return [(f, _BOARD_CACHE.get(_board_key(f), [])) for f in boards]
@@ -2677,8 +3204,14 @@ def validate_config(config):
             probs.append(f"{where}: unknown ats {ats!r}")
         if ats in ("pagewatch", "rss") and not f.get("url"):
             probs.append(f"{where}: {ats} needs url")
-        if ats in ("greenhouse", "lever", "ashby", "workable", "smartrecruiters") and not f.get("token"):
+        if ats in ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "pinpoint") and not f.get("token"):
             probs.append(f"{where}: {ats} needs token")
+        if ats in ("eightfold", "icims", "workday", "oracle_hcm") and not f.get("host"):
+            probs.append(f"{where}: {ats} needs host")
+        if ats == "eightfold" and not f.get("domain"):
+            probs.append(f"{where}: eightfold needs domain")
+        if ats == "avature" and not f.get("url"):
+            probs.append(f"{where}: avature needs url")
         u = (f.get("url") or "").rstrip("/").lower()
         if u:
             if u in seen_urls and f.get("enabled", True) and firms[seen_urls[u]].get("enabled", True):
@@ -3335,21 +3868,161 @@ def _pushover_emergency(title, body, url=None):
     return False
 
 
+# ---- SMS: Verizon email-to-SMS, the loud channel (2026-12-07) ----
+# Alex: alerts he can't miss. Urgent (rank-0) alerts also go out as a plain
+# text through the SMTP secrets to SMS_TO (<10-digit number>@vtext.com; a
+# secret, never in the repo, and never printed: Actions logs are public).
+# Quiet hours hold texts in state and send one batched text after 08:00 local.
+SMS_PENDING = "alert::sms_pending"
+SMS_LIMIT = 160
+_SMS_QUERY_ID_RE = re.compile(r"[?&](gh_jid|jid|jobid|job_id|id|reqid|req_id|pid|token)=([\w-]+)", re.I)
+
+
+def _sms_ascii(s):
+    """GSM-safe text: one non-ASCII character (an en dash, a curly quote)
+    switches a text to UCS-2 and cuts it to 70 characters."""
+    import unicodedata
+    s = (s or "").replace("\u2013", "-").replace("\u2014", "-").replace("\u2019", "'").replace("\u201c", '"').replace("\u201d", '"')
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _short_url(url):
+    """A shorter link to the same posting: Greenhouse and Amazon by job id,
+    else the URL minus scheme, www, fragment and a query that carries no job id."""
+    u = (url or "").strip()
+    m = _GH_ID_RE.search(u.lower())
+    if m:
+        return f"boards.greenhouse.io/embed/job_app?token={next(g for g in m.groups() if g)}"
+    m = _AMZN_ID_RE.search(u.lower())
+    if m:
+        return f"amazon.jobs/jobs/{m.group(1)}"
+    base = re.sub(r"^https?://(www\.)?", "", u, flags=re.I).split("#")[0]
+    path, _, query = base.partition("?")
+    q = _SMS_QUERY_ID_RE.search("?" + query) if query and not re.search(r"\d{4,}|[0-9a-f]{8}-[0-9a-f]{4}", path, re.I) else None
+    return f"{path}?{q.group(1)}={q.group(2)}" if q else path.rstrip("/")
+
+
+def sms_text(title, url=None, limit=SMS_LIMIT):
+    """'OPEN: Citadel SWE Intern Fall 2028 <link>' in at most `limit` chars:
+    the full URL if it fits, else a short form, else a trimmed title."""
+    title = _sms_ascii(title)
+    if not url:
+        return title[:limit]
+    short = _short_url(url)
+    for u in (url.strip(), f"https://{short}", short):
+        if len(title) + 1 + len(u) <= limit:
+            return f"{title} {u}"
+    room = limit - 1 - len(short)
+    return f"{title[:room].rstrip()} {short}" if room >= 20 else short[:limit]
+
+
+def sms_batch_text(items, limit=SMS_LIMIT):
+    """One text for alerts held through quiet hours: a single item keeps its
+    link; several list their titles and point at OPEN_ROLES.md."""
+    if len(items) == 1:
+        return sms_text(items[0]["t"], items[0].get("u"), limit)
+    repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
+    link = f" github.com/{repo}/blob/main/OPEN_ROLES.md"
+    titles = [_sms_ascii(it["t"]) for it in items]
+    for k in range(len(titles), 0, -1):
+        more = f" +{len(titles) - k} more" if k < len(titles) else ""
+        body = f"{len(titles)} overnight alerts: " + "; ".join(titles[:k]) + more
+        if len(body) + len(link) <= limit:
+            return body + link
+    return (f"{len(titles)} overnight alerts:" + link)[:limit]
+
+
+def send_sms(text):
+    """One plain text to SMS_TO through the SMTP secrets. Inert without SMS_TO."""
+    to = os.environ.get("SMS_TO", "").strip()
+    if not to:
+        return False
+    if DRY_RUN:
+        print(f"  DRY RUN sms -> {text}")
+        return True
+    user = os.environ.get("SMTP_USERNAME")
+    if not (user and os.environ.get("SMTP_PASSWORD")):
+        print("  ! sms: SMS_TO is set but the SMTP secrets are not")
+        return False
+    msg = MIMEText(_sms_ascii(text)[:SMS_LIMIT], "plain", "us-ascii")   # no Subject: vtext would prepend it
+    msg["From"] = user
+    msg["To"] = to
+    try:
+        _smtp_deliver(msg, [to])
+        print(f"  sms sent: {text[:60]}")
+        return True
+    except Exception as e:  # noqa: BLE001 -- a failed text must never break the alert run
+        print(f"  ! sms failed: {str(e)[:120]}")
+        return False
+
+
+def _sms_alerts(state, filters, items, local=None):
+    """Text the urgent items `[(title, url)]`. In quiet hours (23:00-08:00
+    local) they wait in state[SMS_PENDING]; the first run after 08:00 sends the
+    held ones as one batched text, then today's. Inert without SMS_TO."""
+    if not os.environ.get("SMS_TO", "").strip():
+        return
+    if local is None:
+        local = _local_now(filters or {})[1]
+    pending = list((state.get(SMS_PENDING) or {}).get("items") or [])
+    new = [{"t": t, "u": u or ""} for t, u in items]
+    if local.hour >= 23 or local.hour < 8:
+        if new:
+            state[SMS_PENDING] = {"items": (pending + new)[-20:]}
+            print(f"  sms: {len(new)} held for the morning (quiet hours)")
+        return
+    if pending and send_sms(sms_batch_text(pending)):
+        state.pop(SMS_PENDING, None)
+    for it in new:
+        send_sms(sms_text(it["t"], it["u"]))
+
+
 # ---- per-role phone pushes for the 2028 cycle (2026-12-06) ----
 def _display_company(j, firm_name=""):
     c = (j.get("company") or "").strip()
     return c or re.sub(r"^[^:]+:\s*", "", firm_name or "").strip()
 
 
-def _role_key(j):
-    """One alert per role, whichever source saw it first: Simplify's Lever links
-    end in /apply and carry query strings that the board's own URL doesn't."""
+def _role_key_legacy(j):
+    """The pre-2026-12-07 key: the URL minus its query string. It collapsed
+    every role whose id lives only in the query (jumptrading.com/hr/job?gh_jid=,
+    hudsonrivertrading.com/careers/job/?gh_jid=, Greenhouse embed ?token=) into
+    ONE key, so after the first such role none of that firm's roles could ever
+    buzz. Kept only to migrate state (run_alerts)."""
     u = (j.get("url") or "").strip().lower()
     u = re.sub(r"[?#].*$", "", u)
     u = re.sub(r"/(apply|application)/?$", "", u).rstrip("/")
     u = re.sub(r"^https?://(www\.)?", "", u)
     u = u.replace("job-boards.greenhouse.io/", "boards.greenhouse.io/")
     return u or f"{(j.get('company') or '').lower()}|{(j.get('title') or '').lower()}"
+
+
+_GH_ID_RE = re.compile(r"[?&]gh_jid=(\d+)|greenhouse\.io/embed/job_app\?(?:[^#]*&)?token=(\d+)"
+                       r"|greenhouse\.io/(?!embed/)[\w.-]+/jobs/(\d+)")
+_AMZN_ID_RE = re.compile(r"amazon\.jobs/(?:[a-z]{2}(?:-[a-z]{2})?/)?jobs/(\d+)")
+_QUERY_ID_RE = re.compile(r"[?&](jid|jobid|job_id|id|reqid|req_id|pid|token)=([\w-]+)")
+
+
+def _role_key(j):
+    """One alert per role, whichever source saw it first. Greenhouse and Amazon
+    ids are global, so the board link, the firm's own careers link
+    (?gh_jid=...) and a tracker's link all share one key. Otherwise the URL
+    minus query string and a trailing /apply, plus the query's job id when the
+    path carries none."""
+    raw = (j.get("url") or "").strip().lower()
+    m = _GH_ID_RE.search(raw)
+    if m:
+        return f"greenhouse{'-eu' if '.eu.greenhouse' in raw else ''}:{next(g for g in m.groups() if g)}"
+    m = _AMZN_ID_RE.search(raw)
+    if m:
+        return f"amazon:{m.group(1)}"
+    u = _role_key_legacy(j)
+    if raw and not re.search(r"\d{4,}|[0-9a-f]{8}-[0-9a-f]{4}", u):
+        q = _QUERY_ID_RE.search(raw)
+        if q:
+            u = f"{u}?{q.group(1)}={q.group(2)}"
+    return u
 
 
 _GH_JOB_RE = re.compile(r"greenhouse\.io/([A-Za-z0-9_.-]+)/jobs/(\d+)")
@@ -3529,8 +4202,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     First run of each category is a silent baseline (no flood)."""
     import datetime as _dt
     cfg = config.get("alerts", {})
+    checked = {"roles": None, "roles_complete": False, "programs": [], "programs_ok": False}
     if not cfg.get("enabled", True):
-        return
+        return checked
     cap = int(cfg.get("max_per_run", 6))
     today = _dt.date.today()
     queue = []   # (priority_rank, title, body, url, key)
@@ -3575,6 +4249,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         print(f"Program alerts: {len(far)} new outside US/Europe listed, not pushed: " + " | ".join(far[:5]))
     if progs_ok:
         _mark_boards(state, "prog", _BOARD_OK, today.isoformat())
+    checked.update(programs=progs, programs_ok=progs_ok and not POLL_TIMEOUTS.get("programs"))
 
     # 2. new curated opportunities
     opps = _load_opps()
@@ -3697,6 +4372,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         path = "sweep"
         if roles is None and cfg.get("role_check_in_fast_poll", True):
             roles, path = alerts_role_check(config, filters), "fast"
+            checked.update(roles=roles, roles_complete=not POLL_TIMEOUTS.get("roles"))
         if roles is not None:
             mark = f"alertbase::role::{path}"
             first = mark not in state
@@ -3706,6 +4382,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             # a role also reported by an already-known board is not baseline material
             vouched = {rkey(j) for j in roles if not (_job_boards(j) and _job_boards(j) <= fresh)}
             cand, n_held, n_base = [], 0, 0
+            # 2026-12-07 role-key change (see _role_key_legacy): on each path's
+            # first run with the new keys, a role already known under its old
+            # key is recorded silently instead of buzzing again.
+            mig = f"alertbase::rolekey2::{path}"
+            migrating = mig not in state
+            n_mig = 0
             for j in _dedup_prefer_dated(roles):
                 if j.get("pagewatch") or j.get("bypass_filters"):
                     continue
@@ -3716,6 +4398,10 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 if key in state:
                     continue
                 rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
+                if migrating and f"alert::role::{_role_key_legacy(j)}" in state:
+                    state[key] = dict(rec, baseline=True, migrated=True)
+                    n_mig += 1
+                    continue
                 if first or key not in vouched:
                     state[key] = dict(rec, baseline=True)
                     if not first:
@@ -3745,8 +4431,10 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                               f"{comp}: {j.get('title','')}. {(j.get('location') or 'location n/a')[:60]}. "
                               f"{why}. Tap to open the posting and apply today.",
                               j.get("url"), key, "rotating_light,briefcase"))
+            state[mig] = {"at": today.isoformat()}
             print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
                   + (" [baseline, silent]" if first else "")
+                  + (f", {n_mig} re-keyed silently (role-key migration)" if n_mig else "")
                   + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
                   + (f", {n_held} undated held" if n_held else "")
                   + (f", {len(dropped)} dropped after JD check" if dropped else ""))
@@ -3765,18 +4453,22 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
 
     if not queue:
         print("Alerts: nothing new.")
-        return
+        _sms_alerts(state, filters, [])   # still deliver texts held overnight
+        return checked
     queue.sort(key=lambda q: q[0])
     send, rest = queue[:cap], queue[cap:]
     for item in send:
         rank, title, body, url, key = item[:5]
         tags = item[5] if len(item) > 5 else "rotating_light"
         notify(title, body, url, priority="urgent" if rank == 0 else "high", tags=tags, filters=filters)
+    # the same urgent (rank-0) items also go out as a text (Verizon email-to-SMS)
+    _sms_alerts(state, filters, [(it[1], it[3]) for it in send if it[0] == 0])
     if rest:
         repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
         notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
                f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
     print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else ""))
+    return checked
 
 
 def alerts_only():
@@ -3785,7 +4477,19 @@ def alerts_only():
     config = load_json(CONFIG_FILE, None) or {}
     filters = config.get("filters", {})
     state = load_json(SEEN_FILE, {}) or {}
-    run_alerts(config, filters, state)
+    checked = run_alerts(config, filters, state) or {}
+    # The "+N more" push links to OPEN_ROLES.md, and GitHub fires only a few
+    # hourly sweeps a day, so this fast poll refreshes it too (2026-12-07: the
+    # file was 5 h stale and still showed pre-gate roles). Only from a complete
+    # role check, or a timed-out board would silently shrink the list.
+    out_path = _open_roles_path()
+    if out_path and checked.get("roles") is not None:
+        if checked.get("roles_complete") and checked.get("programs_ok"):
+            import datetime as _dt
+            write_open_roles(checked["roles"], filters, checked["programs"],
+                             _recent_page_changes(state, _dt.date.today()), path=out_path)
+        else:
+            print(f"{OPEN_ROLES_FILE} not rewritten (role or program poll incomplete this run).")
     try:
         probe_greenhouse_boards(config, state)
     except Exception as e:  # noqa: BLE001 -- a probe bug must never lose the state save
@@ -3964,7 +4668,13 @@ def main():
     # Remember everything currently relevant (merge so closed roles stay "seen")
     new_seen = dict(seen)
     for gkey, rec in current.items():
-        new_seen[gkey] = {"title": rec["job"]["title"], "url": rec["job"].get("url", "")}
+        # keep extra fields (a page's `changed` stamp) on keys seen before
+        new_seen[gkey] = dict(seen.get(gkey) or {}, title=rec["job"]["title"], url=rec["job"].get("url", ""))
+    import datetime as _dt
+    today = _dt.date.today()
+    n_pages = _mark_page_changes(current, seen, new_seen, today.isoformat())
+    if n_pages:
+        print(f"Watched pages changed this run: {n_pages}")
 
     if mode_mark:
         new_seen[mode_mark] = {"title": "2028 cycle gate switched on", "url": ""}
@@ -3992,16 +4702,19 @@ def main():
 
     # Only rewrite the snapshot after a FULL sweep -- a budget-truncated run
     # would shrink the file to just the sources it reached.
-    if sweep_complete and not DRY_RUN:
+    out_path = _open_roles_path()
+    if sweep_complete and out_path:
         try:
             programs = sweep_firm_programs(config)   # cached: run_alerts reuses these polls
         except Exception as e:  # noqa: BLE001
             programs = []
             print(f"  x programs sweep for {OPEN_ROLES_FILE} failed: {e}")
-        write_open_roles(current, programs)
-        write_top_picks(current, filters)
+        write_open_roles([rec["job"] for rec in current.values()], filters, programs,
+                         _recent_page_changes(new_seen, today), path=out_path)
+        if not DRY_RUN:
+            write_top_picks(current, filters)
     else:
-        print(f"{OPEN_ROLES_FILE} not rewritten ({'dry run' if DRY_RUN else 'partial sweep'}).")
+        print(f"{OPEN_ROLES_FILE} not rewritten ({'partial sweep' if not sweep_complete else 'dry run; set OPEN_ROLES_PATH to preview'}).")
 
     # NOTE: the weekly digest is NOT triggered from here. It runs as its own
     # scheduled job via DIGEST_MODE=1 (see send_weekly_digest). Firing it from
