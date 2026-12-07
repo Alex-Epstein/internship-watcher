@@ -1063,12 +1063,12 @@
       "prizes": "",
       "perks": "Multi-day educational program; tracks in Quant Trading & Research and Software Engineering",
       "eligibility": "Jane Street's pages do not state eligibility; they say 'apply only to the location nearest you'. From Madrid, London is nearest. Aggregator quantvault.org claims it is for students at universities in nine European countries, so his GT/exchange status may not qualify. Confirm first.",
-      "notes": "Deep scout 2026-12-05: Application form asks availability Mon Mar 29 to Sat Apr 3, 2027. No deadline on JS pages; aggregator says Jan 3, 2027 (unverified). Treat as a long shot until eligibility is clear.",
+      "notes": "Deep scout 2026-12-05: Application form asks availability Mon Mar 29 to Sat Apr 3, 2027. No deadline on JS pages; aggregator says Jan 3, 2027 (unverified). Treat as a long shot until eligibility is clear. Alex applied 12/7 listing UC3M (exchange Jan to May 2027).",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed",
-      "dismissed_reason": "UK/EU-university students only (checked 12/4)"
+      "status": "applied",
+      "applied_on": "2026-12-07"
     },
     {
       "id": "palantir-american-tech-fellowship-2027",
