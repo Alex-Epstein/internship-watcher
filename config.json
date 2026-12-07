@@ -5781,7 +5781,9 @@
     "max_per_run": 6,
     "page_prefixes": [
       "Event:",
-      "Program:"
+      "Program:",
+      "Competition: IMC Prosperity",
+      "Competition: WorldQuant BRAIN"
     ],
     "role_check_in_fast_poll": true,
     "role_check_budget_seconds": 150,
