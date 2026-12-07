@@ -73,8 +73,9 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           if [ -z "$NTFY_TOPIC" ]; then echo "::error::NTFY_TOPIC secret is NOT set"; exit 1; fi
-          curl -fsS -H "Title: GitHub to phone link works" -H "Tags: white_check_mark" \
-            -d "Sent by GitHub Actions with the NTFY_TOPIC secret. Buzzes from the watcher look like this." \
+          curl -fsS -H "Title: TEST: phone alerts work" -H "Tags: rotating_light" -H "Priority: 5" \
+            -H "Click: https://github.com/Alex-Epstein/internship-watcher/blob/main/OPEN_ROLES.md" \
+            -d "Same urgency as a real OPEN: role alert (priority 5). Tap opens OPEN_ROLES." \
             "https://ntfy.sh/$NTFY_TOPIC" > /dev/null && echo "ntfy check sent"
       - name: Upload digest preview
         if: always()
