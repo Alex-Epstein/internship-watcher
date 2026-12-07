@@ -1704,6 +1704,44 @@
       "notes": "Scout find 2026-12-05: developerweek.com hackathon page (Devpost page returned 403, not verified there). Online Jan 25 - Feb 11, 2027. Different event from developerweek-ny-hack-2027.",
       "pipeline": false,
       "always_show": false
+    },
+    {
+      "id": "citadel-securities-emea-quant-invitational-2027",
+      "name": "Citadel Securities EMEA Quant Invitational (London, mid-April 2027)",
+      "type": "trading-competition",
+      "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-citadel-securities-quant-invitational/",
+      "apply_url": "https://www.citadelsecurities.com/careers/programs-and-events/the-citadel-securities-quant-invitational/apply-emea-quant-invitational/",
+      "event_date": null,
+      "deadline": "2027-02-25",
+      "location": "London, UK (in person, mid-April 2027; exact dates not posted)",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "Paid: roundtrip economy airfare from an airport near your home in Europe, ground transport, single hotel room for 4 nights, meals on competition day (approx $1,000 value)",
+      "prizes": "$10,000 (winning team)",
+      "perks": "Invite-only 3-day research challenge in pairs (you bring one teammate of your choosing); mentorship from Citadel Securities quant researchers; intro to internships and full-time roles",
+      "eligibility": "Penultimate-year bachelor's students in a quantitative field, 18+, residing in Europe, graduating Dec 2028 to Dec 2029. He lives in Madrid Jan 20 - May 20 and graduates May 2029, so the residence and grad-window lines fit; 'penultimate-year' is the one line to confirm (he is a sophomore). Applicants notified by Mar 5, 2027.",
+      "notes": "Scout find 2026-12-07: citadelsecurities.com Quant Invitational page + EMEA apply page (both loaded). Calendar Apr 10-20 has only recurring items.",
+      "pipeline": true,
+      "always_show": false
+    },
+    {
+      "id": "sig-discovery-tse-dublin-2027",
+      "name": "SIG Discovery Programme: Trading System Engineer (Dublin, 2027)",
+      "type": "firm-program",
+      "url": "https://careers.sig.com/jobs/14291?lang=en-us",
+      "apply_url": "https://careers-sig.icims.com/jobs/14291/login",
+      "event_date": null,
+      "deadline": null,
+      "location": "Dublin, Ireland (on-site, multi-day; dates not posted)",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "Not stated",
+      "prizes": "None stated",
+      "perks": "Invitation-only multi-day event on low-latency C++ trading system development: sessions, assessment-based challenges and interviews, described as a direct pathway to SIG's Summer 2028 internships. Tech/SWE track.",
+      "eligibility": "Students planning to graduate winter 2028 or spring 2029 (he fits: May 2029) in CS, CompE, physics, math or stats. CV required. No residency rule stated on the page.",
+      "notes": "Scout find 2026-12-07: careers.sig.com posting 14291 (Discovery Program 2027). European counterpart of the Bala Cynwyd TSE Discovery (US deadline was Nov 16). Dublin is a cheap flight from Madrid.",
+      "pipeline": true,
+      "always_show": false
     }
   ]
 }
