@@ -71,12 +71,20 @@ jobs:
         if: contains(github.event.head_commit.message, '[ntfy-check]')
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
         run: |
           if [ -z "$NTFY_TOPIC" ]; then echo "::error::NTFY_TOPIC secret is NOT set"; exit 1; fi
           curl -fsS -H "Title: TEST: phone alerts work" -H "Tags: rotating_light" -H "Priority: 5" \
             -H "Click: https://github.com/Alex-Epstein/internship-watcher/blob/main/OPEN_ROLES.md" \
             -d "Same urgency as a real OPEN: role alert (priority 5). Tap opens OPEN_ROLES." \
             "https://ntfy.sh/$NTFY_TOPIC" > /dev/null && echo "ntfy check sent"
+          if [ -n "$PUSHOVER_TOKEN" ] && [ -n "$PUSHOVER_USER" ]; then
+            curl -fsS --form-string "token=$PUSHOVER_TOKEN" --form-string "user=$PUSHOVER_USER" \
+              --form-string "title=TEST: loud alert works" --form-string "message=Repeats every 60 s until you tap Acknowledge." \
+              --form-string "priority=2" --form-string "retry=60" --form-string "expire=600" --form-string "sound=persistent" \
+              https://api.pushover.net/1/messages.json > /dev/null && echo "pushover check sent"
+          fi
       - name: Upload digest preview
         if: always()
         uses: actions/upload-artifact@v4
@@ -111,6 +119,9 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          # Optional loud channel for urgent alerts (repeats until acknowledged).
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
           # Read-only use: the 2028-tracker-repo probe calls api.github.com
           # (unauthenticated is 60/h per IP, shared by all runners).
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

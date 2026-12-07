@@ -3042,7 +3042,10 @@ def notify(title, body, url=None, priority="high", tags="rotating_light", filter
     if url:
         headers["Click"] = url
     utc, local, off = _local_now(filters or {})
-    if local.hour >= 23 or local.hour < 8:
+    quiet = local.hour >= 23 or local.hour < 8
+    if priority == "urgent" and not quiet:
+        _pushover_emergency(title, body, url)
+    if quiet:
         wake = local.replace(hour=8, minute=30, second=0, microsecond=0)
         if local.hour >= 23:
             wake += _dt.timedelta(days=1)
@@ -3056,6 +3059,35 @@ def notify(title, body, url=None, priority="high", tags="rotating_light", filter
             print(f"  ! ntfy {r.status_code}: {r.text[:120]}")
         except requests.RequestException as e:
             print(f"  ! ntfy attempt {attempt}: {e}")
+    return False
+
+
+def _pushover_emergency(title, body, url=None):
+    """Alex (2026-12-07): ntfy buzzes once and is easy to miss. Pushover's
+    emergency priority repeats every 60 s until he taps Acknowledge (up to 30 min)
+    and, with Critical Alerts allowed in the iOS app, sounds even on silent / in
+    Focus. Only for urgent (rank-0) alerts, never in quiet hours (ntfy's delayed
+    copy covers those). Inert until PUSHOVER_TOKEN + PUSHOVER_USER secrets exist."""
+    token = os.environ.get("PUSHOVER_TOKEN", "").strip()
+    user = os.environ.get("PUSHOVER_USER", "").strip()
+    if not (token and user):
+        return False
+    if DRY_RUN:
+        print(f"  DRY RUN pushover emergency -> {title}")
+        return True
+    data = {"token": token, "user": user, "title": title[:250], "message": (body or title)[:1024],
+            "priority": 2, "retry": 60, "expire": 1800, "sound": "persistent"}
+    if url:
+        data["url"] = url[:512]
+        data["url_title"] = "Open posting"
+    try:
+        r = requests.post("https://api.pushover.net/1/messages.json", data=data, timeout=20)
+        if r.status_code < 300:
+            print(f"  pushover emergency sent: {title}")
+            return True
+        print(f"  ! pushover {r.status_code}: {r.text[:120]}")
+    except requests.RequestException as e:
+        print(f"  ! pushover: {e}")
     return False
 
 

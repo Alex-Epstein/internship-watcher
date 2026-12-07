@@ -200,6 +200,12 @@ prove the secret end to end. Original categories: new program posting on a
 top-firm board, new opportunities.json entry, watched Event:/Program: page
 keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items.
 
+**Loud channel (2026-12-07):** Alex wants alerts that can't be missed. Urgent
+(rank-0) alerts also go to Pushover emergency priority via `_pushover_emergency()`
+(repeats every 60 s until acknowledged, up to 30 min; with iOS Critical Alerts on it
+sounds through silent/Focus). Skipped in quiet hours. Inert until the
+`PUSHOVER_TOKEN` + `PUSHOVER_USER` repo secrets are set ($5 one-time iOS app).
+
 **Role pushes (2026-12-06):** ntfy priority 5 (`urgent`) with tags, a short
 title from `_short_alert_title()` ("OPEN: Citadel SWE Intern Fall 2028";
 programs say "PROGRAM OPEN: ..."), the full title and location in the body,
