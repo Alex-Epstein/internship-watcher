@@ -746,7 +746,13 @@ def fetch_pagewatch(firm):
     html = re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text)
     text = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", html)).strip().lower()
     kws = [k.lower() for k in firm.get("watch_keywords", [])]
-    signal = ",".join(sorted(k for k in kws if k in text)) if kws else text
+    if kws and firm.get("watch_counts"):
+        # Count mode, for list pages that already contain every keyword (the
+        # presence set would never change): a new entry or a status flip moves
+        # a count, while a bare "Updated <date>" edit does not.
+        signal = ",".join(f"{k}:{text.count(k)}" for k in sorted(kws))
+    else:
+        signal = ",".join(sorted(k for k in kws if k in text)) if kws else text
     digest = hashlib.sha256(signal.encode("utf-8")).hexdigest()[:16]
     return [{
         "id": digest,
@@ -1159,6 +1165,88 @@ def fetch_openquant(firm):
     return out
 
 
+SIG_API = "https://careers.sig.com/api/jobs"
+# SIG labels Discovery Days / Summits / Programmes as a category; trust it over
+# the title, which often carries staff-role words ("Engineer", "Analyst").
+_SIG_PROGRAM_RE = re.compile(r"discovery program", re.I)
+_MONTH_SEASON = {
+    "january": "winter", "february": "winter", "march": "spring", "april": "spring",
+    "may": "spring", "june": "summer", "july": "summer", "august": "summer",
+    "september": "fall", "october": "fall", "november": "fall", "december": "winter",
+}
+_START_RE = re.compile(r"\b(" + "|".join(_MONTH_SEASON) + r")\s+(20\d\d)\b", re.I)
+
+
+def _sig_job(d):
+    """Normalize one careers.sig.com API record (iCIMS Jibe: jobs[].data).
+    Returns None for a record with no id. Pure, so it is tested on a fixture.
+    The start-date tag ("June 2027 Start") becomes a `terms` label ("summer
+    2027") so the target-cycle gate reads it like a tracker term."""
+    if not isinstance(d, dict):
+        return None
+    slug = str(d.get("slug") or d.get("req_id") or "").strip()
+    if not slug:
+        return None
+    loc = (d.get("full_location") or d.get("short_location") or d.get("city") or "").strip()
+    country = (d.get("country") or "").strip()
+    if country and country.lower() not in loc.lower():
+        loc = f"{loc}, {country}" if loc else country
+    tags = []
+    for k in ("tags1", "tags2", "tags3", "category"):
+        v = d.get(k) or []
+        tags += [v] if isinstance(v, str) else [t for t in v if isinstance(t, str)]
+    tags += [c.get("name", "") for c in (d.get("categories") or []) if isinstance(c, dict)]
+    tags = list(dict.fromkeys(t.strip() for t in tags if t and t.strip()))
+    meta = " | ".join(tags)
+    terms = []
+    for mon, yr in _START_RE.findall(" ".join(t for t in (d.get("tags3") or []) if isinstance(t, str))):
+        season = _MONTH_SEASON[mon.lower()]
+        y = int(yr) + 1 if mon.lower() == "december" else int(yr)   # a Dec start is the next winter term
+        terms.append(f"{season} {y}")
+    return {
+        "id": slug,
+        "title": (d.get("title") or "").strip(),
+        "company": "SIG",
+        "location": loc,
+        "url": f"https://careers.sig.com/jobs/{slug}?lang=en-us",
+        "content": " ".join([d.get("description") or "", d.get("qualifications") or ""]).lower(),
+        "metadata": meta,
+        "department": " | ".join(t for t in (d.get("tags1") or []) if isinstance(t, str)),
+        "terms": " ".join(terms),
+        "program": bool(_SIG_PROGRAM_RE.search(meta)),
+    }
+
+
+def fetch_sig(firm):
+    """SIG's careers site search API (careers.sig.com/api/jobs, JSON). SIG's
+    iCIMS portal is behind an AWS WAF, so this is the only automated path to SIG
+    roles and Discovery programs. Pages through every posting (~270, 3 pages of
+    100); optional `keywords` list runs one search per keyword instead. A failed
+    page raises, so the caller logs it and the board counts as not polled."""
+    base = firm.get("url") or SIG_API
+    limit = int(firm.get("limit", 100))
+    out, seen = [], set()
+    for kw in (firm.get("keywords") or [None]):
+        for page in range(1, int(firm.get("max_pages", 10)) + 1):
+            params = {"page": page, "limit": limit}
+            if kw:
+                params["keywords"] = kw
+            r = requests.get(base, params=params, headers=HEADERS, timeout=TIMEOUT)
+            r.raise_for_status()
+            data = r.json()
+            rows = data.get("jobs") or []
+            for row in rows:
+                j = _sig_job((row or {}).get("data") if isinstance(row, dict) and "data" in row else row)
+                if j and j["id"] not in seen:
+                    seen.add(j["id"])
+                    out.append(j)
+            if not rows or page * limit >= int(data.get("totalCount") or 0):
+                break
+    if not out:
+        raise RuntimeError("no jobs parsed (API shape changed?)")
+    return out
+
+
 def unescape_html(s):
     import html as _html
     return _html.unescape(s or "").strip()
@@ -1186,6 +1274,7 @@ FETCHERS = {
     "google_careers": fetch_google_careers,
     "apple_jobs": fetch_apple_jobs,
     "openquant": fetch_openquant,
+    "sig": fetch_sig,
 }
 
 
@@ -1829,10 +1918,12 @@ def send_email(subject, html):
 OPEN_ROLES_FILE = "OPEN_ROLES.md"
 
 
-def write_open_roles(current):
+def write_open_roles(current, programs=None):
     """Regenerate OPEN_ROLES.md every run: a browsable snapshot of every
     relevant role open right now (not just the new ones that get emailed).
-    Committed alongside seen_jobs.json, so it's always live on GitHub."""
+    Committed alongside seen_jobs.json, so it's always live on GitHub.
+    `programs` (sweep_firm_programs) are listed in their own section, since
+    the batched "+N more" push links here."""
     by_src = {}
     for rec in current.values():
         j = dict(rec["job"])
@@ -1854,6 +1945,13 @@ def write_open_roles(current):
         f"{len(current)} posting(s) currently open and matching filters._",
         "",
     ]
+    if programs:
+        lines += [f"## Programs & events on firm job boards ({len(programs)})", ""]
+        for pr in sorted(programs, key=lambda x: (x["company"].lower(), x["title"])):
+            loc = f" — {pr['location']}" if pr.get("location") else ""
+            t = f"{pr['company']} — {pr['title']}".replace("[", "(").replace("]", ")")
+            lines.append(f"- [{t}]({pr['url']}){loc}")
+        lines.append("")
     for src in sorted(by_src):
         collapsed = _collapse_locations(by_src[src])
         lines += [f"## {src} ({len(collapsed)})", ""]
@@ -2253,8 +2351,19 @@ PROGRAM_META_RE = re.compile(
 PROGRAM_META_EXCLUDE_RE = re.compile(r"summer intern|full-?time|campus hire|experienced|lateral", re.I)
 
 
-def _is_program_posting(title, meta=""):
+# Postings the board itself labels as programs (a `program_board: true` events
+# board such as Jane Street's jshiddenevents, or SIG's "Discovery Program"
+# category). Their titles carry track names the staff-role filter would kill
+# ("LDN BRIDGE 2027 - Sales", "Discovery Programme: Trading System Engineer"),
+# so only these few words still exclude one.
+PROGRAM_LABELLED_EXCLUDE_RE = re.compile(
+    r"\bphd\b|recruit|talent community|general application|expression of interest", re.I)
+
+
+def _is_program_posting(title, meta="", labelled=False):
     t = title or ""
+    if labelled:
+        return not PROGRAM_LABELLED_EXCLUDE_RE.search(t)
     if PROGRAM_EXCLUDE_RE.search(t):
         return False
     if PROGRAM_TITLE_RE.search(t):
@@ -2263,13 +2372,59 @@ def _is_program_posting(title, meta=""):
     return bool(PROGRAM_META_RE.search(m)) and not PROGRAM_META_EXCLUDE_RE.search(m)
 
 
-PROGRAM_ATS = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters")
+PROGRAM_ATS = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "sig")
 ROLE_ATS = PROGRAM_ATS + ("workday", "amazon", "google_careers", "apple_jobs", "openquant", "github_json")
 _BOARD_CACHE = {}   # one poll per board per process: programs + role alerts share it
+_BOARD_OK = set()   # board ids _poll_boards fetched successfully this process
+_SWEEP_OK = set()   # board ids the hourly sweep loop (main) fetched successfully
 
 
 def _board_key(f):
     return (f.get("ats"), (f.get("token") or f.get("url") or f.get("host") or f.get("name") or "").lower())
+
+
+def _board_id(f):
+    return "%s:%s" % _board_key(f)
+
+
+# ---- per-board alert baseline (2026-12-07) ----
+# The category baselines (`alert::prog::` prefix, `alertbase::role::<path>`)
+# only cover the very first run. A board added LATER (Jane Street's hidden
+# events board had 13 live postings) would buzz every existing posting at once.
+# So each board's first successful poll is recorded silently too. A board is
+# known once it is in `alertbase::boards::<kind>`. Only on the one migration run
+# (that list absent) does "any of its items is already in state" also count,
+# so boards polled before this existed keep alerting. After that the list alone
+# decides: a tracker having recorded one role of a new board must not make the
+# board's other existing roles buzz.
+def _job_boards(j):
+    """Every board that reported this job (dedup merges co-reporters)."""
+    return set(j.get("_boards") or ()) | ({j["_board"]} if j.get("_board") else set())
+
+
+def _fresh_boards(items, state, kind, key_of):
+    """Board ids whose items should be recorded silently this run (pure)."""
+    reg = state.get(f"alertbase::boards::{kind}")
+    known = set((reg or {}).get("ids") or [])
+    boards, hit = set(), set()
+    for it in items:
+        bs = _job_boards(it) - known
+        boards |= bs
+        if reg is None and bs and key_of(it) in state:
+            hit |= bs
+    return boards - hit
+
+
+def _mark_boards(state, kind, ids, today_iso=""):
+    """Record successfully polled boards as baselined for this alert kind."""
+    ids = set(ids)
+    if not ids:
+        return
+    k = f"alertbase::boards::{kind}"
+    have = set((state.get(k) or {}).get("ids") or [])
+    if ids <= have:
+        return
+    state[k] = {"ids": sorted(have | ids), "at": today_iso}
 
 
 def _poll_boards(boards, budget=120, workers=12, label="boards"):
@@ -2285,19 +2440,26 @@ def _poll_boards(boards, budget=120, workers=12, label="boards"):
         try:
             items = FETCHERS[g["ats"]](g)
             _log_poll(f.get("name"), f.get("url") or f.get("token"), True)
-            return f, items
+            bid = _board_id(f)
+            for j in items:
+                j["_board"] = bid
+                if f.get("company"):
+                    j.setdefault("company", f["company"])
+            return f, items, True
         except Exception as e:  # noqa: BLE001
             print(f"  x {label}: {f.get('name','?')} skipped: {e}")
             _log_poll(f.get("name"), f.get("url") or f.get("token"), False, e)
-            return f, []
+            return f, [], False
 
     if todo:
         pool = ThreadPoolExecutor(max_workers=workers)
         futs = [pool.submit(poll, f) for f in todo]
         done, pending = _cf.wait(futs, timeout=budget)
         for fut in done:
-            f, items = fut.result()
+            f, items, ok = fut.result()
             _BOARD_CACHE[_board_key(f)] = items
+            if ok:
+                _BOARD_OK.add(_board_id(f))
         if pending:
             print(f"  ! {label}: {len(pending)} board(s) hit the {budget}s budget, skipped this run")
         pool.shutdown(wait=False, cancel_futures=True)
@@ -2306,7 +2468,11 @@ def _poll_boards(boards, budget=120, workers=12, label="boards"):
 
 def sweep_firm_programs(config):
     """Poll every top-firm ATS board and return program/event-style postings
-    (not internships, not full-time). Parallel; failures skipped."""
+    (not internships, not full-time). Parallel; failures skipped.
+    On a `program_board: true` board (an events-only board: Jane Street's
+    jshiddenevents, Five Rings' fiveringsevents...) every posting is a program,
+    and so is anything the fetcher flags `program` (SIG's Discovery category).
+    Gotcha #10: those must never go through the internship title filter."""
     boards = [f for f in config.get("firms", [])
               if f.get("enabled", True) and f.get("ats") in PROGRAM_ATS
               and _is_top_firm(f.get("name", ""))]
@@ -2314,17 +2480,95 @@ def sweep_firm_programs(config):
     out, seen_urls = [], set()
     for f, jobs in results:
         for j in jobs:
-            if not _is_program_posting(j.get("title", ""), j.get("metadata", "")):
+            labelled = bool(f.get("program_board") or j.get("program"))
+            if not _is_program_posting(j.get("title", ""), j.get("metadata", ""), labelled=labelled):
                 continue
             u = (j.get("url") or "").strip()
             if not u or u.lower() in seen_urls:
                 continue
             seen_urls.add(u.lower())
-            out.append({"company": j.get("company") or re.sub(r"^[^:]+:\s*", "", f.get("name", "")),
+            out.append({"company": j.get("company") or f.get("company") or re.sub(r"^[^:]+:\s*", "", f.get("name", "")),
                         "title": j.get("title", ""), "location": j.get("location", ""),
-                        "url": u, "content": (j.get("content") or "")[:400]})
+                        "url": u, "content": (j.get("content") or "")[:400],
+                        "apply_url": f.get("apply_url", ""), "_board": j.get("_board") or _board_id(f)})
     print(f"Programs sweep: {len(boards)} boards, {len(out)} program/event posting(s).")
     return out
+
+
+# Greenhouse token patterns firms use for program/event boards (jshiddenevents,
+# fiveringsevents, optiveruscampusevents, hrtcampus...). Probed monthly from the
+# fast alert run; hits are printed to the log and kept in state, nothing more.
+_PROBE_SUFFIXES = ("events", "campus", "campusevents", "hiddenevents", "talentcommunity")
+_PROBE_STRIP_RE = re.compile(r"(llc|lp|us|usa|private|campus|events|talentcommunity|careers|jobs)$")
+PROBE_KEY = "probe::gh_boards"
+
+
+def _probe_candidates(config):
+    """Greenhouse tokens to probe (pure): <base><suffix> for each quant firm's
+    known Greenhouse token (and the token minus llc/us/private...) and each
+    QUANT_FIRMS name, minus tokens already in config."""
+    have = {(f.get("token") or "").lower() for f in config.get("firms", []) if f.get("ats") == "greenhouse"}
+    bases = set()
+    for f in config.get("firms", []):
+        t = (f.get("token") or "").lower()
+        if f.get("ats") == "greenhouse" and t and _is_quant_firm(f.get("name", "")):
+            bases.add(t)
+            stripped = _PROBE_STRIP_RE.sub("", t)
+            if len(stripped) >= 3:
+                bases.add(stripped)
+    for n in QUANT_FIRMS:
+        c = re.sub(r"[^a-z0-9]", "", n.lower())
+        if len(c) >= 3:
+            bases.add(c)
+    return sorted({b + sfx for b in bases for sfx in _PROBE_SUFFIXES} - have)
+
+
+def probe_greenhouse_boards(config, state, every_days=30, budget=60):
+    """At most once per `every_days`: GET each candidate's Greenhouse board
+    endpoint (404 = no board) and print the ones that exist so they can be
+    added to config.json. Never raises."""
+    import datetime as _dt
+    import concurrent.futures as _cf
+    today = _dt.date.today()
+    rec = state.get(PROBE_KEY) or {}
+    wait = 1 if rec.get("incomplete") else every_days   # a throttled probe retries tomorrow, not every run
+    try:
+        if rec.get("at") and (today - _dt.date.fromisoformat(rec["at"])).days < wait:
+            return
+    except ValueError:
+        pass
+    cands = _probe_candidates(config)
+
+    def probe(tok):
+        try:
+            r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{tok}", headers=HEADERS, timeout=TIMEOUT)
+            if r.status_code == 200:
+                return tok, (r.json() or {}).get("name", ""), None
+            return tok, None, None if r.status_code == 404 else f"HTTP {r.status_code}"
+        except Exception as e:  # noqa: BLE001
+            return tok, None, str(e)[:80]
+
+    found, errs = [], 0
+    pool = ThreadPoolExecutor(max_workers=16)
+    futs = [pool.submit(probe, t) for t in cands]
+    done, pending = _cf.wait(futs, timeout=budget)
+    pool.shutdown(wait=False, cancel_futures=True)
+    for fut in done:
+        tok, name, err = fut.result()
+        if name is not None:
+            found.append(f"{tok} ({name})")
+        elif err:
+            errs += 1
+    if pending or errs > len(cands) // 4:
+        print(f"Board probe: incomplete ({len(pending)} timed out, {errs} errors); retrying tomorrow."
+              + (" Found so far: " + ", ".join(sorted(found)) if found else ""))
+        state[PROBE_KEY] = {"at": today.isoformat(), "incomplete": True, "found": sorted(found)}
+        return
+    print(f"Board probe: {len(cands)} Greenhouse token(s) tried, {len(found)} new board(s)"
+          + (": " + ", ".join(sorted(found)) if found else "."))
+    for f in sorted(found):
+        print(f"  + probe: Greenhouse board {f} exists and is not in config.json; check it and add it")
+    state[PROBE_KEY] = {"at": today.isoformat(), "found": sorted(found), "tried": len(cands)}
 
 
 def _digest_group(name):
@@ -3176,10 +3420,14 @@ def _dedup_prefer_dated(jobs):
         if k not in best:
             best[k] = j
             order.append(k)
-        elif best[k].get("_cycle") != "dated" and j.get("_cycle") == "dated":
+            continue
+        boards = _job_boards(best[k]) | _job_boards(j)   # per-board baseline: who else saw it
+        if best[k].get("_cycle") != "dated" and j.get("_cycle") == "dated":
             if not j.get("content") and best[k].get("content"):
                 j = dict(j, content=best[k]["content"])   # keep the JD for the grad-window check
             best[k] = j
+        if boards - _job_boards(best[k]):
+            best[k] = dict(best[k], _boards=sorted(boards))
     return [best[k] for k in order]
 
 
@@ -3191,6 +3439,7 @@ def alerts_role_check(config, filters, budget=None):
     budget = budget or int(cfg.get("role_check_budget_seconds", 150))
     boards = [f for f in config.get("firms", [])
               if f.get("enabled", True) and f.get("ats") in ROLE_ATS and not _is_digest_source(f)
+              and not f.get("program_board")   # events-only boards: the programs sweep owns them
               and (f.get("alert_source") or (f.get("ats") != "github_json" and _is_top_firm(f.get("name", ""))))]
     t0 = time.time()
     results = _poll_boards(boards, budget=budget, label="roles")
@@ -3290,21 +3539,42 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         return not any(k.startswith(prefix) for k in state)
 
     # 1. firm-board programs
+    progs_ok = True
     try:
         progs = sweep_firm_programs(config)
     except Exception as e:  # noqa: BLE001
-        progs = []; print(f"  x alerts: programs sweep failed: {e}")
+        progs, progs_ok = [], False
+        print(f"  x alerts: programs sweep failed: {e}")
     first = baseline("alert::prog::")
+    fresh = _fresh_boards(progs, state, "prog", lambda p: f"alert::prog::{p['url'].lower()}")
+    n_base, far = 0, []
     for p in progs:
         key = f"alert::prog::{p['url'].lower()}"
         if key in state:
             continue
         state[key] = {"title": p["title"], "url": p["url"]}
-        if not first:
-            queue.append((0, _short_alert_title(p["company"], p["title"], prefix="PROGRAM OPEN"),
-                          f"{p['title']} ({p.get('location') or 'see post'}). "
-                          "Early programs fill in days. Tap to open the posting and apply today.", p["url"], key,
-                          "rotating_light,mortar_board"))
+        if first or p.get("_board") in fresh:
+            n_base += 1
+            continue
+        # Pushes are for programs he could attend: US, Europe (IMC Launchpad,
+        # Optiver FutureFocus), or no location. Hong Kong / Sydney / India ones
+        # stay in the digest and OPEN_ROLES.md but don't buzz.
+        loc = p.get("location") or ""
+        if not (_is_us_location(loc) or EU_LOC_RE.search(loc)):
+            state[key]["held"] = "region"
+            far.append(f"{p['company']}: {p['title']} ({loc})")
+            continue
+        queue.append((0, _short_alert_title(p["company"], p["title"], prefix="PROGRAM OPEN"),
+                      f"{p['title']} ({p.get('location') or 'see post'}). "
+                      "Early programs fill in days. Tap to open the posting and apply today.",
+                      p.get("apply_url") or p["url"], key, "rotating_light,mortar_board"))
+    if fresh:
+        print(f"Program alerts: {n_base} posting(s) on {len(fresh)} newly added board(s) recorded silently "
+              f"(per-board baseline): {', '.join(sorted(fresh))}")
+    if far:
+        print(f"Program alerts: {len(far)} new outside US/Europe listed, not pushed: " + " | ".join(far[:5]))
+    if progs_ok:
+        _mark_boards(state, "prog", _BOARD_OK, today.isoformat())
 
     # 2. new curated opportunities
     opps = _load_opps()
@@ -3431,19 +3701,25 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             mark = f"alertbase::role::{path}"
             first = mark not in state
             state[mark] = {"at": today.isoformat()}
-            cand, n_held = [], 0
+            rkey = lambda j: f"alert::role::{_role_key(j)}"   # noqa: E731
+            fresh = _fresh_boards(roles, state, "role", rkey)
+            # a role also reported by an already-known board is not baseline material
+            vouched = {rkey(j) for j in roles if not (_job_boards(j) and _job_boards(j) <= fresh)}
+            cand, n_held, n_base = [], 0, 0
             for j in _dedup_prefer_dated(roles):
                 if j.get("pagewatch") or j.get("bypass_filters"):
                     continue
                 comp = _display_company(j)
                 if not _is_top_firm(comp):
                     continue
-                key = f"alert::role::{_role_key(j)}"
+                key = rkey(j)
                 if key in state:
                     continue
                 rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
-                if first:
+                if first or key not in vouched:
                     state[key] = dict(rec, baseline=True)
+                    if not first:
+                        n_base += 1
                     continue
                 if not _cycle_alertable(j.get("_cycle", "undated"), filters, today):
                     state[key] = dict(rec, held="undated")
@@ -3471,8 +3747,13 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                               j.get("url"), key, "rotating_light,briefcase"))
             print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
                   + (" [baseline, silent]" if first else "")
+                  + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
                   + (f", {n_held} undated held" if n_held else "")
                   + (f", {len(dropped)} dropped after JD check" if dropped else ""))
+            # Only boards whose roles THIS path processed: the sweep's own loop,
+            # or the fast poll's shared cache. (A board the sweep never reached
+            # but the programs poll did must not count as role-baselined.)
+            _mark_boards(state, "role", _SWEEP_OK if path == "sweep" else _BOARD_OK, today.isoformat())
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: role check failed: {e}")
 
@@ -3505,6 +3786,10 @@ def alerts_only():
     filters = config.get("filters", {})
     state = load_json(SEEN_FILE, {}) or {}
     run_alerts(config, filters, state)
+    try:
+        probe_greenhouse_boards(config, state)
+    except Exception as e:  # noqa: BLE001 -- a probe bug must never lose the state save
+        print(f"  x board probe failed: {e}")
     _print_drop_summary()
     if not DRY_RUN:
         save_json(SEEN_FILE, state)
@@ -3558,7 +3843,7 @@ def main():
 
     current = {}        # key -> job (everything relevant right now)
     grouped_new = {}    # firm -> [jobs] (relevant AND not seen before)
-    sigs_this_run = set()  # company|title|location, for cross-source dedup
+    sigs_this_run = {}     # company|title|location -> gkey, for cross-source dedup
 
     # Hard ceiling on the whole sweep. If we blow through it, stop polling and
     # send what we have -- an email with most of the roles beats no email.
@@ -3574,6 +3859,11 @@ def main():
         # RSS discovery feeds too: their items are news, not roles ("Google News"
         # even matches the big-tech list), and the digest owns them.
         if narrowed and (_is_digest_source(firm) or firm.get("ats") == "rss"):
+            continue
+        # Events-only boards hold programs, not roles: the programs sweep (digest
+        # section 4, PROGRAM OPEN pushes, OPEN_ROLES programs list) owns them.
+        if firm.get("program_board"):
+            print(f"  - {firm.get('name', '?')}: program board, left to the programs sweep")
             continue
         if time.time() - started > run_budget:
             print("  ! run budget hit -- skipping remaining sources this run")
@@ -3591,6 +3881,12 @@ def main():
         except Exception as e:  # noqa: BLE001 -- skip any firm that errors, never crash
             print(f"  x {name} skipped: {e}")
             continue
+        bid = _board_id(firm)
+        _SWEEP_OK.add(bid)
+        for j in jobs:
+            j["_board"] = bid
+            if firm.get("company"):
+                j.setdefault("company", firm["company"])
 
         relevant = [j for j in jobs if j.get("bypass_filters") or is_relevant(j, filters)]
         # US-only (Alex, 2026-07-22): drop clearly-non-US roles from everything
@@ -3653,8 +3949,13 @@ def main():
                 (j.get("location") or "").lower().strip(),
             ])
             if gkey in current or (not j.get("bypass_filters") and sig in sigs_this_run):
+                kept = (current.get(gkey) or current.get(sigs_this_run.get(sig, "")) or {}).get("job")
+                if kept is not None and j.get("_board"):
+                    # remember the co-reporter: a role a known board also lists
+                    # is not baseline material for a brand-new board
+                    kept["_boards"] = sorted(_job_boards(kept) | {j["_board"]})
                 continue
-            sigs_this_run.add(sig)
+            sigs_this_run[sig] = gkey
             current[gkey] = {"src": name, "job": j}
             if gkey not in seen:
                 grouped_new.setdefault(name, []).append(j)
@@ -3692,7 +3993,12 @@ def main():
     # Only rewrite the snapshot after a FULL sweep -- a budget-truncated run
     # would shrink the file to just the sources it reached.
     if sweep_complete and not DRY_RUN:
-        write_open_roles(current)
+        try:
+            programs = sweep_firm_programs(config)   # cached: run_alerts reuses these polls
+        except Exception as e:  # noqa: BLE001
+            programs = []
+            print(f"  x programs sweep for {OPEN_ROLES_FILE} failed: {e}")
+        write_open_roles(current, programs)
         write_top_picks(current, filters)
     else:
         print(f"{OPEN_ROLES_FILE} not rewritten ({'dry run' if DRY_RUN else 'partial sweep'}).")

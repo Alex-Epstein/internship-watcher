@@ -262,3 +262,177 @@ def test_role_alerts_baseline_then_per_role(monkeypatch):
     assert sent[0][2]["priority"] == "urgent" and "rotating_light" in sent[0][2]["tags"]   # ntfy priority 5
     w.run_alerts(cfg, filters, state, roles=[old, new, held, other])
     assert len(sent) == 1                                                 # once per role
+
+
+# ---------------- SIG careers API (2026-12-07) ----------------
+SIG_FIXTURE = {
+    "slug": "11203", "req_id": "11203",
+    "title": "Discovery Programme: Quantitative Trading & Quantitative Strategy Development (On-site - Dublin or London)",
+    "description": "Overview A two-day program.", "qualifications": "First or second year students.",
+    "full_location": "Dublin, Ireland", "city": "Dublin", "country": "Ireland",
+    "categories": [{"name": "Student Discovery Program"}], "tags1": ["Discovery Program"],
+    "tags2": ["Student Discovery Program"], "tags3": ["Discovery Program 2027"],
+}
+
+
+def test_sig_job_normalizer():
+    j = w._sig_job(SIG_FIXTURE)
+    assert j["id"] == "11203" and j["company"] == "SIG"
+    assert j["url"] == "https://careers.sig.com/jobs/11203?lang=en-us"
+    assert j["location"] == "Dublin, Ireland" and j["program"] is True
+    assert "two-day program" in j["content"] and "Student Discovery Program" in j["metadata"]
+    # the title alone would be killed by the staff-role filter ("strategy"); the category label rescues it
+    assert not w._is_program_posting(j["title"], j["metadata"])
+    assert w._is_program_posting(j["title"], j["metadata"], labelled=j["program"])
+    us = w._sig_job({"slug": "10820", "title": "Quantitative Research Internship", "full_location": "New York, New York",
+                     "country": "United States", "tags3": ["June 2028 Start"], "tags2": ["Interns"]})
+    assert us["location"] == "New York, New York, United States" and w._is_us_location(us["location"])
+    assert us["terms"] == "summer 2028" and us["program"] is False
+    assert _cyc(us["title"], terms=us["terms"]) == "dated"               # start tag drives the cycle gate
+    assert w._sig_job({"slug": "1", "title": "x", "tags3": ["December 2027 Start"]})["terms"] == "winter 2028"
+    assert w._sig_job({"slug": "2", "title": "x", "tags3": ["Flexible Start"]})["terms"] == ""
+    assert w._sig_job({"title": "no id"}) is None and w._sig_job(None) is None
+
+
+def test_fetch_sig_pages_and_dedups(monkeypatch):
+    pages = {1: [{"data": dict(SIG_FIXTURE, slug=str(i))} for i in range(100)],
+             2: [{"data": dict(SIG_FIXTURE, slug=str(i))} for i in range(95, 150)]}
+    calls = []
+
+    class R:
+        def __init__(self, p): self.p = p
+        def raise_for_status(self): pass
+        def json(self): return {"jobs": pages.get(self.p, []), "totalCount": 150}
+    monkeypatch.setattr(w.requests, "get", lambda url, params=None, **k: calls.append(params) or R(params["page"]))
+    out = w.fetch_sig({"name": "Quant: SIG", "ats": "sig", "url": w.SIG_API})
+    assert len(out) == 150 and len(calls) == 2                          # stops at totalCount, dedups by slug
+    monkeypatch.setattr(w.requests, "get", lambda *a, **k: R(99))
+    try:
+        w.fetch_sig({"name": "Quant: SIG", "ats": "sig"})
+        raise AssertionError("empty API must raise, not silently return []")
+    except RuntimeError:
+        pass
+
+
+def test_program_board_postings_skip_the_staff_title_filter():
+    for t in ["LDN BRIDGE 2027 - Sales", "NY FTTP 2027", "HKG WiSE January 2027", "Discovery Program: Operations (On-site)"]:
+        assert w._is_program_posting(t, labelled=True), t
+    for t in ["PhD Discovery Summit (On-site)", "Talent Community", "Technology Recruiter - Campus"]:
+        assert not w._is_program_posting(t, labelled=True), t
+
+
+# ---------------- per-board alert baseline: a newly added board never floods ----------------
+def _stub_alert_feeds(monkeypatch, progs):
+    sent = []
+    monkeypatch.setattr(w, "notify", lambda title, body, url=None, **k: sent.append((title, url)))
+    monkeypatch.setattr(w, "sweep_firm_programs", lambda *a, **k: [dict(p) for p in progs])
+    for name in ("_load_opps", "digest_mlh", "digest_hackathons", "digest_local_events", "check_tracker_repos"):
+        monkeypatch.setattr(w, name, lambda *a, **k: [])
+    return sent
+
+
+def test_program_alerts_new_board_is_a_silent_baseline(monkeypatch):
+    old_board, new_board, empty_board = "greenhouse:fiveringsllc", "greenhouse:jshiddenevents", "greenhouse:fiveringsevents"
+    monkeypatch.setattr(w, "_BOARD_OK", {old_board, new_board, empty_board})
+    link = {"company": "Five Rings", "title": "LINK 2027", "url": "https://gh/fr/1", "_board": old_board}
+    js = [{"company": "Jane Street", "title": f"LDN INSIGHT 2027 - {i}", "url": f"https://gh/js/{i}",
+           "_board": new_board, "apply_url": "https://janestreet.com/programs"} for i in range(13)]
+    state = {"alert::prog::https://gh/fr/1": {"title": "LINK 2027"}}       # boards polled before this existed
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+    sent = _stub_alert_feeds(monkeypatch, [link] + js)
+    w.run_alerts(cfg, FILTERS, state)
+    assert sent == []                                                     # 13 live postings: no buzz
+    assert all(f"alert::prog::https://gh/js/{i}" in state for i in range(13))
+    assert new_board in state["alertbase::boards::prog"]["ids"] and empty_board in state["alertbase::boards::prog"]["ids"]
+    qt = {"company": "Five Rings", "title": "QT Connect 2028", "url": "https://gh/fr/2", "_board": old_board}
+    js_new = dict(js[0], title="NY INSIGHT 2028", url="https://gh/js/99", location="New York")
+    first_on_empty = {"company": "Five Rings", "title": "LINK 2028", "url": "https://gh/fre/1", "_board": empty_board}
+    hk = dict(js[0], title="HKG FTTP 2028", url="https://gh/js/98", location="Hong Kong")
+    ldn = dict(js[0], title="LDN INSIGHT 2028", url="https://gh/js/97", location="London")
+    sent = _stub_alert_feeds(monkeypatch, [link, qt, first_on_empty, js_new, hk, ldn] + js)
+    w.run_alerts(cfg, FILTERS, state)
+    assert sorted(u for _, u in sent) == ["https://gh/fr/2", "https://gh/fre/1"] + ["https://janestreet.com/programs"] * 2
+    assert all(t.startswith("PROGRAM OPEN:") for t, _ in sent)
+    assert state["alert::prog::https://gh/js/98"]["held"] == "region"      # Hong Kong: listed, not pushed
+
+
+def test_role_alerts_new_board_is_a_silent_baseline(monkeypatch):
+    sig, simplify = "sig:https://careers.sig.com/api/jobs", "github_json:simplify"
+    monkeypatch.setattr(w, "_BOARD_OK", set())
+    monkeypatch.setattr(w, "_SWEEP_OK", {sig, simplify})
+    sent = _stub_alert_feeds(monkeypatch, [])
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+
+    def role(n, board, company="SIG"):
+        return {"title": f"Quantitative Research Intern {n}, Summer 2028", "company": company, "location": "NYC",
+                "url": f"https://careers.sig.com/jobs/{n}?lang=en-us", "_cycle": "dated", "_cycle_why": "title",
+                "content": "x", "_board": board}
+    state = {"alertbase::role::sweep": {"at": "2026-12-06"}, "alertbase::boards::role": {"ids": [simplify]},
+             "alert::role::careers.sig.com/jobs/2": {"title": "recorded earlier via a tracker"}}
+    # SIG's first poll: its open 2028 roles stay silent (one already being in state
+    # does not make SIG "known"), except one Simplify also reports (vouched, even
+    # though SIG's copy wins the dedup)
+    w.run_alerts(cfg, FILTERS, state, roles=[role(1, sig), role(2, sig), role(3, sig), role(3, simplify), role(5, sig)])
+    assert [u for _, u in sent] == ["https://careers.sig.com/jobs/3?lang=en-us"]
+    assert sig in state["alertbase::boards::role"]["ids"]
+    w.run_alerts(cfg, FILTERS, state, roles=[role(1, sig), role(2, sig), role(3, sig), role(4, sig)])
+    assert [u for _, u in sent][-1] == "https://careers.sig.com/jobs/4?lang=en-us" and len(sent) == 2
+
+
+def test_fresh_boards_pure():
+    items = [{"_board": "a", "k": "x1"}, {"_board": "b", "k": "x2"}, {"_board": "c", "k": "x3"}, {"k": "x4"},
+             {"_board": "c", "_boards": ["d"], "k": "x5"}]
+    key = lambda i: f"k::{i['k']}"  # noqa: E731
+    # migration run (no registry yet): a board with an item already in state is a pre-existing board
+    assert w._fresh_boards(items, {"k::x2": 1}, "prog", key) == {"a", "c", "d"}
+    # after that only the registry counts: one item recorded earlier (via a tracker) proves nothing
+    assert w._fresh_boards(items, {"alertbase::boards::prog": {"ids": ["a"]}, "k::x2": 1}, "prog", key) == {"b", "c", "d"}
+
+
+# ---------------- monthly Greenhouse board probe + pagewatch count mode ----------------
+def test_probe_candidates():
+    cfg = {"firms": [{"name": "Quant: Five Rings", "ats": "greenhouse", "token": "fiveringsllc"},
+                     {"name": "Quant: HRT (talent community)", "ats": "greenhouse", "token": "hrttalentcommunity"},
+                     {"name": "Quant: Jane Street (events board)", "ats": "greenhouse", "token": "janestreetevents"},
+                     {"name": "Optiver (US)", "ats": "greenhouse", "token": "optiverus"},
+                     {"name": "Akuna Capital", "ats": "greenhouse", "token": "akunacapital"},
+                     {"name": "Big Tech: Stripe", "ats": "greenhouse", "token": "stripe"}]}
+    c = set(w._probe_candidates(cfg))
+    assert {"fiveringsevents", "hrtcampus", "optiveruscampusevents", "akunacapitalevents", "janestreethiddenevents"} <= c
+    assert "janestreetevents" not in c and "hrttalentcommunity" not in c   # already configured
+    assert not any(x.startswith("stripe") for x in c)                      # quant firms only
+
+
+def test_pagewatch_count_mode_sees_new_entries(monkeypatch):
+    def page(html):
+        class R:
+            text = html
+            def raise_for_status(self): pass
+        monkeypatch.setattr(w.requests, "get", lambda *a, **k: R())
+    f = {"name": "Program: list", "url": "https://x/list", "watch_keywords": ["2027", "applications open"], "watch_counts": True}
+    page("<p>Updated Nov 8</p><li>A 2027 Applications open</li>")
+    a = w.fetch_pagewatch(f)[0]["id"]
+    page("<p>Updated Nov 20</p><li>A 2027 Applications open</li>")
+    assert w.fetch_pagewatch(f)[0]["id"] == a                              # date-only edit: no alert
+    page("<p>Updated Nov 20</p><li>A 2027 Applications open</li><li>B 2027 Applications open</li>")
+    assert w.fetch_pagewatch(f)[0]["id"] != a                              # new entry: alert
+    presence = dict(f, watch_counts=False)                                 # default mode is unchanged:
+    b = w.fetch_pagewatch(presence)[0]["id"]                               # same keyword set, same hash
+    page("<li>A 2027 Applications open</li>")
+    assert w.fetch_pagewatch(presence)[0]["id"] == b
+
+
+def test_role_baseline_marks_only_boards_this_path_processed(monkeypatch):
+    b = "greenhouse:hrtcampus"
+    monkeypatch.setattr(w, "_BOARD_OK", {b})          # polled OK by the programs sweep only
+    monkeypatch.setattr(w, "_SWEEP_OK", set())        # the sweep loop never reached it (run budget)
+    sent = _stub_alert_feeds(monkeypatch, [])
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+    state = {"alertbase::role::sweep": {"at": "2026-12-06"}, "alertbase::boards::role": {"ids": []}}
+    w.run_alerts(cfg, FILTERS, state, roles=[])
+    assert b not in state["alertbase::boards::role"]["ids"]
+    monkeypatch.setattr(w, "_SWEEP_OK", {b})
+    roles = [{"title": f"SWE Intern {i}, Summer 2028", "company": "Hudson River Trading", "location": "NYC",
+              "url": f"https://gh/hrtcampus/{i}", "_cycle": "dated", "content": "x", "_board": b} for i in range(5)]
+    w.run_alerts(cfg, FILTERS, state, roles=roles)
+    assert sent == [] and b in state["alertbase::boards::role"]["ids"]     # its first real poll: silent

@@ -87,6 +87,17 @@ pouncing on. Sections, in order:
    and *dropped* — no "intern" in the title and not Fall 2027 — while the digest
    never looked at boards at all. Programs posted as job reqs fell between both
    systems. Alex found it on LinkedIn.
+   **Event boards (2026-12-07):** firms keep separate Greenhouse boards just for
+   programs: `jshiddenevents` (Jane Street, 13 live: FTTP, INSIGHT, SEE,
+   BRIDGE...), `janestreetevents`, `fiveringsevents`, `optiveruscampusevents`,
+   `akunacapitalevents` (all `program_board: true`), plus mixed campus boards
+   `hrtcampus` and `chicagotradingcampus` (CTC's intern reqs live there, not on
+   `chicagotrading`). On a `program_board` every posting counts as a program
+   (track names like "LDN BRIDGE 2027 - Sales" would fail the staff-word
+   filter); the role sweep and role alerts skip those boards. A config
+   `company` field sets the display name; `apply_url` is where the push opens.
+   SIG's "Discovery Program" category is trusted the same way (`program` flag).
+   Programs are also listed at the top of OPEN_ROLES.md.
 0. **⭐ Your top 5 right now** (2026-11-05, Alex: "I never open it; make it so I
    can't miss the good stuff"). `_rank_candidates()` unifies every visible item
    (curated opps, firm programs, Devpost, MLH) and scores: kind base (in-person
@@ -229,7 +240,21 @@ TRACKER LIVE" once. Then add that repo as a source.
 concurrency group) so cron-job.org can dispatch it every 10 min. Setup steps
 are in `recruiting/DISCOVERY-PLAN.md` ("Your 5-minute setup").
 Once per item via `alert::*` keys; first run per category is a silent
-baseline. The batched "+N more" push links to OPEN_ROLES.md. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
+baseline. **Per-board baseline (2026-12-07):** a board added later is ALSO
+silent on its first successful poll (`alertbase::boards::prog` /
+`::role` list the baselined board ids; `_fresh_boards()`), so a new board's
+existing postings never flood the phone. Only a successful poll by the path
+that processed the board's items marks it (roles: the sweep loop's
+`_SWEEP_OK` or the fast poll's `_BOARD_OK`). "Has an item in state" counts as
+known only on the one migration run, and a role another known board also
+reports (merged in `_board`/`_boards` through dedup) still buzzes. Program
+pushes skip postings outside US/Europe (Hong Kong, Sydney...): they stay in the
+digest and OPEN_ROLES.md, state marks them `held: region`.
+**Monthly board probe:** `probe_greenhouse_boards()` (fast alert run, state key
+`probe::gh_boards`) tries `<quant firm><events|campus|campusevents|hiddenevents|
+talentcommunity>` Greenhouse tokens and prints `+ probe:` lines for boards that
+exist but aren't in config. Add good ones by hand.
+The batched "+N more" push links to OPEN_ROLES.md. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
 window, else ET) via ntfy `Delay`. Max 6 per run, rest batched. The scout runs
 every 2 days; anything it adds gets texted on the next hourly run.
 
@@ -286,7 +311,8 @@ fetcher in `watcher.py`'s `FETCHERS` dict. Every fetcher returns normalized dict
 | `github_md` | Tracker repos whose data is a markdown **table** (sndsh404, speedyapply). |
 | `nuft` | Parses the NUFT quant README for board links, then polls them. |
 | `autodiscover` | **The big one.** Harvests every apply URL from all trackers, decodes each company's ATS board, and polls ~211 boards **in parallel**. Self-expanding: any company a tracker adds gets polled from then on. |
-| `pagewatch` | Change-detector for feed-less pages (NASA OSTEM, SULI, Lockheed, JHU APL...). Alerts when watched keywords appear/change. |
+| `pagewatch` | Change-detector for feed-less pages (NASA OSTEM, SULI, Lockheed, JHU APL...). Alerts when watched keywords appear/change. `watch_counts: true` hashes keyword counts instead, for list pages that already contain every keyword (QuantVault insight-programs list). |
+| `sig` | SIG's careers-site JSON API (`careers.sig.com/api/jobs`, ~272 postings, 3 pages of 100). `_sig_job()` normalizes; the "June 2028 Start" tag becomes `terms` for the cycle gate; Discovery-category postings get `program: true`. URL `careers.sig.com/jobs/<id>?lang=en-us` (matches Simplify's). |
 
 Failed sources are **skipped and logged** (`x <name> skipped`), never crash the run.
 Read the Actions log to see which sources actually resolved.
@@ -362,15 +388,15 @@ Read the Actions log to see which sources actually resolved.
   Bridgewater Greenhouse `bridgewater89`, Old Mission moved to Ashby
   `old-mission-capital`, Plaid moved to Ashby `plaid`, dead Greenhouse
   `oldmissioncapital` / `optiver` disabled.
-- **TODO, not built (not robust from runners on 2026-12-06):** SIG iCIMS
-  (`careers-sig.icims.com` now serves an AWS WAF "Human Verification" page),
+- **SIG is built (2026-12-07):** `ats: "sig"` reads careers.sig.com's own
+  JSON API, since `careers-sig.icims.com` serves an AWS WAF page.
+- **TODO, not built (not robust from runners on 2026-12-06):**
   Microsoft Eightfold `apply.careers.microsoft.com/api/pcsx/search` (HTTP 429
   from here), Netflix Eightfold (403), Meta (400), Citadel site (Cloudflare),
   Two Sigma Avature. Simplify + OpenQuant + native job alerts cover them.
 - **USAJOBS is configured but inert** until `USAJOBS_API_KEY` / `USAJOBS_EMAIL`
   secrets are set. Free key: <https://developer.usajobs.gov/apirequest/>
-- **iCIMS fetcher** (GD Mission Systems, SIG). SIG's iCIMS is WAF-blocked now;
-  they stay `pagewatch` / Simplify only.
+- **iCIMS fetcher** (GD Mission Systems). SIG is covered by the `sig` fetcher.
 - **Eightfold fetcher** — Netflix and others.
 - **FAANG page-watchers are weak** (JS single-page apps; the static HTML doesn't
   change when a job posts). Set *native* job alerts at Google / Meta / Apple /

@@ -1434,6 +1434,76 @@
       "verified": true
     },
     {
+      "name": "Quant: Jane Street (hidden events board)",
+      "ats": "greenhouse",
+      "token": "jshiddenevents",
+      "company": "Jane Street",
+      "program_board": true,
+      "apply_url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+      "verified": true,
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Postings say apply via the Programs page, so pushes open apply_url. 13 live on 2026-12-07 (FTTP, INSIGHT, SEE, BRIDGE, WiSE, GRF, NCWIT)."
+    },
+    {
+      "name": "Quant: Jane Street (events board)",
+      "ats": "greenhouse",
+      "token": "janestreetevents",
+      "company": "Jane Street",
+      "program_board": true,
+      "apply_url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
+      "verified": true,
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Empty on 2026-12-07."
+    },
+    {
+      "name": "Quant: Five Rings (events board)",
+      "ats": "greenhouse",
+      "token": "fiveringsevents",
+      "company": "Five Rings",
+      "program_board": true,
+      "verified": true,
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Board name 'Five Rings LLC - Events'. Empty on 2026-12-07."
+    },
+    {
+      "name": "Quant: Optiver (US campus events board)",
+      "ats": "greenhouse",
+      "token": "optiveruscampusevents",
+      "company": "Optiver",
+      "program_board": true,
+      "verified": true,
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Board name 'Optiver - US Campus Events'. Empty on 2026-12-07."
+    },
+    {
+      "name": "Quant: Akuna Capital (events board)",
+      "ats": "greenhouse",
+      "token": "akunacapitalevents",
+      "company": "Akuna Capital",
+      "program_board": true,
+      "verified": true,
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Board name 'Akuna Capital Events'. Empty on 2026-12-07."
+    },
+    {
+      "name": "Quant: HRT (campus board)",
+      "ats": "greenhouse",
+      "token": "hrtcampus",
+      "company": "Hudson River Trading",
+      "verified": true,
+      "note": "Greenhouse board 'Campus' (found 2026-12-07, empty then). Mixed board: roles go through the role gates, program-style titles through the programs sweep."
+    },
+    {
+      "name": "Quant: Chicago Trading (CTC campus board)",
+      "ats": "greenhouse",
+      "token": "chicagotradingcampus",
+      "company": "Chicago Trading Company",
+      "verified": true,
+      "note": "Greenhouse board 'CTC Campus - Website' (found 2026-12-07): CTC's intern + new-grad postings, which the main chicagotrading board does not carry. Mixed board."
+    },
+    {
+      "name": "Quant: SIG (careers API)",
+      "ats": "sig",
+      "url": "https://careers.sig.com/api/jobs",
+      "verified": true,
+      "note": "careers.sig.com/api/jobs JSON (~272 postings, paged 100 at a time). The only automated path to SIG: its iCIMS portal is WAF-blocked. Discovery-category postings count as programs."
+    },
+    {
       "name": "Quant: Jump Trading",
       "ats": "greenhouse",
       "token": "jumptrading",
@@ -4921,6 +4991,23 @@
       "ats": "pagewatch",
       "url": "https://quantvault.org/quant-trading-competitions-2026.html",
       "digest": true
+    },
+    {
+      "name": "Program: QuantVault early insight programs 2027",
+      "ats": "pagewatch",
+      "url": "https://quantvault.org/quant-early-insight-programs-2027.html",
+      "digest": true,
+      "watch_keywords": [
+        "2027",
+        "2028",
+        "apply",
+        "deadline",
+        "open",
+        "applications open",
+        "applications closed"
+      ],
+      "watch_counts": true,
+      "note": "59-entry list of quant insight programs / spring weeks with deadlines checked on firm pages. Every keyword is already on the page, so watch_counts hashes keyword COUNTS: a new entry or an open/closed flip changes it, an 'Updated <date>' edit alone does not."
     },
     {
       "name": "RSS: Google News – trading competition (students)",
