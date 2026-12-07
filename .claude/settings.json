@@ -43,6 +43,15 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -x \"$CLAUDE_PROJECT_DIR\"/recruiting/check_gt_mail.sh ] && \"$CLAUDE_PROJECT_DIR\"/recruiting/check_gt_mail.sh --hook || true",
+            "timeout": 10
+          }
+        ]
       }
     ]
   }
