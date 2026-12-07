@@ -16,3 +16,7 @@ __pycache__/
 
 # master recruiting hub (private)
 recruiting/
+
+# prompt log (private; prompts carry personal details). README only is public.
+docs/prompt-log/*
+!docs/prompt-log/README.md
