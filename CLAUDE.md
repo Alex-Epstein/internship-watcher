@@ -2,8 +2,9 @@
 
 **CURRENT MODE (2026-08-07): two crons, both narrow.**
 1. **Hourly role sweep — REINSTATED but narrowed to top-tier quant firms and the
-   FALL 2027 cycle only.** Alex has his Summer 2027 NYC quant offer and is
-   interviewing with Citadel for a Fall 2027 SWE seat. Driven by
+   FALL 2027 cycle only.** Alex has his Summer 2027 NYC quant offer. He withdrew
+   from Citadel's Fall 2027 SWE process on 2026-08-25 (their recruiter invited
+   him back for Summer 2028). Driven by
    `top_firms_only` / `fall_2027_only` in `config.json → filters`; gates are
    `_is_top_firm()` (the `TOP_FIRMS` list) and `_is_fall_2027()`. Both log their
    drops (`[-N not-top-firm]`, `[-N not-fall-2027]`). Competition/program sources
