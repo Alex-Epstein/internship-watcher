@@ -183,6 +183,11 @@ def fetch_github_json(firm):
             "content": "",
             "sponsorship": (j.get("sponsorship") or ""),
             "year_text": f"{title} {season_text} {cycle_year}",
+            # Per-row term labels for the 2028 cycle gate. A repo-scoped
+            # cycle_year fills in when the row's season names no year
+            # (vanshb03 'Summer' in a Summer2027 repo = Summer 2027).
+            "terms": season_text.strip() if _ANY_YEAR_RE.search(season_text)
+                     else f"{season_text} {cycle_year}".strip(),
         })
     return out
 
@@ -865,6 +870,7 @@ def fetch_github_md(firm):
             "url": link,
             "content": "",
             "year_text": f"{title} {cycle_year}",
+            "terms": cycle_year,
         })
     return out
 
@@ -970,6 +976,12 @@ def fetch_autodiscover(firm):
                 boards[key] = c
 
     print(f"    autodiscover: {len(boards)} boards found across trackers")
+    if firm.get("top_only"):
+        # Narrowed mode: downstream keeps only top-firm companies, and an
+        # autodiscovered job's company IS its board token, so polling other
+        # boards only burns the time budget (Simplify alone adds ~1000 boards).
+        boards = {k: b for k, b in boards.items() if _is_top_firm(b["name"])}
+        print(f"    autodiscover: {len(boards)} of them are top-firm boards (top_firms_only)")
 
     # Poll boards in PARALLEL with a hard time budget -- sequentially this would
     # take hours (Workday tenants paginate), and a single slow board must never
@@ -1055,6 +1067,103 @@ def fetch_usajobs(firm):
     return out
 
 
+def fetch_google_careers(firm):
+    """Google's careers search is server-rendered: every result carries
+    `href="jobs/results/<id>-<slug>..." aria-label="Learn more about <title>"`.
+    Config (all optional): query, location (default United States), max_pages."""
+    base = "https://www.google.com/about/careers/applications/jobs/results"
+    params = {"employment_type": "INTERN", "sort_by": "date",
+              "location": firm.get("location", "United States")}
+    if firm.get("query"):
+        params["q"] = firm["query"]
+    h = dict(HEADERS, Accept="text/html")
+    out, seen = [], set()
+    link_re = re.compile(r'href="jobs/results/(\d+)-([a-z0-9-]+)[^"]*"\s+aria-label="Learn more about ([^"]+)"')
+    for page in range(1, int(firm.get("max_pages", 3)) + 1):
+        r = requests.get(base, params=dict(params, page=page), headers=h, timeout=TIMEOUT)
+        r.raise_for_status()
+        text = r.text
+        found, prev = 0, 0
+        for m in link_re.finditer(text):
+            jid, slug, title = m.group(1), m.group(2), unescape_html(m.group(3))
+            locs = re.findall(r'class="r0wTof ">([^<]+)<', text[prev:m.start()])
+            prev = m.end()
+            if jid in seen:
+                continue
+            seen.add(jid)
+            found += 1
+            out.append({"id": jid, "title": title, "company": "Google",
+                        "location": unescape_html(locs[-1]) if locs else "",
+                        "url": f"https://www.google.com/about/careers/applications/jobs/results/{jid}-{slug}",
+                        "content": ""})
+        if not found:
+            break
+    if not out:
+        raise RuntimeError("no results parsed (page layout changed?)")
+    return out
+
+
+def fetch_apple_jobs(firm):
+    """jobs.apple.com search embeds its results as JSON in
+    `window.__staticRouterHydrationData = JSON.parse("...")`.
+    Config (optional): team (default internships-STDNT-INTRN), location, max_pages."""
+    base = "https://jobs.apple.com/en-us/search"
+    params = {"team": firm.get("team", "internships-STDNT-INTRN"), "sort": "newest"}
+    if firm.get("location", "united-states-USA"):
+        params["location"] = firm.get("location", "united-states-USA")
+    h = dict(HEADERS, Accept="text/html")
+    out, seen = [], set()
+    for page in range(1, int(firm.get("max_pages", 3)) + 1):
+        r = requests.get(base, params=dict(params, page=page), headers=h, timeout=TIMEOUT)
+        r.raise_for_status()
+        m = re.search(r'__staticRouterHydrationData\s*=\s*JSON\.parse\((".*?")\);', r.text, re.S)
+        if not m:
+            raise RuntimeError("no hydration JSON (page layout changed?)")
+        search = json.loads(json.loads(m.group(1))).get("loaderData", {}).get("search", {}) or {}
+        rows = search.get("searchResults") or []
+        for j in rows:
+            pid = str(j.get("positionId") or j.get("id") or "")
+            if not pid or pid in seen:
+                continue
+            seen.add(pid)
+            locs = [l.get("name", "") for l in (j.get("locations") or []) if isinstance(l, dict)]
+            out.append({"id": pid, "title": (j.get("postingTitle") or "").strip(), "company": "Apple",
+                        "location": "; ".join(x for x in locs if x),
+                        "url": f"https://jobs.apple.com/en-us/details/{pid}/{j.get('transformedPostingTitle') or ''}",
+                        "content": (j.get("jobSummary") or "").lower()})
+        if len(seen) >= int(search.get("totalRecords") or 0) or not rows:
+            break
+    return out
+
+
+def fetch_openquant(firm):
+    """openquant.co lists quant internships newest-first in Next.js
+    `__NEXT_DATA__` (props.pageProps.data[]). The only automated path to Citadel
+    roles (citadel.com is behind a Cloudflare challenge from runners). Only the
+    first page is reachable without JS, which is fine when polled often."""
+    url = firm.get("url", "https://openquant.co/?level=Internship")
+    r = requests.get(url, headers=dict(HEADERS, Accept="text/html"), timeout=TIMEOUT)
+    r.raise_for_status()
+    m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', r.text, re.S)
+    if not m:
+        raise RuntimeError("no __NEXT_DATA__ (page layout changed?)")
+    rows = json.loads(m.group(1)).get("props", {}).get("pageProps", {}).get("data") or []
+    out = []
+    for j in rows:
+        link = (j.get("ApplicationUrl") or "").strip()
+        if not link:
+            continue
+        out.append({"id": str(j.get("ID") or link), "title": j.get("Position") or "",
+                    "company": j.get("CompanyName") or "", "location": j.get("Location") or "",
+                    "url": link, "content": "", "posted": j.get("PostedDate") or ""})
+    return out
+
+
+def unescape_html(s):
+    import html as _html
+    return _html.unescape(s or "").strip()
+
+
 FETCHERS = {
     "greenhouse": fetch_greenhouse,
     "lever": fetch_lever,
@@ -1074,6 +1183,9 @@ FETCHERS = {
     "mlh": fetch_mlh,
     "engage": fetch_engage,
     "luma": fetch_luma,
+    "google_careers": fetch_google_careers,
+    "apple_jobs": fetch_apple_jobs,
+    "openquant": fetch_openquant,
 }
 
 
@@ -1181,15 +1293,16 @@ def is_relevant(job, filters):
     return True
 
 
-# ------------- top-firm + Fall-2027 narrowing (added 2026-08-07) ------------ #
-# Alex has his Summer 2027 offer and is now interviewing with Citadel for a
-# FALL 2027 software-engineering seat. Hourly polling is back ON but
-# deliberately narrow: only top-tier quant/trading firms, only Fall-2027 roles.
-# Both gates are switched by `top_firms_only` / `fall_2027_only` in
-# config.json -> filters, so turning this off is a config edit, not a code one.
-TOP_FIRMS = [
-    "citadel", "jane street", "hudson river", "hrt", "jump trading",
-    "two sigma", "drw", "optiver", "imc", "susquehanna", "sig ", "sig,",
+# ------------- top-firm + 2028-cycle narrowing ------------------------------ #
+# History: 2026-08-07 the hourly sweep was narrowed to top firms + Fall 2027
+# (Citadel Fall 2027 hunt, since withdrawn). 2026-12-06: Alex graduates May
+# 2029, so the live targets are SUMMER 2028 internships (tier-1 quant first)
+# and a SPRING 2028 big-tech co-op. Gates are switched in config.json ->
+# filters: `top_firms_only`, `target_cycle_only` (+ `target_cycle`), and the
+# legacy `fall_2027_only`. Turning any of them off is a config edit.
+QUANT_FIRMS = [
+    "citadel", "jane street", "hudson river", "hrt", "wehrtyou", "jump trading",
+    "two sigma", "drw", "drweng", "drwholdings", "optiver", "imc", "susquehanna", "sig",
     "five rings", "xtx", "point72", "cubist", "tower research", "d. e. shaw",
     "d.e. shaw", "deshaw", "de shaw", "pdt partners", "radix", "headlands",
     "millennium", "balyasny", "squarepoint", "virtu", "akuna", "old mission",
@@ -1198,10 +1311,12 @@ TOP_FIRMS = [
     "verition", "walleye", "voleon", "worldquant", "quantlab", "trexquant",
     "peak6", "belvedere", "geneva trading", "transmarket", "flow traders",
     "group one", "chicago trading", "ctc", "3red", "allston", "dv trading",
-    # Big tech + AI labs (added 2026-08-25). Alex asked to de-emphasise quant
-    # and lean big tech / AI, so the Fall-2027 sweep covers these too. Roles
-    # reach us through the trackers + direct ATS boards, not the FAANG careers
-    # SPAs (which are disabled -- their static HTML doesn't change on a posting).
+    "arrowstreet",
+]
+# Big tech + AI labs (added 2026-08-25; Alex leans big tech / AI too). They
+# count as "top" for the sweep AND for per-role phone pushes (Spring 2028
+# co-op target lives here).
+BIG_TECH = [
     "google", "deepmind", "meta", "facebook", "apple", "microsoft", "amazon",
     "nvidia", "netflix", "openai", "anthropic", "scale ai", "databricks",
     "snowflake", "stripe", "figma", "notion", "airbnb", "uber", "lyft",
@@ -1210,6 +1325,7 @@ TOP_FIRMS = [
     "snap inc", "coinbase", "doordash", "instacart", "waymo", "cruise",
     "tesla", "spacex", "anduril", "applied intuition", "figure ai",
 ]
+TOP_FIRMS = QUANT_FIRMS + BIG_TECH
 
 # Fall/autumn/off-cycle signal. \bfall\b deliberately will NOT match
 # "waterfall" (no word boundary), and content is matched only on the tight
@@ -1220,13 +1336,44 @@ _ANY_YEAR_RE = re.compile(r"\b(20\d{2})\b")
 _OTHER_CYCLE_RE = re.compile(r"\b(summer|spring|winter)\b", re.I)
 
 
+def _firm_matcher(names):
+    """Short names (<=4 chars: imc, drw, hrt, sig, ctc, gts, meta, uber...) need
+    whole-word matches: as substrings 'imc' hit 'Simcorp' and 'meta' hit
+    'Metaview' (gotcha #7 class). Longer names also match the compacted form so
+    autodiscover board tokens ('janestreet', 'fiveringsllc') still count."""
+    short, long_ = [], []
+    for n in names:
+        n = n.strip(" ,").lower()
+        compact = re.sub(r"[^a-z0-9]", "", n)
+        (short if len(compact) <= 4 else long_).append((n, compact))
+    short_rx = re.compile(r"(?<![a-z0-9])(" + "|".join(re.escape(n) for n, _ in short) + r")(?![a-z0-9])")
+    short_compact = {c for _, c in short}
+
+    def match(company):
+        c = (company or "").lower()
+        if not c:
+            return False
+        compact = re.sub(r"[^a-z0-9]", "", c)
+        if short_rx.search(c) or compact in short_compact:
+            return True
+        return any(n in c or cp in compact for n, cp in long_)
+    return match
+
+
+_TOP_MATCH = _firm_matcher(TOP_FIRMS)
+_QUANT_MATCH = _firm_matcher(QUANT_FIRMS)
+
+
 def _is_top_firm(company):
-    c = (company or "").lower()
-    return any(f in c for f in TOP_FIRMS)
+    return _TOP_MATCH(company)
+
+
+def _is_quant_firm(company):
+    return _QUANT_MATCH(company)
 
 
 def _is_fall_2027(job):
-    """True for Fall-2027-cycle roles.
+    """LEGACY (Fall 2027 mode, `fall_2027_only`). True for Fall-2027-cycle roles.
 
     Mirrors gotcha #1: if a fall role names NO year at all, keep it -- postings
     frequently omit the year and a live fall posting is almost always the next
@@ -1245,6 +1392,222 @@ def _is_fall_2027(job):
         return (not years) or ("2027" in years)
     # Not in the title -- demand the tight "Fall 2027" phrase in the body.
     return bool(_FALL_2027_TIGHT_RE.search(f"{title} {content}"))
+
+
+# ---- 2028 cycle gate (2026-12-06) ----
+# What counts: Summer / Spring / Winter 2028 roles, and any posting whose
+# graduation window includes Alex's May 2029 graduation. The trap this guards
+# against (DISCOVERY-PLAN gap 4): DRW's "Quantitative Research Intern" is
+# tagged Summer 2028 by Simplify, but its JD says "graduating between December
+# 2027 and August 2028" -- that's the 2027 cycle for juniors. The grad window
+# outranks every label. Gotcha #1 still holds: no year anywhere -> KEEP (it
+# just doesn't buzz the phone before `undated_alert_from`).
+_SEASONS = {"spring": (3, 6), "summer": (6, 8), "fall": (9, 12), "autumn": (9, 12), "winter": (12, 12)}
+_MONTHS = {"jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6, "jul": 7,
+           "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12}
+_MONTH_ALT = (r"jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|"
+              r"sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?")
+_SEASON_ALT = r"spring|summer|fall|autumn|winter"
+_DATE_ONE = (rf"(?:\b(?:{_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*(?:{_SEASON_ALT}))?\s*(?:of\s+)?)?\b20\d\d\b")
+_DATE_TOKEN_RE = re.compile(
+    rf"(?:\b({_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*({_SEASON_ALT}))?\s*(?:of\s+)?)?\b(20\d\d)\b", re.I)
+_GRAD_RE = re.compile(
+    rf"\b(?:graduat\w*|class of|grad date)(?P<pre>[^.;\d]{{0,45}}?)"
+    rf"(?P<dates>{_DATE_ONE}(?:\s*(?:,|and|to|through|until|or|-|–|—|/|&)\s*(?:the\s+)?(?:between\s+)?{_DATE_ONE})*)"
+    rf"(?P<post>\s*,?\s*(?:or\s+(?:later|after|beyond)|and\s+(?:later|beyond|after)|onwards?))?",
+    re.I)
+_OPEN_START_RE = re.compile(r"\b(by|before|no later than|prior to|up to)\b", re.I)
+_CYCLE_PHRASE_RE = re.compile(
+    rf"\b({_SEASON_ALT})\s*(?:of\s+)?(20\d\d)\b|\b(20\d\d)\s*[-–]?\s*({_SEASON_ALT})\b", re.I)
+_TITLE_SEASON_RE = re.compile(rf"\b({_SEASON_ALT})\b", re.I)
+_TERM_PAIR_RE = re.compile(rf"\b({_SEASON_ALT})\s*(20\d\d)\b", re.I)
+
+
+def _plain(text):
+    """Greenhouse content is HTML that arrives entity-escaped (sometimes twice)."""
+    import html as _html
+    t = _html.unescape(_html.unescape(text or ""))
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).lower()
+
+
+def _token_range(mon_or_season, season2, year):
+    y = int(year)
+    rngs = []
+    for s in (mon_or_season, season2):
+        if not s:
+            continue
+        s = s.lower().rstrip(".")
+        if s in _SEASONS:
+            rngs.append(_SEASONS[s])
+        elif s[:3] in _MONTHS:
+            m = _MONTHS[s[:3]]
+            rngs.append((m, m))
+    if not rngs:
+        return (y, 1), (y, 12)
+    return (y, min(a for a, _ in rngs)), (y, max(b for _, b in rngs))
+
+
+def _grad_windows(text):
+    """[(start, end)] graduation windows as (year, month) tuples, plus the
+    matched spans (so cycle-phrase checks can ignore them).
+    'graduating between December 2027 and August 2028' -> ((2027,12),(2028,8))
+    'graduate by August 2028'                           -> ((0,0),(2028,8))
+    'graduating in 2028 or later'                       -> ((2028,1),(9999,12))
+    'graduating Winter 2028 - Spring 2029'              -> ((2028,12),(2029,6))"""
+    wins, spans = [], []
+    for m in _GRAD_RE.finditer(text or ""):
+        toks = [_token_range(a, b, y) for a, b, y in _DATE_TOKEN_RE.findall(m.group("dates"))]
+        if not toks:
+            continue
+        start = min(t[0] for t in toks)
+        end = max(t[1] for t in toks)
+        if _OPEN_START_RE.search(m.group("pre") or ""):
+            start = (0, 0)
+        if m.group("post"):
+            end = (9999, 12)
+        wins.append((start, end))
+        spans.append(m.span())
+    return wins, spans
+
+
+_OFFCYCLE_RE = re.compile(r"\boff[- ]?cycle\b|\bco-?op\b|\bfall\b|\bautumn\b|\bwinter\b|\bspring\b", re.I)
+_DEFAULT_TERMS = ["fall 2027", "winter 2028", "spring 2028", "summer 2028", "fall 2028"]
+NOTE_COUNTS = {}   # kept-but-doubtful roles ("when unsure, KEEP and log")
+NOTE_SAMPLES = {}
+
+
+def _note(reason, title):
+    NOTE_COUNTS[reason] = NOTE_COUNTS.get(reason, 0) + 1
+    s = NOTE_SAMPLES.setdefault(reason, [])
+    if len(s) < 3:
+        s.append(title)
+
+
+def _accepted_terms(filters):
+    tc = filters.get("target_cycle") or {}
+    out = set()
+    for t in tc.get("terms") or _DEFAULT_TERMS:
+        m = _TERM_PAIR_RE.search(str(t).lower())
+        if m:
+            out.add((m.group(1).replace("autumn", "fall"), m.group(2)))
+    return out
+
+
+def _target_cycle(job, filters):
+    """Classify a role against the target cycles (target_cycle.terms: every
+    term from Fall 2027 through Fall 2028, off-cycle included).
+    Returns (kind, reason, term_label):
+    kind 'dated'    -> clearly a target term (or grad window fits) -> buzz now
+         'offcycle' -> no year, but off-cycle / co-op / fall / winter / spring
+                       wording -> buzz now (off-cycle is a top strategy)
+         'undated'  -> no year anywhere (gotcha #1: keep) -> buzz only from
+                       target_cycle.undated_alert_from
+         None       -> another cycle; caller drops + logs it."""
+    acc = _accepted_terms(filters)
+    tc = filters.get("target_cycle") or {}
+    gy = int(tc.get("grad_year") or (filters.get("profile") or {}).get("grad_year") or 2029)
+    grad = (gy, int(tc.get("grad_month", 5)))
+    title = (job.get("title") or "").lower()
+    terms = (job.get("terms") or "").lower()
+
+    def label(s, y):
+        return f"{s.title()} {y}" if s else y
+
+    def year_ok(y):
+        """A bare year counts fully when its summer is a target; partially
+        (needs off-cycle wording) when only another season of it is."""
+        if ("summer", y) in acc:
+            return "full"
+        return "partial" if any(yy == y for _, yy in acc) else None
+
+    offc_title = bool(_OFFCYCLE_RE.search(title))
+    # a) a title that names a cycle IS that cycle, whatever the body says
+    #    ("Summer 2027 SWE Intern" whose JD mentions a 2028 return offer).
+    ty = sorted(set(_ANY_YEAR_RE.findall(title)))
+    ts = {s.lower().replace("autumn", "fall") for s in _TITLE_SEASON_RE.findall(title)}
+    title_term = None
+    if ty:
+        if ts:
+            hits = [(s, y) for y in ty for s in sorted(ts) if (s, y) in acc]
+            if not hits:
+                return None, "title-term", None
+            title_term = label(*hits[-1])
+        else:
+            ok = [y for y in ty if year_ok(y) == "full" or (year_ok(y) == "partial" and offc_title)]
+            if not ok:
+                return None, "title-year", None
+            title_term = ok[-1]
+    # b) the graduation window. A closed window around May 2029 is decisive.
+    #    One that ends by Aug 2028 drops the role (the DRW trap) ONLY when
+    #    nothing about it is off-cycle; otherwise / when unsure: keep + log.
+    body = _plain(job.get("content"))[:10000]
+    wins, spans = _grad_windows(body)
+    masked = body
+    for a, b in reversed(spans):
+        masked = masked[:a] + " " + masked[b:]
+    bm = _CYCLE_PHRASE_RE.search(masked)
+    body_season = (bm.group(1) or bm.group(4)).lower().replace("autumn", "fall") if bm else None
+    offc = offc_title or bool(_OFFCYCLE_RE.search(terms)) or (body_season in ("fall", "winter", "spring"))
+    if wins:
+        fits = [(a, b) for a, b in wins if a <= grad <= b]
+        if any(a != (0, 0) and b != (9999, 12) for a, b in fits):
+            return "dated", "grad-window", title_term
+        if not fits:
+            if all(b <= (2028, 8) for _, b in wins) and not offc:
+                return None, "grad-window", None
+            _note("kept:grad-window-miss" + (":offcycle" if offc else ":unsure"), job.get("title", ""))
+    if title_term:
+        return "dated", "title", title_term
+    # c) tracker term labels (Simplify `terms`, or a repo's cycle_year)
+    pairs = [(s.replace("autumn", "fall"), y) for s, y in _TERM_PAIR_RE.findall(terms)]
+    if pairs:
+        hits = [p for p in pairs if p in acc]
+        if hits:
+            return "dated", "terms", label(*hits[-1])
+        return None, "tracker-term", None
+    for y in sorted(set(_ANY_YEAR_RE.findall(terms))):
+        if year_ok(y) == "full" or (year_ok(y) == "partial" and offc):
+            return "dated", "terms", y
+    if _ANY_YEAR_RE.search(terms):
+        return None, "tracker-term", None
+    # d) body: the FIRST season+year phrase is the role's own term (later ones
+    #    are usually return offers); grad-window text is masked out.
+    if bm:
+        y = bm.group(2) or bm.group(3)
+        if (body_season, y) in acc:
+            return "dated", "body-cycle", label(body_season, y)
+        return None, "body-cycle", None
+    for y in sorted({y for _, y in acc}, reverse=True):
+        if year_ok(y) == "full" and re.search(rf"\b{y}\b", masked):
+            return "dated", "body-year", y
+    if offc:
+        return "offcycle", "off-cycle-no-year", None
+    return "undated", "no-year", None
+
+
+def _is_target_cycle(job, filters):
+    """Gate wrapper: tags job['_cycle'/'_cycle_why'/'_term'], logs drops."""
+    kind, why, term = _target_cycle(job, filters)
+    if kind is None:
+        return _drop(f"not-target-cycle:{why}", job.get("title", ""))
+    job["_cycle"], job["_cycle_why"], job["_term"] = kind, why, term
+    return True
+
+
+def _cycle_alertable(kind, filters, today=None):
+    """Dated and off-cycle roles buzz now. Plain undated ones buzz only from
+    target_cycle.undated_alert_from (default 2027-06-01): before then an undated
+    top-firm summer posting is almost always the Summer 2027 cycle."""
+    import datetime as _dt
+    if kind in ("dated", "offcycle"):
+        return True
+    if kind != "undated":
+        return False
+    frm = (filters.get("target_cycle") or {}).get("undated_alert_from", "2027-06-01")
+    try:
+        return (today or _dt.date.today()) >= _dt.date.fromisoformat(frm)
+    except ValueError:
+        return False
 
 
 def is_clearance(job, filters):
@@ -1480,7 +1843,8 @@ def write_open_roles(current):
         title = j["title"].replace("[", "(").replace("]", ")")
         company = (j.get("company") or "").replace("[", "(").replace("]", ")")
         loc = f" — {j['location']}" if j.get("location") else ""
-        return f"- [{company} — {title}]({j.get('url', '')}){loc}"
+        tag = " **[2028]**" if j.get("_cycle") == "dated" else ""
+        return f"- [{company} — {title}]({j.get('url', '')}){tag}{loc}"
 
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
     lines = [
@@ -1701,9 +2065,10 @@ def write_top_picks(current, filters=None):
             continue
         if any(d in (j.get('url','')) for d in DEAD_URLS):
             continue
-        # EXCLUDE_FIRMS hides firms he already applied to -- but in Fall-2027
-        # mode those same top firms are exactly the target, so it's bypassed.
-        if not (filters or {}).get("fall_2027_only") and _excluded(comp):
+        # EXCLUDE_FIRMS hides firms he already applied to (2027 cycle) -- but in
+        # Fall-2027 / 2028-cycle mode those same top firms are the target again.
+        f_ = filters or {}
+        if not (f_.get("fall_2027_only") or f_.get("target_cycle_only")) and _excluded(comp):
             continue
         if BAD_LOC_RE.search(loc) and not GOOD_LOC_RE.search(loc):
             continue
@@ -1868,7 +2233,7 @@ PROGRAM_TITLE_RE = re.compile(
 PROGRAM_EXCLUDE_RE = re.compile(
     r"experienced|lateral|full[- ]?time|campus full|recent graduate|senior|"
     r"\bphd\b|manager|director|head of|\blead\b|leader|specialist|coordinator|"
-    r"instructor|\banalyst\b|\bengineer\b|operations|compliance|strategy|"
+    r"instructor|\banalyst\b|\bengineer\b|economist|operations|compliance|strategy|"
     r"partnerships|executive|customer|\bgtm\b|\bads\b|marketing|sales|"
     r"recruit|associate\b|counsel|officer|\bvp\b|president|"
     r"\bdesigner\b|assistant|\bscientist\b|\bstaff\b|program management|"
@@ -1898,26 +2263,54 @@ def _is_program_posting(title, meta=""):
     return bool(PROGRAM_META_RE.search(m)) and not PROGRAM_META_EXCLUDE_RE.search(m)
 
 
+PROGRAM_ATS = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters")
+ROLE_ATS = PROGRAM_ATS + ("workday", "amazon", "google_careers", "apple_jobs", "openquant", "github_json")
+_BOARD_CACHE = {}   # one poll per board per process: programs + role alerts share it
+
+
+def _board_key(f):
+    return (f.get("ats"), (f.get("token") or f.get("url") or f.get("host") or f.get("name") or "").lower())
+
+
+def _poll_boards(boards, budget=120, workers=12, label="boards"):
+    """Poll firm boards in parallel (cached per process) under a hard time
+    budget. Returns [(firm, jobs)]; failed or timed-out boards give []."""
+    import concurrent.futures as _cf
+    todo = [f for f in boards if _board_key(f) not in _BOARD_CACHE]
+
+    def poll(f):
+        g = dict(f)
+        if g.get("ats") == "workday":
+            g["max_pages"] = min(int(g.get("max_pages", 25)), 5)
+        try:
+            items = FETCHERS[g["ats"]](g)
+            _log_poll(f.get("name"), f.get("url") or f.get("token"), True)
+            return f, items
+        except Exception as e:  # noqa: BLE001
+            print(f"  x {label}: {f.get('name','?')} skipped: {e}")
+            _log_poll(f.get("name"), f.get("url") or f.get("token"), False, e)
+            return f, []
+
+    if todo:
+        pool = ThreadPoolExecutor(max_workers=workers)
+        futs = [pool.submit(poll, f) for f in todo]
+        done, pending = _cf.wait(futs, timeout=budget)
+        for fut in done:
+            f, items = fut.result()
+            _BOARD_CACHE[_board_key(f)] = items
+        if pending:
+            print(f"  ! {label}: {len(pending)} board(s) hit the {budget}s budget, skipped this run")
+        pool.shutdown(wait=False, cancel_futures=True)
+    return [(f, _BOARD_CACHE.get(_board_key(f), [])) for f in boards]
+
+
 def sweep_firm_programs(config):
     """Poll every top-firm ATS board and return program/event-style postings
     (not internships, not full-time). Parallel; failures skipped."""
     boards = [f for f in config.get("firms", [])
-              if f.get("enabled", True) and f.get("ats") in
-              ("greenhouse", "lever", "ashby", "workable", "smartrecruiters")
+              if f.get("enabled", True) and f.get("ats") in PROGRAM_ATS
               and _is_top_firm(f.get("name", ""))]
-
-    def poll(f):
-        try:
-            items = FETCHERS[f["ats"]](f)
-            _log_poll(f.get("name"), f.get("url") or f.get("token"), True)
-            return f, items
-        except Exception as e:  # noqa: BLE001
-            print(f"  x programs: {f.get('name','?')} skipped: {e}")
-            _log_poll(f.get("name"), f.get("url") or f.get("token"), False, e)
-            return f, []
-
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        results = list(pool.map(poll, boards))
+    results = _poll_boards(boards, label="programs")
     out, seen_urls = [], set()
     for f, jobs in results:
         for j in jobs:
@@ -2666,7 +3059,179 @@ def notify(title, body, url=None, priority="high", tags="rotating_light", filter
     return False
 
 
-def run_alerts(config, filters, state, new_roles=None):
+# ---- per-role phone pushes for the 2028 cycle (2026-12-06) ----
+def _display_company(j, firm_name=""):
+    c = (j.get("company") or "").strip()
+    return c or re.sub(r"^[^:]+:\s*", "", firm_name or "").strip()
+
+
+def _role_key(j):
+    """One alert per role, whichever source saw it first: Simplify's Lever links
+    end in /apply and carry query strings that the board's own URL doesn't."""
+    u = (j.get("url") or "").strip().lower()
+    u = re.sub(r"[?#].*$", "", u)
+    u = re.sub(r"/(apply|application)/?$", "", u).rstrip("/")
+    u = re.sub(r"^https?://(www\.)?", "", u)
+    u = u.replace("job-boards.greenhouse.io/", "boards.greenhouse.io/")
+    return u or f"{(j.get('company') or '').lower()}|{(j.get('title') or '').lower()}"
+
+
+_GH_JOB_RE = re.compile(r"greenhouse\.io/([A-Za-z0-9_.-]+)/jobs/(\d+)")
+_LEVER_JOB_RE = re.compile(r"jobs\.lever\.co/([A-Za-z0-9_.-]+)/([0-9a-f-]{36})")
+_ENRICH_CACHE = {}
+
+
+def _fetch_jd(url):
+    """Fetch one posting's description (Greenhouse / Lever) so a tracker row
+    with no body can still be checked for its graduation window. '' if not
+    a supported board or the fetch fails."""
+    if url in _ENRICH_CACHE:
+        return _ENRICH_CACHE[url]
+    txt = ""
+    try:
+        m = _GH_JOB_RE.search(url or "")
+        if m:
+            r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{m.group(1)}/jobs/{m.group(2)}?content=true",
+                             headers=HEADERS, timeout=TIMEOUT)
+            if r.ok:
+                txt = (r.json().get("content") or "").lower()
+        m = None if txt else _LEVER_JOB_RE.search(url or "")
+        if m:
+            r = requests.get(f"https://api.lever.co/v0/postings/{m.group(1)}/{m.group(2)}", headers=HEADERS, timeout=TIMEOUT)
+            if r.ok:
+                d = r.json()
+                txt = " ".join([d.get("descriptionPlain") or "", d.get("additionalPlain") or ""]
+                               + [" ".join(str(x) for x in (l.get("content") or "")) if isinstance(l, dict) else ""
+                                  for l in (d.get("lists") or [])]).lower()
+    except Exception as e:  # noqa: BLE001
+        print(f"    jd fetch failed {url[:70]}: {e}")
+    _ENRICH_CACHE[url] = txt
+    return txt
+
+
+def _verify_with_jd(jobs, filters, limit=40):
+    """Tracker rows (Simplify etc.) carry no description, and their term labels
+    can be wrong (DRW 'Summer 2028' = Dec 2027-Aug 2028 grads). For up to
+    `limit` content-less jobs, pull the JD and re-run the cycle gate.
+    Returns (kept, dropped)."""
+    need = [j for j in jobs if not j.get("content") and (_GH_JOB_RE.search(j.get("url") or "")
+                                                          or _LEVER_JOB_RE.search(j.get("url") or ""))][:limit]
+    if need:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            for j, txt in zip(need, pool.map(lambda x: _fetch_jd(x.get("url") or ""), need)):
+                if txt:
+                    j["content"] = txt
+    need_ids = {id(j) for j in need}
+    kept, dropped = [], []
+    for j in jobs:
+        if id(j) in need_ids and j.get("content"):
+            if _is_target_cycle(j, filters):
+                kept.append(j)
+            else:
+                dropped.append(j)
+        else:
+            kept.append(j)
+    return kept, dropped
+
+
+def _dedup_prefer_dated(jobs):
+    """One job per role key. When a board row says nothing about the cycle but
+    a tracker row for the same posting says 2028 (Palantir's Lever JD has no
+    year; Simplify tags it Winter/Spring/Summer 2028), keep the dated one."""
+    best, order = {}, []
+    for j in jobs:
+        k = _role_key(j)
+        if k not in best:
+            best[k] = j
+            order.append(k)
+        elif best[k].get("_cycle") != "dated" and j.get("_cycle") == "dated":
+            if not j.get("content") and best[k].get("content"):
+                j = dict(j, content=best[k]["content"])   # keep the JD for the grad-window check
+            best[k] = j
+    return [best[k] for k in order]
+
+
+def alerts_role_check(config, filters, budget=None):
+    """Role check for the fast ALERTS_ONLY poll: every top-firm board (shared
+    cache with the programs sweep) plus `alert_source` feeds (Simplify,
+    OpenQuant), through the same gates as the hourly sweep. Returns the jobs."""
+    cfg = config.get("alerts", {})
+    budget = budget or int(cfg.get("role_check_budget_seconds", 150))
+    boards = [f for f in config.get("firms", [])
+              if f.get("enabled", True) and f.get("ats") in ROLE_ATS and not _is_digest_source(f)
+              and (f.get("alert_source") or (f.get("ats") != "github_json" and _is_top_firm(f.get("name", ""))))]
+    t0 = time.time()
+    results = _poll_boards(boards, budget=budget, label="roles")
+    out, n_raw = [], 0
+    for f, jobs in results:
+        for j in jobs:
+            n_raw += 1
+            j.setdefault("company", _display_company(j, f.get("name", "")))
+            if not _is_top_firm(j.get("company")):
+                continue
+            if not is_relevant(j, filters):
+                continue
+            if not _is_us_location(j.get("location")):
+                _drop("non-US", j.get("title", ""))
+                continue
+            if filters.get("target_cycle_only", True) and not _is_target_cycle(j, filters):
+                continue
+            out.append(j)
+    out = _dedup_prefer_dated(out)
+    print(f"Role check: {len(boards)} boards/feeds, {n_raw} raw, {len(out)} top-firm target-cycle role(s), "
+          f"{int(time.time() - t0)}s")
+    return out
+
+
+def check_tracker_repos(config, state):
+    """Push once when a 2028 tracker repo appears (Simplify / vanshb03 /
+    speedyapply / NUFT ...). They show up around Jun-Jul and carry the whole
+    cycle. Uses GITHUB_TOKEN in Actions (the unauthenticated API allows only
+    60/h per IP, shared by every runner). Returns queue items."""
+    items = []
+    tok = os.environ.get("GITHUB_TOKEN", "").strip()
+    h = {"Accept": "application/vnd.github+json", "User-Agent": "internship-watcher"}
+    if tok:
+        h["Authorization"] = f"Bearer {tok}"
+    for repo in config.get("alerts", {}).get("tracker_probes", []):
+        key = f"alert::tracker::{repo.lower()}"
+        if key in state:
+            continue
+        try:
+            r = requests.get(f"https://api.github.com/repos/{repo}", headers=h, timeout=TIMEOUT)
+        except requests.RequestException as e:
+            print(f"  x tracker probe {repo}: {e}")
+            continue
+        if r.status_code == 200:
+            state[key] = {"title": repo, "url": f"https://github.com/{repo}"}
+            items.append((0, f"NEW 2028 TRACKER LIVE: {repo}"[:110],
+                          "A 2028 internship tracker just appeared. Add it as a source (CLAUDE.md) "
+                          "and skim it now: early postings land there first.",
+                          f"https://github.com/{repo}", key))
+        elif r.status_code != 404:
+            print(f"  x tracker probe {repo}: HTTP {r.status_code}")
+    return items
+
+
+_SHORTEN = [
+    (r"\bsoftware (?:development|developer|engineering|engineer)\b", "SWE"),
+    (r"\bquantitative\b", "Quant"), (r"\bmachine learning\b", "ML"),
+    (r"\bartificial intelligence\b", "AI"), (r"\binternship\b", "Intern"),
+    (r"\bresearcher\b", "Research"), (r"\s*[-\u2013\u2014|,]\s*$", ""),
+]
+
+
+def _short_alert_title(company, title, term=None, prefix="OPEN"):
+    """Lock-screen sized: 'OPEN: Citadel SWE Intern Fall 2028'."""
+    t = re.sub(r"\s+", " ", title or "").strip()
+    for pat, rep_ in _SHORTEN:
+        t = re.sub(pat, rep_, t, flags=re.I).strip()
+    if term and term.lower() not in t.lower():
+        t = f"{t} {term}"
+    return f"{prefix}: {company} {t}".strip()[:90]
+
+
+def run_alerts(config, filters, state, new_roles=None, roles=None):
     """Decide what deserves a buzz, send it, record it in `state` (mutated).
 
     1. OPENED: a new program/event posting on any top-firm ATS board
@@ -2676,7 +3241,10 @@ def run_alerts(config, filters, state, new_roles=None):
     3. MAYBE OPENED: a watched Event:/Program: page whose apply/deadline
        keywords changed (pagewatch fingerprint), with a 7-day per-page cooldown.
     4. DEADLINE: unapplied opportunity due in <=3 days and again <=1 day.
-    5. ROLES: new Fall-2027 roles from the hourly sweep.
+    5. ROLES: one push per new top-firm / big-tech 2028-cycle role, with its
+       link. `roles` = the hourly sweep's gated roles; when None (the fast
+       ALERTS_ONLY poll) the boards are checked here via alerts_role_check.
+    6. A 2028 tracker repo appearing (config alerts.tracker_probes).
     First run of each category is a silent baseline (no flood)."""
     import datetime as _dt
     cfg = config.get("alerts", {})
@@ -2701,8 +3269,10 @@ def run_alerts(config, filters, state, new_roles=None):
             continue
         state[key] = {"title": p["title"], "url": p["url"]}
         if not first:
-            queue.append((0, f"OPEN NOW: {p['company']}", f"{p['title']} ({p.get('location') or 'see post'}). "
-                          "Early programs fill in days. Get on your laptop and apply.", p["url"], key))
+            queue.append((0, _short_alert_title(p["company"], p["title"], prefix="PROGRAM OPEN"),
+                          f"{p['title']} ({p.get('location') or 'see post'}). "
+                          "Early programs fill in days. Tap to open the posting and apply today.", p["url"], key,
+                          "rotating_light,mortar_board"))
 
     # 2. new curated opportunities
     opps = _load_opps()
@@ -2817,21 +3387,82 @@ def run_alerts(config, filters, state, new_roles=None):
                                   o.get("apply_url") or o.get("url"), key))
                 break
 
-    # 5. new Fall-2027 roles from the hourly sweep
-    if new_roles:
-        names = ", ".join(sorted({(j.get("company") or "?") for j in new_roles}))[:120]
-        queue.append((1, f"{len(new_roles)} new Fall 2027 role(s)", f"{names}. Details in your email.", None, None))
+    # 5. new top-firm / big-tech roles in the 2028 cycle, one push each.
+    #    Keyed alert::role::<normalized url> so the hourly sweep and the fast
+    #    poll never double-buzz. Each path has its own silent baseline marker
+    #    (they see different source sets, so a shared one would flood).
+    try:
+        path = "sweep"
+        if roles is None and cfg.get("role_check_in_fast_poll", True):
+            roles, path = alerts_role_check(config, filters), "fast"
+        if roles is not None:
+            mark = f"alertbase::role::{path}"
+            first = mark not in state
+            state[mark] = {"at": today.isoformat()}
+            cand, n_held = [], 0
+            for j in _dedup_prefer_dated(roles):
+                if j.get("pagewatch") or j.get("bypass_filters"):
+                    continue
+                comp = _display_company(j)
+                if not _is_top_firm(comp):
+                    continue
+                key = f"alert::role::{_role_key(j)}"
+                if key in state:
+                    continue
+                rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
+                if first:
+                    state[key] = dict(rec, baseline=True)
+                    continue
+                if not _cycle_alertable(j.get("_cycle", "undated"), filters, today):
+                    state[key] = dict(rec, held="undated")
+                    n_held += 1
+                    continue
+                cand.append((j, key, rec))
+            # Tracker rows have no JD; check the real posting's grad window first.
+            kept, dropped = _verify_with_jd([c[0] for c in cand], filters)
+            keep_ids = {id(j) for j in kept}
+            for j, key, rec in cand:
+                if id(j) not in keep_ids:
+                    state[key] = dict(rec, dropped=j.get("_cycle_why") or "grad-window")
+            cand = [c for c in cand if id(c[0]) in keep_ids]
+            cand.sort(key=lambda c: (not _is_quant_firm(_display_company(c[0])), _display_company(c[0]).lower()))
+            for j, key, rec in cand:
+                state[key] = rec
+                comp = _display_company(j)
+                why = {"grad-window": "grad window fits May 2029", "title": "term in the title",
+                       "terms": "tracker term label", "body-cycle": "term in the JD", "body-year": "year in the JD",
+                       "off-cycle-no-year": "off-cycle, no year posted",
+                       "no-year": "no year posted"}.get(j.get("_cycle_why"), "target cycle")
+                queue.append((0, _short_alert_title(comp, j.get("title", ""), j.get("_term")),
+                              f"{comp}: {j.get('title','')}. {(j.get('location') or 'location n/a')[:60]}. "
+                              f"{why}. Tap to open the posting and apply today.",
+                              j.get("url"), key, "rotating_light,briefcase"))
+            print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
+                  + (" [baseline, silent]" if first else "")
+                  + (f", {n_held} undated held" if n_held else "")
+                  + (f", {len(dropped)} dropped after JD check" if dropped else ""))
+    except Exception as e:  # noqa: BLE001
+        print(f"  x alerts: role check failed: {e}")
+
+    # 6. a 2028 tracker repo appeared
+    try:
+        queue.extend(check_tracker_repos(config, state))
+    except Exception as e:  # noqa: BLE001
+        print(f"  x alerts: tracker probe failed: {e}")
 
     if not queue:
         print("Alerts: nothing new.")
         return
     queue.sort(key=lambda q: q[0])
     send, rest = queue[:cap], queue[cap:]
-    for rank, title, body, url, key in send:
-        notify(title, body, url, priority="urgent" if rank == 0 else "high", filters=filters)
+    for item in send:
+        rank, title, body, url, key = item[:5]
+        tags = item[5] if len(item) > 5 else "rotating_light"
+        notify(title, body, url, priority="urgent" if rank == 0 else "high", tags=tags, filters=filters)
     if rest:
-        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:300],
-               None, priority="default", tags="bell", filters=filters)
+        repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
+        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
+               f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
     print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else ""))
 
 
@@ -2842,9 +3473,22 @@ def alerts_only():
     filters = config.get("filters", {})
     state = load_json(SEEN_FILE, {}) or {}
     run_alerts(config, filters, state)
+    _print_drop_summary()
     if not DRY_RUN:
         save_json(SEEN_FILE, state)
     print(f"Alerts-only run done; state {len(state)} keys.")
+
+
+def _print_drop_summary():
+    if DROP_COUNTS:
+        top = sorted(DROP_COUNTS.items(), key=lambda kv: -kv[1])
+        print("Filter drops this run: "
+              + ", ".join(f"{k}={v}" for k, v in top[:16]))
+        for k, _ in top[:8]:
+            print(f"    e.g. {k}: " + " | ".join(DROP_SAMPLES[k]))
+    if NOTE_COUNTS:
+        print("Kept but doubtful (logged, not dropped): "
+              + ", ".join(f"{k}={v} e.g. {' | '.join(NOTE_SAMPLES[k])}" for k, v in NOTE_COUNTS.items()))
 
 
 def main():
@@ -2868,11 +3512,17 @@ def main():
     filters = config.get("filters", {})
     top_only = bool(filters.get("top_firms_only"))
     fall_only = bool(filters.get("fall_2027_only"))
-    if top_only or fall_only:
-        print(f"NARROWED SWEEP: top_firms_only={top_only} fall_2027_only={fall_only}"
-              f" ({len(TOP_FIRMS)} firms on the top list)")
+    cycle_only = bool(filters.get("target_cycle_only"))
+    narrowed = top_only or fall_only or cycle_only
+    if narrowed:
+        print(f"NARROWED SWEEP: top_firms_only={top_only} target_cycle_only={cycle_only}"
+              f" fall_2027_only={fall_only} ({len(TOP_FIRMS)} firms on the top list)")
     seen = load_json(SEEN_FILE, {}) or {}
     first_run = len(seen) == 0
+    # Switching the cycle gate makes every open role "unseen" at once; send that
+    # first run as a labelled baseline email instead of a giant "new roles" one.
+    mode_mark = "mode::target_cycle_2028" if cycle_only else None
+    mode_baseline = bool(mode_mark) and not first_run and mode_mark not in seen
 
     current = {}        # key -> job (everything relevant right now)
     grouped_new = {}    # firm -> [jobs] (relevant AND not seen before)
@@ -2889,7 +3539,9 @@ def main():
             continue
         # In narrowed mode the competition/program sources are Sunday's job --
         # polling them hourly would spam the role email with page-change pings.
-        if (top_only or fall_only) and _is_digest_source(firm):
+        # RSS discovery feeds too: their items are news, not roles ("Google News"
+        # even matches the big-tech list), and the digest owns them.
+        if narrowed and (_is_digest_source(firm) or firm.get("ats") == "rss"):
             continue
         if time.time() - started > run_budget:
             print("  ! run budget hit -- skipping remaining sources this run")
@@ -2900,6 +3552,8 @@ def main():
         if not fetcher:
             print(f"  - {name}: skipped (unknown ats '{firm.get('ats')}')")
             continue
+        if top_only and firm.get("ats") == "autodiscover":
+            firm = dict(firm, top_only=True)
         try:
             jobs = fetcher(firm)
         except Exception as e:  # noqa: BLE001 -- skip any firm that errors, never crash
@@ -2914,9 +3568,9 @@ def main():
         n_drop = len(relevant) - len(us_relevant)
         relevant = us_relevant
 
-        # Top-firm / Fall-2027 narrowing (2026-08-07). Applied to bypass items
-        # too -- otherwise a pagewatch alert would sail past both gates.
-        n_nontop = n_notfall = 0
+        # Top-firm / cycle narrowing. Applied to bypass items too -- otherwise a
+        # pagewatch alert would sail past the gates.
+        n_nontop = n_notfall = n_not2028 = n_jd = 0
         if top_only:
             kept = [j for j in relevant if _is_top_firm(j.get("company") or name)]
             n_nontop = len(relevant) - len(kept)
@@ -2928,14 +3582,30 @@ def main():
                     if j.get("pagewatch") or _is_fall_2027(j)]
             n_notfall = len(relevant) - len(kept)
             relevant = kept
+        if cycle_only:
+            # Target-cycle gate (2026-12-06: Fall 2027 through Fall 2028). Pagewatch exempt.
+            kept = [j for j in relevant if j.get("pagewatch") or _is_target_cycle(j, filters)]
+            n_not2028 = len(relevant) - len(kept)
+            # Tracker rows claiming 2028 get their real JD checked (DRW trap).
+            dated_bare = [j for j in kept if j.get("_cycle") == "dated" and not j.get("content")]
+            if dated_bare:
+                _, dropped = _verify_with_jd(dated_bare, filters)
+                bad = {id(j) for j in dropped}
+                n_jd = len(bad)
+                kept = [j for j in kept if id(j) not in bad]
+            relevant = kept
         for j in relevant:
+            # Direct-board fetchers carry no company; role pushes need one.
+            j.setdefault("company", _display_company(j, name))
             j["clearance"] = is_clearance(j, filters)
         n_clear = sum(1 for j in relevant if j["clearance"])
         print(f"  ok {name}: {len(jobs)} jobs, {len(relevant)} relevant"
               + (f" ({n_clear} clearance/US-citizen)" if n_clear else "")
               + (f" [-{n_drop} non-US]" if n_drop else "")
               + (f" [-{n_nontop} not-top-firm]" if n_nontop else "")
-              + (f" [-{n_notfall} not-fall-2027]" if n_notfall else ""))
+              + (f" [-{n_notfall} not-fall-2027]" if n_notfall else "")
+              + (f" [-{n_not2028} not-target-cycle]" if n_not2028 else "")
+              + (f" [-{n_jd} not-target-cycle after JD check]" if n_jd else ""))
         for j in relevant:
             url = (j.get("url") or "").strip().lower()
             gkey = url if url else f"{name}:{j['id']}"
@@ -2963,13 +3633,16 @@ def main():
     for gkey, rec in current.items():
         new_seen[gkey] = {"title": rec["job"]["title"], "url": rec["job"].get("url", "")}
 
-    if first_run:
+    if mode_mark:
+        new_seen[mode_mark] = {"title": "2028 cycle gate switched on", "url": ""}
+    if first_run or mode_baseline:
         grouped = {}
         for gkey, rec in current.items():
             grouped.setdefault(rec["src"], []).append(rec["job"])
         if grouped:
             send_email(
-                f"[Internship Watcher] Baseline: {len(current)} open role(s)",
+                f"[Internship Watcher] Baseline{' (Fall 2027 to Fall 2028 cycles)' if mode_baseline else ''}: "
+                f"{len(current)} open role(s)",
                 build_email_html(grouped, baseline=True, filters=filters),
             )
         else:
@@ -2986,29 +3659,26 @@ def main():
 
     # Only rewrite the snapshot after a FULL sweep -- a budget-truncated run
     # would shrink the file to just the sources it reached.
-    if sweep_complete:
+    if sweep_complete and not DRY_RUN:
         write_open_roles(current)
         write_top_picks(current, filters)
     else:
-        print(f"{OPEN_ROLES_FILE} not rewritten (partial sweep).")
+        print(f"{OPEN_ROLES_FILE} not rewritten ({'dry run' if DRY_RUN else 'partial sweep'}).")
 
     # NOTE: the weekly digest is NOT triggered from here. It runs as its own
     # scheduled job via DIGEST_MODE=1 (see send_weekly_digest). Firing it from
     # inside the sweep too would double-email on any Sunday 13:00 UTC run.
 
-    if DROP_COUNTS:
-        top = sorted(DROP_COUNTS.items(), key=lambda kv: -kv[1])
-        print("Filter drops this run: "
-              + ", ".join(f"{k}={v}" for k, v in top[:12]))
-        for k, _ in top[:5]:
-            print(f"    e.g. {k}: " + " | ".join(DROP_SAMPLES[k]))
-
     try:
         run_alerts(config, filters, new_seen,
-                   new_roles=[j for jobs in grouped_new.values() for j in jobs] if not first_run else None)
+                   roles=[rec["job"] for rec in current.values()])
     except Exception as e:  # noqa: BLE001 -- an alert bug must never lose the state save
         print(f"  x alerts failed: {e}")
 
+    _print_drop_summary()
+    if DRY_RUN:
+        print(f"DRY RUN: state not saved ({len(new_seen)} key(s) would be).")
+        return
     save_json(SEEN_FILE, new_seen)
     print(f"State saved: {len(new_seen)} known role(s).")
 

@@ -1,23 +1,61 @@
 # Internship Watcher
 
-**CURRENT MODE (2026-08-07): two crons, both narrow.**
-1. **Hourly role sweep — REINSTATED but narrowed to top-tier quant firms and the
-   FALL 2027 cycle only.** Alex has his Summer 2027 NYC quant offer. He withdrew
-   from Citadel's Fall 2027 SWE process on 2026-08-25 (their recruiter invited
-   him back for Summer 2028). Driven by
-   `top_firms_only` / `fall_2027_only` in `config.json → filters`; gates are
-   `_is_top_firm()` (the `TOP_FIRMS` list) and `_is_fall_2027()`. Both log their
-   drops (`[-N not-top-firm]`, `[-N not-fall-2027]`). Competition/program sources
-   are skipped in this mode since Sunday already covers them.
-   **Expect a quiet inbox** — as of 2026-08-07 zero Fall-2027 roles were open
-   across 36 top-firm boards. Fall recruiting opens later in the year.
-   NOTE 2026-11-05: he now graduates May 2029, so **Summer 2028** is his next
-   real internship cycle — widen `fall_2027_only` when that opens (~Aug 2027).
-2. **Wed + Sun 14:00 UTC opportunities digest** (see "Opportunities digest").
+**CURRENT MODE (2026-12-06): every cycle from Fall 2027 through Fall 2028.**
+Targets: Summer 2028 internships (tier-1 quant first), a Spring 2028 big-tech
+co-op, and off-cycle internships (Fall 2027, Winter/Spring 2028, Fall 2028),
+which are a top strategy for him (Citadel offered a Fall 2027 interview). He
+graduates May 2029.
+1. **Hourly role sweep, narrowed to top firms (quant + big tech) and the target
+   cycles.** Driven by `top_firms_only` + `target_cycle_only` /
+   `target_cycle.terms` in `config.json → filters` (`fall_2027_only` is now
+   false; the code still supports it). Gates: `_is_top_firm()` (`QUANT_FIRMS` +
+   `BIG_TECH` = `TOP_FIRMS`) and `_is_target_cycle()` → `_target_cycle()`. Every
+   drop is logged as `not-target-cycle:<reason>` in `DROP_COUNTS` and
+   `[-N not-target-cycle]` per source; doubtful keeps are logged in
+   `NOTE_COUNTS` ("Kept but doubtful"). Competition/program sources are
+   skipped here since the digest covers them.
+2. **Phone pushes** (the channel he reads): one urgent (ntfy priority 5) push
+   per new top-firm or big-tech role, short title like "OPEN: Citadel SWE
+   Intern Fall 2028", tapping opens the posting (see "Phone alerts").
+3. **Wed + Sun opportunities digest** (see "Opportunities digest").
 
-`_is_fall_2027()` gotcha: a title naming another cycle ("Summer 2027 …") is that
-cycle no matter what the body says. Without that guard, JDs mentioning a "fall
-2027 return offer" were misread as fall roles.
+**The target-cycle gate (`_target_cycle`)**, accepted terms in
+`target_cycle.terms` (fall 2027, winter 2028, spring 2028, summer 2028, fall
+2028; Spring/Winter 2027 left out because those are Jan-May 2027 starts and he
+is in Madrid). In order:
+a. A title that names a season+year IS that term ("Summer 2027 SWE Intern"
+   whose JD mentions a 2028 return offer is dropped; "Summer 2027 & 2028"
+   passes). A bare year counts when its summer is a target (2028), or with
+   off-cycle wording when only another season is (2027 needs "off-cycle",
+   "co-op", "fall"...).
+b. **The graduation window.** `_grad_windows()` parses "graduating between
+   December 2027 and August 2028", "graduate by August 2028", "graduating
+   Winter 2028 - Spring 2029", "class of 2029". A closed window containing May
+   2029 → dated. A window ending by Aug 2028 drops the role ONLY when nothing
+   about it is off-cycle (title, tracker terms, or the JD's first term phrase);
+   any other miss is unsure → kept and logged. Open-ended windows ("2027 or
+   later") decide nothing.
+c. Tracker `terms` (Simplify per-row labels; a repo's `cycle_year` fills in
+   when a row's season has no year).
+d. Body: the FIRST season+year phrase is the role's own term (later ones are
+   usually return offers). Bare "2028" in the body → dated.
+e. No year anywhere → **kept** (gotcha #1). Off-cycle / co-op / season wording
+   → `offcycle`, buzzes now. Otherwise `undated`: in OPEN_ROLES and the sweep
+   email, but it only buzzes from `target_cycle.undated_alert_from`
+   (2027-06-01); before then an undated top-firm intern posting is almost
+   always Summer 2027.
+`title_exclude` no longer drops spring/winter co-ops or internships, Winter
+2027, or "3/6/12-month" (off-cycle wording). `years: ["2027", "2028"]`.
+
+**Gotcha #13 (2026-12-06): term labels lie; check the grad window.** DRW's
+"Quantitative Research Intern" is tagged Summer 2028 on Simplify, but its JD
+says "graduating between December 2027 and August 2028" (the 2027 cycle for
+juniors). Tracker rows have no JD, so `_verify_with_jd()` fetches the real
+Greenhouse/Lever posting for dated tracker rows (sweep) and for every push
+candidate (alerts) and re-runs the gate before anything buzzes.
+
+`_is_fall_2027()` (legacy) gotcha, same pattern as gate step a: a title naming
+another cycle is that cycle no matter what the body says.
 
 Originally: hourly cron that polls job boards and emails the moment a new
 Summer 2027 internship opens in CS / math / quant / AI / ML / CV / defense.
@@ -160,9 +198,32 @@ positively US/Canada/Europe) or online ≥$25k, and GT Engage events with top
 firms / hackathons / career fairs. Push a commit tagged `[ntfy-check]` to
 prove the secret end to end. Original categories: new program posting on a
 top-firm board, new opportunities.json entry, watched Event:/Program: page
-keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items, new Fall
-2027 roles. Once per item via `alert::*` keys; first run per category is a
-silent baseline. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
+keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items.
+
+**Role pushes (2026-12-06):** ntfy priority 5 (`urgent`) with tags, a short
+title from `_short_alert_title()` ("OPEN: Citadel SWE Intern Fall 2028";
+programs say "PROGRAM OPEN: ..."), the full title and location in the body,
+and `Click=<posting url>`. Alex didn't notice the first pushes, so the
+DISCOVERY-PLAN setup has him turn on Time Sensitive + a custom sound. One per role, keyed `alert::role::<_role_key(url)>` (normalizes Simplify's
+`/apply` and query strings so tracker + board never double-buzz). Only
+top firms (quant sorted first, then big tech). The hourly sweep passes its
+gated roles; the fast poll runs `alerts_role_check()` itself: every top-firm
+board (greenhouse/lever/ashby/workable/smartrecruiters/workday/amazon/google/
+apple) plus `alert_source: true` feeds (Simplify, OpenQuant), sharing one
+cached poll with the programs sweep (`_poll_boards`, 150 s budget). Each path
+has its own silent baseline marker (`alertbase::role::sweep` / `::fast`)
+because they see different source sets. Undated roles before June 2027 are
+recorded `held` and never buzz; JD-check failures are recorded `dropped`.
+**Tracker probe:** `alerts.tracker_probes` repos (Simplify / vanshb03 /
+speedyapply / NUFT / Ouckah / cvrve 2028) are checked via the GitHub API
+(`GITHUB_TOKEN` in Actions) each alert run; the first 200 pushes "NEW 2028
+TRACKER LIVE" once. Then add that repo as a source.
+**External trigger:** GitHub fires only ~5-10% of scheduled runs (audit
+2026-12-06). `workflow_dispatch` takes `mode: alerts` (→ `ALERTS_ONLY`, `alerts`
+concurrency group) so cron-job.org can dispatch it every 10 min. Setup steps
+are in `recruiting/DISCOVERY-PLAN.md` ("Your 5-minute setup").
+Once per item via `alert::*` keys; first run per category is a silent
+baseline. The batched "+N more" push links to OPEN_ROLES.md. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
 window, else ET) via ntfy `Delay`. Max 6 per run, rest batched. The scout runs
 every 2 days; anything it adds gets texted on the next hourly run.
 
@@ -183,7 +244,7 @@ every 2 days; anything it adds gets texted on the next hourly run.
   to the top, then other US hubs. See `build_email_html`.
 - Targets: quant (dev / research / trading), SWE, ML / AI / CV, robotics, defense
   primes & defense tech, national labs, REUs / research programs.
-- **Summer 2027 only. US-only** (2026-07-22): non-US roles are dropped from the email,
+- **Fall 2027 through Fall 2028 only (see CURRENT MODE). US-only** (2026-07-22): non-US roles are dropped from the email,
   TOP_PICKS, and OPEN_ROLES via `_is_us_location()` at the sweep's `relevant` stage
   (drops are logged `[-N non-US]`). Western Europe/AUS/Brazil, previously allowed, are
   now excluded. To re-enable a region, edit `NON_US_RE`.
@@ -279,15 +340,31 @@ Read the Actions log to see which sources actually resolved.
 
 ## Pending / next upgrades
 
-- **`SimplifyJobs/Summer2027-Internships` does not exist yet.** The moment it
-  launches, add it as a `github_json` source — it's ~17k listings and by far the
-  single biggest coverage upgrade available. Same for `cvrve` / `Ouckah` /
-  `speedyapply` if they ship JSON feeds. (Probe:
+- **Simplify is wired in (2026-12-06):** `SimplifyJobs/Summer2027-Internships`
+  `listings.json` is a `github_json` source (`alert_source: true`) and an
+  autodiscover input. Its per-row `terms` already carry Summer/Spring/Winter
+  2028. When the `*2028*` tracker repos appear (the tracker probe pushes), add
+  them the same way. (Probe:
   `https://raw.githubusercontent.com/<owner>/<repo>/dev/.github/scripts/listings.json`)
+- **Autodiscover in narrowed mode polls only top-firm boards** (`top_only`,
+  set by `main()` when `top_firms_only`): Simplify adds ~1000 boards and the
+  company of an autodiscovered job is its board token anyway.
+- **New fetchers (2026-12-06):** `google_careers` (server-rendered results,
+  `aria-label="Learn more about <title>"`), `apple_jobs`
+  (`__staticRouterHydrationData` JSON), `openquant` (`__NEXT_DATA__`, the only
+  automated path to Citadel roles; only page 1 renders without JS). Also added:
+  Bridgewater Greenhouse `bridgewater89`, Old Mission moved to Ashby
+  `old-mission-capital`, Plaid moved to Ashby `plaid`, dead Greenhouse
+  `oldmissioncapital` / `optiver` disabled.
+- **TODO, not built (not robust from runners on 2026-12-06):** SIG iCIMS
+  (`careers-sig.icims.com` now serves an AWS WAF "Human Verification" page),
+  Microsoft Eightfold `apply.careers.microsoft.com/api/pcsx/search` (HTTP 429
+  from here), Netflix Eightfold (403), Meta (400), Citadel site (Cloudflare),
+  Two Sigma Avature. Simplify + OpenQuant + native job alerts cover them.
 - **USAJOBS is configured but inert** until `USAJOBS_API_KEY` / `USAJOBS_EMAIL`
   secrets are set. Free key: <https://developer.usajobs.gov/apirequest/>
-- **iCIMS fetcher** — several defense contractors (GD Mission Systems) use it; no
-  clean public API, so they're `pagewatch` only right now.
+- **iCIMS fetcher** (GD Mission Systems, SIG). SIG's iCIMS is WAF-blocked now;
+  they stay `pagewatch` / Simplify only.
 - **Eightfold fetcher** — Netflix and others.
 - **FAANG page-watchers are weak** (JS single-page apps; the static HTML doesn't
   change when a job posts). Set *native* job alerts at Google / Meta / Apple /

@@ -77,7 +77,8 @@
       "ai",
       "ml",
       "cv",
-      "hpc"
+      "hpc",
+      "investment associate"
     ],
     "title_exclude": [
       "phd",
@@ -91,11 +92,6 @@
       "sales trading",
       "sales and trading",
       "spring 2027",
-      "winter 2027",
-      "spring co-op",
-      "winter co-op",
-      "spring internship",
-      "winter internship",
       "mechanical engineer",
       "manufacturing engineer",
       "civil engineer",
@@ -121,12 +117,6 @@
       "principal",
       "distinguished",
       "vice president",
-      "3-month",
-      "3 month",
-      "6-month",
-      "6 month",
-      "12-month",
-      "12 month",
       "2h university",
       "graduation",
       "thesis",
@@ -137,7 +127,8 @@
       "business analytics"
     ],
     "years": [
-      "2027"
+      "2027",
+      "2028"
     ],
     "location_exclude": [],
     "clearance_keywords": [
@@ -204,7 +195,7 @@
       "irvine"
     ],
     "top_firms_only": true,
-    "fall_2027_only": true,
+    "fall_2027_only": false,
     "devpost_min_prize_online": 10000,
     "devpost_min_prize_inperson": 1000,
     "whereabouts": [
@@ -230,7 +221,21 @@
       "school": "Georgia Tech",
       "note": "Walleye offer letter still says May 2028; eligibility checks use 2029."
     },
-    "default_local": "atlanta|georgia tech|\\bgt\\b|midtown|decatur|\\bga\\b"
+    "default_local": "atlanta|georgia tech|\\bgt\\b|midtown|decatur|\\bga\\b",
+    "target_cycle_only": true,
+    "target_cycle": {
+      "terms": [
+        "fall 2027",
+        "winter 2028",
+        "spring 2028",
+        "summer 2028",
+        "fall 2028"
+      ],
+      "grad_year": 2029,
+      "grad_month": 5,
+      "undated_alert_from": "2027-06-01",
+      "note": "2026-12-06: every cycle from now through Fall 2028 (off-cycle is a top strategy). Spring 2027 and Winter 2027 stay out: those are Jan-May 2027 starts and he's in Madrid (Simplify's Winter 2027 rows are Jan 2027 co-ops). Add 'winter 2027' here if a firm uses it for a Dec 2027 start. A grad window ending by Aug 2028 drops a role only when nothing about it is off-cycle; otherwise kept and logged. Undated roles stay in OPEN_ROLES; undated off-cycle/co-op titles buzz now, other undated ones only from undated_alert_from."
+    }
   },
   "firms": [
     {
@@ -541,7 +546,8 @@
         "https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md",
         "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
         "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/INTERN_INTL.md",
-        "https://raw.githubusercontent.com/northwesternfintech/2027QuantInternships/main/README.md"
+        "https://raw.githubusercontent.com/northwesternfintech/2027QuantInternships/main/README.md",
+        "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json"
       ],
       "budget_seconds": 600,
       "max_workers": 10
@@ -635,6 +641,14 @@
       "url": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
       "cycle_year": "2027",
       "verified": true
+    },
+    {
+      "name": "Tracker: SimplifyJobs Summer2027 (per-row terms incl. 2028)",
+      "ats": "github_json",
+      "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
+      "alert_source": true,
+      "verified": true,
+      "note": "17.8k rows; `terms` carries Summer/Spring/Winter 2028 for early postings. Labels can be wrong (DRW), so the gate checks the real JD's grad window before buzzing."
     },
     {
       "name": "Tracker: vanshb03 Summer2027",
@@ -1444,16 +1458,65 @@
       "verified": true
     },
     {
-      "name": "Quant: Old Mission",
+      "name": "Quant: Old Mission (old Greenhouse board, dead)",
       "ats": "greenhouse",
       "token": "oldmissioncapital",
+      "verified": true,
+      "enabled": false,
+      "note": "404 since late 2026; moved to Ashby old-mission-capital"
+    },
+    {
+      "name": "Quant: Bridgewater",
+      "ats": "greenhouse",
+      "token": "bridgewater89",
       "verified": true
+    },
+    {
+      "name": "Quant: Old Mission",
+      "ats": "ashby",
+      "token": "old-mission-capital",
+      "verified": true
+    },
+    {
+      "name": "Big Tech: Google (careers search, US interns)",
+      "ats": "google_careers",
+      "verified": true
+    },
+    {
+      "name": "Big Tech: Apple (internships team, US)",
+      "ats": "apple_jobs",
+      "verified": true
+    },
+    {
+      "name": "Quant: OpenQuant internship board (incl. Citadel)",
+      "ats": "openquant",
+      "url": "https://openquant.co/?level=Internship",
+      "alert_source": true,
+      "verified": true
+    },
+    {
+      "name": "RSS: OpenQuant newsletter",
+      "ats": "rss",
+      "url": "https://openquant.substack.com/feed",
+      "digest": true,
+      "watch_keywords": [
+        "intern",
+        "internship",
+        "insight",
+        "program",
+        "2028",
+        "competition",
+        "challenge",
+        "fellowship"
+      ]
     },
     {
       "name": "Quant: Optiver",
       "ats": "greenhouse",
       "token": "optiver",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "0 jobs; optiverus + optiverprivate boards are the live ones"
     },
     {
       "name": "Quant: PDT Partners",
@@ -1845,9 +1908,10 @@
     },
     {
       "name": "Quant/Tech: Plaid",
-      "ats": "lever",
+      "ats": "ashby",
       "token": "plaid",
-      "verified": true
+      "verified": true,
+      "note": "Lever 404 since late 2026; Plaid moved to Ashby (verified 2026-12-06)"
     },
     {
       "name": "Quant/Tech: Cohere",
@@ -5718,6 +5782,16 @@
     "page_prefixes": [
       "Event:",
       "Program:"
+    ],
+    "role_check_in_fast_poll": true,
+    "role_check_budget_seconds": 150,
+    "tracker_probes": [
+      "SimplifyJobs/Summer2028-Internships",
+      "vanshb03/Summer2028-Internships",
+      "speedyapply/2028-SWE-College-Jobs",
+      "northwesternfintech/2028QuantInternships",
+      "Ouckah/Summer2028-Internships",
+      "cvrve/Summer2028-Internships"
     ]
   }
 }

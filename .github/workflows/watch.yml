@@ -9,10 +9,9 @@ on:
     # competitions, travel-paid events, hackathons, fellowships. Twice a week
     # because some of these have rolling acceptances you have to pounce on.
     - cron: "30 13 * * 0,3"
-    # Hourly role sweep. REINSTATED 2026-08-07, but narrowed: top-tier quant
-    # firms only, Fall-2027 cycle only (Alex has a Summer 2027 offer and is
-    # interviewing with Citadel for Fall 2027 SWE). Controlled by
-    # `top_firms_only` / `fall_2027_only` in config.json -> filters.
+    # Hourly role sweep, narrowed: top quant firms + big tech, 2028 cycle only
+    # (Summer 2028 internships, Spring 2028 co-op; since 2026-12-06). Controlled
+    # by `top_firms_only` / `target_cycle_only` in config.json -> filters.
     # :17 not :00 -- GitHub throttles top-of-hour schedules; observed Oct 2026
     # only 5-8 of 24 hourly runs were actually firing per day at :00.
     - cron: "17 * * * *"
@@ -33,7 +32,10 @@ on:
         type: choice
         options:
           - digest        # competitions/programs digest (the live one)
-          - internships   # full internship sweep (paused; manual only)
+          - internships   # full internship sweep (the hourly one)
+          - alerts        # fast phone-alert poll (ALERTS_ONLY). An external cron
+                          # (cron-job.org) dispatches this every 10 min because
+                          # GitHub fires only ~5-10% of scheduled runs.
 
 permissions:
   contents: write          # allows committing the updated seen_jobs.json
@@ -41,7 +43,7 @@ permissions:
 concurrency:
   # Digest gets its own group so it never queues behind (or gets replaced by)
   # a 20-minute hourly sweep. GitHub keeps at most one pending run per group.
-  group: ${{ github.event.schedule == '7,41 * * * *' && 'alerts' || ((github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && 'digest' || 'watcher') }}
+  group: ${{ (github.event.schedule == '7,41 * * * *' || github.event.inputs.mode == 'alerts') && 'alerts' || ((github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && 'digest' || 'watcher') }}
   cancel-in-progress: false
 
 jobs:
@@ -108,7 +110,10 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          ALERTS_ONLY: ${{ github.event.schedule == '7,41 * * * *' && '1' || '0' }}
+          # Read-only use: the 2028-tracker-repo probe calls api.github.com
+          # (unauthenticated is 60/h per IP, shared by all runners).
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ALERTS_ONLY: ${{ (github.event.schedule == '7,41 * * * *' || github.event.inputs.mode == 'alerts') && '1' || '0' }}
           # Digest on the Sunday cron, and on a manual run unless "internships"
           # was explicitly chosen.
           DIGEST_MODE: ${{ (github.event.schedule == '30 13 * * 0,3' || github.event.inputs.mode == 'digest') && '1' || '0' }}
