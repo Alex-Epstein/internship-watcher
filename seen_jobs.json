@@ -13684,8 +13684,8 @@
     "title": "Event: ML@GT events"
   },
   "alertpw::https://math.gatech.edu/seminars-colloquia": {
-    "h": "802c09950cabda43",
-    "sent": "",
+    "h": "27228f52e14e0a16",
+    "sent": "2026-12-07",
     "title": "Event: GT Math seminars & colloquia"
   },
   "alertpw::https://www.scheller.gatech.edu/events/": {
@@ -14266,5 +14266,1623 @@
   "opp::developerweek-2027-hackathon": {
     "title": "DeveloperWeek 2027 Hackathon (online + Santa Clara)",
     "url": "https://www.developerweek.com/NYC/hackathon/"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8782559002": {
+    "title": "Graduate Research Fellowship (GRF) 2026",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8782559002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8927940002": {
+    "title": "HKG FTTP March 2027",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8927940002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8686106002": {
+    "title": "HKG WiSE January 2027",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8686106002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8684691002": {
+    "title": "LDN BRIDGE 2027 - Sales",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684691002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8685065002": {
+    "title": "LDN BRIDGE 2027 - Strategy & Product",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685065002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8684310002": {
+    "title": "LDN FTTP 2027",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684310002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8685371002": {
+    "title": "LDN INSIGHT 2027 - Software Engineering",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685371002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8685399002": {
+    "title": "LDN INSIGHT 2027 - Strategy & Product",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685399002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8685366002": {
+    "title": "LDN INSIGHT 2027 - Trading & Research",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8685366002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8684585002": {
+    "title": "LDN SEE 2027 - Software Engineering",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684585002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8684548002": {
+    "title": "LDN SEE 2027 - Trading & Research",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8684548002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/6885936002": {
+    "title": "NCWIT Visit Day ",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/6885936002"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8683679002": {
+    "title": "NY FTTP 2027",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8683679002"
+  },
+  "alert::prog::https://careers.sig.com/jobs/14555?lang=en-us": {
+    "title": "Discovery Event: Women at Susquehanna (Virtual)",
+    "url": "https://careers.sig.com/jobs/14555?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/14291?lang=en-us": {
+    "title": "Discovery Programme: Trading System Engineer (On-site)",
+    "url": "https://careers.sig.com/jobs/14291?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/13862?lang=en-us": {
+    "title": "Discovery Programme : Macro Analyst (On-Site Dublin or London)",
+    "url": "https://careers.sig.com/jobs/13862?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11193?lang=en-us": {
+    "title": "Hong Kong Quantitative Trading and Quantitative Strategy Development Discovery Program: April 2027",
+    "url": "https://careers.sig.com/jobs/11193?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/13235?lang=en-us": {
+    "title": "Hong Kong Trading Operations Discovery Program: April 2027",
+    "url": "https://careers.sig.com/jobs/13235?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/13202?lang=en-us": {
+    "title": "Hong Kong Equity Research Discovery Program: April 2027",
+    "url": "https://careers.sig.com/jobs/13202?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11554?lang=en-us": {
+    "title": "Hong Kong Trading Systems Engineer Discovery Program: April 2027",
+    "url": "https://careers.sig.com/jobs/11554?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11692?lang=en-us": {
+    "title": "Machine Learning Discovery Summit (On-site)",
+    "url": "https://careers.sig.com/jobs/11692?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11434?lang=en-us": {
+    "title": "Sell Side Research Rotational Program: August 2027 Start",
+    "url": "https://careers.sig.com/jobs/11434?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11203?lang=en-us": {
+    "title": "Discovery Programme: Quantitative Trading & Quantitative Strategy Development (On-site - Dublin or London)",
+    "url": "https://careers.sig.com/jobs/11203?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11573?lang=en-us": {
+    "title": "Discovery Programme : Equity Research (On-Site Dublin or London)",
+    "url": "https://careers.sig.com/jobs/11573?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11264?lang=en-us": {
+    "title": "Discovery Program: Operations (On-site)",
+    "url": "https://careers.sig.com/jobs/11264?lang=en-us"
+  },
+  "alert::prog::https://careers.sig.com/jobs/11259?lang=en-us": {
+    "title": "Discovery Program: Capital Markets (On-site)",
+    "url": "https://careers.sig.com/jobs/11259?lang=en-us"
+  },
+  "alertbase::boards::prog": {
+    "ids": [
+      "ashby:cohere",
+      "ashby:notion",
+      "ashby:old-mission-capital",
+      "ashby:openai",
+      "ashby:plaid",
+      "ashby:ramp",
+      "ashby:sierra",
+      "ashby:voleon",
+      "greenhouse:3redpartners",
+      "greenhouse:akunacapital",
+      "greenhouse:akunacapitalevents",
+      "greenhouse:andurilindustries",
+      "greenhouse:anthropic",
+      "greenhouse:aqr",
+      "greenhouse:bridgewater89",
+      "greenhouse:chicagotrading",
+      "greenhouse:chicagotradingcampus",
+      "greenhouse:databricks",
+      "greenhouse:drweng",
+      "greenhouse:dvtrading",
+      "greenhouse:exoduspoint",
+      "greenhouse:fiveringsevents",
+      "greenhouse:fiveringsllc",
+      "greenhouse:flowtraders",
+      "greenhouse:genevatrading",
+      "greenhouse:headlandstechnologiesllc",
+      "greenhouse:hrtcampus",
+      "greenhouse:hrttalentcommunity",
+      "greenhouse:imc",
+      "greenhouse:janestreet",
+      "greenhouse:janestreetevents",
+      "greenhouse:jshiddenevents",
+      "greenhouse:jumptrading",
+      "greenhouse:mangroup",
+      "greenhouse:optiverprivate",
+      "greenhouse:optiverus",
+      "greenhouse:optiveruscampusevents",
+      "greenhouse:pdtpartners",
+      "greenhouse:point72",
+      "greenhouse:quberesearchandtechnologies",
+      "greenhouse:radixuniversity",
+      "greenhouse:scaleai",
+      "greenhouse:schonfeld",
+      "greenhouse:squarepointcapital",
+      "greenhouse:towerresearchcapital",
+      "greenhouse:transmarketgroup",
+      "greenhouse:virtu",
+      "greenhouse:walleyecapital",
+      "greenhouse:walleyecapital-external-students",
+      "greenhouse:wehrtyou",
+      "greenhouse:worldquant",
+      "greenhouse:xtxmarketstechnologies",
+      "lever:belvederetrading",
+      "lever:palantir",
+      "sig:https://careers.sig.com/api/jobs"
+    ],
+    "at": "2026-12-07"
+  },
+  "alertpw::https://prosperity.imc.com/": {
+    "h": "a8d747931790dede",
+    "sent": "",
+    "title": "Competition: IMC Prosperity"
+  },
+  "alertpw::https://www.worldquant.com/brain/": {
+    "h": "fda91b7e4f946009",
+    "sent": "",
+    "title": "Competition: WorldQuant BRAIN"
+  },
+  "alertpw::https://quantvault.org/quant-early-insight-programs-2027.html": {
+    "h": "07db9fc640082c9a",
+    "sent": "",
+    "title": "Program: QuantVault early insight programs 2027"
+  },
+  "alert::hack::dp::32308": {
+    "title": "FrostByte",
+    "url": "https://frost-byte.devpost.com/"
+  },
+  "alertbase::role::fast": {
+    "at": "2026-12-07"
+  },
+  "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
+    "title": "TransMarket Group: DevOps/SRE Intern",
+    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10619929/data-engineer-intern": {
+    "title": "Amazon (AWS / Robotics / all): Data Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10617199/software-dev-engineer-intern": {
+    "title": "Amazon (AWS / Robotics / all): Software Dev Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10615252/security-loss-prevention-intern": {
+    "title": "Amazon (AWS / Robotics / all): Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10615251/security-loss-prevention-intern": {
+    "title": "Amazon (AWS / Robotics / all): Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10596307/program-manager-intern-aws-cloud-logistics": {
+    "title": "Amazon (AWS / Robotics / all): Program Manager Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10596307/program-manager-intern-aws-cloud-logistics",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027": {
+    "title": "Amazon (AWS / Robotics / all): System Development Engineer Intern/Co-op, ROBOTICS -  2027",
+    "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services": {
+    "title": "Amazon (AWS / Robotics / all): Infrastructure Partner Management Intern, AWS Infrastructure Services",
+    "url": "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services": {
+    "title": "Amazon (AWS / Robotics / all): Associate Delivery Consultant Intern, National Security, AWS Professional Services",
+    "url": "https://www.amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team": {
+    "title": "Amazon (AWS / Robotics / all): Control Engineer Intern, AWS Data Center Controls Deployment & Services team",
+    "url": "https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Intern, Amazon University Talent Acquisition ",
+    "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10555877/transportation-management-intern-aws-cloud-logistics": {
+    "title": "Amazon (AWS / Robotics / all): Transportation Management Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10555877/transportation-management-intern-aws-cloud-logistics",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10555878/program-manager-intern-aws-cloud-logistics": {
+    "title": "Amazon (AWS / Robotics / all): Program Manager Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10555878/program-manager-intern-aws-cloud-logistics",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10551506/dc-security-specialist-intern-dc-security": {
+    "title": "Amazon (AWS / Robotics / all): DC Security Specialist Intern, DC Security",
+    "url": "https://www.amazon.jobs/en/jobs/10551506/dc-security-specialist-intern-dc-security",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027": {
+    "title": "Amazon (AWS / Robotics / all): Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027": {
+    "title": "Amazon (AWS / Robotics / all): Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
+    "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering": {
+    "title": "Amazon (AWS / Robotics / all): Data Center Infrastructure Engineering Intern, Colocation Regional Engineering",
+    "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Internship - Vaga para mulheres, IES- LATECH",
+    "url": "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f": {
+    "title": "Palantir: Forward Deployed Software Engineer, Internship - France",
+    "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e": {
+    "title": "Palantir: Forward Deployed Software Engineer, Internship - US Government",
+    "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f": {
+    "title": "Palantir: Forward Deployed Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2": {
+    "title": "Palantir: Forward Deployed Software Engineer Intern - US Government",
+    "url": "https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb": {
+    "title": "Palantir: Forward Deployed Software Engineer, Internship - Warp Speed",
+    "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb": {
+    "title": "Palantir: Information Security Engineer, Internship",
+    "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b": {
+    "title": "Palantir: Privacy and Civil Liberties Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249": {
+    "title": "Palantir: Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d": {
+    "title": "Palantir: Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0": {
+    "title": "Palantir: Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c": {
+    "title": "Palantir: Software Engineer Intern",
+    "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743": {
+    "title": "Palantir: Software Engineer, Internship - Connectivity Platform and Product",
+    "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e": {
+    "title": "Palantir: Software Engineer, Internship - Connectivity Platform and Product",
+    "url": "https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a": {
+    "title": "Palantir: Software Engineer, Internship - Data Connectors",
+    "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e": {
+    "title": "Palantir: Software Engineer Intern - Defense Tech",
+    "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d": {
+    "title": "Palantir: Software Engineer Intern - Defense Tech",
+    "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7": {
+    "title": "Palantir: Software Engineer Intern - Defense Tech",
+    "url": "https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7/apply",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3": {
+    "title": "Palantir: Software Engineer, Internship - Infrastructure",
+    "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4": {
+    "title": "Palantir: Software Engineer, Internship - Infrastructure",
+    "url": "https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1": {
+    "title": "Palantir: Software Engineer, Internship - Production Infrastructure",
+    "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116": {
+    "title": "Palantir: Software Engineer, Internship - Production Infrastructure",
+    "url": "https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86": {
+    "title": "Palantir: Software Engineer, Internship - Production Infrastructure",
+    "url": "https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13": {
+    "title": "Palantir: Software Engineer, Internship - Query Engines",
+    "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312": {
+    "title": "Palantir: Software Engineer, Internship - Sovereign AI Systems",
+    "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3": {
+    "title": "Palantir: Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+    "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d": {
+    "title": "Palantir: Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
+    "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019": {
+    "title": "Palantir: Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+    "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333": {
+    "title": "Palantir: Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
+    "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329": {
+    "title": "Palantir: Year at Palantir - Software Engineer, Internship",
+    "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/doordashusa/jobs/7848317": {
+    "title": "DoorDash: AI Research Fellowship Intern",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/janestreet/jobs/8498547002": {
+    "title": "Jane Street: Quantitative Researcher Intern",
+    "url": "https://job-boards.greenhouse.io/janestreet/jobs/8498547002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/drweng/jobs/7818540": {
+    "title": "DRW: Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/janestreet/jobs/8631973002": {
+    "title": "Jane Street: Data Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/janestreet/jobs/8631973002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6": {
+    "title": "The Voleon Group: Software Engineer Intern",
+    "url": "https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027": {
+    "title": "Amazon: Software Development Engineer Intern - Robotics",
+    "url": "https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa": {
+    "title": "Amazon: Software Development Engineer Intern - Summer",
+    "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557008574": {
+    "title": "Microsoft: Research Intern - Data Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557008574",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
+    "title": "NVIDIA: Research Intern - Efficient Deep Learning",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1952991802037374": {
+    "title": "Meta: Software Engineer Intern",
+    "url": "https://www.metacareers.com/jobs/1952991802037374",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa": {
+    "title": "Amazon: Software Engineer Intern - Embedded Systems",
+    "url": "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us": {
+    "title": "Amazon: Data Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2211974449401350": {
+    "title": "Meta: Research Scientist Intern - Audio - Machine Learning and Computer Vision",
+    "url": "https://www.metacareers.com/jobs/2211974449401350",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1096213456288397": {
+    "title": "Meta: ASIC Engineer Intern - Architecture",
+    "url": "https://www.metacareers.com/jobs/1096213456288397",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1674394627579563": {
+    "title": "Meta: Research Scientist Intern - Spatial Audio Capture and Reproduction",
+    "url": "https://www.metacareers.com/jobs/1674394627579563",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557037649": {
+    "title": "Microsoft: Research Intern - Document Intelligence and Content Understanding",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557037649",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2586686598441521": {
+    "title": "Meta: Research Scientist Intern - Robotics",
+    "url": "https://www.metacareers.com/jobs/2586686598441521",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2168438160696161": {
+    "title": "Meta: Research Scientist Intern - Language and Agents",
+    "url": "https://www.metacareers.com/jobs/2168438160696161",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557039243": {
+    "title": "Microsoft: Research Intern - Agentic Graph Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557039243",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557040344": {
+    "title": "Microsoft: Research Intern - Agentic Data Memory",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040344",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557040333": {
+    "title": "Microsoft: Research Intern - Machine Learning for Biology and Healthcare",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040333",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2988199118196184": {
+    "title": "Meta: Research Scientist Intern - VLM and Omni Model Post-Training",
+    "url": "https://www.metacareers.com/jobs/2988199118196184",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1139865145249047": {
+    "title": "Meta: Research Scientist Intern - Multimodal Generative AI and Robotics",
+    "url": "https://www.metacareers.com/jobs/1139865145249047",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1839680137188723": {
+    "title": "Meta: Research Scientist Intern - 3D World Modeling - Robotics and Generative AI",
+    "url": "https://www.metacareers.com/jobs/1839680137188723",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1062032900196411": {
+    "title": "Meta: Research Scientist Intern - AI & System Co-Design",
+    "url": "https://www.metacareers.com/jobs/1062032900196411",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2067000203934229": {
+    "title": "Meta: Research Scientist Intern - Egocentric Vision-Language Models",
+    "url": "https://www.metacareers.com/jobs/2067000203934229",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1866761794487684": {
+    "title": "Meta: Research Scientist Intern - AI & Compute Foundation",
+    "url": "https://www.metacareers.com/jobs/1866761794487684",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557040502": {
+    "title": "Microsoft: Research Intern - Machine Learning and Statistics",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040502",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027": {
+    "title": "Amazon: Hardware Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557041012": {
+    "title": "Microsoft: Research Intern - Interactive Multimodal Futures Group - Situated, Social & Ubiquitous Computing",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041012",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/29216393121298039": {
+    "title": "Meta: Hardware Engineer Intern - Camera & Sensing Architecture",
+    "url": "https://www.metacareers.com/jobs/29216393121298039",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2773227806411499": {
+    "title": "Meta: Display Array Modeling Engineer Intern",
+    "url": "https://www.metacareers.com/jobs/2773227806411499",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557041731": {
+    "title": "Microsoft: Research Intern - Efficient AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557042156": {
+    "title": "Microsoft: Research Intern - MSR AI Interaction and Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557042156",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1141752241867684": {
+    "title": "Meta: Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science",
+    "url": "https://www.metacareers.com/jobs/1141752241867684",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/4536253699919879": {
+    "title": "Meta: Production Systems Engineer Intern",
+    "url": "https://www.metacareers.com/jobs/4536253699919879",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1950497786328676": {
+    "title": "Meta: Signal Integrity Intern",
+    "url": "https://www.metacareers.com/jobs/1950497786328676",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557043740": {
+    "title": "Microsoft: Research Intern - Algorithms Group - Generative Modeling",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043740",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1584033410435097": {
+    "title": "Meta: Research Scientist Intern - Smart Glasses in Wearables AI",
+    "url": "https://www.metacareers.com/jobs/1584033410435097",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/4455569504707135": {
+    "title": "Meta: Research Scientist Intern - On-Device AI Model Optimization",
+    "url": "https://www.metacareers.com/jobs/4455569504707135",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1851348099357899": {
+    "title": "Meta: Optical Engineering AI and Data Analytics Intern",
+    "url": "https://www.metacareers.com/jobs/1851348099357899",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2105411693413958": {
+    "title": "Meta: Research Scientist Intern - Robotics Hardware",
+    "url": "https://www.metacareers.com/jobs/2105411693413958",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/scaleai/jobs/4744402005": {
+    "title": "Scale AI: Safety Research Scholar Intern",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1436615821934863": {
+    "title": "Meta: Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces",
+    "url": "https://www.metacareers.com/jobs/1436615821934863",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1428978125312655": {
+    "title": "Meta: Research Scientist Intern - Multimodal Behavioral AI",
+    "url": "https://www.metacareers.com/jobs/1428978125312655",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1510576574212840": {
+    "title": "Meta: Research Scientist Intern",
+    "url": "https://www.metacareers.com/jobs/1510576574212840",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::iaziqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/303922": {
+    "title": "Uber: Software Engineer Intern",
+    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1445807477756644": {
+    "title": "Meta: Research Intern - Audio Hardware",
+    "url": "https://www.metacareers.com/jobs/1445807477756644",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1582569213186235": {
+    "title": "Meta: Research Scientist Intern - Central Applied Science",
+    "url": "https://www.metacareers.com/jobs/1582569213186235",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/29044546168568671": {
+    "title": "Meta: Research Scientist Intern - Feed Recommendations",
+    "url": "https://www.metacareers.com/jobs/29044546168568671",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1136354555738164": {
+    "title": "Meta: Research Scientist Intern",
+    "url": "https://www.metacareers.com/jobs/1136354555738164",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2322361288548512": {
+    "title": "Meta: Research Scientist Intern - FAIR - Multimodal Foundations",
+    "url": "https://www.metacareers.com/jobs/2322361288548512",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2615214025585454": {
+    "title": "Meta: Research Scientist Intern - Multi-Agent Systems and Memory",
+    "url": "https://www.metacareers.com/jobs/2615214025585454",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1081255008061721": {
+    "title": "Meta: Research Scientist Intern - Physical Engineering AI",
+    "url": "https://www.metacareers.com/jobs/1081255008061721",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2356892281747003": {
+    "title": "Meta: Research Scientist Intern - AI Alignment",
+    "url": "https://www.metacareers.com/jobs/2356892281747003",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2162858564439476": {
+    "title": "Meta: Research Scientist Intern - FAIR Chemistry",
+    "url": "https://www.metacareers.com/jobs/2162858564439476",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557045445": {
+    "title": "Microsoft: Research Intern",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557045445",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/embed/job_app": {
+    "title": "Databricks: Data Science Intern",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=6866538002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027": {
+    "title": "Amazon: ASIC Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027": {
+    "title": "Amazon: ASIC Engineer Early Career Intern",
+    "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting": {
+    "title": "Amazon: Applied Science Intern - Computer Vision",
+    "url": "https://amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10564602/2027-research-science-internship-united-states-phd-student-science-recruiting": {
+    "title": "Amazon: Research Science Intern",
+    "url": "https://amazon.jobs/en/jobs/10564602/2027-research-science-internship-united-states-phd-student-science-recruiting",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student": {
+    "title": "Amazon: Data Science Intern",
+    "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics": {
+    "title": "Amazon: Frontier AI & Robotics Intern - Undergraduate",
+    "url": "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning": {
+    "title": "Amazon: Applied Scientist Intern - Automated Reasoning",
+    "url": "https://amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us": {
+    "title": "Amazon: Software Engineer Intern - AWS Database",
+    "url": "https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa": {
+    "title": "Amazon: Software Engineer Intern - Embedded Systems",
+    "url": "https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa": {
+    "title": "Amazon: Software Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1648122343381284": {
+    "title": "Meta: Research Scientist Intern - AI Core Machine Learning",
+    "url": "https://www.metacareers.com/jobs/1648122343381284",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1023154190171838": {
+    "title": "Meta: Research Scientist Intern - Meta Recommendation Systems - Core ML",
+    "url": "https://www.metacareers.com/jobs/1023154190171838",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557043754": {
+    "title": "Microsoft: Research Intern - Extended Perception, Interaction & Cognition",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557043754",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/3265378000517806": {
+    "title": "Meta: Research Scientist Intern - Generative Recommendation Systems",
+    "url": "https://www.metacareers.com/jobs/3265378000517806",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1471718241508516": {
+    "title": "Meta: Research Scientist Intern - Robotics",
+    "url": "https://www.metacareers.com/jobs/1471718241508516",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1160814043168431": {
+    "title": "Meta: Research Scientist Intern - Audio AI",
+    "url": "https://www.metacareers.com/jobs/1160814043168431",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2171476533578976": {
+    "title": "Meta: Research Scientist Intern - Search",
+    "url": "https://www.metacareers.com/jobs/2171476533578976",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/29358420983776961": {
+    "title": "Meta: Research Scientist Intern - Video Generation Self-Improvement",
+    "url": "https://www.metacareers.com/jobs/29358420983776961",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1751935042548465": {
+    "title": "Meta: Research Scientist Intern - User Modeling and Reinforcement Learning",
+    "url": "https://www.metacareers.com/jobs/1751935042548465",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1625515955324134": {
+    "title": "Meta: Research Scientist Intern - Ranking & Recommendations",
+    "url": "https://www.metacareers.com/jobs/1625515955324134",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2368433610564528": {
+    "title": "Meta: Research Scientist Intern - Neural Representations Compression",
+    "url": "https://www.metacareers.com/jobs/2368433610564528",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1567168005156007": {
+    "title": "Meta: Research Scientist Intern - AI Research - Speech & Audio",
+    "url": "https://www.metacareers.com/jobs/1567168005156007",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1789380188995838": {
+    "title": "Meta: Research Scientist Intern - Computer Vision - Video Intelligence",
+    "url": "https://www.metacareers.com/jobs/1789380188995838",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1691709792593561": {
+    "title": "Meta: Research Scientist Intern - Ads Recommendations",
+    "url": "https://www.metacareers.com/jobs/1691709792593561",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557050039": {
+    "title": "Microsoft: Research Intern - MSR Systems Research Group",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050039",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557049981": {
+    "title": "Microsoft: Research Intern - Machine Learning and Optimization",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557049981",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1105933535765181": {
+    "title": "Meta: Research Scientist Intern - Multiple Teams",
+    "url": "https://www.metacareers.com/jobs/1105933535765181",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557050150": {
+    "title": "Microsoft: Applied Scientist Intern",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557050150",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1358944629494375": {
+    "title": "Meta: Research Scientist Intern - Photorealistic Telepresence",
+    "url": "https://www.metacareers.com/jobs/1358944629494375",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027": {
+    "title": "Amazon: Software Engineer Intern - Machine Learning/Automated Reasoning",
+    "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1126899676481179": {
+    "title": "Meta: Research Scientist Intern - Computer Vision - Video Intelligence",
+    "url": "https://www.metacareers.com/jobs/1126899676481179",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557051409": {
+    "title": "Microsoft: Research Intern - Office of Applied Research",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557051409",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10593872/software-development-engineer": {
+    "title": "Amazon: Software Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10593872/software-development-engineer",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1553890293163197": {
+    "title": "Meta: Research Scientist Intern - Video Recsys",
+    "url": "https://www.metacareers.com/jobs/1553890293163197",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/sierra/ef896ee9-e903-4a1f-84c2-537373cb9081": {
+    "title": "Sierra: Applied Research Intern",
+    "url": "https://jobs.ashbyhq.com/sierra/ef896ee9-e903-4a1f-84c2-537373cb9081/application?embed=true",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557053024": {
+    "title": "Microsoft: Research Intern - Coding Agents & Post-Training Optimization",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053024",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1872420890835857": {
+    "title": "Meta: Research Scientist Intern - Robotic Control Policy",
+    "url": "https://www.metacareers.com/jobs/1872420890835857",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557052982": {
+    "title": "Microsoft: Research Intern - Foundational Models & Agent",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557052982",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557053016": {
+    "title": "Microsoft: Research Intern - Speech Processing",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557053016",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9": {
+    "title": "Voleon Group: Research Intern",
+    "url": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1903232531024141": {
+    "title": "Meta: Research Scientist Intern - PAR Safety Evals and Red Teaming",
+    "url": "https://www.metacareers.com/jobs/1903232531024141",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1125383989877928": {
+    "title": "Meta: Research Scientist Intern - FM Quality ML",
+    "url": "https://www.metacareers.com/jobs/1125383989877928",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/993713283787464": {
+    "title": "Meta: Research Scientist Intern - GenAI Safety",
+    "url": "https://www.metacareers.com/jobs/993713283787464",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1060093353751700": {
+    "title": "Meta: Research Scientist Intern - ML Innovation for Products",
+    "url": "https://www.metacareers.com/jobs/1060093353751700",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1920724172670221": {
+    "title": "Meta: Research Scientist Intern - Monetization Ranking & AI Foundations",
+    "url": "https://www.metacareers.com/jobs/1920724172670221",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2862704290847533": {
+    "title": "Meta: Research Scientist Intern - Generative AI & Computational Photography",
+    "url": "https://www.metacareers.com/jobs/2862704290847533",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2439439363131036": {
+    "title": "Meta: Research Scientist Intern - AI Maps",
+    "url": "https://www.metacareers.com/jobs/2439439363131036",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2572072169967580": {
+    "title": "Meta: Research Scientist Intern - Generative AI & Computational Photography",
+    "url": "https://www.metacareers.com/jobs/2572072169967580",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1883872846321140": {
+    "title": "Meta: ASIC EDA Infrastructure Engineer Intern",
+    "url": "https://www.metacareers.com/jobs/1883872846321140",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1218542847568705": {
+    "title": "Meta: Research Scientist Intern - Spatial Reasoning & Localization",
+    "url": "https://www.metacareers.com/jobs/1218542847568705",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1296272445973940": {
+    "title": "Meta: Hardware Systems Architecture Intern - Performance & Workload Analysis",
+    "url": "https://www.metacareers.com/jobs/1296272445973940",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1667187061776108": {
+    "title": "Meta: Research Scientist Intern - Synthetic Data for Computer Use Agents",
+    "url": "https://www.metacareers.com/jobs/1667187061776108",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1406087328180524": {
+    "title": "Meta: Research Scientist Intern - Generative AI & 3D Generation",
+    "url": "https://www.metacareers.com/jobs/1406087328180524",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1414987577372371": {
+    "title": "Meta: Research Scientist Intern - Robotics Foundation Models - Agentic RL",
+    "url": "https://www.metacareers.com/jobs/1414987577372371",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1826604892017856": {
+    "title": "Meta: Research Scientist Intern - AI Agents and Machine Learning",
+    "url": "https://www.metacareers.com/jobs/1826604892017856",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::janestreet.com/join-jane-street/apply/8927083002": {
+    "title": "Jane Street: Formal Methods Research and Development Intern",
+    "url": "https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557070079": {
+    "title": "Microsoft: Research Intern - Next-Generation AI Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557070079",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1670489511324528": {
+    "title": "Meta: Research Scientist Intern - Computational Photography & Computer Vision",
+    "url": "https://www.metacareers.com/jobs/1670489511324528",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2432079507324778": {
+    "title": "Meta: Research Scientist Intern - AI Core Machine Learning",
+    "url": "https://www.metacareers.com/jobs/2432079507324778",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::xanterrajobs.com/jobs/39609": {
+    "title": "Windstar Cruises: Revenue & Data Analytics Intern",
+    "url": "https://www.xanterrajobs.com/jobs/39609?icims=1&lang=en-us",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/997597222780035": {
+    "title": "Meta: Research Scientist Intern - Foundation Model Optimization",
+    "url": "https://www.metacareers.com/jobs/997597222780035",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1100150399514897": {
+    "title": "Meta: Research Scientist Intern - Audio Systems",
+    "url": "https://www.metacareers.com/jobs/1100150399514897",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1560905132724186": {
+    "title": "Meta: Research Intern - Neural Network Training and Hardware-Software Co-Design",
+    "url": "https://www.metacareers.com/jobs/1560905132724186",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1676116714093186": {
+    "title": "Meta: Research Scientist Intern - LLM Memory and Skills",
+    "url": "https://www.metacareers.com/jobs/1676116714093186",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2690374264750493": {
+    "title": "Meta: Research Scientist Intern",
+    "url": "https://www.metacareers.com/jobs/2690374264750493",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1674297360998408": {
+    "title": "Meta: Research Scientist Intern - Materials Architecture & Device Integration",
+    "url": "https://www.metacareers.com/jobs/1674297360998408",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states": {
+    "title": "Amazon: Robotics Applied Scientist 2 Intern - Robotics",
+    "url": "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1158829233342350": {
+    "title": "Meta: Research Scientist Intern - Diffractive Optics",
+    "url": "https://www.metacareers.com/jobs/1158829233342350",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557073455": {
+    "title": "Microsoft: Research Intern - Microsoft Research Software-Hardware Co-design",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557073416": {
+    "title": "Microsoft: Research Intern - AI Coding Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073416",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/971210335715482": {
+    "title": "Meta: Research Scientist Intern - Intelligent Camera Systems",
+    "url": "https://www.metacareers.com/jobs/971210335715482",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1500136678656794": {
+    "title": "Meta: Research Scientist Intern - Perception - Displays and Graphics",
+    "url": "https://www.metacareers.com/jobs/1500136678656794",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/4529244430625751": {
+    "title": "Meta: Visiting Researcher Intern - AI Mentorship Program",
+    "url": "https://www.metacareers.com/jobs/4529244430625751",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557075140": {
+    "title": "Microsoft: Research Intern - Firmware Security",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075140",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557075527": {
+    "title": "Microsoft: Research Intern - AI Software Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557075490": {
+    "title": "Microsoft: Research Intern - Computer Vision and Deep Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075490",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557075136": {
+    "title": "Microsoft: Research Intern - Self-Improving & Secure AI Agents",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557075136",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/994911809842621": {
+    "title": "Meta: Research Scientist Intern - Physics-Grounded Multimodal Robot Learning",
+    "url": "https://www.metacareers.com/jobs/994911809842621",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557076159": {
+    "title": "Microsoft: Research Intern - AI /Machine Learning Numerics & Efficiency",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076159",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/29481973694788756": {
+    "title": "Meta: Research Scientist Intern - AI Agents for Autonomous Laboratories",
+    "url": "https://www.metacareers.com/jobs/29481973694788756",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557076215": {
+    "title": "Microsoft: Research Intern - AI /Machine Learning Numerics & Efficiency",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557076215",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2357948038329505": {
+    "title": "Meta: Research Scientist Intern - Spatial-temporal Consistent 4D Generation",
+    "url": "https://www.metacareers.com/jobs/2357948038329505",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us": {
+    "title": "Amazon: Front-End Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1482835147112669": {
+    "title": "Meta: Research Scientist Intern - Machine Learning for Robust 3D Perception",
+    "url": "https://www.metacareers.com/jobs/1482835147112669",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1165674205921515": {
+    "title": "Meta: Battery Engineer Intern - Battery Systems Engineering",
+    "url": "https://www.metacareers.com/jobs/1165674205921515",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557079445": {
+    "title": "Microsoft: Research Intern - CXL Memory",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557079445",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557097217": {
+    "title": "Microsoft: Research Intern - Machine Learning for Biology and Healthcare",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557097217",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::hudsonrivertrading.com/careers/job": {
+    "title": "Hudson River Trading: Algorithm Developer Intern - Quant Research & Trading",
+    "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1454731929468335": {
+    "title": "Meta: Research Scientist Intern - Optical Metrology",
+    "url": "https://www.metacareers.com/jobs/1454731929468335",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2725531314532977": {
+    "title": "Meta: Research Scientist Intern - AI Core Machine Learning",
+    "url": "https://www.metacareers.com/jobs/2725531314532977",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/4748097332169551": {
+    "title": "Meta: Research Scientist Intern - Multimodal Agentic Post-Training",
+    "url": "https://www.metacareers.com/jobs/4748097332169551",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/1416472113892601": {
+    "title": "Meta: Research Scientist Intern - Applied Perception Science",
+    "url": "https://www.metacareers.com/jobs/1416472113892601",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557113289": {
+    "title": "Microsoft: Research Intern - AI-Assisted Hardware Design and Security",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557113294": {
+    "title": "Microsoft: Research Intern - Crypto Agility for Hardware Root of Trust",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2145755106044175": {
+    "title": "Meta: Research Scientist Intern - Agentic Robot Policy",
+    "url": "https://www.metacareers.com/jobs/2145755106044175",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::metacareers.com/jobs/2080894872740181": {
+    "title": "Meta: Research Scientist Intern - Robotics Sim-to-Real Learning",
+    "url": "https://www.metacareers.com/jobs/2080894872740181",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557115280": {
+    "title": "Microsoft: Research Intern - AI System Architecture Modeling and Performance",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557115280",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::careers-sig.icims.com/jobs/10785/job": {
+    "title": "Susquehanna International Group: Machine Learning Research Intern",
+    "url": "https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/genevatrading/jobs/5242196007": {
+    "title": "Geneva Trading: Python Developer Intern",
+    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242196007",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/genevatrading/jobs/5242246007": {
+    "title": "Geneva Trading: Systems Support Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242246007",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jumptrading.com/hr/job": {
+    "title": "Jump Trading: Campus AI Research Engineer - Deep Learning (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052338",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/bridgewater89/jobs/8937917002": {
+    "title": "Bridgewater: 2028 Investment Associate Intern",
+    "url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8937917002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships": {
+    "title": "Apple: Machine Learning and Artificial Intelligence Undergrad Internships",
+    "url": "https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.apple.com/en-us/details/200663981/hardware-undergrad-engineering-internships": {
+    "title": "Apple: Hardware Undergrad Engineering Internships",
+    "url": "https://jobs.apple.com/en-us/details/200663981/hardware-undergrad-engineering-internships",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.apple.com/en-us/details/200663968/hardware-technologies-undergrad-engineering-internships": {
+    "title": "Apple: Hardware Technologies Undergrad Engineering Internships",
+    "url": "https://jobs.apple.com/en-us/details/200663968/hardware-technologies-undergrad-engineering-internships",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships": {
+    "title": "Apple: Software Undergrad Engineering Internships",
+    "url": "https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/point72/jobs/7302611002": {
+    "title": "Point72 / Cubist: Machine Learning Researcher - Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/point72/jobs/7297667002": {
+    "title": "Point72 / Cubist: Quantitative Research Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/point72/jobs/8018862002": {
+    "title": "Point72 / Cubist: Quantitative Research Intern (NLP)",
+    "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/point72/jobs/7297666002": {
+    "title": "Point72 / Cubist: Quantitative Software Developer Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::squarepoint-capital.com/open-opportunities": {
+    "title": "Squarepoint: Intern Quant Researcher",
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/virtu/jobs/5827302002": {
+    "title": "Virtu: Internship - Trading Operations Analyst",
+    "url": "https://job-boards.greenhouse.io/virtu/jobs/5827302002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/worldquant/jobs/4069460006": {
+    "title": "WorldQuant: Data Science Intern",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069460006",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/worldquant/jobs/4084570006": {
+    "title": "WorldQuant: Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4084570006",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/hrttalentcommunity/jobs/4576493": {
+    "title": "HRT (talent community): FPGA Verification and Developer (Internships and Campus Full-time)",
+    "url": "https://job-boards.greenhouse.io/hrttalentcommunity/jobs/4576493",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
+    "title": "Ramp: Applied Scientist Intern",
+    "url": "https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74": {
+    "title": "Ramp: Software Engineering Intern, Frontend",
+    "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04": {
+    "title": "Ramp: Software Engineering Intern, Backend",
+    "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8": {
+    "title": "Ramp: Software Engineering Intern, Android",
+    "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9": {
+    "title": "Ramp: Software Engineering Intern, iOS",
+    "url": "https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alert::role::boards.greenhouse.io/radixuniversity/jobs/8500265002": {
+    "title": "Radix Trading: Quantitative Technologist (C++ Intern) ",
+    "url": "https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002",
+    "seen": "2026-12-07",
+    "baseline": true
+  },
+  "alertbase::boards::role": {
+    "ids": [
+      "amazon:amazon (aws / robotics / all)",
+      "apple_jobs:big tech: apple (internships team, us)",
+      "ashby:cohere",
+      "ashby:notion",
+      "ashby:old-mission-capital",
+      "ashby:openai",
+      "ashby:plaid",
+      "ashby:ramp",
+      "ashby:sierra",
+      "ashby:voleon",
+      "github_json:https://raw.githubusercontent.com/simplifyjobs/summer2027-internships/dev/.github/scripts/listings.json",
+      "google_careers:big tech: google (careers search, us interns)",
+      "greenhouse:3redpartners",
+      "greenhouse:akunacapital",
+      "greenhouse:akunacapitalevents",
+      "greenhouse:andurilindustries",
+      "greenhouse:anthropic",
+      "greenhouse:aqr",
+      "greenhouse:bridgewater89",
+      "greenhouse:chicagotrading",
+      "greenhouse:chicagotradingcampus",
+      "greenhouse:databricks",
+      "greenhouse:drweng",
+      "greenhouse:dvtrading",
+      "greenhouse:exoduspoint",
+      "greenhouse:fiveringsevents",
+      "greenhouse:fiveringsllc",
+      "greenhouse:flowtraders",
+      "greenhouse:genevatrading",
+      "greenhouse:headlandstechnologiesllc",
+      "greenhouse:hrtcampus",
+      "greenhouse:hrttalentcommunity",
+      "greenhouse:imc",
+      "greenhouse:janestreet",
+      "greenhouse:janestreetevents",
+      "greenhouse:jshiddenevents",
+      "greenhouse:jumptrading",
+      "greenhouse:mangroup",
+      "greenhouse:optiverprivate",
+      "greenhouse:optiverus",
+      "greenhouse:optiveruscampusevents",
+      "greenhouse:pdtpartners",
+      "greenhouse:point72",
+      "greenhouse:quberesearchandtechnologies",
+      "greenhouse:radixuniversity",
+      "greenhouse:scaleai",
+      "greenhouse:schonfeld",
+      "greenhouse:squarepointcapital",
+      "greenhouse:towerresearchcapital",
+      "greenhouse:transmarketgroup",
+      "greenhouse:virtu",
+      "greenhouse:walleyecapital",
+      "greenhouse:walleyecapital-external-students",
+      "greenhouse:wehrtyou",
+      "greenhouse:worldquant",
+      "greenhouse:xtxmarketstechnologies",
+      "lever:belvederetrading",
+      "lever:palantir",
+      "openquant:https://openquant.co/?level=internship",
+      "sig:https://careers.sig.com/api/jobs"
+    ],
+    "at": "2026-12-07"
+  },
+  "probe::gh_boards": {
+    "at": "2026-12-07",
+    "found": [],
+    "tried": 419
   }
 }
