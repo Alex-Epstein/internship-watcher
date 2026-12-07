@@ -495,9 +495,10 @@
       "perks": "5 days of trading/research lectures, workshops, networking; meals",
       "eligibility": "graduating 2029 (matches); must be studying at a university in UK/Ireland/Europe. EU week May 10 (EU deadline Feb 1, 2027); UK/IE weeks Apr 5 and Apr 12 (deadline Dec 6, 2026). Eligibility as a GT student on exchange in Madrid is UNCLEAR, worth emailing Optiver.",
       "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads); he is in Madrid during the EU week.",
-      "status": "applied",
+      "status": "dismissed",
       "tracker_header": "Optiver FutureFocus: Tech 2027 (Chicago, Apr 5-9 week) — APPLIED ✅ (2026-12-06)",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "dismissed_reason": "Applied to the FutureFocus Tech track 12/6; Optiver considers one program at a time"
     },
     {
       "id": "gsa-insight-programme-2027",
@@ -515,7 +516,8 @@
       "perks": "quant research/tech challenges, 1:1 mentorship",
       "eligibility": "first-year STEM students from ANY university worldwide; second-years considered case by case (you are a 2nd-year, so say why in the app)",
       "notes": "GENERAL programme, not the women-only one (I had conflated them). Rolling review, so apply early. Spring 2027 in London = easy from Madrid. Verified via reposts of GSA's listing 2026-12-04.",
-      "pipeline": true
+      "pipeline": true,
+      "status": "applied"
     },
     {
       "id": "citadel-securities-spark-2027",
@@ -686,9 +688,10 @@
       "notes": "Sessions Mar 8-12, Mar 15-19, Mar 29-Apr 2, Apr 5-9 (Mar 15-19 clashes with IMC Launchpad Mar 18-19; Mar 29-Apr 2 clashes with Spark). Best: Apr 5-9. Online assessment after applying.",
       "pipeline": true,
       "always_show": true,
-      "status": "applied",
+      "status": "dismissed",
       "tracker_header": "Optiver FutureFocus: Tech 2027 (Chicago, Apr 5-9 week) — APPLIED ✅ (2026-12-06)",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "dismissed_reason": "Applied to the FutureFocus Tech track 12/6; Optiver considers one program at a time"
     },
     {
       "id": "sig-ml-discovery-summit-2027",
@@ -911,7 +914,9 @@
       "eligibility": "First- and second-year students in Math, Econ, Stats, CS or other STEM with a deep interest in markets. He is a sophomore in Math+CS on the Trading@GT macro team, which is exactly this event's theme.",
       "notes": "Deep scout 2026-12-05: citadel.com program page (read live). Competition Feb 25-27, 2027; teams of four write a monetary policy recommendation. Selected attendees notified week of Jan 18. He would fly back from Madrid; Citadel pays travel. Apply before leaving Atlanta.",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "status": "dismissed",
+      "dismissed_reason": "Alex 12/6: small challenges not worth flying back from Madrid"
     },
     {
       "id": "citadel-fi-macro-central-bank-challenge-london-2027",
@@ -931,7 +936,9 @@
       "notes": "Deep scout 2026-12-05: citadel.com program page. Competition Apr 15-17, 2027; selected attendees notified week of Mar 1. Probably pick ONE of NYC/London; London is easier from Madrid if a GT student is allowed.",
       "pipeline": true,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed",
+      "dismissed_reason": "Alex 12/6: small challenges not worth flying back from Madrid"
     },
     {
       "id": "citadel-swe-forum-2027",
