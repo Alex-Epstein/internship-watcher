@@ -605,7 +605,9 @@
       "perks": "meals during the program competition day",
       "eligibility": "undergrads 18+ residing in Europe, expected graduation Dec 2028 to June 2030 (you qualify on grad date; residency means applying from Madrid)",
       "notes": "Alex filling 12/4. Eligibility: residing in Europe (official page), grad Dec 2028-Jun 2030, due Jan 29, notified Feb 5, London end of March. Apply/finalize after landing in Madrid Jan 20 to be honestly European-resident.",
-      "pipeline": true
+      "pipeline": true,
+      "status": "prepared",
+      "tracker_header": "Discover Citadel Securities EMEA 2027 (London, end of March) — PREPARED (2026-12-06)"
     },
     {
       "id": "hack-nation-global-ai-hackathon-8-2027",
@@ -700,7 +702,9 @@
       "prizes": "see page",
       "perks": "2 days: ML in trading, options theory, trading games, floor tour",
       "eligibility": "Bachelor's/Master's/PhD in CS/ML/EE/math/physics/stats; wants hands-on ML + research (EPIC, Polo fit)",
-      "notes": "Found 12/3. Review begins early 2027. Dates not posted."
+      "notes": "Found 12/3. Review begins early 2027. Dates not posted.",
+      "status": "prepared",
+      "tracker_header": "SIG Machine Learning Discovery Summit (NYC) — PREPARED, needs resume swap (2026-12-06)"
     },
     {
       "id": "sig-capital-markets-discovery-2027",
@@ -983,7 +987,9 @@
       "eligibility": "CS/CompE/EE or related STEM, graduation by June 2029, strong computer architecture, networking and systems foundations, available to intern or start in 2027. Fits his embedded/Jetson and systems background; the 2027 internship framing matters for his Fall 2027 hunt.",
       "notes": "Deep scout 2026-12-05: Optiver posting (Greenhouse 8948242002). Program Feb 18-19, 2027. Take-home project must be submitted by Jan 22, 2027, 11:59pm local. He would fly back from Madrid. Feeds 2027 roles, so it is not a Summer 2028 pipeline item.",
       "pipeline": false,
-      "always_show": true
+      "always_show": true,
+      "status": "dismissed",
+      "tracker_header": "Optiver QuantFocus Performance Research — SKIPPED (2026-12-06, leads to 2027 roles + take-home; Alex: no)"
     },
     {
       "id": "two-sigma-new-seekers-summit-2027",
