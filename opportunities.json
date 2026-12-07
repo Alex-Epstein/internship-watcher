@@ -1055,7 +1055,9 @@
       "notes": "Deep scout 2026-12-05: Palantir Lever posting. Live sessions two weeknights a week, 10-15 h/week. US evening sessions land late night in Madrid after Jan 20, so weigh that. Deadline is Dec 11, 2026.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed",
+      "dismissed_reason": "Alex not interested (2026-12-06)"
     },
     {
       "id": "citadel-conference-travel-grant",
