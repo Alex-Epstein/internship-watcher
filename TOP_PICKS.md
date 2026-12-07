@@ -1,34 +1,216 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 22 of 24 open roles. Rebuilt every sweep: 2026-12-07 01:58 UTC._
+_Quant / SWE / ML roles in target cities. 195 of 271 open roles. Rebuilt every sweep: 2026-12-07 11:42 UTC._
 
 Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
 
+## 🗽 NYC QUANT — apply first
+
+- [The Voleon Group — Software Engineer Intern](https://jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6/application?embed=true) — Berkeley, CA, NYC
+- [virtu — Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) 🇺🇸 — New York
+- [Squarepoint — Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) — London, Paris, New York, Singapore, Hong Kong
+- [DRW — Quantitative Research Intern](https://job-boards.greenhouse.io/drweng/jobs/7818540) ⚡elite — Chicago, IL, NYC
+- [Hudson River Trading — Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) ⚡elite — London, UK, NYC, Singapore
+- [Jane Street — Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) ⚡elite — NYC
+- [Jane Street — Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) ⚡elite — NYC
+- [Jump Trading — Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281) ⚡elite — Chicago; New York
+- [Jump Trading — Campus AI Research Engineer - Deep Learning (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052338) ⚡elite — Chicago; New York
+- [Jump Trading — Campus AI Research Engineer – Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351) ⚡elite — Chicago; New York
+- [Jump Trading — Campus Quantitative Researcher, UG/MS (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7982648) ⚡elite — Chicago; New York
+- [Jump Trading — Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7848371) ⚡elite — Chicago; New York
+- [point72 — Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) ⚡elite — New York
+- [point72 — Quantitative Research Intern](https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002) ⚡elite — New York, Seattle
+- [point72 — Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) ⚡elite — New York
+- [point72 — Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) ⚡elite — New York
+
+## 🗽 NYC (any role) — he wants NYC summer
+
+- [Amazon — Research Science Intern](https://amazon.jobs/en/jobs/10564602/2027-research-science-internship-united-states-phd-student-science-recruiting) — Cambridge, MA, Boston, MA, Seattle, WA, Santa Clara, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA
+- [Amazon — Robotics Applied Scientist 2 Intern - Robotics](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states) — Seattle, WA, North Reading, MA, NYC, Bellevue, WA, Sunnyvale, CA, Westborough, MA
+- [Amazon — Software Engineer Intern - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) — Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA
+- [Meta — Research Scientist Intern - AI Alignment](https://www.metacareers.com/jobs/2356892281747003) — Boston, MA, Seattle, WA, SF, Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - AI Core Machine Learning](https://www.metacareers.com/jobs/2725531314532977) — NYC
+- [Meta — Research Scientist Intern - AI Research - Speech & Audio](https://www.metacareers.com/jobs/1567168005156007) — Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces](https://www.metacareers.com/jobs/1436615821934863) — Burlingame, CA, Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - Central Applied Science](https://www.metacareers.com/jobs/1582569213186235) — Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - FAIR - Multimodal Foundations](https://www.metacareers.com/jobs/2322361288548512) — Boston, MA, SF, Menlo Park, CA, NYC, Bellevue, WA
+- [Meta — Research Scientist Intern - LLM Memory and Skills](https://www.metacareers.com/jobs/1676116714093186) — Seattle, WA, NYC, Bellevue, WA
+- [Meta — Research Scientist Intern - Multi-Agent Systems and Memory](https://www.metacareers.com/jobs/2615214025585454) — Seattle, WA, NYC, Bellevue, WA
+- [Meta — Research Scientist Intern - Multimodal Agentic Post-Training](https://www.metacareers.com/jobs/4748097332169551) — Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - PAR Safety Evals and Red Teaming](https://www.metacareers.com/jobs/1903232531024141) — Menlo Park, CA, NYC
+- [Meta — Research Scientist Intern - Physical Engineering AI](https://www.metacareers.com/jobs/1081255008061721) — Seattle, WA, NYC
+- [Meta — Research Scientist Intern - Ranking & Recommendations](https://www.metacareers.com/jobs/1625515955324134) — Menlo Park, CA, NYC, Bellevue, WA
+- [Meta — Software Engineer Intern](https://www.metacareers.com/jobs/1952991802037374) — Seattle, WA, Menlo Park, CA, NYC, Bellevue, WA
+- [Meta — Visiting Researcher Intern - AI Mentorship Program](https://www.metacareers.com/jobs/4529244430625751) — Seattle, WA, SF, Menlo Park, CA, NYC, Bellevue, WA
+- [Microsoft — Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156) — Redmond, WA, NYC
+- [Palantir — Forward Deployed Software Engineer Intern](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f/apply) — NYC
+- [Palantir — Forward Deployed Software Engineer Intern - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb/apply) — NYC
+- [Palantir — Forward Deployed Software Engineer Intern, Commercial (Summer 2027, grad Dec 2027 / Spring 2028)](https://jobs.lever.co/palantir/d5486403-c050-4920-b2e0-91b69b61ebb2) — New York, NY (multiple US)
+- [Palantir — Forward Deployed Software Engineer, Internship - France](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) — New York, NY
+- [Palantir — Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) — New York, NY
+- [Palantir — Forward Deployed Software Engineer, Internship - Warp Speed](https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb) — New York, NY
+- [Palantir — Privacy and Civil Liberties Software Engineer Intern](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b/apply) 🇺🇸 — NYC
+- [Palantir — Privacy and Civil Liberties Software Engineer, Internship](https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b) 🇺🇸 — New York, NY
+- [Palantir — Software Engineer Intern](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d/apply) — NYC
+- [Palantir — Software Engineer Intern - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743/apply) — NYC
+- [Palantir — Software Engineer Intern - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a/apply) — NYC
+- [Palantir — Software Engineer Intern - Defense Tech](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e/apply) 🇺🇸 — NYC
+- [Palantir — Software Engineer Intern - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13/apply) — NYC
+- [Palantir — Software Engineer Intern - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312/apply) — NYC
+- [Palantir — Software Engineer, Internship](https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d) — New York, NY
+- [Palantir — Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743) — New York, NY
+- [Palantir — Software Engineer, Internship - Data Connectors](https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a) — New York, NY
+- [Palantir — Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e) 🇺🇸 — New York, NY
+- [Palantir — Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3) — New York, NY
+- [Palantir — Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116) 🇺🇸 — New York, NY
+- [Palantir — Software Engineer, Internship - Query Engines](https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13) — New York, NY
+- [Palantir — Software Engineer, Internship - Sovereign AI Systems](https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312) — New York, NY
+- [Palantir — Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d) — New York, NY
+- [Palantir — Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333) — New York, NY
+- [Palantir — Year at Palantir - Software Engineer, Internship](https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329) — New York, NY
+- [ramp — Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) — New York, NY (HQ)
+- [ramp — Software Engineering Intern, Android](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) — New York, NY (HQ)
+- [ramp — Software Engineering Intern, Backend](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) — New York, NY (HQ)
+- [ramp — Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) — New York, NY (HQ)
+- [ramp — Software Engineering Intern, iOS](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) — New York, NY (HQ)
+
+## 🌆 CHICAGO QUANT
+
+- [TransMarket Group — DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) — Chicago, Illinois, United States
+- [Jump Trading — Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) ⚡elite — Chicago
+- [Jump Trading — Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) ⚡elite — Chicago
+- [Radix Trading — Quantitative Technologist (C++ Intern) ](https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002) ⚡elite — Chicago
+
 ## Quant elsewhere (other US / Europe)
 
-- [Quant SPA: Geneva Trading (open positions) — Page changed - check Quant SPA: Geneva Trading (open positions) (may mean applications opened)](https://www.genevatrading.com/careers-open-positions/)
-- [Quant SPA: Group One Trading — Page changed - check Quant SPA: Group One Trading (may mean applications opened)](https://www.grouponetrading.com/careers/)
-- [Quant SPA: Group One Trading — Page changed - check Quant SPA: Group One Trading (may mean applications opened)](https://group1.com/careers)
-- [Quant SPA: GTS — Page changed - check Quant SPA: GTS (may mean applications opened)](https://www.gtsx.com/careers)
-- [Quant SPA: GTS — Page changed - check Quant SPA: GTS (may mean applications opened)](https://gtsx.com/careers/)
-- [Quant SPA: Peak6 — Page changed - check Quant SPA: Peak6 (may mean applications opened)](https://peak6.com/careers/)
-- [Quant SPA: Wolverine Trading — Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)](https://www.wolve.com/careers)
-- [Quant SPA: Wolverine Trading — Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)](https://www.wolve.com/open-positions)
-- [Quant SPA: AQR Capital Management — Page changed - check Quant SPA: AQR Capital Management (may mean applications opened)](https://careers.aqr.com/jobs/department/university-jobs)
-- [Quant SPA: Bridgewater — Page changed - check Quant SPA: Bridgewater (may mean applications opened)](https://www.bridgewater.com/working-at-bridgewater)
-- [Quant SPA: Man AHL (Man Group) — Page changed - check Quant SPA: Man AHL (Man Group) (may mean applications opened)](https://www.man.com/careers)
-- [Quant SPA: Renaissance Technologies — Page changed - check Quant SPA: Renaissance Technologies (may mean applications opened)](https://www.rentec.com/Careers.action?jobs=true)
-- [Quant SPA: Squarepoint Capital — Page changed - check Quant SPA: Squarepoint Capital (may mean applications opened)](https://www.squarepoint-capital.com/early-careers)
-- [Quant SPA: Trexquant Investment — Page changed - check Quant SPA: Trexquant Investment (may mean applications opened)](https://trexquant.com/careers)
-- [Quant SPA: Verition Fund Management — Page changed - check Quant SPA: Verition Fund Management (may mean applications opened)](https://www.verition.com/)
-- [RSS: Google News – trading competition (students) — Baruch College Claims Two Top 10 Finishes at Traders@MIT Fall Intercollegiate Competition - Baruch News Center.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN0gwOXZEeWxlcnhRUVJkeFpFX0NfWnNRczc3TUFnTFJCOGlpemNPd2VnVjI2eFVsbE53R0htazZYLWhSMjNqZS1SYXpGYy1kT0ZkazhYWnFVTlV3amx5R05rM3h5SHdERFowX0syVjE2UDhXeHNoNUM1d1ktSlMyV0pBS3BCWFpZeU9oVVAxajhBN01GTi16QW05ei1XN2lpS094ZXpZUlRZSTU1X0VhbkdFalJCZVVFYUNTWXJwdEZiQWYxc24xdw?oc=5)
-- [RSS: Google News – trading competition (students) — Baruch College Dominates Traders@MIT Fall Intercollegiate Trading Competition - Baruch News Center.](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU1JmU0V1ZUVpYjh5Y3IzV29rZ1FpTjNRZzdRUVZUbk1XYmN5ZU1FSnA1YkpBSTBSS2g5UnRNVHpYbExnWVFJdlZZOGkzRnhfbGlSZXpabUwwN29vRUdVaE1DWlN5NWlRWkVUb2p3Q01KNTBZclI4bkdlM0ZwQmFRMjM4N0JKSlhLWjRTSDZtWklPNkU3ZU0wRU9uM0hvMVFONTBPOUJ4Nzg2cGUzZnBtYi1MUERfbGNWdkQ5Q3JoMENFYkpPZDBRaXRWdDdtNzlFbzJCb2RoOA?oc=5)
-- [Quant SPA: Cumberland (DRW) — Page changed - check Quant SPA: Cumberland (DRW) (may mean applications opened)](https://cumberland.io/careers/) ⚡elite
-- [Quant SPA: Headlands Tech — Page changed - check Quant SPA: Headlands Tech (may mean applications opened)](https://www.headlandstech.com/careers/) ⚡elite
+- [Geneva Trading (open positions) — Page changed - check Quant SPA: Geneva Trading (open positions) (may mean applications opened)](https://www.genevatrading.com/careers-open-positions/)
+- [Group One Trading — Page changed - check Quant SPA: Group One Trading (may mean applications opened)](https://www.grouponetrading.com/careers/)
+- [Group One Trading — Page changed - check Quant SPA: Group One Trading (may mean applications opened)](https://group1.com/careers)
+- [GTS — Page changed - check Quant SPA: GTS (may mean applications opened)](https://www.gtsx.com/careers)
+- [GTS — Page changed - check Quant SPA: GTS (may mean applications opened)](https://gtsx.com/careers/)
+- [Peak6 — Page changed - check Quant SPA: Peak6 (may mean applications opened)](https://peak6.com/careers/)
+- [Wolverine Trading — Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)](https://www.wolve.com/careers)
+- [Wolverine Trading — Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)](https://www.wolve.com/open-positions)
+- [AQR Capital Management — Page changed - check Quant SPA: AQR Capital Management (may mean applications opened)](https://careers.aqr.com/jobs/department/university-jobs)
+- [Bridgewater — Page changed - check Quant SPA: Bridgewater (may mean applications opened)](https://www.bridgewater.com/working-at-bridgewater)
+- [Man AHL (Man Group) — Page changed - check Quant SPA: Man AHL (Man Group) (may mean applications opened)](https://www.man.com/careers)
+- [Renaissance Technologies — Page changed - check Quant SPA: Renaissance Technologies (may mean applications opened)](https://www.rentec.com/Careers.action?jobs=true)
+- [Squarepoint Capital — Page changed - check Quant SPA: Squarepoint Capital (may mean applications opened)](https://www.squarepoint-capital.com/early-careers)
+- [Trexquant Investment — Page changed - check Quant SPA: Trexquant Investment (may mean applications opened)](https://trexquant.com/careers)
+- [Verition Fund Management — Page changed - check Quant SPA: Verition Fund Management (may mean applications opened)](https://www.verition.com/)
+- [Cumberland (DRW) — Page changed - check Quant SPA: Cumberland (DRW) (may mean applications opened)](https://cumberland.io/careers/) ⚡elite
+- [Headlands Tech — Page changed - check Quant SPA: Headlands Tech (may mean applications opened)](https://www.headlandstech.com/careers/) ⚡elite
+- [Susquehanna International Group — Machine Learning Research Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) ⚡elite — Bala Cynwyd, PA
 
 ## Other SWE / ML in target cities
 
-- [Amazon (AWS / Robotics / all) — Software Development Engineer Intern, AWS Database - 2027 (US)](https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) — Seattle, Washington, USA
-- [Databricks — Data Science Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) — Mountain View, California; San Francisco, California
-- [Databricks — Software Engineering Intern (2027)](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) — Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada
+- [Amazon — Applied Science Intern - Computer Vision](https://amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting) — Seattle, WA
+- [Amazon — Applied Scientist Intern - Automated Reasoning](https://amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning) — Seattle, WA
+- [Amazon — Data Engineer Intern](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) — Seattle, WA
+- [Amazon — Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) — Seattle, WA
+- [Amazon — Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, CA, San José Province, San José, Costa Rica
+- [Amazon — Software Development Engineer Intern](https://amazon.jobs/en/jobs/10593872/software-development-engineer) — Cupertino, CA
+- [Amazon — Software Development Engineer Intern - Robotics](https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027) — Seattle, WA, Nashville, TN, Austin, TX, North Reading, MA, Arlington County, Arlington, VA, Bellevue, WA, Westborough, MA
+- [Amazon — Software Development Engineer Intern - Summer](https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa) — Seattle, WA, Arlington County, Arlington, VA
+- [Amazon — Software Engineer Intern](https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa) — Redmond, WA
+- [Amazon — Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) — United States
+- [Amazon — Software Engineer Intern - Embedded Systems](https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa) — Redmond, WA, Northridge, LA
+- [Amazon — Software Engineer Intern - Embedded Systems](https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa) — United States
+- [Amazon (AWS / Robotics / all) — Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, San Jose, CRI
+- [Apple — Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships) — United States
+- [Databricks — Data Science Intern](https://boards.greenhouse.io/embed/job_app?token=6866538002) — SF, Mountain View, CA
+- [Meta — Battery Engineer Intern - Battery Systems Engineering](https://www.metacareers.com/jobs/1165674205921515) — Sunnyvale, CA
+- [Meta — Optical Engineering AI and Data Analytics Intern](https://www.metacareers.com/jobs/1851348099357899) — Sunnyvale, CA
+- [Meta — Production Systems Engineer Intern](https://www.metacareers.com/jobs/4536253699919879) — Menlo Park, CA
+- [Meta — Research Scientist Intern](https://www.metacareers.com/jobs/1510576574212840) — Menlo Park, CA
+- [Meta — Research Scientist Intern - 3D World Modeling - Robotics and Generative AI](https://www.metacareers.com/jobs/1839680137188723) — Burlingame, CA, Redmond, WA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - AI & Compute Foundation](https://www.metacareers.com/jobs/1866761794487684) — Menlo Park, CA
+- [Meta — Research Scientist Intern - AI & System Co-Design](https://www.metacareers.com/jobs/1062032900196411) — Menlo Park, CA
+- [Meta — Research Scientist Intern - AI Agents and Machine Learning](https://www.metacareers.com/jobs/1826604892017856) — Menlo Park, CA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - AI Agents for Autonomous Laboratories](https://www.metacareers.com/jobs/29481973694788756) — Redmond, WA
+- [Meta — Research Scientist Intern - AI Core Machine Learning](https://www.metacareers.com/jobs/1648122343381284) — Seattle, WA, Bellevue, WA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - AI Core Machine Learning](https://www.metacareers.com/jobs/2432079507324778) — Menlo Park, CA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - AI Maps](https://www.metacareers.com/jobs/2439439363131036) — Seattle, WA
+- [Meta — Research Scientist Intern - Ads Recommendations](https://www.metacareers.com/jobs/1691709792593561) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Agentic Robot Policy](https://www.metacareers.com/jobs/2145755106044175) — Redmond, WA
+- [Meta — Research Scientist Intern - Applied Perception Science](https://www.metacareers.com/jobs/1416472113892601) — Redmond, WA
+- [Meta — Research Scientist Intern - Audio - Machine Learning and Computer Vision](https://www.metacareers.com/jobs/2211974449401350) — Burlingame, CA, Redmond, WA
+- [Meta — Research Scientist Intern - Audio AI](https://www.metacareers.com/jobs/1160814043168431) — Menlo Park, CA, Bellevue, WA
+- [Meta — Research Scientist Intern - Audio Systems](https://www.metacareers.com/jobs/1100150399514897) — Sunnyvale, CA
+- [Meta — Research Scientist Intern - Computational Photography & Computer Vision](https://www.metacareers.com/jobs/1670489511324528) — Redmond, WA
+- [Meta — Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1789380188995838) — Menlo Park, CA, Bellevue, WA
+- [Meta — Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1126899676481179) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Diffractive Optics](https://www.metacareers.com/jobs/1158829233342350) — Redmond, WA
+- [Meta — Research Scientist Intern - Egocentric Vision-Language Models](https://www.metacareers.com/jobs/2067000203934229) — Redmond, WA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - Feed Recommendations](https://www.metacareers.com/jobs/29044546168568671) — Bellevue, WA
+- [Meta — Research Scientist Intern - Foundation Model Optimization](https://www.metacareers.com/jobs/997597222780035) — Burlingame, CA, Menlo Park, CA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - GenAI Safety](https://www.metacareers.com/jobs/993713283787464) — SF, Menlo Park, CA
+- [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2862704290847533) — Redmond, WA
+- [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2572072169967580) — Cambridge, MA, Burlingame, CA, Redmond, WA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
+- [Meta — Research Scientist Intern - Language and Agents](https://www.metacareers.com/jobs/2168438160696161) — Menlo Park, CA, Bellevue, WA
+- [Meta — Research Scientist Intern - ML Innovation for Products](https://www.metacareers.com/jobs/1060093353751700) — Menlo Park, CA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception](https://www.metacareers.com/jobs/1482835147112669) — Redmond, WA
+- [Meta — Research Scientist Intern - Meta Recommendation Systems - Core ML](https://www.metacareers.com/jobs/1023154190171838) — Seattle, WA, Menlo Park, CA, Bellevue, WA
+- [Meta — Research Scientist Intern - Monetization Ranking & AI Foundations](https://www.metacareers.com/jobs/1920724172670221) — Menlo Park, CA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - Multimodal Behavioral AI](https://www.metacareers.com/jobs/1428978125312655) — Redmond, WA
+- [Meta — Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science](https://www.metacareers.com/jobs/1141752241867684) — Redmond, WA
+- [Meta — Research Scientist Intern - Multimodal Generative AI and Robotics](https://www.metacareers.com/jobs/1139865145249047) — Redmond, WA, Sunnyvale, CA
+- [Meta — Research Scientist Intern - Multiple Teams](https://www.metacareers.com/jobs/1105933535765181) — Seattle, WA, Bellevue, WA
+- [Meta — Research Scientist Intern - Neural Representations Compression](https://www.metacareers.com/jobs/2368433610564528) — Redmond, WA
+- [Meta — Research Scientist Intern - On-Device AI Model Optimization](https://www.metacareers.com/jobs/4455569504707135) — Burlingame, CA, Menlo Park, CA
+- [Meta — Research Scientist Intern - Optical Metrology](https://www.metacareers.com/jobs/1454731929468335) — Redmond, WA
+- [Meta — Research Scientist Intern - Perception - Displays and Graphics](https://www.metacareers.com/jobs/1500136678656794) — Sunnyvale, CA
+- [Meta — Research Scientist Intern - Photorealistic Telepresence](https://www.metacareers.com/jobs/1358944629494375) — Redmond, WA, Pittsburgh, PA
+- [Meta — Research Scientist Intern - Physics-Grounded Multimodal Robot Learning](https://www.metacareers.com/jobs/994911809842621) — Redmond, WA
+- [Meta — Research Scientist Intern - Robotic Control Policy](https://www.metacareers.com/jobs/1872420890835857) — Redmond, WA
+- [Meta — Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/2586686598441521) — Redmond, WA
+- [Meta — Research Scientist Intern - Robotics Foundation Models - Agentic RL](https://www.metacareers.com/jobs/1414987577372371) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Robotics Sim-to-Real Learning](https://www.metacareers.com/jobs/2080894872740181) — Redmond, WA
+- [Meta — Research Scientist Intern - Search](https://www.metacareers.com/jobs/2171476533578976) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Smart Glasses in Wearables AI](https://www.metacareers.com/jobs/1584033410435097) — Burlingame, CA, Menlo Park, CA
+- [Meta — Research Scientist Intern - Spatial Audio Capture and Reproduction](https://www.metacareers.com/jobs/1674394627579563) — Redmond, WA
+- [Meta — Research Scientist Intern - Spatial Reasoning & Localization](https://www.metacareers.com/jobs/1218542847568705) — Boston, MA, Redmond, WA
+- [Meta — Research Scientist Intern - Spatial-temporal Consistent 4D Generation](https://www.metacareers.com/jobs/2357948038329505) — Redmond, WA
+- [Meta — Research Scientist Intern - Synthetic Data for Computer Use Agents](https://www.metacareers.com/jobs/1667187061776108) — Menlo Park, CA
+- [Meta — Research Scientist Intern - User Modeling and Reinforcement Learning](https://www.metacareers.com/jobs/1751935042548465) — Menlo Park, CA, Bellevue, WA
+- [Meta — Research Scientist Intern - VLM and Omni Model Post-Training](https://www.metacareers.com/jobs/2988199118196184) — Sunnyvale, CA
+- [Meta — Research Scientist Intern - Video Generation Self-Improvement](https://www.metacareers.com/jobs/29358420983776961) — Seattle, WA, Menlo Park, CA
+- [Meta — Research Scientist Intern - Video Recsys](https://www.metacareers.com/jobs/1553890293163197) — Menlo Park, CA
+- [Microsoft — Applied Scientist Intern](https://apply.careers.microsoft.com/careers/job/1970393557050150) — Redmond, WA
+- [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) — Redmond, WA, Mountain View, CA
+- [Microsoft — Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) — Redmond, WA
+- [Microsoft — Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) — Redmond, WA
+- [Microsoft — Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) — Redmond, WA, Hillsboro, OR
+- [Microsoft — Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) — Redmond, WA
+- [Microsoft — Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490) — Redmond, WA
+- [Microsoft — Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731) — Redmond, WA
+- [Microsoft — Research Intern - Machine Learning and Optimization](https://apply.careers.microsoft.com/careers/job/1970393557049981) — Redmond, WA
+- [Microsoft — Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502) — Cambridge, MA, Redmond, WA
+- [Microsoft — Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) — Cambridge, MA
+- [Microsoft — Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) — Redmond, WA
+- [Microsoft — Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079) — Redmond, WA
+- [Microsoft — Research Intern - Self-Improving & Secure AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557075136) — Redmond, WA
+- [NVIDIA — Research Intern - Efficient Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478) — Remote in USA, Santa Clara, CA
+- [Palantir — Forward Deployed Software Engineer Intern - US Government](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2/apply) — Washington, DC
+- [Palantir — Forward Deployed Software Engineer, Internship - US Government](https://jobs.lever.co/palantir/e6ff8bf2-135e-474d-ad37-24f490ae1dd2) — Washington, D.C.
+- [Palantir — Software Engineer Intern](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249/apply) — Denver, CO
+- [Palantir — Software Engineer Intern](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c/apply) — Palo Alto, CA
+- [Palantir — Software Engineer Intern](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0/apply) — Washington, DC
+- [Palantir — Software Engineer Intern - Connectivity Platform - Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e/apply) — Denver, CO
+- [Palantir — Software Engineer Intern - Defense Tech](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7/apply) 🇺🇸 — Washington, DC
+- [Palantir — Software Engineer Intern - Defense Tech](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d/apply) 🇺🇸 — Palo Alto, CA
+- [Palantir — Software Engineer, Internship](https://jobs.lever.co/palantir/373eb939-6f57-4836-8479-be79a5e07249) — Denver, CO
+- [Palantir — Software Engineer, Internship](https://jobs.lever.co/palantir/bdcfb29f-4f27-42de-933f-7f83a359b9f0) — Washington, D.C.
+- [Palantir — Software Engineer, Internship](https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c) — Palo Alto, CA
+- [Palantir — Software Engineer, Internship - Connectivity Platform and Product](https://jobs.lever.co/palantir/eb496d6a-a960-43d3-a09b-e3843052f54e) — Denver, CO
+- [Palantir — Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d) 🇺🇸 — Palo Alto, CA
+- [Palantir — Software Engineer, Internship - Defense Tech](https://jobs.lever.co/palantir/f17e98d0-046a-4e6e-9d65-ed0b12dd0ff7) 🇺🇸 — Washington, D.C.
+- [Palantir — Software Engineer, Internship - Infrastructure](https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4) — Palo Alto, CA
+- [Palantir — Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1) 🇺🇸 — Seattle, WA
+- [Palantir — Software Engineer, Internship - Production Infrastructure](https://jobs.lever.co/palantir/3ab9e715-1ea9-4c6c-ad50-7340eac14e86) 🇺🇸 — Washington, D.C.
+- [Palantir — Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial](https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3) — Chicago, IL
+- [Palantir — Year at Palantir - Forward Deployed Software Engineer, Internship - USG](https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019) — Washington, D.C.
+- [Uber — Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922) — Seattle, WA, SF, Sunnyvale, CA
