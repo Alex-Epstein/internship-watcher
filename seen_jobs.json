@@ -18224,5 +18224,45 @@
   },
   "alertbase::rolekey2::sweep": {
     "at": "2026-12-08"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
+    "title": "UX Research INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114188"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557114913": {
+    "title": "Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557027378": {
+    "title": "Research Intern - Brain-Computer Interfaces",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557027326": {
+    "title": "Research Intern - Audio and Acoustics",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557114188": {
+    "title": "Microsoft: UX Research INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114188",
+    "seen": "2026-12-08",
+    "held": "undated"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557114913": {
+    "title": "Microsoft: Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+    "seen": "2026-12-08",
+    "held": "undated"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557027378": {
+    "title": "Microsoft: Research Intern - Brain-Computer Interfaces",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027378",
+    "seen": "2026-12-08",
+    "held": "undated"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557027326": {
+    "title": "Microsoft: Research Intern - Audio and Acoustics",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
+    "seen": "2026-12-08",
+    "held": "undated"
   }
 }
