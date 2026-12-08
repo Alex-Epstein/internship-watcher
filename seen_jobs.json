@@ -13714,8 +13714,8 @@
     "title": "Event: GT Arts / Ferst Center"
   },
   "alertpw::https://news.gatech.edu/daily-digest": {
-    "h": "3ccadb6e4e2b36ad",
-    "sent": "",
+    "h": "bf9455ebaa195b10",
+    "sent": "2026-12-08",
     "title": "Event: GT Daily Digest"
   },
   "alertpw::https://atlantatechvillage.com/events/": {
@@ -14481,7 +14481,7 @@
     "title": "Competition: WorldQuant BRAIN"
   },
   "alertpw::https://quantvault.org/quant-early-insight-programs-2027.html": {
-    "h": "1b71ba535b3aa863",
+    "h": "48ad2d239ace240f",
     "sent": "2026-12-08",
     "title": "Program: QuantVault early insight programs 2027"
   },
@@ -18264,5 +18264,15 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557027326",
     "seen": "2026-12-08",
     "held": "undated"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8968129002": {
+    "title": "Portal Sydney 2027 - Software Engineering",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8968129002",
+    "held": "region"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8968126002": {
+    "title": "Portal Sydney 2027 - Trading & Research",
+    "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8968126002",
+    "held": "region"
   }
 }
