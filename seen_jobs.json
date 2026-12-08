@@ -13584,8 +13584,8 @@
     "title": "Event: Stevens HFT Competition"
   },
   "alertpw::https://traders.mit.edu/competition": {
-    "h": "1edc29447504067f",
-    "sent": "",
+    "h": "57fd17e24f158fb7",
+    "sent": "2026-12-08",
     "title": "Event: Traders@MIT competition"
   },
   "alertpw::https://midwesttrading.uchicago.edu/competition.html": {
@@ -14373,27 +14373,47 @@
   },
   "alertbase::boards::prog": {
     "ids": [
+      "ashby:applied",
       "ashby:cohere",
+      "ashby:mistral.ai",
       "ashby:notion",
       "ashby:old-mission-capital",
       "ashby:openai",
+      "ashby:perplexity",
       "ashby:plaid",
       "ashby:ramp",
       "ashby:sierra",
+      "ashby:snowflake",
       "ashby:voleon",
+      "avature:https://careers.twosigma.com/careers/openroles",
+      "deshaw:https://www.deshaw.com/careers",
+      "eightfold:explore.jobs.netflix.net",
+      "eightfold:mlp.eightfold.ai",
       "greenhouse:3redpartners",
+      "greenhouse:airbnb",
       "greenhouse:akunacapital",
       "greenhouse:akunacapitalevents",
+      "greenhouse:akunacapitaloci",
       "greenhouse:andurilindustries",
       "greenhouse:anthropic",
       "greenhouse:aqr",
       "greenhouse:bridgewater89",
+      "greenhouse:bridgewatercampusrecruiting",
+      "greenhouse:bwaltpostings",
       "greenhouse:chicagotrading",
       "greenhouse:chicagotradingcampus",
+      "greenhouse:coinbase",
+      "greenhouse:ctccampusboard",
       "greenhouse:databricks",
+      "greenhouse:davinciderivatives",
+      "greenhouse:doordashusa",
       "greenhouse:drweng",
+      "greenhouse:drwuniversityjobs",
       "greenhouse:dvtrading",
+      "greenhouse:emergingtalent",
       "greenhouse:exoduspoint",
+      "greenhouse:figma",
+      "greenhouse:figureai",
       "greenhouse:fiveringsevents",
       "greenhouse:fiveringsllc",
       "greenhouse:flowtraders",
@@ -14402,34 +14422,53 @@
       "greenhouse:hrtcampus",
       "greenhouse:hrttalentcommunity",
       "greenhouse:imc",
+      "greenhouse:instacart",
       "greenhouse:janestreet",
       "greenhouse:janestreetevents",
       "greenhouse:jshiddenevents",
       "greenhouse:jumptrading",
+      "greenhouse:lyft",
       "greenhouse:mangroup",
+      "greenhouse:mavensecuritiesevents",
+      "greenhouse:mavensecuritiesholdingltd",
       "greenhouse:optiverprivate",
       "greenhouse:optiverus",
       "greenhouse:optiveruscampusevents",
       "greenhouse:pdtpartners",
+      "greenhouse:pinterest",
       "greenhouse:point72",
       "greenhouse:quberesearchandtechnologies",
       "greenhouse:radixuniversity",
+      "greenhouse:roblox",
       "greenhouse:scaleai",
       "greenhouse:schonfeld",
+      "greenhouse:spacex",
       "greenhouse:squarepointcapital",
+      "greenhouse:stripe",
       "greenhouse:towerresearchcapital",
       "greenhouse:transmarketgroup",
+      "greenhouse:vaticlabs",
+      "greenhouse:veritiongroupllc",
+      "greenhouse:veritiongroupllcinternships",
       "greenhouse:virtu",
       "greenhouse:walleyecapital",
       "greenhouse:walleyecapital-external-students",
+      "greenhouse:waymo",
       "greenhouse:wehrtyou",
       "greenhouse:worldquant",
       "greenhouse:xtxmarketstechnologies",
+      "greenhouse:xtxmarketstechnologiesprivate",
+      "icims:careers-gtsx.icims.com",
       "lever:belvederetrading",
       "lever:palantir",
-      "sig:https://careers.sig.com/api/jobs"
+      "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com",
+      "pinpoint:wolve",
+      "sig:https://careers.sig.com/api/jobs",
+      "smartrecruiters:linkedin3",
+      "workable:huggingface",
+      "workable:trexquant"
     ],
-    "at": "2026-12-07"
+    "at": "2026-12-08"
   },
   "alertpw::https://prosperity.imc.com/": {
     "h": "a8d747931790dede",
@@ -14442,8 +14481,8 @@
     "title": "Competition: WorldQuant BRAIN"
   },
   "alertpw::https://quantvault.org/quant-early-insight-programs-2027.html": {
-    "h": "07db9fc640082c9a",
-    "sent": "",
+    "h": "f96e2e793d7c487c",
+    "sent": "2026-12-08",
     "title": "Program: QuantVault early insight programs 2027"
   },
   "alert::hack::dp::32308": {
@@ -14451,7 +14490,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-07"
+    "at": "2026-12-08"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -15820,25 +15859,33 @@
       "amazon:amazon (aws / robotics / all)",
       "apple_jobs:big tech: apple (internships team, us)",
       "ashby:anyscale",
+      "ashby:applied",
       "ashby:cohere",
       "ashby:keyrock",
       "ashby:kleinerperkinsfellows",
+      "ashby:mistral.ai",
       "ashby:modal",
       "ashby:notion",
       "ashby:old-mission-capital",
       "ashby:onechronos",
       "ashby:openai",
+      "ashby:perplexity",
       "ashby:plaid",
       "ashby:polymarket",
       "ashby:ramp",
       "ashby:sierra",
       "ashby:smarkets",
+      "ashby:snowflake",
       "ashby:talos-trading",
       "ashby:tyba",
       "ashby:uniswap",
       "ashby:voleon",
       "ashby:wincent",
       "autodiscover:auto-discover (all boards found in trackers)",
+      "avature:https://careers.twosigma.com/careers/openroles",
+      "deshaw:https://www.deshaw.com/careers",
+      "eightfold:explore.jobs.netflix.net",
+      "eightfold:mlp.eightfold.ai",
       "github_json:https://raw.githubusercontent.com/simplifyjobs/summer2027-internships/dev/.github/scripts/listings.json",
       "github_json:https://raw.githubusercontent.com/vanshb03/summer2027-internships/dev/.github/scripts/listings.json",
       "github_md:https://raw.githubusercontent.com/jose-gael-cruz-lopez/underclassmen-opportunities/main/readme.md",
@@ -15848,8 +15895,10 @@
       "github_md:https://raw.githubusercontent.com/zapplyjobs/underclassmen-internships/main/readme.md",
       "google_careers:big tech: google (careers search, us interns)",
       "greenhouse:3redpartners",
+      "greenhouse:airbnb",
       "greenhouse:akunacapital",
       "greenhouse:akunacapitalevents",
+      "greenhouse:akunacapitaloci",
       "greenhouse:alpaca",
       "greenhouse:amperon",
       "greenhouse:andurilindustries",
@@ -15863,22 +15912,31 @@
       "greenhouse:bracebridgecapital",
       "greenhouse:brex",
       "greenhouse:bridgewater89",
+      "greenhouse:bridgewatercampusrecruiting",
+      "greenhouse:bwaltpostings",
       "greenhouse:capstoneinvestmentadvisors",
       "greenhouse:cfm",
       "greenhouse:chicagotrading",
       "greenhouse:chicagotradingcampus",
       "greenhouse:clearstreet",
+      "greenhouse:coinbase",
       "greenhouse:crabel",
+      "greenhouse:ctccampusboard",
       "greenhouse:databento",
       "greenhouse:databricks",
       "greenhouse:davinciderivatives",
+      "greenhouse:doordashusa",
       "greenhouse:drivewealth",
       "greenhouse:drweng",
+      "greenhouse:drwuniversityjobs",
       "greenhouse:dvtrading",
+      "greenhouse:emergingtalent",
       "greenhouse:engelhart",
       "greenhouse:engineersgate",
       "greenhouse:exoduspoint",
       "greenhouse:falconx",
+      "greenhouse:figma",
+      "greenhouse:figureai",
       "greenhouse:fiveringsevents",
       "greenhouse:fiveringsllc",
       "greenhouse:flowtraders",
@@ -15898,14 +15956,17 @@
       "greenhouse:hrttalentcommunity",
       "greenhouse:iex",
       "greenhouse:imc",
+      "greenhouse:instacart",
       "greenhouse:janestreet",
       "greenhouse:janestreetevents",
       "greenhouse:jshiddenevents",
       "greenhouse:jumptrading",
       "greenhouse:laurioncapitalmanagement",
+      "greenhouse:lyft",
       "greenhouse:mako",
       "greenhouse:mangroup",
       "greenhouse:marshallwace",
+      "greenhouse:mavensecuritiesevents",
       "greenhouse:mavensecuritiesholdingltd",
       "greenhouse:maverickderivatives",
       "greenhouse:memx",
@@ -15916,18 +15977,22 @@
       "greenhouse:oxam",
       "greenhouse:pdtpartners",
       "greenhouse:picoquantitativetrading",
+      "greenhouse:pinterest",
       "greenhouse:point72",
       "greenhouse:quadraturecapital",
       "greenhouse:quantbot-technologies",
       "greenhouse:quberesearchandtechnologies",
       "greenhouse:radixuniversity",
       "greenhouse:robinhood",
+      "greenhouse:roblox",
       "greenhouse:scaleai",
       "greenhouse:schonfeld",
       "greenhouse:sevenresearch",
       "greenhouse:simplextrading",
+      "greenhouse:spacex",
       "greenhouse:spearmintenergy",
       "greenhouse:squarepointcapital",
+      "greenhouse:stripe",
       "greenhouse:tanius",
       "greenhouse:tastytrade",
       "greenhouse:towerresearchcapital",
@@ -15937,17 +16002,22 @@
       "greenhouse:tudorgroup",
       "greenhouse:vaticlabs",
       "greenhouse:vercel",
+      "greenhouse:veritiongroupllc",
+      "greenhouse:veritiongroupllcinternships",
       "greenhouse:virtu",
       "greenhouse:voloridgeinvestmentmanagement",
       "greenhouse:walleyecapital",
       "greenhouse:walleyecapital-external-students",
+      "greenhouse:waymo",
       "greenhouse:wehrtyou",
       "greenhouse:weissassetmanagement",
       "greenhouse:winton",
       "greenhouse:worldquant",
       "greenhouse:xantium",
       "greenhouse:xtxmarketstechnologies",
+      "greenhouse:xtxmarketstechnologiesprivate",
       "greenhouse:yesenergy",
+      "icims:careers-gtsx.icims.com",
       "lever:ambergroup",
       "lever:anchorage",
       "lever:ansatzcapital",
@@ -15962,6 +16032,7 @@
       "lever:wintermute-trading",
       "nuft:https://raw.githubusercontent.com/northwesternfintech/2027quantinternships/main/readme.md",
       "openquant:https://openquant.co/?level=internship",
+      "oracle_hcm:iaziqy.fa.ocs.oraclecloud.com",
       "pagewatch:http://www.elmagincapital.com/careers",
       "pagewatch:http://www.marquettepartnersholdingsllc.com/",
       "pagewatch:http://www.xo-energy.com/jobs",
@@ -16095,7 +16166,9 @@
       "pagewatch:https://www.wolve.com/open-positions",
       "pagewatch:https://www.xbto.com/careers",
       "pagewatch:https://www3.teainc.org/careers/",
+      "pinpoint:wolve",
       "sig:https://careers.sig.com/api/jobs",
+      "smartrecruiters:linkedin3",
       "usajobs:usajobs (nasa / doe labs / nsa / federal research)",
       "workable:bestex-research",
       "workable:bmlltech",
@@ -16103,12 +16176,15 @@
       "workable:chimera-securities-llc",
       "workable:eagle-seven",
       "workable:habitat-energy",
+      "workable:huggingface",
       "workable:numerai",
       "workable:onyx-capital-group",
       "workable:tibra",
-      "workable:universa"
+      "workable:trexquant",
+      "workable:universa",
+      "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-07"
+    "at": "2026-12-08"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -16985,5 +17061,531 @@
     "url": "https://www.amazon.jobs/jobs/10529525/apply",
     "seen": "2026-12-07",
     "baseline": true
+  },
+  "alert::prog::https://careers.sig.com/jobs/11571?lang=en-us": {
+    "title": "Discovery Event:  High School + First Year College Students (Virtual)",
+    "url": "https://careers.sig.com/jobs/11571?lang=en-us"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/doordashusa/jobs/7848317": {
+    "title": "AI Research Fellowship, (Summer and Fall 2026)",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317"
+  },
+  "alert::prog::https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004": {
+    "title": "Product Builder, AI Insights",
+    "url": "https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004"
+  },
+  "alert::prog::https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002": {
+    "title": "Gestionnaire de Programme Matériel, Lyft Solutions Urbaines",
+    "url": "https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002"
+  },
+  "alert::prog::https://jobs.ashbyhq.com/perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8": {
+    "title": "Perplexity Research Fellowship",
+    "url": "https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8"
+  },
+  "alert::prog::https://www.deshaw.com/careers/rotational-associates-program-6020": {
+    "title": "Rotational Associates Program",
+    "url": "https://www.deshaw.com/careers/rotational-associates-program-6020"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/mavensecuritiesevents/jobs/7686243": {
+    "title": "Summer Work Experience Programme - Register Your Interest",
+    "url": "https://job-boards.greenhouse.io/mavensecuritiesevents/jobs/7686243"
+  },
+  "alert::opp::citadel-securities-emea-quant-invitational-2027": {
+    "title": "Citadel Securities EMEA Quant Invitational (London, mid-April 2027)",
+    "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-citadel-securities-quant-invitational/"
+  },
+  "alert::opp::sig-discovery-tse-dublin-2027": {
+    "title": "SIG Discovery Programme: Trading System Engineer (Dublin, 2027)",
+    "url": "https://careers.sig.com/jobs/14291?lang=en-us"
+  },
+  "alert::hack::dp::32319": {
+    "title": "ForgeHacks December 2026",
+    "url": "https://forgehacks-december-2026.devpost.com/"
+  },
+  "alert::role::greenhouse:5151577007": {
+    "title": "TransMarket Group: DevOps/SRE Intern",
+    "url": "https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10619929": {
+    "title": "Amazon (AWS / Robotics / all): Data Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10617199": {
+    "title": "Amazon (AWS / Robotics / all): Software Dev Engineer Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10615252": {
+    "title": "Amazon (AWS / Robotics / all): Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10615251": {
+    "title": "Amazon (AWS / Robotics / all): Security & Loss Prevention Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10615251/security-loss-prevention-intern",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10596307": {
+    "title": "Amazon (AWS / Robotics / all): Program Manager Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10596307/program-manager-intern-aws-cloud-logistics",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10587087": {
+    "title": "Amazon (AWS / Robotics / all): System Development Engineer Intern/Co-op, ROBOTICS -  2027",
+    "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10587269": {
+    "title": "Amazon (AWS / Robotics / all): Infrastructure Partner Management Intern, AWS Infrastructure Services",
+    "url": "https://www.amazon.jobs/en/jobs/10587269/infrastructure-partner-management-intern-aws-infrastructure-services",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10585775": {
+    "title": "Amazon (AWS / Robotics / all): Associate Delivery Consultant Intern, National Security, AWS Professional Services",
+    "url": "https://www.amazon.jobs/en/jobs/10585775/associate-delivery-consultant-intern-national-security-aws-professional-services",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10579407": {
+    "title": "Amazon (AWS / Robotics / all): Control Engineer Intern, AWS Data Center Controls Deployment & Services team",
+    "url": "https://www.amazon.jobs/en/jobs/10579407/control-engineer-intern-aws-data-center-controls-deployment-services-team",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10574927": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Intern, Amazon University Talent Acquisition ",
+    "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10555877": {
+    "title": "Amazon (AWS / Robotics / all): Transportation Management Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10555877/transportation-management-intern-aws-cloud-logistics",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10555878": {
+    "title": "Amazon (AWS / Robotics / all): Program Manager Intern, AWS Cloud Logistics",
+    "url": "https://www.amazon.jobs/en/jobs/10555878/program-manager-intern-aws-cloud-logistics",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10551506": {
+    "title": "Amazon (AWS / Robotics / all): DC Security Specialist Intern, DC Security",
+    "url": "https://www.amazon.jobs/en/jobs/10551506/dc-security-specialist-intern-dc-security",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10536817": {
+    "title": "Amazon (AWS / Robotics / all): Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10535282": {
+    "title": "Amazon (AWS / Robotics / all): Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
+    "url": "https://www.amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10529525": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
+    "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10507775": {
+    "title": "Amazon (AWS / Robotics / all): Data Center Infrastructure Engineering Intern, Colocation Regional Engineering",
+    "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:3139827": {
+    "title": "Amazon (AWS / Robotics / all): Software Development Engineer Internship - Vaga para mulheres, IES- LATECH",
+    "url": "https://www.amazon.jobs/en/jobs/3139827/software-development-engineer-internship-vaga-para-mulheres-ies-latech",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:7848317": {
+    "title": "DoorDash: AI Research Fellowship Intern",
+    "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7848317",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8498547002": {
+    "title": "Jane Street: Quantitative Researcher Intern",
+    "url": "https://job-boards.greenhouse.io/janestreet/jobs/8498547002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:7818540": {
+    "title": "DRW: Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/drweng/jobs/7818540",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8631973002": {
+    "title": "Jane Street: Data Engineering Intern",
+    "url": "https://job-boards.greenhouse.io/janestreet/jobs/8631973002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10552937": {
+    "title": "Amazon: Software Development Engineer Intern - Summer",
+    "url": "https://amazon.jobs/en/jobs/10552937/software-development-engineer-internship-summer-2027-usa",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10571374": {
+    "title": "Amazon: Software Engineer Intern - Embedded Systems",
+    "url": "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10553907": {
+    "title": "Amazon: Data Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10578090": {
+    "title": "Amazon: Hardware Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:4744402005": {
+    "title": "Scale AI: Safety Research Scholar Intern",
+    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4744402005",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:6866538002": {
+    "title": "Databricks: Data Science Intern",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=6866538002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10517535": {
+    "title": "Amazon: ASIC Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10558918": {
+    "title": "Amazon: ASIC Engineer Early Career Intern",
+    "url": "https://amazon.jobs/en/jobs/10558918/asic-engineer-i-annapurna-labs-early-career-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10564601": {
+    "title": "Amazon: Applied Science Intern - Computer Vision",
+    "url": "https://amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10564602": {
+    "title": "Amazon: Research Science Intern",
+    "url": "https://amazon.jobs/en/jobs/10564602/2027-research-science-internship-united-states-phd-student-science-recruiting",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10556927": {
+    "title": "Amazon: Data Science Intern",
+    "url": "https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10564599": {
+    "title": "Amazon: Frontier AI & Robotics Intern - Undergraduate",
+    "url": "https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10552930": {
+    "title": "Amazon: Applied Scientist Intern - Automated Reasoning",
+    "url": "https://amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10565667": {
+    "title": "Amazon: Software Engineer Intern - AWS Database",
+    "url": "https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10567914": {
+    "title": "Amazon: Software Engineer Intern - Embedded Systems",
+    "url": "https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10587999": {
+    "title": "Amazon: Software Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10593521": {
+    "title": "Amazon: Software Engineer Intern - Machine Learning/Automated Reasoning",
+    "url": "https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10593872": {
+    "title": "Amazon: Software Development Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10593872/software-development-engineer",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8927083002": {
+    "title": "Jane Street: Formal Methods Research and Development Intern",
+    "url": "https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10604778": {
+    "title": "Amazon: Robotics Applied Scientist 2 Intern - Robotics",
+    "url": "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::amazon:10609992": {
+    "title": "Amazon: Front-End Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8059845": {
+    "title": "Hudson River Trading: Algorithm Developer Intern - Quant Research & Trading",
+    "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::metacareers.com/jobs/1788979895518004": {
+    "title": "Meta: Embodied AI Intern - Advanced Manufacturing",
+    "url": "https://www.metacareers.com/jobs/1788979895518004",
+    "seen": "2026-12-08",
+    "held": "undated"
+  },
+  "alert::role::greenhouse:5242196007": {
+    "title": "Geneva Trading: Python Developer Intern",
+    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242196007",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:5242246007": {
+    "title": "Geneva Trading: Systems Support Analyst Intern",
+    "url": "https://job-boards.greenhouse.io/genevatrading/jobs/5242246007",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8052338": {
+    "title": "Jump Trading: Campus AI Research Engineer - Deep Learning (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052338",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8052281": {
+    "title": "Jump Trading: Campus AI Research Engineer (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052281",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8052351": {
+    "title": "Jump Trading: Campus AI Research Engineer – Research Automation (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8052351",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8002998": {
+    "title": "Jump Trading: Campus Data Engineer (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8002998",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8007788": {
+    "title": "Jump Trading: Campus Systems Engineer (Intern)",
+    "url": "https://www.jumptrading.com/hr/job?gh_jid=8007788",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8937917002": {
+    "title": "Bridgewater: 2028 Investment Associate Intern",
+    "url": "https://job-boards.greenhouse.io/bridgewater89/jobs/8937917002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:7302611002": {
+    "title": "Point72 / Cubist: Machine Learning Researcher - Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:7297667002": {
+    "title": "Point72 / Cubist: Quantitative Research Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7297667002?gh_jid=7297667002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8018862002": {
+    "title": "Point72 / Cubist: Quantitative Research Intern (NLP)",
+    "url": "https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:7297666002": {
+    "title": "Point72 / Cubist: Quantitative Software Developer Intern",
+    "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:243853": {
+    "title": "Squarepoint: Intern Quant Researcher",
+    "url": "https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:5827302002": {
+    "title": "Virtu: Internship - Trading Operations Analyst",
+    "url": "https://job-boards.greenhouse.io/virtu/jobs/5827302002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:4069460006": {
+    "title": "WorldQuant: Data Science Intern",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4069460006",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:4084570006": {
+    "title": "WorldQuant: Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4084570006",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:4576493": {
+    "title": "HRT (talent community): FPGA Verification and Developer (Internships and Campus Full-time)",
+    "url": "https://job-boards.greenhouse.io/hrttalentcommunity/jobs/4576493",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8500265002": {
+    "title": "Radix Trading: Quantitative Technologist (C++ Intern) ",
+    "url": "https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002",
+    "seen": "2026-12-08",
+    "baseline": true,
+    "migrated": true
+  },
+  "alert::role::greenhouse:8128745": {
+    "title": "Stripe: Software Engineer, Intern (Summer)",
+    "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alert::role::greenhouse:8443043": {
+    "title": "Pinterest: Software Engineer Intern, AI Enablement (USA)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alert::role::greenhouse:8140217": {
+    "title": "Pinterest: UX Quantitative Research Intern (USA)",
+    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alert::role::greenhouse:8779957002": {
+    "title": "Bridgewater: 2028 Investment Associate Intern",
+    "url": "https://job-boards.greenhouse.io/bridgewatercampusrecruiting/jobs/8779957002",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alert::role::greenhouse:8916615002": {
+    "title": "Bridgewater: 2028 Investment Associate Intern - Hackathon Immersion",
+    "url": "https://job-boards.greenhouse.io/bridgewatercampusrecruiting/jobs/8916615002",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alert::role::greenhouse:8916612002": {
+    "title": "Bridgewater: 2028 Investment Associate Intern - Macro Research in Markets Immersion",
+    "url": "https://job-boards.greenhouse.io/bridgewatercampusrecruiting/jobs/8916612002",
+    "seen": "2026-12-08",
+    "baseline": true
+  },
+  "alertbase::rolekey2::fast": {
+    "at": "2026-12-08"
   }
 }
