@@ -3,8 +3,14 @@
 **CURRENT MODE (2026-12-06): every cycle from Fall 2027 through Fall 2028.**
 Targets: Summer 2028 internships (tier-1 quant first), a Spring 2028 big-tech
 co-op, and off-cycle internships (Fall 2027, Winter/Spring 2028, Fall 2028),
-which are a top strategy for him (Citadel offered a Fall 2027 interview). He
-graduates May 2029.
+which are a top strategy. The user graduates May 2029 (`filters.profile`).
+
+**This repo is PUBLIC (and forked).** Read the private, gitignored
+`recruiting/CLAUDE-PRIVATE-CONTEXT.md` at the start of every session: the
+user's background, schedule and application history live there, not here.
+Keep personal details (identity, clearance, GPA, schedule, offers, application
+status prose) out of every tracked file, commit messages included.
+
 1. **Hourly role sweep, narrowed to top firms (quant + big tech) and the target
    cycles.** Driven by `top_firms_only` + `target_cycle_only` /
    `target_cycle.terms` in `config.json → filters` (`fall_2027_only` is now
@@ -14,7 +20,7 @@ graduates May 2029.
    `[-N not-target-cycle]` per source; doubtful keeps are logged in
    `NOTE_COUNTS` ("Kept but doubtful"). Competition/program sources are
    skipped here since the digest covers them.
-2. **Phone pushes** (the channel he reads): one urgent (ntfy priority 5) push
+2. **Phone pushes** (the channel the user reads): one urgent (ntfy priority 5) push
    per new top-firm or big-tech role, short title like "OPEN: Citadel SWE
    Intern Fall 2028", tapping opens the posting (see "Phone alerts"). The
    same urgent set also goes to a Discord webhook (2026-12-08).
@@ -23,8 +29,8 @@ graduates May 2029.
 
 **The target-cycle gate (`_target_cycle`)**, accepted terms in
 `target_cycle.terms` (fall 2027, winter 2028, spring 2028, summer 2028, fall
-2028; Spring/Winter 2027 left out because those are Jan-May 2027 starts and he
-is in Madrid). In order:
+2028; Spring/Winter 2027 left out because those are Jan-May 2027 starts, not
+a target). In order:
 a. A title that names a season+year IS that term ("Summer 2027 SWE Intern"
    whose JD mentions a 2028 return offer is dropped; "Summer 2027 & 2028"
    passes). A bare year counts when its summer is a target (2028), or with
@@ -90,9 +96,9 @@ Summer 2027 internship opens in CS / math / quant / AI / ML / CV / defense.
 
 ## Opportunities digest — Wed + Sun (the live feature)
 
-Cron `0 14 * * 0,3` → `DIGEST_MODE=1` → `send_weekly_digest()`. Alex's rule
-(2026-09-02): **every send is the COMPLETE current list**, not a diff — he pastes
-it into an AI and asks what's best, so he never has to open an older email.
+Cron `0 14 * * 0,3` → `DIGEST_MODE=1` → `send_weekly_digest()`. The user's rule
+(2026-09-02): **every send is the COMPLETE current list**, not a diff. The user
+pastes it into an AI and asks what's best, so no older email is ever needed.
 Twice weekly because rolling-acceptance events (Cornell Trading Comp etc.) need
 pouncing on. Sections, in order:
 1. **NEW since last send** — new `opportunities.json` entries, watched pages
@@ -100,10 +106,11 @@ pouncing on. Sections, in order:
 2. **Everything currently open** — every entry in `opportunities.json` whose
    deadline/event hasn't passed, sorted by deadline, "closing ≤10d" pulled out.
    **In-person spring entries are hidden** (`filters.hide_seasons=["spring"]`,
-   `_hidden_season()`): he's in Madrid Jan–May 2027. Online spring stays.
+   `_hidden_season()`): in-person entries outside the `filters.whereabouts`
+   region for their date are hidden. Online spring stays.
 3. **Discovery feed** — new items from `ats: "rss"` sources (Google News query
    feeds, Reddit r/quant, HN) via `fetch_rss()`, keyword-gated by
-   `watch_keywords`. Unverified; he/Claude promote good ones into
+   `watch_keywords`. Unverified; the user or Claude promote good ones into
    `opportunities.json`. First read of a feed is a silent baseline
    (`rssfeed::<url>` marker) so a new feed can't flood.
 4. **Programs & events on firm job boards** — `sweep_firm_programs()` polls
@@ -114,7 +121,7 @@ pouncing on. Sections, in order:
    Development Intensive Program" ($2k + travel + housing) was polled hourly
    and *dropped* — no "intern" in the title and not Fall 2027 — while the digest
    never looked at boards at all. Programs posted as job reqs fell between both
-   systems. Alex found it on LinkedIn.
+   systems. The user found it on LinkedIn.
    **Event boards (2026-12-07):** firms keep separate Greenhouse boards just for
    programs: `jshiddenevents` (Jane Street, 13 live: FTTP, INSIGHT, SEE,
    BRIDGE...), `janestreetevents`, `fiveringsevents`, `optiveruscampusevents`,
@@ -126,30 +133,30 @@ pouncing on. Sections, in order:
    `company` field sets the display name; `apply_url` is where the push opens.
    SIG's "Discovery Program" category is trusted the same way (`program` flag).
    Programs are also listed at the top of OPEN_ROLES.md.
-0. **⭐ Your top 5 right now** (2026-11-05, Alex: "I never open it; make it so I
+0. **⭐ Your top 5 right now** (2026-11-05, the user: "I never open it; make it so I
    can't miss the good stuff"). `_rank_candidates()` unifies every visible item
    (curated opps, firm programs, Devpost, MLH) and scores: kind base (in-person
    hackathon 45–50, firm program 40–45, trading comp 45, online hackathon 15,
    fellowship 25) + travel/housing paid 20 + prize (5/10/15) + deadline urgency
-   (≤7d 15, ≤14d 10, ≤30d 5) + new 8 + in-person where he'll be 10 + Spain 5
+   (≤7d 15, ≤14d 10, ≤30d 5) + new 8 + in-person where the user will be 10 + Spain 5
    − calendar conflict 30. **Applied** (`status: applied` in opportunities.json)
    and ineligible items are excluded. Each pick carries a generated "why". The
    **subject line is the #1 pick** ("★ <name> — closes in Nd · +4 picks · N new"),
-   not a count. An "✅ Applied" line lists what he's done. Discovery (Reddit/
+   not a count. An "✅ Applied" line lists what's done. Discovery (Reddit/
    news RSS) is **no longer rendered** (`filters.show_discovery` to re-enable).
-4b. **"Go to this" — local events** (2026-11-05, Alex: "ANYTHING and EVERYTHING I
+4b. **"Go to this": local events** (2026-11-05, the user: "ANYTHING and EVERYTHING I
    might want to go to, at GT, in Atlanta and beyond"). `fetch_engage()` hits GT
    Engage's public CampusLabs search API (every registered club's events, ~600),
    `fetch_luma()` reads lu.ma city calendars (Atlanta / Madrid / NYC, events in
    `__NEXT_DATA__`). `digest_local_events()` keeps the next 45 days, requires a
    `DOMAIN_RE` hit (AI/quant/math/startups/career/outdoors/arts — generic words
    like "meetup" alone are not enough), drops `NOISE_RE` (worship, greek life,
-   GBMs…), and shows in-person only if `_is_local()` matches the CITY he's in on
+   GBMs…), and shows in-person only if `_is_local()` matches the CITY the user is in on
    that date (`whereabouts[].local` regex / `default_local`). Capped at 60, "this
    week" first. NEW-flagged via `ev::`; first run is a silent baseline. GT's
    calendar.gatech.edu has no feed (Localist API 404s) — Engage covers it.
 5. **Hackathons — two structured feeds, always complete** (added 2026-10-29,
-   Alex: "hackathons are LIT — hella money, amazing for resume, fun + travel"):
+   the user: "hackathons are LIT... hella money, amazing for resume, fun + travel"):
    - `fetch_mlh()` — MLH's season page is an Inertia app; `upcomingEvents` is
      JSON inside `<script data-page="app" type="application/json">` (NOT a
      `data-page=` attribute; `/events.rss` serves HTML). **Gotcha #12
@@ -163,7 +170,8 @@ pouncing on. Sections, in order:
      hackathons()` keeps USD/EUR/GBP, drops high-school + India/APAC-only,
      floors from `filters.devpost_min_prize_inperson` (1000) /
      `devpost_min_prize_online` (10000). ~173 → ~37.
-   Both NEW-flag via `mlh::<id>` / `dp::<id>`; in-person Jan–May hidden (Madrid).
+   Both NEW-flag via `mlh::<id>` / `dp::<id>`; in-person events outside the
+   `filters.whereabouts` region are hidden.
 6. Index of every watched page.
 
 **Cron reliability (gotcha #11, 2026-10-29):** GitHub throttles top-of-hour
@@ -177,8 +185,8 @@ the Gmail connected to Claude.
 
 `opportunities.json` is the structured source of truth (id, dates ISO, format,
 season, travel, prizes, perks, eligibility). **Hand-curated** — pagewatch only
-says "a page changed"; it can't extract dates. When he finds something (or a
-watched page fires), add an entry. What he wants: **fun + travel + merch** —
+says "a page changed"; it can't extract dates. When the user finds something (or
+a watched page fires), add an entry. What the user wants: **fun + travel + merch**:
 in-person student trading comps / datathons / firm invitationals with travel
 reimbursed. Not heavy quant recruiting; big tech / AI leaning.
 
@@ -194,7 +202,7 @@ stay OUT — that's the hourly sweep.
 runners), Discord (needs a bot token in each server), Reddit beyond r/quant
 (429s from CI), Devpost RSS (406), Meta/Citadel-students/Correlation One pages
 (bot-blocked). Cornell was missed originally because none of this existed —
-he found it on the Trading@GT Discord.
+the user found it on a student club Discord.
 
 **Pagewatch keying (gotcha #9):** pagewatch state keys are
 `pw::<url>::#<content-hash>` via `_pw_key()`. Keyed by URL alone — as it was
@@ -224,9 +232,59 @@ gitignored); the digest in CI can only see **opportunities.json**. Rules:
    `python3 sync_status.py --push` yourself.
 5. Restore a clobbered tracker from `.backups/applications/<timestamp>.md`.
 
+## What the user sees first (2026-12-08): one ranking everywhere
+
+The user: "prioritize the things that just came out that I need to apply to
+quickly, but also the best ones: NYC, best companies." `alert_priority(job,
+is_new, company)` is the sort key (lower first) for pushes, Discord, the alert
+email and OPEN_ROLES.md:
+1. **new**: in `run_alerts` every queued item is new this run; in
+   OPEN_ROLES.md, first seen under `NEW_DAYS` (3) days ago. Exception: DUE
+   reminders lead rank 0 (`prio` -1). A deadline is the most apply-now item,
+   and a `due3`/`due1` key fires once, so it must never fall into the
+   "+N more" batch behind new roles (tested).
+2. **firm tier** (`firm_tier()`, on `_canonical_company()` display names):
+   0 `TIER1_QUANT` (Jane Street, Citadel incl. Citadel Securities, HRT, Jump,
+   Two Sigma, D. E. Shaw, SIG, Optiver, IMC, Five Rings, Tower, XTX), 1 any
+   other `QUANT_FIRM_NAMES` firm, 2 `TOP_TECH` (Google/DeepMind, Meta, OpenAI,
+   Anthropic, NVIDIA, Apple, Microsoft, Amazon, Stripe, Palantir, Netflix),
+   3 the rest. New curated opportunities get a tier from their name.
+3. **location** (`loc_rank()`): 0 NYC anywhere in the list (`NYC_RE`), 1
+   Chicago / SF Bay / Seattle / Boston / London (`_LOC_HUB_RE`), 2 other.
+4. **cycle** (`cycle_rank()`): Summer 2028, a bare "2028", an off-cycle term
+   (Fall 2027, Winter / Spring / Fall 2028, a co-op's "2027"), off-cycle
+   wording with no year, no year.
+
+`run_alerts` keeps the urgency rank (0 urgent, 1 high, 2) as the primary key
+and applies the ranking inside it via a `prio` map keyed by alert key (pages,
+hackathons, local events and trackers have no entry and keep their order). The
+top `max_per_run` items get their own push; ntfy pushes go out in REVERSE
+(the "+N more" batch first, the best item last) because phones list the
+newest notification on top. Discord and the email read top-down and keep the
+queue order; the email lists this run's items before any held from a failed
+send.
+
+**OPEN_ROLES.md** sections are unchanged (target term, off-cycle no year,
+programs, no year, changed pages), but each is now ONE table in
+`alert_priority` order: `| Firm | Role | Term | Location | Open since |`
+(programs: `| Firm | Program | Location | Open since |`). Same-title postings
+across cities still collapse to one row (never across terms); the row links
+the best-ranked posting (the NYC one), lists its city first, ranks on EVERY
+city (not just the 3 the cell shows) and takes the group's earliest date, so a
+new city for an old role is not "new" (its push still fires).
+"Open since" comes from `open_since()`: the `seen` stamp on
+`alert::role::<_role_key>` (programs: `alert::prog::<url>`, stamped since
+2026-12-08; older program records show "-"). No record yet means first seen
+this run (the hourly sweep writes the file before `run_alerts` records new
+roles), so today. A record written by a silent baseline (`baseline: true`:
+the 2026-12-07 alert baseline, a newly added board) reads "by 2026-12-07"
+and is never new: the role was already open then. Rows first seen 3+ days ago
+say "(open Nd)" ("(open Nd+)" for baseline rows). Because the cell ages daily,
+the file changes (and commits) at least once a day.
+
 ## Alert email (2026-12-08): exactly the push set
 
-Alex, 2026-12-08: "why am I getting so many BS emails... some of these said
+The user, 2026-12-08: "why am I getting so many BS emails... some of these said
 2027 graduation dates." The hourly sweep emailed every NEW relevant role
 (`build_email_html`, "N new role(s) just opened"), undated ones included, while
 the phone held those back. That email is gone. `run_alerts()` now sends one
@@ -245,14 +303,14 @@ the addresses (public logs). Inert without
 `SMTP_USERNAME` / `SMTP_PASSWORD` / `EMAIL_TO`. `DRY_RUN=1` writes
 `alert_email_preview.html` (gitignored). Undated roles are in OPEN_ROLES.md only.
 
-## Phone alerts (2026-12-04) — the channel Alex actually reads
+## Phone alerts (2026-12-04): the channel the user actually reads
 
-Alex: "the emails aren't valuable, I never go through them. Text me the SECOND
+The user: "the emails aren't valuable, I never go through them. Text me the SECOND
 something opens; apply-within-a-day is what matters." Free path: **ntfy.sh**
 push (iPhone ntfy app subscribed to the topic in the `NTFY_TOPIC` repo secret).
 `run_alerts()` runs at the end of every hourly sweep AND in a fast
 `ALERTS_ONLY` poll (cron `7,41 * * * *`, own `alerts` concurrency group, ~1-2
-min, no email). It also buzzes MLH in-person hackathons where he'll be (not
+min, no email). It also buzzes MLH in-person hackathons where the user will be (not
 starting within 5 days unless local), Devpost in-person ≥$5k (location must be
 positively US/Canada/Europe) or online ≥$25k, and GT Engage events with top
 firms / hackathons / career fairs. Push a commit tagged `[ntfy-check]` to
@@ -261,7 +319,7 @@ top-firm board, new opportunities.json entry, watched Event:/Program: page
 keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items.
 
 **Loud channel: Discord webhook (2026-12-08, primary).** Verizon killed
-email-to-text (below), and Alex lives on Discord. Every urgent (rank-0) alert,
+email-to-text (below), and the user lives on Discord. Every urgent (rank-0) alert,
 the same set ntfy sends at priority urgent, is POSTed to the `DISCORD_WEBHOOK`
 secret (a webhook in a private one-person server; the channel's notifications
 are set to All Messages) as `{"content": "**OPEN: Citadel SWE Intern Fall
@@ -310,8 +368,8 @@ Skipped in quiet hours. SMS, then Discord, replaced it as the main loud channel.
 **Role pushes (2026-12-06):** ntfy priority 5 (`urgent`) with tags, a short
 title from `_short_alert_title()` ("OPEN: Citadel SWE Intern Fall 2028";
 programs say "PROGRAM OPEN: ..."), the full title and location in the body,
-and `Click=<posting url>`. Alex didn't notice the first pushes, so the
-DISCOVERY-PLAN setup has him turn on Time Sensitive + a custom sound. One per role, keyed `alert::role::<_role_key(url)>`: Greenhouse and Amazon
+and `Click=<posting url>`. The first pushes went unnoticed, so the
+DISCOVERY-PLAN setup turns on Time Sensitive + a custom sound. One per role, keyed `alert::role::<_role_key(url)>`: Greenhouse and Amazon
 links key by job id (`greenhouse:<id>`, `amazon:<id>`), so the board link, the
 firm's `?gh_jid=` careers link and a tracker's link share one key; other URLs
 drop the query and `/apply`, but keep a job-id query param when the path has
@@ -353,21 +411,20 @@ digest and OPEN_ROLES.md, state marks them `held: region`.
 `probe::gh_boards`) tries `<quant firm><events|campus|campusevents|hiddenevents|
 talentcommunity>` Greenhouse tokens and prints `+ probe:` lines for boards that
 exist but aren't in config. Add good ones by hand.
-The batched "+N more" push links to OPEN_ROLES.md. Quiet hours 23:00–08:00 local (Madrid in the whereabouts
-window, else ET) via ntfy `Delay`. Max 6 per run, rest batched. The scout runs
+The batched "+N more" push links to OPEN_ROLES.md. Quiet hours 23:00–08:00 local (Madrid time while the
+current `filters.whereabouts` label says Madrid, else ET) via ntfy `Delay`. Max 6 per run, rest batched. The scout runs
 every 2 days; anything it adds gets texted on the next hourly run.
 
 ## Who this is for (drives all filtering)
 
-- Georgia Tech, B.S. Mathematics & Computer Science, **graduating May 2029** (corrected
-  2026-11-05; Walleye's offer letter still says May 2028). He is an **underclassman /
-  sophomore** — sophomore-only and first/second-year programs COUNT. `filters.profile`
-  in config.json carries grad_year/class_year for the scout and eligibility notes.
-  Consequence: **Summer 2028 internship recruiting is live for him** (opens ~Aug 2027).
-- **U.S. Citizen with an active Secret security clearance** — still a major edge for
-  defense/gov roles, but as of 2026-07-22 clearance roles are **no longer broken into
-  their own email section** (Alex's call). `clearance_keywords` / `is_clearance()` are
-  still computed for logging, they just don't drive the email layout anymore.
+- `filters.profile` in config.json carries grad_year (2029) and class_year
+  (sophomore) for the gates, the scout and eligibility notes: sophomore-only and
+  first/second-year programs COUNT, and **Summer 2028 internship recruiting is
+  live** (opens ~Aug 2027). Everything else about the user is in the private
+  context file (see the top of this file).
+- Clearance roles are **not broken into their own email section** (since
+  2026-07-22). `clearance_keywords` / `is_clearance()` are still computed for
+  logging only.
 - **Role email (2026-12-08)**: no longer a ranked list of every new role
   (`build_email_html` and its 4 categories were removed). It carries exactly the
   push set, quant firms first; see "Alert email".
@@ -388,8 +445,8 @@ every 2 days; anything it adds gets texted on the next hourly run.
 | `watcher.py` | All logic. Fetchers → filters → dedup → email |
 | `config.json` | Sources + filters. **Most changes belong here, not in code.** |
 | `seen_jobs.json` | State. Auto-committed each run. Never hand-edit. |
-| `OPEN_ROLES.md` | Auto-generated list of gated roles (top firms + big tech, target cycle, US), then programs, then roles with no year, then watched pages that changed in the last 7 days. Written by the hourly sweep AND the fast alert poll (only after a complete role check; only when the content changed). See gotcha #15. Never hand-edit. |
-| `applications.md` | **Private, gitignored** (repo is public!). Alex's application tracker: one section per role — company, status, resume used, notes. Claude edits this directly on request. Never commit it. |
+| `OPEN_ROLES.md` | Auto-generated tables of gated roles (top firms + big tech, target cycle, US), then programs, then roles with no year, then watched pages that changed in the last 7 days. Rows in `alert_priority` order with an "Open since" column (see "What the user sees first"). Written by the hourly sweep AND the fast alert poll (only after a complete role check; only when the content changed). See gotcha #15. Never hand-edit. |
+| `applications.md` | **Private, gitignored** (repo is public!). The user's application tracker: one section per role: company, status, resume used, notes. Claude edits this directly on request. Never commit it. |
 
 **Secrets (repo → Settings → Secrets → Actions):** `SMTP_USERNAME` (a Gmail
 address), `SMTP_PASSWORD` (Gmail **App Password**, not the account password),
@@ -423,7 +480,7 @@ Read the Actions log to see which sources actually resolved.
 ## Filtering (`config.json` → `filters`)
 
 1. `title_keywords` — must look like an internship
-1a. **Investment / finance-business titles (2026-12-08)**: Alex: "I'm down for
+1a. **Investment / finance-business titles (2026-12-08)**: the user: "I'm down for
    ANYTHING technical: SWE, big tech, engineering, ML, CV, quant dev, quant
    research, quant trading... keep all of them open, especially off-cycle.
    NOT investments. No PhD." `title_exclude_business` (investment associate /
@@ -455,6 +512,32 @@ Read the Actions log to see which sources actually resolved.
    matched `model`. `asic` / `fpga` / `hardware` are out of `title_require_any`.
    FPGA drops on purpose (RTL work); delete it from the list to get HFT FPGA
    internships back.
+1c. **Technical roles pass (2026-12-08)**: the user: "anything technical: SWE,
+   big tech, ML, CV, quant dev, quant research, quant trading... researcher /
+   scientist roles are fine if they only need a bachelor's". Every title in
+   `TECHNICAL_TITLES` (tests/test_core.py, one test per title) passes every
+   gate at Jane Street, Citadel Securities, Google and Palantir in a target
+   cycle: Data Scientist / Engineer, Quantitative Analyst, Quantitative /
+   Trading / Desk Strategist, Strats, Applied Scientist, Research Engineer /
+   Scientist, ML Engineer, AI Engineer, SRE / Infrastructure / Platform /
+   Security Engineering, Trading Systems / Execution / Low-latency Developer,
+   Technology Analyst, Forward Deployed Engineer, Production Engineer, Member
+   of Technical Staff, Quant Developer / Researcher. Gaps closed:
+   `title_require_any` gained `strats`, `desk strat`, `technology analyst`,
+   `tech analyst`, `forward deployed`, `low latency` / `low-latency`,
+   `production engineer`, `technical staff`; `title_keywords` gained
+   `summer analyst` ("Summer Analyst - Strats"). A bare "Strats Analyst" or
+   "Forward Deployed Engineer" with no intern word is full-time and drops.
+   **Bare `strategist` is deliberately NOT a domain word**: it let Growth /
+   Ads / Portfolio / Client / Account / Deployment Strategist interns through
+   (review 2026-12-08); `NON_TECHNICAL_TITLES` pins those drops, each logged.
+   `hr technology analyst` is in `title_exclude_business` because `technology
+   analyst` became a domain phrase. Left out on purpose: `systematic` (would
+   admit "Systematic COO Intern"), `performance engineer` (Waymo's hardware
+   "Sensor Performance Engineer"). Scientist roles rely on the PhD-only JD
+   check (3b). In the recorded 2026-12-08 fast poll this newly passed only
+   Coinbase "Forward Deployed Engineer Intern" (two postings, not yet a target
+   cycle).
 2. `title_require_any`: must be a CS/math domain
 3. `title_exclude` (substring): PhD / Ph.D / Doctoral / Doctorate / Postdoc /
    Masters titles, non-CS engineering, staff levels.
@@ -593,7 +676,7 @@ Read the Actions log to see which sources actually resolved.
 
 ## Robustness layer (2026-10-29) — how the system defends itself
 
-- **Tests + CI.** `tests/test_core.py` (14 pure-function regressions, no
+- **Tests + CI.** `tests/test_core.py` (141 tests, pure functions, no
   network) and `tests/test_smoke_digest.py` (builds the real digest in DRY_RUN
   against live feeds; asserts sections, <102 KB, .ics). The `test` job runs
   both on every push touching `watcher.py` / `config.json` /

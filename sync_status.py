@@ -118,8 +118,11 @@ def main():
         m = re.search(r"\((20\d\d-\d\d-\d\d)", hdr)
         if st == "applied" and m and not o.get("applied_on"):
             o["applied_on"] = m.group(1)
-        o["tracker_header"] = hdr[:140]
-        changed.append(f"{o['id']}: {old or '-'} -> {st}  [{hdr[:70]}]")
+        # The tracker header stays out of opportunities.json and the commit
+        # message: this repo is public, and the digest needs only `status`.
+        o.pop("tracker_header", None)
+        changed.append(f"{o['id']}: {old or '-'} -> {st}")
+        say(f"  matched tracker section: {hdr[:70]}")
     if changed:
         with open(OPPS, "w", encoding="utf-8") as fh:
             json.dump(data, fh, indent=2, ensure_ascii=False)

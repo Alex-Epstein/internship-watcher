@@ -2,7 +2,7 @@
 
 _Quant / SWE / ML roles in target cities. 215 of 349 open roles. Rebuilt every sweep: 2026-12-09 00:16 UTC._
 
-Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
+Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
 
 ## 🗽 NYC QUANT — apply first
@@ -30,7 +30,7 @@ Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant els
 - [Point72 / Cubist — Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/7586061002?gh_jid=7586061002) ⚡elite — New York
 - [Point72 / Cubist — Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) ⚡elite — New York
 
-## 🗽 NYC (any role) — he wants NYC summer
+## 🗽 NYC (any role)
 
 - [Amazon — Research Science Intern](https://amazon.jobs/en/jobs/10564602/2027-research-science-internship-united-states-phd-student-science-recruiting) — Cambridge, MA, Boston, MA, Seattle, WA, Santa Clara, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA
 - [Amazon — Robotics Applied Scientist 2 Intern - Robotics](https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states) — Seattle, WA, North Reading, MA, NYC, Bellevue, WA, Sunnyvale, CA, Westborough, MA

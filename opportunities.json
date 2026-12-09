@@ -1,5 +1,5 @@
 {
-  "_readme": "Structured list rendered IN FULL in every Wed/Sun digest. Fields: id,name,type,url,apply_url,event_date,deadline (ISO),location,format (in-person|online|hybrid),season (fall|winter|spring|summer|rolling),travel,prizes,perks,eligibility,notes. In-person spring entries are hidden (Madrid). Add entries here or tell Claude.",
+  "_readme": "Structured list rendered IN FULL in every Wed/Sun digest. Fields: id,name,type,url,apply_url,event_date,deadline (ISO),location,format (in-person|online|hybrid),season (fall|winter|spring|summer|rolling),travel,prizes,perks,eligibility,notes. In-person entries outside the region in config.json filters.whereabouts are hidden. Add entries here or tell Claude.",
   "opportunities": [
     {
       "id": "innodata-hackathon-2026",
@@ -15,7 +15,7 @@
       "prizes": "$8,750 cash to top 3 teams",
       "perks": "welcome party + happy hour Fri Nov 13 6-8pm; teams build/demo an AI eval / synthetic data / multimodal solution in one day",
       "eligibility": "SWE/AI-ML builders, technical students + recent grads",
-      "notes": "Sat Nov 14, 9am-5pm. 'Apply to join' = rolling, no deadline posted -- apply now. Recommended to Alex 2026-10-29."
+      "notes": "Sat Nov 14, 9am-5pm. 'Apply to join' = rolling, no deadline posted -- apply now. Added 2026-10-29."
     },
     {
       "id": "five-rings-link-2027",
@@ -31,10 +31,10 @@
       "prizes": "$2,000 stipend",
       "perks": "breakfast + lunch, social activities with the team; 5-day workshop on trading systems, C++23, Python, Linux, network stacks, distributed systems",
       "eligibility": "CURRENT SOPHOMORES (second year of university). Apply once; session assigned in offer process.",
-      "notes": "Three sessions: Jan 4-8 2027, Jan 11-15 2027, Aug 9-13 2027. Jan sessions are before Madrid; Aug 9-13 may overlap the tail of Walleye. No deadline posted = rolling, apply now. Needs transcript upload. Found via LinkedIn (Beyond the Code).",
+      "notes": "Three sessions: Jan 4-8 2027, Jan 11-15 2027, Aug 9-13 2027. No deadline posted = rolling, apply now. Needs transcript upload. Found via LinkedIn (Beyond the Code).",
       "status": "applied",
       "applied_on": "2026-11-05",
-      "conflict": "TBD Tortola trip Jan 3-8 + dentist Jan 4 10:30am (Jan session only; Aug session is separate)",
+      "conflict": "personal calendar (Jan session only; Aug session is separate)",
       "pipeline": true,
       "always_show": true
     },
@@ -52,7 +52,7 @@
       "prizes": "$12,000 total, overall + per-case winners",
       "perks": "breakfast + lunch, networking lunch with recruiters from 13 sponsors",
       "eligibility": "undergrad + masters, North America; teams up to 4 (mixed schools ok) or solo + matched; no experience needed",
-      "notes": "Rolling acceptances, so apply early. Decisions by 9/27. Case packets 2 weeks before. Found via Trading@GT Discord. cornellquantfund@gmail.com"
+      "notes": "Rolling acceptances, so apply early. Decisions by 9/27. Case packets 2 weeks before. Found via a student club Discord. cornellquantfund@gmail.com"
     },
     {
       "id": "citadel-stock-pitch-2026",
@@ -116,7 +116,7 @@
       "prizes": "~$15,000",
       "perks": "algo trading cases: market making, options, time series",
       "eligibility": "teams of 3+",
-      "notes": "2026 edition was Apr 10-11; 2027 date is an estimate. Hidden: spring, you're in Madrid."
+      "notes": "2026 edition was Apr 10-11; 2027 date is an estimate. Hidden by the whereabouts calendar (spring)."
     },
     {
       "id": "traders-at-mit-spring-2027",
@@ -196,7 +196,7 @@
       "prizes": "leaderboard glory",
       "perks": "daily puzzles Dec 1-25, doable from anywhere",
       "eligibility": "anyone",
-      "notes": "Fixed date every year; no application. Good Madrid-compatible daily habit."
+      "notes": "Fixed date every year; no application. A good online daily habit."
     },
     {
       "id": "point72-academy-case-comp-2026",
@@ -213,7 +213,7 @@
       "perks": "present to Point72 investors",
       "eligibility": "team from your university (check page for class years)",
       "notes": "Register by Oct 1 -> case sent Oct 2 -> submit deck by Oct 12 -> finalists named Oct 26 -> final deck Nov 9 -> finals NYC Nov 12-13. Fundamental stock pitch, not quant. Caught by the new firm-board sweep.",
-      "conflict": "CS 1332 Exam 2 at 12:30pm Nov 12 (CCB 016)"
+      "conflict": "personal calendar"
     },
     {
       "id": "imc-chess-academy-2027",
@@ -260,8 +260,8 @@
       "travel": "fully covered travel + hotel",
       "prizes": "top performers get a direct Graduate SWE offer",
       "perks": "5-day program building trading systems with Optiver engineers; AI-amplified dev workflow",
-      "eligibility": "NOT ELIGIBLE this round: grad window May 2025-Aug 2027 (you're May 2028)",
-      "notes": "Next editions expected SPRING 2027 -- you'll be in Madrid, Amsterdam is a 2h flight, and the grad window should roll forward. Register interest on the page. Note Optiver's 8-month lockout applies once you sit an assessment. Trading edition is Europe-students-only. Scout 2026-11-16: spring edition posted (May 10-14, 2027, deadline Feb 7) but grad window is May 2025-Feb 2028, so still NOT eligible."
+      "eligibility": "NOT ELIGIBLE this round: grad window May 2025-Aug 2027",
+      "notes": "Next editions expected SPRING 2027 in Amsterdam, and the grad window should roll forward. Register interest on the page. Note Optiver's 8-month lockout applies once you sit an assessment. Trading edition is Europe-students-only. Scout 2026-11-16: spring edition posted (May 10-14, 2027, deadline Feb 7) but grad window is May 2025-Feb 2028, so still NOT eligible."
     },
     {
       "id": "start-hack-2027",
@@ -275,7 +275,7 @@
       "season": "spring",
       "travel": "check page",
       "prizes": "see page",
-      "perks": "Europe's biggest student hackathon; ~2h flight from Madrid",
+      "perks": "Europe's biggest student hackathon; short flight within Europe",
       "eligibility": "students",
       "notes": "Mar 17-19, 2027. Scout find 2026-10-29."
     },
@@ -293,7 +293,7 @@
       "prizes": "see page",
       "perks": "60 students selected via pre-assessment; sustainability/innovation/cyber challenges",
       "eligibility": "students, pre-selection assessment",
-      "notes": "Feb 2-5, 2027. 2.5h train from Madrid. Scout find."
+      "notes": "Feb 2-5, 2027. Scout find."
     },
     {
       "id": "barcelona-hackathon-feb-2027",
@@ -337,11 +337,11 @@
       "location": "Meadowlands Expo Center, Secaucus NJ (NYC metro)",
       "format": "hybrid",
       "season": "summer",
-      "travel": "n/a (you'll be in NYC)",
+      "travel": "n/a (NYC)",
       "prizes": "$12,500 cash + products",
       "perks": "1,000+ attendee hackathon co-located with AI DevWorld NY",
       "eligibility": "open; pro-oriented, not student-specific",
-      "notes": "Online May 31-Jun 17; in-person Jun 15-17, 2027 -- inside your Walleye window (evenings/weekend)."
+      "notes": "Online May 31-Jun 17; in-person Jun 15-17, 2027 (evenings/weekend)."
     },
     {
       "id": "cornell-ai-hackathon-2027",
@@ -357,7 +357,7 @@
       "prizes": "see page",
       "perks": "~150 students",
       "eligibility": "students",
-      "notes": "Mar 12-14, 2027 -- you'll be in Madrid, auto-hidden. Kept for next year."
+      "notes": "Mar 12-14, 2027 -- hidden by the whereabouts calendar. Kept for next year."
     },
     {
       "id": "nyc-agent-a-thon-2027",
@@ -373,7 +373,7 @@
       "prizes": "see page",
       "perks": "AI agents on public environmental data; CUNY/SUNY/Columbia/Cornell students",
       "eligibility": "students",
-      "notes": "Feb 20, 2027 -- Madrid conflict, auto-hidden."
+      "notes": "Feb 20, 2027 -- hidden by the whereabouts calendar."
     },
     {
       "id": "atl-ai-hackathon-nov-2026",
@@ -406,8 +406,8 @@
       "prizes": "not stated; two categories: Best App for Agentic AI, Best App for Computer Vision",
       "perks": "build an AI app live on the AI Summit NY show floor; winners announced Dec 10",
       "eligibility": "current US-based university students (undergrad/master's/PhD) or early-career pros, 18+; must be available in person Dec 9, 10 and 11",
-      "notes": "Scout find 2026-11-02: WebSearch, verified on organizer page. Applications 'will be open soon', no deadline posted yet. Fly ATL to NYC; check finals schedule.",
-      "conflict": "NeurIPS in Atlanta Dec 9-13 (on calendar)"
+      "notes": "Scout find 2026-11-02: WebSearch, verified on organizer page. Applications 'will be open soon', no deadline posted yet. Check the finals schedule.",
+      "conflict": "personal calendar"
     },
     {
       "id": "yutc-2027",
@@ -423,10 +423,9 @@
       "prizes": "see page",
       "perks": "decisions early January",
       "eligibility": "undergraduates",
-      "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027 = you'll be in Madrid -- hidden by the calendar. Apply only if you'd fly back. Alex is applying (draft saved 12/4); exception to the no-fly-back-for-comps rule.",
+      "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027, hidden by the whereabouts calendar.",
       "always_show": true,
       "status": "applied",
-      "tracker_header": "Yale Undergraduate Trading Competition (YUTC) 2027 — APPLIED ✅ (2026-12-04)",
       "applied_on": "2026-12-04"
     },
     {
@@ -477,7 +476,7 @@
       "perks": "free; food and swag provided",
       "eligibility": "any undergraduate or graduate student; teams up to 4; rolling registration",
       "notes": "Scout find 2026-11-09: hackathonradar.com/discover/atlanta, verified on emoryhacks.com. Tracks: healthcare, entertainment, security, rogue. Nov 13-15.",
-      "conflict": "NYC/Newark trip Nov 13-15 (United flight 9:40am Nov 13, back Nov 15)"
+      "conflict": "personal calendar"
     },
     {
       "id": "optiver-futurefocus-quants-2027",
@@ -493,12 +492,10 @@
       "travel": "fully covered (hotel + travel)",
       "prizes": "possible fast-tracked internship offer",
       "perks": "5 days of trading/research lectures, workshops, networking; meals",
-      "eligibility": "graduating 2029 (matches); must be studying at a university in UK/Ireland/Europe. EU week May 10 (EU deadline Feb 1, 2027); UK/IE weeks Apr 5 and Apr 12 (deadline Dec 6, 2026). Eligibility as a GT student on exchange in Madrid is UNCLEAR, worth emailing Optiver.",
-      "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads); he is in Madrid during the EU week.",
+      "eligibility": "graduating 2029 (matches); must be studying at a university in UK/Ireland/Europe. EU week May 10 (EU deadline Feb 1, 2027); UK/IE weeks Apr 5 and Apr 12 (deadline Dec 6, 2026). Eligibility for exchange students is UNCLEAR, worth emailing Optiver.",
+      "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads).",
       "status": "dismissed",
-      "tracker_header": "Optiver FutureFocus: Tech 2027 (Chicago, Apr 5-9 week) — APPLIED ✅ (2026-12-06)",
-      "applied_on": "2026-12-06",
-      "dismissed_reason": "Applied to the FutureFocus Tech track 12/6; Optiver considers one program at a time"
+      "applied_on": "2026-12-06"
     },
     {
       "id": "gsa-insight-programme-2027",
@@ -514,8 +511,8 @@
       "travel": "accommodation + travel covered; visa costs case by case",
       "prizes": "",
       "perks": "quant research/tech challenges, 1:1 mentorship",
-      "eligibility": "first-year STEM students from ANY university worldwide; second-years considered case by case (you are a 2nd-year, so say why in the app)",
-      "notes": "GENERAL programme, not the women-only one (I had conflated them). Rolling review, so apply early. Spring 2027 in London = easy from Madrid. Verified via reposts of GSA's listing 2026-12-04.",
+      "eligibility": "first-year STEM students from ANY university worldwide; second-years considered case by case (second-years: say why in the app)",
+      "notes": "GENERAL programme, not the women-only one (I had conflated them). Rolling review, so apply early. Spring 2027 in London. Verified via reposts of GSA's listing 2026-12-04.",
       "pipeline": true,
       "status": "applied"
     },
@@ -533,8 +530,8 @@
       "travel": "travel stipend to and from host location (NYC, Miami or London) + top-tier paid accommodation",
       "prizes": "direct pathway to the 2028 quantitative trading internship, with a chance at a fast-tracked offer",
       "perks": "3 days: trading games, research/modeling on real datasets, electronic trading simulation, small-group time with senior leaders",
-      "eligibility": "sophomores in math/stats/physics/CS or other quant majors graduating winter 2028 or spring 2029 (you qualify, May 2029). No finance experience needed.",
-      "notes": "Scout find 2026-11-16: citadelsecurities.com Spark page. Cohorts: U.S. March 9-11, 16-18 or 23-25, 2027 (apply by Feb 9); London March 30-April 1, 2027 (apply by Feb 19). London is the easy one from Madrid. Rolling review, technical interviews start January 2027, so apply early.",
+      "eligibility": "sophomores in math/stats/physics/CS or other quant majors graduating winter 2028 or spring 2029. No finance experience needed.",
+      "notes": "Scout find 2026-11-16: citadelsecurities.com Spark page. Cohorts: U.S. March 9-11, 16-18 or 23-25, 2027 (apply by Feb 9); London March 30-April 1, 2027 (apply by Feb 19). Rolling review, technical interviews start January 2027, so apply early.",
       "pipeline": true,
       "always_show": true,
       "status": "applied"
@@ -554,7 +551,7 @@
       "perks": "Western Canada's largest student hackathon, 12th edition",
       "eligibility": "page says everyone is welcome; applications not open yet (interest form only)",
       "notes": "Scout find 2026-11-16: nwhacks.io. Jan 16-17, 2027. Prizes and travel not posted yet.",
-      "conflict": "'ATL !!' block Jan 10-17 (first week of classes) and flight ATL to Washington (DL 727) Jan 17 7:59pm"
+      "conflict": "personal calendar"
     },
     {
       "id": "deltahacks-13",
@@ -572,7 +569,7 @@
       "perks": "free; food, workshops, mentors provided",
       "eligibility": "all university students (any school or country) welcome; applications open closer to the event",
       "notes": "Scout find 2026-11-16: deltahacks.com. Jan 9-10, 2027.",
-      "conflict": "Tortola / travel-with-friends block Jan 3-9 and flight DCA to Atlanta (DL 343) the morning of Jan 10"
+      "conflict": "personal calendar"
     },
     {
       "id": "jane-street-bridge-london-2027",
@@ -588,8 +585,8 @@
       "travel": "Jane Street provides travel to and from the program, plus housing; may reimburse out-of-pocket program expenses",
       "prizes": "",
       "perks": "meals, housing and social events; tracks: Strategy and Product or Institutional Sales and Trading",
-      "eligibility": "first and second year students who will graduate in 2029 (you qualify, May 2029)",
-      "notes": "Eligible (first/second-years, 2029 grads, travel + housing, due Jan 3) but Alex skipped it: business side (Strategy & Product / Institutional S&T).",
+      "eligibility": "first and second year students who will graduate in 2029",
+      "notes": "First/second-years, 2029 grads, travel + housing, due Jan 3. Business side (Strategy & Product / Institutional S&T).",
       "status": "dismissed"
     },
     {
@@ -606,11 +603,10 @@
       "travel": "roundtrip economy airfare from an airport near your home in Europe, ground transport, 3 nights single hotel (approx. $750 value)",
       "prizes": "competition day; prizes mentioned but not specified",
       "perks": "meals during the program competition day",
-      "eligibility": "undergrads 18+ residing in Europe, expected graduation Dec 2028 to June 2030 (you qualify on grad date; residency means applying from Madrid)",
-      "notes": "Alex filling 12/4. Eligibility: residing in Europe (official page), grad Dec 2028-Jun 2030, due Jan 29, notified Feb 5, London end of March. Apply/finalize after landing in Madrid Jan 20 to be honestly European-resident.",
+      "eligibility": "undergrads 18+ residing in Europe, expected graduation Dec 2028 to June 2030",
+      "notes": "Eligibility: residing in Europe (official page), grad Dec 2028-Jun 2030, due Jan 29, notified Feb 5, London end of March.",
       "pipeline": true,
       "status": "applied",
-      "tracker_header": "Discover Citadel Securities EMEA 2027 (London, end of March) — APPLIED ✅ (2026-12-06)",
       "applied_on": "2026-12-06"
     },
     {
@@ -624,11 +620,11 @@
       "location": "Online plus 15+ in-person hubs (named: Harvard, MIT, Stanford, NYC, London, Munich, ETH Zurich)",
       "format": "hybrid",
       "season": "spring",
-      "travel": "none stated; join online from Madrid or hop to the London / Munich / Zurich hub",
+      "travel": "none stated; join online or at the London / Munich / Zurich hub",
       "prizes": "$30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA)",
       "perks": "top 1% of teams go to the Venture Lab ($1M+ in startup benefits); finalist pitches and awards Sat Mar 6, 2027 (virtual)",
       "eligibility": "no restriction stated; hub spots are application-only with host approval, no walk-ins",
-      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early. Madrid weekend, no calendar conflict."
+      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early."
     },
     {
       "id": "discover-citadel-us-2027",
@@ -644,15 +640,15 @@
       "travel": "roundtrip economy airfare from an airport near your home in the US/Canada, ground transport, 2 nights single hotel (approx. $750 value)",
       "prizes": "competition day; prizes mentioned but not specified",
       "perks": "meals during the program competition day",
-      "eligibility": "undergrads 18+ at a US/Canada university, expected graduation Dec 2028 to June 2030 (you qualify, May 2029)",
-      "notes": "Chose EMEA instead (Citadel: European-based applicants are only considered for the Europe event). Alex 12/4.",
+      "eligibility": "undergrads 18+ at a US/Canada university, expected graduation Dec 2028 to June 2030",
+      "notes": "Citadel: European-based applicants are only considered for the Europe event.",
       "pipeline": true,
       "always_show": true,
       "status": "dismissed"
     },
     {
       "id": "imc-launchpad-swe-2027",
-      "name": "IMC Launchpad 2027: Software Engineer (sophomore program, Trading@GT partner link)",
+      "name": "IMC Launchpad 2027: Software Engineer (sophomore program)",
       "type": "firm-program",
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101?gh_src=563nf7x2teu",
       "apply_url": "https://grnh.se/563nf7x2teu",
@@ -664,9 +660,9 @@
       "travel": "travel and hotel covered by IMC",
       "prizes": "accelerated interview process for the Summer 2028 SWE internship",
       "perks": "2 days: trading simulation, sessions with IMC traders/engineers",
-      "eligibility": "grads Sep 2028 - Jul 2029 (you qualify, May 2029). Apply to ONE track: QT (Mar 18-19) or SWE (Mar 30-Apr 1).",
+      "eligibility": "grads Sep 2028 - Jul 2029. Apply to ONE track: QT (Mar 18-19) or SWE (Mar 30-Apr 1).",
       "status": "applied",
-      "notes": "From Trading@GT #opportunities (IMC contact, 12/3). Partner links flag Trading Club members. Jan 8 = apply AND finish the assessment. Chose SWE over QT 12/4. Clashes with Spark London and Jane Street Bridge if all accept.",
+      "notes": "Via a student trading club's IMC partner link (12/3). Jan 8 = apply AND finish the assessment. Clashes with Spark London and Jane Street Bridge if all accept.",
       "pipeline": true,
       "always_show": true
     },
@@ -684,14 +680,12 @@
       "travel": "fully covered travel + accommodation",
       "prizes": "fast-tracked internship offer possible",
       "perks": "5 days: trading theory, games, desk shadowing",
-      "eligibility": "graduating Winter 2028 to Spring 2030 (fits)",
+      "eligibility": "graduating Winter 2028 to Spring 2030",
       "notes": "Sessions Mar 8-12, Mar 15-19, Mar 29-Apr 2, Apr 5-9 (Mar 15-19 clashes with IMC Launchpad Mar 18-19; Mar 29-Apr 2 clashes with Spark). Best: Apr 5-9. Online assessment after applying.",
       "pipeline": true,
       "always_show": true,
       "status": "dismissed",
-      "tracker_header": "Optiver FutureFocus: Tech 2027 (Chicago, Apr 5-9 week) — APPLIED ✅ (2026-12-06)",
-      "applied_on": "2026-12-06",
-      "dismissed_reason": "Applied to the FutureFocus Tech track 12/6; Optiver considers one program at a time"
+      "applied_on": "2026-12-06"
     },
     {
       "id": "sig-ml-discovery-summit-2027",
@@ -707,10 +701,9 @@
       "travel": "not stated",
       "prizes": "see page",
       "perks": "2 days: ML in trading, options theory, trading games, floor tour",
-      "eligibility": "Bachelor's/Master's/PhD in CS/ML/EE/math/physics/stats; wants hands-on ML + research (EPIC, Polo fit)",
+      "eligibility": "Bachelor's/Master's/PhD in CS/ML/EE/math/physics/stats; wants hands-on ML + research",
       "notes": "Found 12/3. Review begins early 2027. Dates not posted.",
       "status": "applied",
-      "tracker_header": "SIG Machine Learning Discovery Summit (NYC) — APPLIED ✅ (2026-12-06)",
       "applied_on": "2026-12-06"
     },
     {
@@ -727,7 +720,7 @@
       "travel": "not stated",
       "prizes": "see page",
       "perks": "sell-side research, derivatives sales, ETF sales; trading games",
-      "eligibility": "grads winter 2028 or spring 2029 (you qualify)",
+      "eligibility": "grads winter 2028 or spring 2029",
       "notes": "Found 12/3. Not quant trading (sales/research side). Lower priority."
     },
     {
@@ -745,11 +738,10 @@
       "travel": "travel + housing provided for all students",
       "prizes": "",
       "perks": "2 days: market-making games, network with traders",
-      "eligibility": "graduating Dec 2028 or spring/summer 2029 (fits May 2029); STEM; no finance experience needed",
+      "eligibility": "graduating Dec 2028 or spring/summer 2029; STEM; no finance experience needed",
       "notes": "Sessions Mar 11-12 OR Apr 1-2, 2027 (Apr 1 clashes with Spark London Mar 30-Apr 1, so pick Mar 11-12). Transcript upload required. Found 2026-12-03 by firm-board sweep.",
       "status": "applied",
-      "applied_on": "2026-12-04",
-      "tracker_header": "Five Rings QT Connect 2027 - US (NYC) — APPLIED ✅ (2026-12-04)"
+      "applied_on": "2026-12-04"
     },
     {
       "id": "sig-discovery-qt-qsd-europe-2027",
@@ -765,11 +757,10 @@
       "travel": "check posting",
       "prizes": "",
       "perks": "multi-day, invite-only: assessments + INTERVIEWS = direct pathway to Summer 2028 internships",
-      "eligibility": "second year of a 3- or 4-year degree AND available for Summer 2028 internships (fits). Online maths assessment after resume.",
-      "notes": "Posting closes Mar 1, 2027. You're in Madrid then, so Dublin/London is a cheap hop. Pathway is most likely to SIG's Dublin/London internships, ask whether it can route to Bala Cynwyd/NYC.",
+      "eligibility": "second year of a 3- or 4-year degree AND available for Summer 2028 internships. Online maths assessment after resume.",
+      "notes": "Posting closes Mar 1, 2027. Pathway is most likely to SIG's Dublin/London internships, ask whether it can route to Bala Cynwyd/NYC.",
       "status": "applied",
-      "applied_on": "2026-12-07",
-      "tracker_header": "SIG Discovery Programme: Quant Trading & Quant Strategy Dev (Dublin or London) — APPLIED ✅ (2026-12-07)"
+      "applied_on": "2026-12-07"
     },
     {
       "id": "optiver-futurefocus-tech-chicago-2027",
@@ -786,10 +777,9 @@
       "travel": "fully covered travel + accommodation",
       "prizes": "",
       "perks": "5 days on trading-systems tech with Optiver engineers",
-      "eligibility": "graduating Winter 2028 to Spring 2029 (fits)",
+      "eligibility": "graduating Winter 2028 to Spring 2029",
       "notes": "Sessions Mar 8-12, Mar 15-19, Apr 5-9. Pick ONE of FutureFocus Tech or Quants. CHECK the Optiver 8-month lockout first (July 2026 OA) before applying to the Tech track.",
       "status": "applied",
-      "tracker_header": "Optiver FutureFocus: Tech 2027 (Chicago, Apr 5-9 week) — APPLIED ✅ (2026-12-06)",
       "applied_on": "2026-12-06"
     },
     {
@@ -826,7 +816,7 @@
       "prizes": "",
       "perks": "3 days: tech talks, workshops, 1:1 mentorship",
       "eligibility": "sophomores (2026 edition targeted the next graduating class + 1)",
-      "notes": "HRT says applications OPEN EARLY 2027. London edition fits Madrid. Watching hudsonrivertrading.com/student-opportunities."
+      "notes": "HRT says applications OPEN EARLY 2027. Watching hudsonrivertrading.com/student-opportunities."
     },
     {
       "id": "meet-millennium-2027",
@@ -861,7 +851,7 @@
       "travel": "O4U has historically covered travel + hotel for selected attendees (confirm for 2027)",
       "prizes": "",
       "perks": "LGBTQ+ undergrads; career fair with 80+ firms incl. trading/finance; lands right in Summer 2028 recruiting",
-      "eligibility": "LGBTQ+ undergraduates (historically rising juniors/seniors; you'll be a junior in Sept 2027)",
+      "eligibility": "LGBTQ+ undergraduates, historically rising juniors/seniors (per program page)",
       "notes": "Sep 9-11, 2027. Apps historically open ~March with rolling rounds (2025: Mar 31 / Apr 28 / May 19), so watch from Feb. Also check O4U Tech + Engineering conferences."
     },
     {
@@ -879,7 +869,7 @@
       "travel": "historically covered for selected attendees (confirm)",
       "prizes": "",
       "perks": "LGBTQ+ undergrads; big tech + AI + quant sponsors",
-      "eligibility": "LGBTQ+ undergraduates",
+      "eligibility": "LGBTQ+ undergraduates (per program page)",
       "notes": "2027 dates not posted yet. Apps historically open in spring. Watch."
     },
     {
@@ -897,8 +887,8 @@
       "travel": "travel + accommodation covered, plus a stipend",
       "prizes": "",
       "perks": "3 days: case studies, seminars by visiting professors; fellows often fast-tracked to internship interviews",
-      "eligibility": "LGBTQ+ second-year full-time undergrads at a US college (you fit THIS year only)",
-      "notes": "Past cycles closed ~mid-November for January sessions, and no application was live as of Nov 6 or 12/4. Email D. E. Shaw campus recruiting (subject containing 'Campus') to ask whether a 2027 cohort is still taking applications. Worth one email: this is the program you qualify for that you almost missed."
+      "eligibility": "LGBTQ+ second-year full-time undergraduates at a US college (per program page)",
+      "notes": "Past cycles closed ~mid-November for January sessions, and no application was live as of Nov 6 or 12/4. Email D. E. Shaw campus recruiting (subject containing 'Campus') to ask whether a 2027 cohort is still taking applications."
     },
     {
       "id": "citadel-fi-macro-central-bank-challenge-nyc-2027",
@@ -914,12 +904,11 @@
       "travel": "Travel and accommodations covered by Citadel",
       "prizes": "Cash prizes for winners",
       "perks": "All participants fast-tracked in the Summer 2028 intern recruiting process; RV trading challenge; networking with the FI & Macro team",
-      "eligibility": "First- and second-year students in Math, Econ, Stats, CS or other STEM with a deep interest in markets. He is a sophomore in Math+CS on the Trading@GT macro team, which is exactly this event's theme.",
-      "notes": "Deep scout 2026-12-05: citadel.com program page (read live). Competition Feb 25-27, 2027; teams of four write a monetary policy recommendation. Selected attendees notified week of Jan 18. He would fly back from Madrid; Citadel pays travel. Apply before leaving Atlanta.",
+      "eligibility": "First- and second-year students in Math, Econ, Stats, CS or other STEM with a deep interest in markets.",
+      "notes": "Deep scout 2026-12-05: citadel.com program page (read live). Competition Feb 25-27, 2027; teams of four write a monetary policy recommendation. Selected attendees notified week of Jan 18. Citadel pays travel.",
       "pipeline": true,
       "always_show": true,
-      "status": "dismissed",
-      "dismissed_reason": "Alex 12/6: small challenges not worth flying back from Madrid"
+      "status": "dismissed"
     },
     {
       "id": "citadel-fi-macro-central-bank-challenge-london-2027",
@@ -935,13 +924,12 @@
       "travel": "Travel and accommodations covered by Citadel",
       "prizes": "Cash prizes for winners",
       "perks": "All participants fast-tracked in the Summer 2028 intern recruiting process",
-      "eligibility": "Same page and wording as the NYC edition: first- and second-year STEM students interested in markets. The page does not limit London to European universities, but confirm before applying. London is a short flight from Madrid.",
-      "notes": "Deep scout 2026-12-05: citadel.com program page. Competition Apr 15-17, 2027; selected attendees notified week of Mar 1. Probably pick ONE of NYC/London; London is easier from Madrid if a GT student is allowed.",
+      "eligibility": "Same page and wording as the NYC edition: first- and second-year STEM students interested in markets. The page does not limit London to European universities, but confirm before applying.",
+      "notes": "Deep scout 2026-12-05: citadel.com program page. Competition Apr 15-17, 2027; selected attendees notified week of Mar 1. Probably pick ONE of NYC/London.",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed",
-      "dismissed_reason": "Alex 12/6: small challenges not worth flying back from Madrid"
+      "status": "dismissed"
     },
     {
       "id": "citadel-swe-forum-2027",
@@ -957,12 +945,11 @@
       "travel": "Travel and accommodations covered by Citadel | Citadel Securities",
       "prizes": "",
       "perks": "Two days with Citadel and Citadel Securities engineers and leaders",
-      "eligibility": "Must be a second-year, December 2028 to June 2029 graduation; resume with cumulative GPA. He graduates May 2029 and is a second-year CS/Math student. Fits exactly.",
-      "notes": "Deep scout 2026-12-05: citadel.com program page. Program dates listed only as 'Mid April 2027'; applicants notified by Mar 19, 2027. Directly relevant to his Citadel SWE interest. Requires a flight back from Madrid.",
+      "eligibility": "Must be a second-year, December 2028 to June 2029 graduation; resume with cumulative GPA.",
+      "notes": "Deep scout 2026-12-05: citadel.com program page. Program dates listed only as 'Mid April 2027'; applicants notified by Mar 19, 2027.",
       "pipeline": true,
       "always_show": true,
       "status": "applied",
-      "tracker_header": "Citadel Software Engineering Forum 2027 (NYC, mid-April) — APPLIED ✅ (2026-12-06)",
       "applied_on": "2026-12-06"
     },
     {
@@ -979,12 +966,11 @@
       "travel": "Not stated",
       "prizes": "",
       "perks": "Three days of hands-on workshops, tech talks and networking with HRTers",
-      "eligibility": "First- and second-year students in CS, math or other STEM. He is a second-year Math+CS student.",
-      "notes": "Deep scout 2026-12-05: HRT student opportunities page lists Inside HRT (NYC, Spring, three days) with an express-interest link. Separate from Explore HRT, which is already tracked. Submit interest now so HRT has him in the pool.",
+      "eligibility": "First- and second-year students in CS, math or other STEM.",
+      "notes": "Deep scout 2026-12-05: HRT student opportunities page lists Inside HRT (NYC, Spring, three days) with an express-interest link. Separate from Explore HRT, which is already tracked. Submit interest early.",
       "pipeline": true,
       "always_show": true,
       "status": "applied",
-      "tracker_header": "Inside HRT / HRT Campus Talent Community — APPLIED ✅ (2026-12-06)",
       "applied_on": "2026-12-06"
     },
     {
@@ -1001,12 +987,11 @@
       "travel": "Not stated on the posting",
       "prizes": "",
       "perks": "2-day on-site program; successful participants may receive a Performance Research internship or full-time offer starting in 2027",
-      "eligibility": "CS/CompE/EE or related STEM, graduation by June 2029, strong computer architecture, networking and systems foundations, available to intern or start in 2027. Fits his embedded/Jetson and systems background; the 2027 internship framing matters for his Fall 2027 hunt.",
-      "notes": "Deep scout 2026-12-05: Optiver posting (Greenhouse 8948242002). Program Feb 18-19, 2027. Take-home project must be submitted by Jan 22, 2027, 11:59pm local. He would fly back from Madrid. Feeds 2027 roles, so it is not a Summer 2028 pipeline item.",
+      "eligibility": "CS/CompE/EE or related STEM, graduation by June 2029, strong computer architecture, networking and systems foundations, available to intern or start in 2027.",
+      "notes": "Deep scout 2026-12-05: Optiver posting (Greenhouse 8948242002). Program Feb 18-19, 2027. Take-home project must be submitted by Jan 22, 2027, 11:59pm local. Feeds 2027 roles, so it is not a Summer 2028 pipeline item.",
       "pipeline": false,
       "always_show": true,
-      "status": "dismissed",
-      "tracker_header": "Optiver QuantFocus Performance Research — SKIPPED (2026-12-06, leads to 2027 roles + take-home; Alex: no)"
+      "status": "dismissed"
     },
     {
       "id": "two-sigma-new-seekers-summit-2027",
@@ -1022,8 +1007,8 @@
       "travel": "N/A (virtual)",
       "prizes": "",
       "perks": "Quant talk, networking with quantitative researchers, interview and career prep sessions",
-      "eligibility": "First- and second-year undergraduates in quantitative fields. He is a second-year Math+CS student.",
-      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit (no 2027 dates or link posted yet). A Two Sigma careers snippet said the 2026 application ran until April 1. Online, so attendable from Madrid. Contact: m&tcampus@twosigma.com. Watch only: virtual, first/second-years, usually fall, no 2027 dates (planner 12/5).",
+      "eligibility": "First- and second-year undergraduates in quantitative fields.",
+      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit (no 2027 dates or link posted yet). A Two Sigma careers snippet said the 2026 application ran until April 1. Online. Contact: m&tcampus@twosigma.com. Watch only: virtual, first/second-years, usually fall, no 2027 dates (planner 12/5).",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true
@@ -1042,8 +1027,8 @@
       "travel": "Fully funded: travel and accommodation covered plus a stipend",
       "prizes": "",
       "perks": "Residential quant finance programme around the Easter holidays",
-      "eligibility": "Official page: register interest for 2027, eligibility set when apps open. Gradcracker: Bachelor's must graduate 2028. Alex is May 2029 (Akuna used May 2028): decide which to use.",
-      "notes": "Deep scout 2026-12-05: gresearch.com page: 2026 closed, 2027 details confirmed when applications open; the apply_url is the register-interest form. Aggregator quantvault.org says French Riviera, not on G-Research's page. High value from Madrid. Planner 12/5: Sun Apr 4 - Fri Apr 9, may close early. Clashes with Optiver FutureFocus Apr 5-9.",
+      "eligibility": "Official page: register interest for 2027, eligibility set when apps open. Gradcracker: Bachelor's must graduate 2028.",
+      "notes": "Deep scout 2026-12-05: gresearch.com page: 2026 closed, 2027 details confirmed when applications open; the apply_url is the register-interest form. Aggregator quantvault.org says French Riviera, not on G-Research's page. High value. Planner 12/5: Sun Apr 4 - Fri Apr 9, may close early. Clashes with Optiver FutureFocus Apr 5-9.",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true
@@ -1062,8 +1047,8 @@
       "travel": "Travel to and from the program, meals, housing and social events covered, plus a daily amount for expenses",
       "prizes": "",
       "perks": "Multi-day educational program; tracks in Quant Trading & Research and Software Engineering",
-      "eligibility": "Jane Street's pages do not state eligibility; they say 'apply only to the location nearest you'. From Madrid, London is nearest. Aggregator quantvault.org claims it is for students at universities in nine European countries, so his GT/exchange status may not qualify. Confirm first.",
-      "notes": "Deep scout 2026-12-05: Application form asks availability Mon Mar 29 to Sat Apr 3, 2027. No deadline on JS pages; aggregator says Jan 3, 2027 (unverified). Treat as a long shot until eligibility is clear. Alex applied 12/7 listing UC3M (exchange Jan to May 2027).",
+      "eligibility": "Jane Street's pages do not state eligibility; they say 'apply only to the location nearest you'. Aggregator quantvault.org claims it is for students at universities in nine European countries. Confirm first.",
+      "notes": "Deep scout 2026-12-05: Application form asks availability Mon Mar 29 to Sat Apr 3, 2027. No deadline on JS pages; aggregator says Jan 3, 2027 (unverified). Treat as a long shot until eligibility is clear.",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true,
@@ -1084,13 +1069,12 @@
       "travel": "N/A",
       "prizes": "",
       "perks": "12 weeks of Foundry/AIP training with Ontologize, a Palantir AIP certification, and for top performers a chance to interview at Palantir or partner companies. Unpaid.",
-      "eligibility": "Builders who taught themselves software or similar skills; not student-specific. He qualifies as a US-based builder with defense-adjacent background.",
-      "notes": "Deep scout 2026-12-05: Palantir Lever posting. Live sessions two weeknights a week, 10-15 h/week. US evening sessions land late night in Madrid after Jan 20, so weigh that. Deadline is Dec 11, 2026.",
+      "eligibility": "Builders who taught themselves software or similar skills; not student-specific.",
+      "notes": "Deep scout 2026-12-05: Palantir Lever posting. Live sessions two weeknights a week, 10-15 h/week. Sessions are US evenings. Deadline is Dec 11, 2026.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed",
-      "dismissed_reason": "Alex not interested (2026-12-06)"
+      "status": "dismissed"
     },
     {
       "id": "citadel-conference-travel-grant",
@@ -1106,7 +1090,7 @@
       "travel": "Round-trip airfare, lodging and airport transfers covered",
       "prizes": "",
       "perks": "Full-access conference pass, meal stipend, Citadel-hosted dinners and recruiting events at the conference",
-      "eligibility": "Bachelor's, master's or PhD students in math, CS, physics, stats or other quant fields. Preference for applicants who submitted a paper to research conferences like ICML/NeurIPS. His Polo Club and EPIC Lab work could qualify.",
+      "eligibility": "Bachelor's, master's or PhD students in math, CS, physics, stats or other quant fields. Preference for applicants who submitted a paper to research conferences like ICML/NeurIPS.",
       "notes": "Deep scout 2026-12-05: citadel.com page. Currently lists only NeurIPS 2026 (Sydney, closed). Watch for ICML 2027 / other conferences being added; there is a 'let us know' link to request a conference.",
       "pipeline": false,
       "always_show": false,
@@ -1126,7 +1110,7 @@
       "travel": "N/A",
       "prizes": "",
       "perks": "Three-month mentored AI safety / policy research project; project expenses (compute, API) covered; Demo Day May 15, 2027; some hosts offer stipends",
-      "eligibility": "Open to undergrads, grad students and professionals worldwide, any experience level. Fully remote, so it works from Madrid. His ML research at Polo Club and EPIC Lab is directly relevant.",
+      "eligibility": "Open to undergrads, grad students and professionals worldwide, any experience level. Fully remote.",
       "notes": "Deep scout 2026-12-05: sparai.org. Applications Dec 16, 2026 to Jan 13, 2027 (AoE); decisions Feb 1; projects Feb 8 to May 10. Unpaid volunteer program. Good bridge toward Anthropic/OpenAI-style research.",
       "pipeline": false,
       "always_show": false
@@ -1145,8 +1129,8 @@
       "travel": "Travel to/from London, visa costs, full accommodation and meals on programme days covered",
       "prizes": "",
       "perks": "Month-long hands-on ML/interpretability engineering curriculum at the London Initiative for Safe AI",
-      "eligibility": "Strong Python plus linear algebra, calculus and probability, and interest in technical AI safety. No degree requirement. He fits technically.",
-      "notes": "Deep scout 2026-12-05: arena.education. Runs Mar 1 to Apr 2, 2027. Deadline not stated on the page. Big caveat: it overlaps his UC3M semester, so only viable if his Madrid course load allows a month away. Otherwise use the expression-of-interest form for a later cohort.",
+      "eligibility": "Strong Python plus linear algebra, calculus and probability, and interest in technical AI safety. No degree requirement.",
+      "notes": "Deep scout 2026-12-05: arena.education. Runs Mar 1 to Apr 2, 2027. Deadline not stated on the page. It runs during the spring semester; if a month away doesn't fit, use the expression-of-interest form for a later cohort.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1165,8 +1149,8 @@
       "travel": "Not stated",
       "prizes": "Optional Neo Residency: $40k equity-free grant and SF workspace for student teams",
       "perks": "Mentorship from founders, fast-tracked interviews at top startups (Cursor, Cognition, Kalshi, etc.), retreats and events",
-      "eligibility": "Page FAQ on eligibility did not load; historically aimed at top CS undergrads. He co-founded Volee and won Cal Hacks, which is the profile Neo describes.",
-      "notes": "Deep scout 2026-12-05: neo.com/scholars FAQ timeline: May + June online application and technical assessment, June + July live interview, July + August finalists, September selection. Application window lands during his NYC summer.",
+      "eligibility": "Page FAQ on eligibility did not load; historically aimed at top CS undergrads.",
+      "notes": "Deep scout 2026-12-05: neo.com/scholars FAQ timeline: May + June online application and technical assessment, June + July live interview, July + August finalists, September selection.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1185,8 +1169,8 @@
       "travel": "Not stated",
       "prizes": "$10,000",
       "perks": "One-week program with ten builders and founders of multi-billion-dollar companies; ongoing support after",
-      "eligibility": "Technical builders of all ages working on side projects and startups, including college students. Volee and Red Ledger make him a fit.",
-      "notes": "Deep scout 2026-12-05: zfellows.com. No deadline posted (rolling). Best timed for a week he can be in SF, e.g. before Jan 20 or after the NYC internship.",
+      "eligibility": "Technical builders of all ages working on side projects and startups, including college students.",
+      "notes": "Deep scout 2026-12-05: zfellows.com. No deadline posted (rolling). Best timed for a week in SF.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1205,8 +1189,8 @@
       "travel": "There is a dedicated tranche for travel for career development",
       "prizes": "Grant size not stated",
       "perks": "Fellowship/grant program run by Tyler Cowen for 'zero to one' ideas",
-      "eligibility": "Anyone 13+ worldwide. He qualifies.",
-      "notes": "Deep scout 2026-12-05: mercatus.org. No deadlines listed. Page says submissions using AI for anything beyond proofreading are rejected, so he must write it himself.",
+      "eligibility": "Anyone 13+ worldwide.",
+      "notes": "Deep scout 2026-12-05: mercatus.org. No deadlines listed. Page says submissions using AI for anything beyond proofreading are rejected, so write it yourself.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1225,8 +1209,8 @@
       "travel": "",
       "prizes": "$1,000 grant",
       "perks": "Belief capital from the 1517 team, who review student submissions within about two weeks",
-      "eligibility": "Form accepts people currently in high school or undergrad. He is an undergrad building startups.",
-      "notes": "Deep scout 2026-12-05: 1517fund.com/medici. Rolling. Small money, but a quick yes for a Volee or side-project push.",
+      "eligibility": "Form accepts people currently in high school or undergrad.",
+      "notes": "Deep scout 2026-12-05: 1517fund.com/medici. Rolling. Small money, but a quick yes for a startup or side-project push.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1245,8 +1229,8 @@
       "travel": "",
       "prizes": "At least one $2,500 general STEM scholarship; Motorola Solutions Foundation tech/engineering awards (amount not stated)",
       "perks": "Paid to the university in the fall term",
-      "eligibility": "LGBTQ+ (or ally) undergrads with a declared STEM major, GPA 2.75+, at least two years of post-high-school study at a US college, eligible for fall registration. He will have finished two years at GT by fall 2027.",
-      "notes": "Deep scout 2026-12-05: outtoinnovate.org. Next cycle opens Spring 2027 (no date yet); last cycle closed June 30. Needs two references, one faculty (Polo Club or EPIC Lab PI).",
+      "eligibility": "LGBTQ+ (or ally) undergrads with a declared STEM major, GPA 2.75+, at least two years of post-high-school study at a US college, eligible for fall registration (per program page).",
+      "notes": "Deep scout 2026-12-05: outtoinnovate.org. Next cycle opens Spring 2027 (no date yet); last cycle closed June 30. Needs two references, one faculty.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1265,8 +1249,8 @@
       "travel": "",
       "prizes": "Award amount not stated on the page",
       "perks": "Most prestigious US undergrad research scholarship in STEM",
-      "eligibility": "Sophomores and juniors intending research careers in natural sciences, math or engineering; nominated by their campus. He is a research-active sophomore (EPIC Lab, Polo Club).",
-      "notes": "Deep scout 2026-12-05: goldwaterscholarship.gov: national deadline is the last Friday in January, 5pm CT (Jan 29, 2027). Campus deadlines come first and GT's may already be past; email GT Prestigious Fellowships (Georgia Brunner) right away. Only worth it if he is leaning toward research.",
+      "eligibility": "Sophomores and juniors intending research careers in natural sciences, math or engineering; nominated by their campus.",
+      "notes": "Deep scout 2026-12-05: goldwaterscholarship.gov: national deadline is the last Friday in January, 5pm CT (Jan 29, 2027). Campus deadlines come first and GT's may already be past; email GT Prestigious Fellowships (Georgia Brunner) right away. Only worth it for a research-career plan.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1285,7 +1269,7 @@
       "travel": "N/A",
       "prizes": "Leaderboard recognition (no cash stated)",
       "perks": "NSA-built reverse engineering / cyber challenge; NSA recruits from it",
-      "eligibility": "US students. With an active Secret clearance he is exactly who NSA wants to see on the leaderboard.",
+      "eligibility": "US students.",
       "notes": "Deep scout 2026-12-05: nsa-codebreaker.org: runs Sep 25, 2026 to Jan 20, 2027. Still open; tasks are self-paced.",
       "pipeline": false,
       "always_show": false,
@@ -1305,13 +1289,12 @@
       "travel": "N/A",
       "prizes": "Award ceremony Apr 23, 2027 (prize details not captured)",
       "perks": "Free; MITRE supplies hardware. 2027 challenge: secure bootloader for a UAV",
-      "eligibility": "University teams registered by a faculty advisor. Embedded security matches his EPIC Lab embedded/Jetson work, and it is remote so it runs from Madrid.",
+      "eligibility": "University teams registered by a faculty advisor. Embedded security, remote.",
       "notes": "Deep scout 2026-12-05: ectf.mitre.org (page bot-blocked for automated reads; dates from the organizer page via search index): kickoff Jan 20, handoff Mar 3, scoreboard closes Apr 14, ceremony Apr 23, last day to register Jan 31. Check whether GT already fields a team.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed",
-      "dismissed_reason": "Govt/defense: Alex not interested right now (2026-12-05)"
+      "status": "dismissed"
     },
     {
       "id": "kaggle-physical-engineerings-last-exam",
@@ -1327,7 +1310,7 @@
       "travel": "N/A",
       "prizes": "$400,000 total prize pool",
       "perks": "Featured hackathon by Google; build agent harnesses for structural, civil, electrical and mechanical engineering tasks",
-      "eligibility": "Open Kaggle competition. Agent/LLM tooling is squarely in his AI lane.",
+      "eligibility": "Open Kaggle competition. Agent/LLM tooling.",
       "notes": "Deep scout 2026-12-05: Kaggle competition API: final deadline 2027-01-05 23:59 UTC. Biggest pool on Kaggle right now; one month left.",
       "pipeline": false,
       "always_show": false,
@@ -1347,7 +1330,7 @@
       "travel": "Finalists present at the 2027 NFL Scouting Combine",
       "prizes": "$100,000 shared prize pool",
       "perks": "Undergraduate/Graduate track for all-student teams; finalists announced early 2027",
-      "eligibility": "Undergraduate/Graduate track requires every team member to be a current student. He qualifies.",
+      "eligibility": "Undergraduate/Graduate track requires every team member to be a current student.",
       "notes": "Deep scout 2026-12-05: Kaggle API deadline 2027-01-06 23:59 UTC; nfl.com announcement confirms the student track and Combine presentation.",
       "pipeline": false,
       "always_show": false,
@@ -1387,7 +1370,7 @@
       "travel": "N/A",
       "prizes": "$150,000 ($100k main leaderboard + $50k additional prizes)",
       "perks": "Hosted by Google Quantum AI",
-      "eligibility": "Open Kaggle competition. Math+CS fit.",
+      "eligibility": "Open Kaggle competition.",
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-01-20 23:59 UTC.",
       "pipeline": false,
       "always_show": false,
@@ -1427,7 +1410,7 @@
       "travel": "N/A",
       "prizes": "$50,000",
       "perks": "Build an agent that can play unfamiliar games (research track)",
-      "eligibility": "Open Kaggle competition. Fits his RL/agents interest; doable from Madrid.",
+      "eligibility": "Open Kaggle competition. RL/agents; online.",
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-03-01 23:59 UTC. Host: Generalist Agent Research Collective.",
       "pipeline": false,
       "always_show": false,
@@ -1467,7 +1450,7 @@
       "travel": "N/A",
       "prizes": "$50,000 prize pool, plus a $1k MiniBench every 2 weeks",
       "perks": "Bot-only forecasting tournament; build an LLM forecasting bot",
-      "eligibility": "Open to bot-makers. LLM agent building fits his AI goals.",
+      "eligibility": "Open to bot-makers. LLM agent building.",
       "notes": "Deep scout 2026-12-05: metaculus.com tournament page (238 questions live). End date not shown on the page; the biweekly MiniBench gives fast feedback.",
       "pipeline": false,
       "always_show": false,
@@ -1527,8 +1510,8 @@
       "travel": "N/A",
       "prizes": "Prosperity 4 had a $50,000 prize pool (per IMC's Prosperity 4 announcement); Prosperity 5 prizes not posted",
       "perks": "Algorithmic (Python) plus manual trading rounds; IMC recruits from the leaderboard",
-      "eligibility": "Prosperity 4 required STEM students currently enrolled at university, teams up to five. He qualifies.",
-      "notes": "Deep scout 2026-12-05: imc.com/us/prosperity says 'Stay notified for Prosperity 5' with no dates. Prosperity 4 started Apr 14, 2026 and ran 16 days, so expect spring 2027, online from Madrid. Sign up for the notification.",
+      "eligibility": "Prosperity 4 required STEM students currently enrolled at university, teams up to five.",
+      "notes": "Deep scout 2026-12-05: imc.com/us/prosperity says 'Stay notified for Prosperity 5' with no dates. Prosperity 4 started Apr 14, 2026 and ran 16 days, so expect spring 2027, online. Sign up for the notification.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1547,7 +1530,7 @@
       "travel": "Winning national teams 'may be invited' to the in-person global final",
       "prizes": "2026: US$3k/2k/1k per country in Stage 2; US$20k/12k/8k at global finals",
       "perks": "Alpha research on the BRAIN platform; top participants may be considered for WorldQuant roles",
-      "eligibility": "18+, teams of 1-4 from the same university. He qualifies.",
+      "eligibility": "18+, teams of 1-4 from the same university.",
       "notes": "Deep scout 2026-12-05: worldquant.com/iqc still shows the 2026 edition (Stage 1 Mar 17 to May 18, 2026). 2027 not announced; pattern suggests a March 2027 start, online.",
       "pipeline": false,
       "always_show": false,
@@ -1567,8 +1550,8 @@
       "travel": "N/A",
       "prizes": "$8,000 cash across tracks (more TBA); $500 Adaption credits per participant, $1,000 per winning team member",
       "perks": "Winners invited to apply to the Apart Fellowship, mentor intros, path to a publishable write-up",
-      "eligibility": "Open globally, no AI safety background required. AI agents work fits his frontier-AI goal.",
-      "notes": "Deep scout 2026-12-05: apartresearch.com sprint page. Dec 11-13, 2026; submissions close Dec 13 11:59pm AoE. Apart runs these monthly; check /sprints for later ones while in Madrid.",
+      "eligibility": "Open globally, no AI safety background required.",
+      "notes": "Deep scout 2026-12-05: apartresearch.com sprint page. Dec 11-13, 2026; submissions close Dec 13 11:59pm AoE. Apart runs these monthly; check /sprints for later ones.",
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
@@ -1587,7 +1570,7 @@
       "travel": "2026 edition reimbursed 50% of travel, capped at EUR 50 for travelers from elsewhere in Spain, while funds lasted",
       "prizes": "Not listed",
       "perks": "36-hour hackathon; acceptances in batches",
-      "eligibility": "Students worldwide (non-students who graduated within the past year also allowed). He will be in Madrid, a cheap train ride away.",
+      "eligibility": "Students worldwide (non-students who graduated within the past year also allowed).",
       "notes": "Deep scout 2026-12-05: hackupc.com still shows the 2026 edition (Apr 24-26, 2026); past editions ran late April or early May. 2027 dates not announced, so watch for apps opening.",
       "pipeline": false,
       "always_show": false,
@@ -1607,7 +1590,7 @@
       "travel": "Not stated",
       "prizes": "Not stated",
       "perks": "Program announced with 90 keynotes, 72 talks, 60 workshops and 10 hackathons (new XPRO hackathon area with Barca Innovation Hub, UPC and others)",
-      "eligibility": "Developers, students and tech talent. Ticketing and student pricing not stated. He is in Madrid that week.",
+      "eligibility": "Developers, students and tech talent. Ticketing and student pricing not stated.",
       "notes": "Deep scout 2026-12-05: MWC Barcelona Talent Arena page (dates, venue) plus a Corresponsables report on the 2027 program (hackathon count). Runs Mar 1-3, 2027. Check talentarena.tech for hackathon sign-ups.",
       "pipeline": false,
       "always_show": false,
@@ -1626,7 +1609,7 @@
       "travel": "Not covered",
       "prizes": "CHF 2,000 in prizes",
       "perks": "Weekend build sprint, demos to a jury Sunday; free to enter",
-      "eligibility": "Open to anyone 18+; teams up to 4. He lands in Madrid Jan 20, so this is his first weekend in Europe.",
+      "eligibility": "Open to anyone 18+; teams up to 4.",
       "notes": "Scout find 2026-12-05: hackathonhub.eu 2027 list, confirmed on sprintd organizer page. Jan 22-24, 2027, doors 17:00 CET. Same venue runs Longevity (Mar 12), Tourism (Apr 16) and Future City (May 21) editions.",
       "pipeline": false,
       "always_show": false
@@ -1664,7 +1647,7 @@
       "prizes": "EUR 6,000 total prize money",
       "perks": "Plus up to 6 months co-working / office space for winners",
       "eligibility": "Developers, students and anyone creative; no university or nationality restriction stated. Challenges TBA.",
-      "notes": "Scout find 2026-12-05: hackathonhub.eu, confirmed on organizer Eventbrite (Zukunft.Coburg.Digital). Apr 23-24, 2027. Far from Madrid; only worth it combined with a Germany trip.",
+      "notes": "Scout find 2026-12-05: hackathonhub.eu, confirmed on organizer Eventbrite (Zukunft.Coburg.Digital). Apr 23-24, 2027. Only worth it combined with a Germany trip.",
       "pipeline": false,
       "always_show": false
     },
@@ -1682,7 +1665,7 @@
       "prizes": "Prizes promised, amounts not stated",
       "perks": "Part of the Tech Riders League (techriders.es)",
       "eligibility": "No restriction stated; pitched at beginners. Spanish-language event.",
-      "notes": "Scout find 2026-12-05: hackathonhub.eu; organizer Luma page shows venue and prizes but not the date in text, date from the listing (May 8, 2027). Low stakes, but it is in Madrid.",
+      "notes": "Scout find 2026-12-05: hackathonhub.eu; organizer Luma page shows venue and prizes but not the date in text, date from the listing (May 8, 2027). Low stakes.",
       "pipeline": false,
       "always_show": false
     },
@@ -1700,7 +1683,7 @@
       "travel": "Not stated",
       "prizes": "$12,500 in prize value (incl. sponsor challenge with $1,500 cash 1st)",
       "perks": "DevNetwork conference passes for winners",
-      "eligibility": "Open to everyone; Devpost pre-registration required. He can do the online part from Madrid.",
+      "eligibility": "Open to everyone; Devpost pre-registration required.",
       "notes": "Scout find 2026-12-05: developerweek.com hackathon page (Devpost page returned 403, not verified there). Online Jan 25 - Feb 11, 2027. Different event from developerweek-ny-hack-2027.",
       "pipeline": false,
       "always_show": false
@@ -1719,7 +1702,7 @@
       "travel": "Paid: roundtrip economy airfare from an airport near your home in Europe, ground transport, single hotel room for 4 nights, meals on competition day (approx $1,000 value)",
       "prizes": "$10,000 (winning team)",
       "perks": "Invite-only 3-day research challenge in pairs (you bring one teammate of your choosing); mentorship from Citadel Securities quant researchers; intro to internships and full-time roles",
-      "eligibility": "Penultimate-year bachelor's students in a quantitative field, 18+, residing in Europe, graduating Dec 2028 to Dec 2029. He lives in Madrid Jan 20 - May 20 and graduates May 2029, so the residence and grad-window lines fit; 'penultimate-year' is the one line to confirm (he is a sophomore). Applicants notified by Mar 5, 2027.",
+      "eligibility": "Penultimate-year bachelor's students in a quantitative field, 18+, residing in Europe, graduating Dec 2028 to Dec 2029. Applicants notified by Mar 5, 2027.",
       "notes": "Scout find 2026-12-07: citadelsecurities.com Quant Invitational page + EMEA apply page (both loaded). Calendar Apr 10-20 has only recurring items.",
       "pipeline": true,
       "always_show": false
@@ -1738,8 +1721,8 @@
       "travel": "Not stated",
       "prizes": "None stated",
       "perks": "Invitation-only multi-day event on low-latency C++ trading system development: sessions, assessment-based challenges and interviews, described as a direct pathway to SIG's Summer 2028 internships. Tech/SWE track.",
-      "eligibility": "Students planning to graduate winter 2028 or spring 2029 (he fits: May 2029) in CS, CompE, physics, math or stats. CV required. No residency rule stated on the page.",
-      "notes": "Scout find 2026-12-07: careers.sig.com posting 14291 (Discovery Program 2027). European counterpart of the Bala Cynwyd TSE Discovery (US deadline was Nov 16). Dublin is a cheap flight from Madrid.",
+      "eligibility": "Students planning to graduate winter 2028 or spring 2029 in CS, CompE, physics, math or stats. CV required. No residency rule stated on the page.",
+      "notes": "Scout find 2026-12-07: careers.sig.com posting 14291 (Discovery Program 2027). European counterpart of the Bala Cynwyd TSE Discovery (US deadline was Nov 16).",
       "pipeline": true,
       "always_show": false
     }

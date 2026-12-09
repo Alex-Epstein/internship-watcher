@@ -4,7 +4,8 @@
       "intern",
       "internship",
       "co-op",
-      "coop"
+      "coop",
+      "summer analyst"
     ],
     "title_require_any": [
       "quant",
@@ -74,7 +75,16 @@
       "ai",
       "ml",
       "cv",
-      "hpc"
+      "hpc",
+      "strats",
+      "technology analyst",
+      "tech analyst",
+      "forward deployed",
+      "desk strat",
+      "low latency",
+      "low-latency",
+      "production engineer",
+      "technical staff"
     ],
     "title_exclude": [
       "phd",
@@ -124,7 +134,7 @@
       "market development",
       "business analytics"
     ],
-    "title_exclude_business_note": "2026-12-08, Alex: \"I'm down for ANYTHING technical: SWE, big tech, engineering, ML, CV, quant dev, quant research, quant trading... NOT investments. No PhD.\" A title with any of these terms (whole word, plural ok) is dropped and logged business:<term>, unless it also has a title_business_keep word (Software Engineer Intern, Sales Technology / Quant Capital Markets Intern / Systematic Equity Research Intern stay). A tech word right before 'sales' names the product (Software Sales Intern) and doesn't keep it. 'sales' moved here from title_exclude, where substring matching also dropped Salesforce roles. Keep words are matched like title_domain_keep (5 chars or fewer: whole word).",
+    "title_exclude_business_note": "2026-12-08, Alex: \"I'm down for ANYTHING technical: SWE, big tech, engineering, ML, CV, quant dev, quant research, quant trading... NOT investments. No PhD.\" A title with any of these terms (whole word, plural ok) is dropped and logged business:<term>, unless it also has a title_business_keep word (Software Engineer Intern, Sales Technology / Quant Capital Markets Intern / Systematic Equity Research Intern stay). A tech word right before 'sales' names the product (Software Sales Intern) and doesn't keep it. 'sales' moved here from title_exclude, where substring matching also dropped Salesforce roles. Keep words are matched like title_domain_keep (5 chars or fewer: whole word). 2026-12-08 (technical-roles pass): 'strats' and 'desk strat' are domain words now (Strats Analyst Intern, Desk Strategist); bare 'strategist' is NOT, because it lets Growth / Ads / Portfolio / Client / Deployment Strategist interns through (Quantitative / Trading Strategist pass on their own word). 'hr technology analyst' is here because 'technology analyst' became a domain phrase.",
     "title_exclude_business": [
       "investment associate",
       "investment analyst",
@@ -135,7 +145,8 @@
       "wealth",
       "sales",
       "capital markets",
-      "hedge fund associate"
+      "hedge fund associate",
+      "hr technology analyst"
     ],
     "title_business_keep": [
       "software",
@@ -344,14 +355,14 @@
         "from": "2027-01-20",
         "to": "2027-05-20",
         "region": "europe",
-        "label": "Madrid (study abroad)",
+        "label": "Madrid",
         "local": "madrid"
       },
       {
         "from": "2027-06-07",
         "to": "2027-08-14",
         "region": "us",
-        "label": "NYC (Walleye)",
+        "label": "NYC",
         "local": "new york|nyc|manhattan|brooklyn|jersey city|secaucus"
       }
     ],
@@ -360,7 +371,7 @@
       "grad_year": 2029,
       "class_year": "sophomore",
       "school": "Georgia Tech",
-      "note": "Walleye offer letter still says May 2028; eligibility checks use 2029."
+      "note": "Eligibility checks use grad_year."
     },
     "default_local": "atlanta|georgia tech|\\bgt\\b|midtown|decatur|\\bga\\b",
     "target_cycle_only": true,
@@ -375,7 +386,7 @@
       "grad_year": 2029,
       "grad_month": 5,
       "undated_alert_from": "2027-06-01",
-      "note": "2026-12-06: every cycle from now through Fall 2028 (off-cycle is a top strategy). Spring 2027 and Winter 2027 stay out: those are Jan-May 2027 starts and he's in Madrid (Simplify's Winter 2027 rows are Jan 2027 co-ops). Add 'winter 2027' here if a firm uses it for a Dec 2027 start. A grad window ending by Aug 2028 drops a role only when nothing about it is off-cycle; otherwise kept and logged. Undated roles stay in OPEN_ROLES; undated off-cycle/co-op titles buzz now, other undated ones only from undated_alert_from."
+      "note": "2026-12-06: every cycle from now through Fall 2028 (off-cycle is a top strategy). Spring 2027 and Winter 2027 stay out: those are Jan-May 2027 starts, not a target (Simplify's Winter 2027 rows are Jan 2027 co-ops). Add 'winter 2027' here if a firm uses it for a Dec 2027 start. A grad window ending by Aug 2028 drops a role only when nothing about it is off-cycle; otherwise kept and logged. Undated roles stay in OPEN_ROLES; undated off-cycle/co-op titles buzz now, other undated ones only from undated_alert_from."
     }
   },
   "firms": [
@@ -633,7 +644,7 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Lab: Johns Hopkins APL",
@@ -644,7 +655,7 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Page: GTRI student assistant roles",
@@ -665,7 +676,7 @@
         "intern"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Flow Traders",
@@ -746,7 +757,7 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Lab: Sandia internships",
@@ -757,7 +768,7 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Lab: LLNL Data Science Institute",
@@ -768,7 +779,7 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Tracker: sndsh404 Summer2027 (quant-heavy)",
@@ -828,7 +839,7 @@
       ],
       "note": "JS-heavy portal; also join their alert list",
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Lab: DOE SULI",
@@ -840,7 +851,7 @@
         "application"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Lab: NREIP (Navy research)",
@@ -852,7 +863,7 @@
         "now open"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "EXAMPLE Workday firm - EDIT or DELETE",
@@ -956,7 +967,7 @@
       ],
       "note": "",
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Trackers: underclassmen + research programs (zapplyjobs, JGCL)",
@@ -1250,7 +1261,7 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "NatSec: CIA student programs",
@@ -1263,7 +1274,7 @@
         "deadline"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "GT: CREATE-X Startup Launch",
@@ -1373,7 +1384,7 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Scholarship: Lockheed STEM (relaunch watch)",
@@ -1387,7 +1398,7 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Scholarship: GT cyber (SCP scholarships)",
@@ -1401,7 +1412,7 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "GT: VIP research application",
@@ -4228,7 +4239,7 @@
         "apply",
         "deadline"
       ],
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Fellowship: Hertz (senior year)",
@@ -4563,7 +4574,7 @@
         "2027",
         "2028"
       ],
-      "note_gov": "Off 2026-12-05: Alex 'pretty uninterested in anything govt at the moment'. Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
     },
     {
       "name": "Competition: AtCoder",

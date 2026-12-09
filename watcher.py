@@ -325,8 +325,8 @@ _NON_TARGET_LOC_RE = re.compile(
     r"rwanda|tanzania|zambia|morocco|tunisia|qatar|doha|kuwait|bahrain|oman|sri lanka|nepal|kathmandu", re.I)
 
 
-# Where Alex physically is, by date (filters.whereabouts). An IN-PERSON event is
-# shown only if it's in the region he'll be in on its start date; online always.
+# Where the user physically is, by date (filters.whereabouts). An IN-PERSON event
+# is shown only if it's in the region the user is in on its start date; online always.
 EU_LOC_RE = re.compile(
     r"\b(spain|españa|madrid|barcelona|valencia|sevilla|seville|bilbao|lleida|zaragoza|"
     r"m[aá]laga|granada|salamanca|portugal|lisbon|lisboa|porto|france|paris|lyon|"
@@ -531,8 +531,8 @@ def _safe(fn, *a):
 
 
 def digest_mlh(filters):
-    """MLH events Alex can actually get to: AMER + EMEA (he's in Madrid Jan-May),
-    physical/hybrid/digital. In-person spring hidden (Madrid), online spring kept."""
+    """MLH events the user can actually get to: AMER + EMEA, physical/hybrid/digital.
+    In-person events outside the filters.whereabouts region are hidden; online kept."""
     try:
         evs = fetch_mlh()
     except Exception as e:  # noqa: BLE001
@@ -644,8 +644,8 @@ def fetch_luma(firm):
 
 
 def digest_local_events(config, filters):
-    """Things to actually GO to, filtered to his interests and to where he is on
-    the event date. GT Engage always; each Luma calendar in config polled."""
+    """Things to actually GO to, filtered to the user's interests and to where the
+    user is on the event date. GT Engage always; each Luma calendar in config polled."""
     import datetime as _dt
     today = _dt.date.today()
     evs = []
@@ -672,7 +672,7 @@ def digest_local_events(config, filters):
         if d is None or d < 0 or d > 45:
             continue
         if not e.get("online"):
-            # Must be in the CITY he's in on that date, not just the same continent.
+            # Must be in the CITY the user is in on that date, not just the same continent.
             day = today + _dt.timedelta(days=d)
             if not _is_local(filters, f"{e.get('city','')} {e.get('location','')}", day):
                 continue
@@ -696,10 +696,11 @@ def _ev_li(e):
 
 
 def digest_hackathons(filters):
-    """Devpost hackathons worth his time, per Alex (2026-10-29): 'hella money,
+    """Devpost hackathons worth the time, per the user (2026-10-29): 'hella money,
     amazing for resume, fun + travel'. Keep USD/EUR/GBP; drop high-school and
     non-target regions; in-person needs a modest prize floor (travel is the
-    point), online needs a real one. In-person spring hidden (Madrid)."""
+    point), online needs a real one. In-person events outside the
+    filters.whereabouts region are hidden."""
     try:
         hs = fetch_devpost({"name": "Devpost"})
     except Exception as e:  # noqa: BLE001
@@ -1725,8 +1726,8 @@ def is_relevant(job, filters):
 
 # ------------- top-firm + 2028-cycle narrowing ------------------------------ #
 # History: 2026-08-07 the hourly sweep was narrowed to top firms + Fall 2027
-# (Citadel Fall 2027 hunt, since withdrawn). 2026-12-06: Alex graduates May
-# 2029, so the live targets are SUMMER 2028 internships (tier-1 quant first)
+# (since widened). 2026-12-06: the user graduates May 2029 (filters.profile),
+# so the live targets are SUMMER 2028 internships (tier-1 quant first)
 # and a SPRING 2028 big-tech co-op. Gates are switched in config.json ->
 # filters: `top_firms_only`, `target_cycle_only` (+ `target_cycle`), and the
 # legacy `fall_2027_only`. Turning any of them off is a config edit.
@@ -2273,8 +2274,10 @@ def _email_alerts(state, items, today_iso=""):
             print(f"  email: SMTP secrets unset, {len(items)} alert item(s) not emailed")
         return False
     todo, keys = [], set()
-    for it in list((state.get(EMAIL_PENDING) or {}).get("items") or []) + [
-            it if isinstance(it, dict) else {"t": it[1], "b": it[2], "u": it[3] or "", "k": it[4]} for it in items]:
+    # this run's items first (already in alert_priority order), then any held
+    # from a failed send: new first
+    for it in [it if isinstance(it, dict) else {"t": it[1], "b": it[2], "u": it[3] or "", "k": it[4]} for it in items] \
+            + list((state.get(EMAIL_PENDING) or {}).get("items") or []):
         rec = state.get(it.get("k"))
         if it.get("k") in keys or (isinstance(rec, dict) and rec.get("emailed")):
             continue   # emailed once, never again
@@ -2290,8 +2293,8 @@ def _email_alerts(state, items, today_iso=""):
     if not ok:
         if len(todo) > 60:
             print(f"  ! email: {len(todo) - 60} oldest held item(s) dropped (pending cap 60)")
-        state[EMAIL_PENDING] = {"items": todo[-60:]}
-        print(f"  email: {len(todo[-60:])} item(s) held for the next run")
+        state[EMAIL_PENDING] = {"items": todo[:60]}
+        print(f"  email: {len(todo[:60])} item(s) held for the next run")
         return False
     for it in todo:
         rec = state.get(it.get("k"))
@@ -2380,10 +2383,115 @@ OPEN_ROLES_FILE = "OPEN_ROLES.md"
 
 OPEN_ROLES_STAMP = "_Last changed: "
 PAGE_CHANGE_DAYS = 7
+NEW_DAYS = 3   # OPEN_ROLES.md: first seen under 3 days ago = new; older rows say "open Nd"
 
 
 def _md(s):
     return (s or "").replace("[", "(").replace("]", ")").replace("|", "/").strip()
+
+
+# ---- What the user sees first (2026-12-08) ----
+# The user: "prioritize the things that just came out that I need to apply to
+# quickly, but also the best ones: NYC, best companies." One order for the
+# pushes, Discord, the alert email and OPEN_ROLES.md:
+#   1. new (this run for alerts; first seen under NEW_DAYS days for OPEN_ROLES)
+#   2. firm tier: tier-1 quant, other quant, top big tech / AI labs, the rest
+#   3. location: NYC, then Chicago / SF Bay / Seattle / Boston / London, other
+#   4. cycle: Summer 2028 first, then off-cycle terms, then no year
+# Display names as _canonical_company() returns them (QUANT_FIRM_NAMES /
+# BIG_TECH_NAMES keys), so "Citadel Securities" and "janestreet" map in.
+TIER1_QUANT = ("Jane Street", "Citadel", "Hudson River Trading", "Jump Trading", "Two Sigma",
+               "D. E. Shaw", "SIG", "Optiver", "IMC", "Five Rings", "Tower Research", "XTX Markets")
+TOP_TECH = ("Google", "Meta", "OpenAI", "Anthropic", "NVIDIA", "Apple", "Microsoft", "Amazon",
+            "Stripe", "Palantir", "Netflix")
+_LOC_HUB_RE = re.compile(
+    r"chicago|evanston|san francisco|\bsf\b|bay area|palo alto|menlo park|mountain view|sunnyvale|"
+    r"santa clara|san jose|cupertino|redwood city|san mateo|foster city|berkeley|oakland|"
+    r"seattle|bellevue|redmond|kirkland|boston|cambridge,? (?:ma\b|massachusetts)|somerville|london", re.I)
+
+
+def firm_tier(company):
+    """0 tier-1 quant, 1 other quant, 2 top big tech / AI lab, 3 the rest."""
+    c = _canonical_company(company)
+    if c in TIER1_QUANT:
+        return 0
+    if _is_quant_firm(c) or _is_quant_firm(company):
+        return 1
+    return 2 if c in TOP_TECH else 3
+
+
+def loc_rank(location):
+    """0 NYC anywhere in the list, 1 Chicago / SF Bay / Seattle / Boston / London, 2 other."""
+    loc = location or ""
+    if NYC_RE.search(loc):
+        return 0
+    return 1 if _LOC_HUB_RE.search(loc) else 2
+
+
+def cycle_rank(job):
+    """0 Summer 2028, 1 a bare "2028" (usually that summer), 2 an off-cycle term
+    (Fall 2027, Winter / Spring / Fall 2028, a co-op's bare 2027), 3 off-cycle
+    wording with no year, 4 no year posted."""
+    term = (job.get("_term") or "").strip().lower()
+    kind = job.get("_cycle")
+    if term == "summer 2028":
+        return 0
+    if term == "2028":
+        return 1
+    if kind == "dated":
+        return 2
+    return 3 if kind == "offcycle" else 4
+
+
+def alert_priority(job, is_new=True, company=None):
+    """Sort key (lower first): new, firm tier, location, cycle. Pure."""
+    comp = company if company is not None else (job.get("company") or "")
+    return (0 if is_new else 1, firm_tier(comp), loc_rank(job.get("location")), cycle_rank(job))
+
+
+def _days_old(iso, today):
+    import datetime as _dt
+    try:
+        return (today - _dt.date.fromisoformat((iso or "")[:10])).days
+    except ValueError:
+        return None
+
+
+def open_since(roles, state, today, programs=None):
+    """{role key or program url: (ISO date the watcher first saw it, before)}.
+    Roles: the `seen` stamp on alert::role::<key>; programs: on
+    alert::prog::<url> (stamped since 2026-12-08; an older record has none and
+    maps to ""). `before` is True for a record written by a silent baseline
+    (the watcher's first run, or a newly added board): the role was already
+    open by that date, so it is never "new". Not recorded yet means first seen
+    now (the hourly sweep writes OPEN_ROLES.md before run_alerts records new
+    roles), so today."""
+    state, t = state or {}, today.isoformat()
+    out = {}
+
+    def look(key):
+        rec = state.get(key)
+        if not isinstance(rec, dict):
+            return (t, False)
+        return (rec.get("seen") or "", bool(rec.get("baseline")))
+    for j in roles or []:
+        out[_role_key(j)] = look(f"alert::role::{_role_key(j)}")
+    for p in programs or []:
+        u = (p.get("url") or "").lower()
+        out[u] = look(f"alert::prog::{u}")
+    return out
+
+
+def _since_cell(since, today):
+    """'2026-12-08 **new**' under NEW_DAYS days, '2026-12-03 (open 5d)' after;
+    a baseline record reads 'by 2026-12-07' / 'by 2026-12-03 (open 5d+)'."""
+    iso, before = since if isinstance(since, tuple) else (since, False)
+    age = _days_old(iso, today) if iso else None
+    if age is None:
+        return "-"
+    if before:
+        return f"by {iso}" + (f" (open {age}d+)" if age >= NEW_DAYS else "")
+    return f"{iso} **new**" if age < NEW_DAYS else f"{iso} (open {age}d)"
 
 
 def open_roles_roles(roles, filters):
@@ -2451,30 +2559,60 @@ def _mark_page_changes(current, seen, new_seen, today_iso):
     return n
 
 
-def render_open_roles(roles, programs=None, pages=None, stamp=""):
+def render_open_roles(roles, programs=None, pages=None, stamp="", since=None, today=None):
     """OPEN_ROLES.md body (pure). `roles` must already be open_roles_roles()
-    output. Layout, most actionable first: confirmed target-cycle roles,
-    off-cycle roles with no year, programs (separate, not internships), roles
-    with no year posted, then watched pages that changed."""
+    output; `since` maps a role key / program url to the ISO date the watcher
+    first saw it (open_since()). Layout, most actionable first: confirmed
+    target-cycle roles, off-cycle roles with no year, programs (separate, not
+    internships), roles with no year posted, then watched pages that changed.
+    Each section is one table in alert_priority() order (new, firm tier,
+    location, cycle); a row first seen NEW_DAYS+ days ago says "open Nd"."""
+    import datetime as _dt
     programs, pages = programs or [], pages or []
-    quant_first = lambda c: (not _is_quant_firm(c), c.lower())   # noqa: E731
+    # values are (iso, before) from open_since(); a bare ISO string also works
+    since = {k: (v if isinstance(v, tuple) else (v or "", False)) for k, v in (since or {}).items()}
+    today = today or _dt.date.today()
 
-    def role_line(j):
-        tag = f" **{j['_term']}**" if j.get("_term") else ""
-        loc = f" · {_md(j['location'])}" if j.get("location") else ""
-        return f"- [{_md(j.get('title'))}]({j.get('url', '')}){tag}{loc}"
+    def is_new(since):
+        iso, before = since
+        age = _days_old(iso, today) if iso else None
+        return not before and age is not None and age < NEW_DAYS
 
-    def firm_blocks(items):
-        by = {}
+    def role_rows(items):
+        # collapse same-title postings across cities, but never across terms
+        groups, order = {}, []
         for j in items:
-            by.setdefault(j["_display"], []).append(j)
-        out = []
-        for comp in sorted(by, key=quant_first):
-            # collapse same-title postings across cities, but never across terms
-            rows = sorted(_collapse_locations([dict(j, company=f"{comp}|{j.get('_term') or ''}") for j in by[comp]]),
-                          key=lambda j: (j.get("_term") or "~", j.get("title", "").lower()))
-            out += [f"### {comp} ({len(rows)})", ""] + [role_line(j) for j in rows] + [""]
-        return out
+            g = (j["_display"], (j.get("_term") or "").lower(), (j.get("title") or "").strip().lower())
+            if g not in groups:
+                groups[g] = []
+                order.append(g)
+            groups[g].append(j)
+        rows = []
+        for g in order:
+            js = groups[g]
+            # the group's earliest sighting; a tie between a baseline record and a
+            # live one counts as the baseline ("already open by then")
+            dates = sorted((d[0], not d[1]) for d in (since.get(_role_key(j), ("", False)) for j in js) if d[0])
+            first = (dates[0][0], not dates[0][1]) if dates else ("", False)
+            best = min(js, key=lambda j: alert_priority(j, is_new(first), j["_display"]))
+            locs = []
+            for j in [best] + js:   # the linked (best-ranked) posting's city first
+                loc = (j.get("location") or "").strip()
+                if loc and loc not in locs:
+                    locs.append(loc)
+            # rank on every city, not the 3 the cell shows (NYC may be 4th)
+            key = alert_priority(dict(best, location=" · ".join(locs)), is_new(first), best["_display"])
+            loc = " · ".join(locs[:3]) + (f" +{len(locs) - 3} more" if len(locs) > 3 else "")
+            rows.append((key, best["_display"].lower(), (best.get("title") or "").lower(), best, loc, first))
+        rows.sort(key=lambda r: r[:3])
+        if not rows:
+            return []
+        out = ["| Firm | Role | Term | Location | Open since |", "|---|---|---|---|---|"]
+        for _, _, _, j, loc, first in rows:
+            term = j.get("_term") or ("off-cycle" if j.get("_cycle") == "offcycle" else "-")
+            out.append(f"| {_md(j['_display'])} | [{_md(j.get('title'))}]({j.get('url', '')}) | {_md(term)} "
+                       f"| {_md(loc) or '-'} | {_since_cell(first, today)} |")
+        return out + [""]
 
     dated = [j for j in roles if j.get("_cycle") == "dated"]
     offc = [j for j in roles if j.get("_cycle") == "offcycle"]
@@ -2485,6 +2623,11 @@ def render_open_roles(roles, programs=None, pages=None, stamp=""):
         "Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. "
         "Auto-generated by the watcher; do not hand-edit.",
         "",
+        f"Order: **new** first (first seen under {NEW_DAYS} days ago), then tier-1 quant, other quant, "
+        "top big tech / AI labs, the rest; NYC first, then Chicago / SF Bay / Seattle / Boston / London; "
+        "Summer 2028 before off-cycle. \"Open since\" is the day the watcher first saw the role; "
+        "\"by\" means it was already open when the watcher started tracking it.",
+        "",
         f"{OPEN_ROLES_STAMP}{stamp}. {len(roles)} role(s): {len(dated)} with a target term, "
         f"{len(offc)} off-cycle with no year, {len(undated)} with no year posted. "
         f"{len(programs)} program(s)._",
@@ -2492,24 +2635,31 @@ def render_open_roles(roles, programs=None, pages=None, stamp=""):
         f"## Roles with a target term ({len(dated)})",
         "",
     ]
-    lines += firm_blocks(dated) or ["_None open right now._", ""]
+    lines += role_rows(dated) or ["_None open right now._", ""]
     if offc:
-        lines += [f"## Off-cycle or co-op roles, no year posted ({len(offc)})", ""] + firm_blocks(offc)
+        lines += [f"## Off-cycle or co-op roles, no year posted ({len(offc)})", ""] + role_rows(offc)
     lines += [f"## Programs and events on firm job boards ({len(programs)})", "",
               "_Not internships: insight days, discovery programs, invitationals. "
               "These fill in days._", ""]
     if programs:
-        for pr in sorted(programs, key=lambda p: (quant_first(_canonical_company(p.get("company"))), p.get("title", ""))):
-            loc = f" · {_md(pr['location'])}" if pr.get("location") else ""
-            lines.append(f"- **{_md(_canonical_company(pr.get('company')))}**: "
-                         f"[{_md(pr.get('title'))}]({pr.get('url', '')}){loc}")
+        rows = []
+        for pr in programs:
+            comp = _canonical_company(pr.get("company"))
+            first = since.get((pr.get("url") or "").lower(), ("", False))
+            rows.append((alert_priority(pr, is_new(first), comp), comp.lower(), (pr.get("title") or "").lower(),
+                         pr, comp, first))
+        rows.sort(key=lambda r: r[:3])
+        lines += ["| Firm | Program | Location | Open since |", "|---|---|---|---|"]
+        for _, _, _, pr, comp, first in rows:
+            lines.append(f"| {_md(comp)} | [{_md(pr.get('title'))}]({pr.get('url', '')}) "
+                         f"| {_md(pr.get('location')) or '-'} | {_since_cell(first, today)} |")
         lines.append("")
     else:
         lines += ["_None open right now._", ""]
     if undated:
         lines += [f"## No year posted ({len(undated)})", "",
                   "_Usually the Summer 2027 cycle until about June 2027; listed so nothing "
-                  "is missed. These don't buzz your phone yet._", ""] + firm_blocks(undated)
+                  "is missed. These don't buzz your phone yet._", ""] + role_rows(undated)
     if pages:
         lines += [f"## Watched pages that changed (last {PAGE_CHANGE_DAYS} days)", "",
                   "_A careers page's text changed. Not a role; worth a quick look._", ""]
@@ -2517,14 +2667,17 @@ def render_open_roles(roles, programs=None, pages=None, stamp=""):
     return "\n".join(lines)
 
 
-def write_open_roles(roles, filters, programs=None, pages=None, path=None):
+def write_open_roles(roles, filters, programs=None, pages=None, path=None, state=None):
     """Regenerate OPEN_ROLES.md from gated roles. Rewritten only when the
     content changed (the alert poll runs every few minutes; a stamp-only
-    change would commit every run). Returns True when written."""
+    change would commit every run). `state` (seen_jobs) supplies each row's
+    first-seen date. Returns True when written."""
+    import datetime as _dt
     path = path or OPEN_ROLES_FILE
     kept = open_roles_roles(roles, filters)
     stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
-    body = render_open_roles(kept, programs, pages, stamp)
+    today = _dt.date.today()
+    body = render_open_roles(kept, programs, pages, stamp, since=open_since(kept, state, today, programs), today=today)
 
     def strip_stamp(text):
         return "\n".join(ln for ln in text.splitlines() if not ln.startswith(OPEN_ROLES_STAMP)).strip()
@@ -2693,7 +2846,7 @@ ELITE = [
 
 
 EXCLUDE_FIRMS = [
-    # applied OR too-longshot per Alex (2026-07-22) — hidden from TOP_PICKS entirely
+    # hidden from TOP_PICKS entirely (2026-07-22 setting; unused in target-cycle mode)
     "flow traders", "flowtraders", "intercontinental", " ice", "virtu", "walleye",
     "gsa capital", "gsa", "tower research", "tower-research", "towerresearch",
     "d. e. shaw", "d.e. shaw", "deshaw", "drw", "hudson river", "hrt",
@@ -2728,13 +2881,13 @@ QUANT_RE = re.compile(
 
 
 def _bucket(comp, title, loc):
-    """Alex's priority: NYC-quant first, Chicago-quant second, then the rest.
+    """Priority: NYC-quant first, Chicago-quant second, then the rest.
     Lower number = higher on the list."""
     is_quant = bool(QUANT_RE.search(title) or _tier(comp) in (0, 2))
     if is_quant and NYC_RE.search(loc):
         return 0  # 🗽 NYC quant — top priority
     if NYC_RE.search(loc):
-        return 1  # 🗽 any NYC role — he wants NYC summer
+        return 1  # 🗽 any NYC role
     if is_quant and CHI_RE.search(loc):
         return 2  # 🌆 Chicago quant
     if is_quant:
@@ -2747,7 +2900,7 @@ DEAD_URLS = {"https://careers.ice.com/jobs/12830"}
 
 def write_top_picks(current, filters=None):
     """Curated subset of OPEN_ROLES: quant/SWE/ML only, target cities only.
-    Ranked NYC-quant first, Chicago-quant second (Alex's stated criteria),
+    Ranked NYC-quant first, Chicago-quant second (the user's stated criteria),
     then quant-elsewhere, then non-quant. Regenerated every full sweep."""
     picks = []
     for rec in current.values():
@@ -2761,7 +2914,7 @@ def write_top_picks(current, filters=None):
             continue
         if any(d in (j.get('url','')) for d in DEAD_URLS):
             continue
-        # EXCLUDE_FIRMS hides firms he already applied to (2027 cycle) -- but in
+        # EXCLUDE_FIRMS hides some firms (a 2027-cycle setting) -- but in
         # Fall-2027 / 2028-cycle mode those same top firms are the target again.
         f_ = filters or {}
         if not (f_.get("fall_2027_only") or f_.get("target_cycle_only")) and _excluded(comp):
@@ -2782,13 +2935,13 @@ def write_top_picks(current, filters=None):
         f"_Quant / SWE / ML roles in target cities. {len(picks)} of "
         f"{len(current)} open roles. Rebuilt every sweep: {stamp}._",
         "",
-        "Ranked by Alex's criteria: NYC quant first, Chicago quant second, "
+        "Ranked: NYC quant first, Chicago quant second, "
         "then quant elsewhere, then other SWE/ML. Within each, sweet-spot "
         "firms before elite.",
         "",
     ]
     headers = {0: "## 🗽 NYC QUANT — apply first",
-               1: "## 🗽 NYC (any role) — he wants NYC summer",
+               1: "## 🗽 NYC (any role)",
                2: "## 🌆 CHICAGO QUANT",
                3: "## Quant elsewhere (other US / Europe)",
                4: "## Other SWE / ML in target cities"}
@@ -2811,8 +2964,8 @@ def write_top_picks(current, filters=None):
 # ----------------------------- weekly digest -------------------------------- #
 # Sources that belong in the Sunday digest: competitions, events, programs,
 # scholarships, hackathons, research/abroad. Company job boards ("Quant SPA",
-# "Page", "Firm SPA") are internship-hunting and stay OUT -- Alex has his
-# Summer 2027 offer, so the digest is about "reaching new heights", not roles.
+# "Page", "Firm SPA") are internship-hunting and stay OUT: the hourly sweep
+# owns roles, so the digest is about "reaching new heights", not roles.
 DIGEST_PREFIXES = (
     "competition", "hackathon", "scholarship", "fellowship", "abroad",
     "program", "natsec", "lab", "gt", "conference", "grant", "event", "rss",
@@ -3212,11 +3365,11 @@ def _opp_state(o, today):
 
 
 def _hidden_season(o, filters):
-    """Hide an IN-PERSON opportunity if Alex won't be in its region on its date
+    """Hide an IN-PERSON opportunity if the user won't be in its region on its date
     (filters.whereabouts). Online always visible."""
     fmt = (o.get("format") or "").lower()
     if fmt == "online" or o.get("always_show"):
-        # always_show: Alex will fly back for these (Summer 2028 pipelines)
+        # always_show: worth the trip from anywhere (Summer 2028 pipelines)
         return False
     region = _loc_region(o.get("location", ""))
     ok, _ = _event_visible(filters or {}, region, o.get("event_date") or o.get("deadline") or "")
@@ -3528,10 +3681,10 @@ def _hack_li(h):
 
 def send_weekly_digest():
     """Wed + Sun email. Designed so EVERY send is the complete current picture
-    (Alex pastes it into an AI and asks what's best), not a diff:
+    (the user pastes it into an AI and asks what's best), not a diff:
       1) NEW since last send -- opportunities, changed pages, discovery hits
       2) THE COMPLETE LIST -- every opportunity still open, by deadline
-         (in-person spring events hidden: he's in Madrid Jan-May 2027)
+         (in-person events outside the filters.whereabouts region hidden)
       3) Discovery feed -- unverified mentions from news/Reddit RSS
       4) Index of every watched page
     Internship postings stay out; that's the hourly sweep's job."""
@@ -3869,7 +4022,8 @@ def send_weekly_digest():
 # Every alert is keyed in seen_jobs.json (alert::...) so it fires exactly once.
 
 def _local_now(filters):
-    """Alex's local time: Madrid (UTC+1) during the Madrid window, else ET (UTC-5).
+    """The user's local time: UTC+1 while the whereabouts label says Madrid, else
+    ET (UTC-5).
     Close enough for quiet hours; DST error is at most an hour."""
     import datetime as _dt
     utc = _dt.datetime.now(_dt.timezone.utc)
@@ -4715,6 +4869,11 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     cap = int(cfg.get("max_per_run", 6))
     today = _dt.date.today()
     queue = []   # (priority_rank, title, body, url, key)
+    # Within a rank: DUE reminders, then new this run, then firm tier,
+    # location, cycle (alert_priority). Keyed by the alert key; items with no
+    # entry (pages, hackathons, local events, trackers) count as new and keep
+    # their order.
+    prio = {}
 
     def baseline(prefix):
         return not any(k.startswith(prefix) for k in state)
@@ -4733,8 +4892,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         key = f"alert::prog::{p['url'].lower()}"
         if key in state:
             continue
-        state[key] = {"title": p["title"], "url": p["url"]}
+        state[key] = {"title": p["title"], "url": p["url"], "seen": today.isoformat()}
         if first or p.get("_board") in fresh:
+            state[key]["baseline"] = True
             n_base += 1
             continue
         # Pushes are for programs he could attend: US, Europe (IMC Launchpad,
@@ -4750,6 +4910,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                       "Early programs fill in days. Tap to open the posting and apply today.",
                       p.get("apply_url") or p["url"], key, "rotating_light,mortar_board",
                       f"{p['title']} · {p.get('location') or 'see post'}"))
+        prio[key] = alert_priority(p, True, p.get("company") or "")
     if fresh:
         print(f"Program alerts: {n_base} posting(s) on {len(fresh)} newly added board(s) recorded silently "
               f"(per-board baseline): {', '.join(sorted(fresh))}")
@@ -4777,6 +4938,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         rank = 0 if o.get("pipeline") or o.get("type") in ("firm-program", "hackathon", "trading-competition") else 2
         queue.append((rank, f"NEW: {o['name'][:60]}", f"{(o.get('location') or '')[:50]}.{dl} "
                       f"{(o.get('travel') or '')[:60]}".strip(), o.get("apply_url") or o.get("url"), key))
+        prio[key] = alert_priority({"location": o.get("location")}, True, o.get("name") or "")
 
     # 3. watched firm/event pages that changed (keyword fingerprints)
     pre = tuple(cfg.get("page_prefixes", ["Event:", "Program:"]))
@@ -4870,6 +5032,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     when = "TODAY" if d == 0 else ("tomorrow" if d == 1 else f"in {d} days")
                     queue.append((0, f"DUE {when}: {o['name'][:55]}", f"Deadline {o['deadline']}. Not marked applied yet.",
                                   o.get("apply_url") or o.get("url"), key))
+                    # A due date is the most apply-now item there is, and a DUE key
+                    # fires once: lead rank 0 so it never lands in the "+N more" batch.
+                    prio[key] = (-1,) + alert_priority({"location": o.get("location")}, False, o.get("name") or "")[1:]
                 break
 
     # 5. new top-firm / big-tech roles in the 2028 cycle, one push each.
@@ -4939,7 +5104,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     state[key] = dict(rec, held="undated", **({"jd": "unread"} if j.get("_jd_unread") else {}))
                 else:
                     cand.append((j, key, rec))
-            cand.sort(key=lambda c: (not _is_quant_firm(_display_company(c[0])), _display_company(c[0]).lower()))
+            cand.sort(key=lambda c: (alert_priority(c[0], True, _display_company(c[0])),
+                                     _display_company(c[0]).lower(), (c[0].get("title") or "").lower()))
             for j, key, rec in cand:
                 state[key] = rec
                 comp = _display_company(j)
@@ -4952,6 +5118,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                               f"{why}. Tap to open the posting and apply today.",
                               j.get("url"), key, "rotating_light,briefcase",
                               f"{j.get('title', '')} · {(j.get('location') or 'location n/a')[:120]}"))
+                prio[key] = alert_priority(j, True, comp)
             state[mig] = {"at": today.isoformat()}
             print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
                   + (" [baseline, silent]" if first else "")
@@ -4978,9 +5145,16 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         _sms_alerts(state, filters, [])   # still deliver texts held overnight
         _email_alerts(state, [])          # and an email a failed send held
         return checked
-    queue.sort(key=lambda q: q[0])
+    queue.sort(key=lambda q: (q[0],) + prio.get(q[4], (0, 3, 2, 4)))
     send, rest = queue[:cap], queue[cap:]
-    for item in send:
+    if rest:
+        repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
+        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
+               f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
+    # Phones list the newest notification on top, so the pushes go out in
+    # reverse: the best item is sent last and sits on top of the stack.
+    # Discord and the email read top-down and keep the queue order.
+    for item in reversed(send):
         rank, title, body, url, key = item[:5]
         tags = item[5] if len(item) > 5 else "rotating_light"
         notify(title, body, url, priority="urgent" if rank == 0 else "high", tags=tags, filters=filters)
@@ -4992,10 +5166,6 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         _discord_alerts([it for it in send if it[0] == 0], [it for it in rest if it[0] == 0])
     except Exception as e:  # noqa: BLE001 -- never lose the state save; type only (no URL)
         print(f"  ! discord alerts failed: {type(e).__name__}")
-    if rest:
-        repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
-        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
-               f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
     # the email: every item of this run's queue, batched ones included, any hour
     emailed = _email_alerts(state, queue, today.isoformat())
     print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else "")
@@ -5021,8 +5191,11 @@ def alerts_only():
     if out_path and checked.get("roles") is not None:
         if checked.get("roles_complete") and checked.get("programs_ok"):
             import datetime as _dt
-            write_open_roles(checked["roles"], filters, checked["programs"],
-                             _recent_page_changes(state, _dt.date.today()), path=out_path)
+            try:
+                write_open_roles(checked["roles"], filters, checked["programs"],
+                                 _recent_page_changes(state, _dt.date.today()), path=out_path, state=state)
+            except Exception as e:  # noqa: BLE001 -- a render bug must never lose the state save
+                print(f"  x {OPEN_ROLES_FILE} write failed: {e}")
         else:
             print(f"{OPEN_ROLES_FILE} not rewritten (role or program poll incomplete this run).")
     try:
@@ -5272,8 +5445,11 @@ def main():
         except Exception as e:  # noqa: BLE001
             programs = []
             print(f"  x programs sweep for {OPEN_ROLES_FILE} failed: {e}")
-        write_open_roles([rec["job"] for rec in current.values()], filters, programs,
-                         _recent_page_changes(new_seen, today), path=out_path)
+        try:
+            write_open_roles([rec["job"] for rec in current.values()], filters, programs,
+                             _recent_page_changes(new_seen, today), path=out_path, state=new_seen)
+        except Exception as e:  # noqa: BLE001 -- a render bug must never lose the state save
+            print(f"  x {OPEN_ROLES_FILE} write failed: {e}")
         if not DRY_RUN:
             write_top_picks(current, filters)
     else:
