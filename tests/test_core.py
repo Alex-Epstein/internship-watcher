@@ -1291,4 +1291,4 @@ def test_discord_survives_odd_429_bodies_and_retries_5xx(monkeypatch, capsys):
         assert w.send_discord(w.discord_payload("OPEN: x")) is want and len(seq) == n
     assert "s3cr3t" not in capsys.readouterr().out
 
-# alert channel check marker (2026-12-08): commits tagged [ntfy-check] send a test push, a test text and a test Discord message
+# alert channel check marker (2026-12-08b): commits tagged [ntfy-check] send a test push, a test text and a test Discord message
