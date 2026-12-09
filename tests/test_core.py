@@ -722,3 +722,311 @@ def test_sms_quiet_hours_hold_then_one_morning_text(monkeypatch):
     monkeypatch.delenv("SMS_TO")
     w._sms_alerts(state, FILTERS, [("x", "y")], local=morning)
     assert len(sent) == 2                                                  # inert without the secret
+
+
+# ---------------- 2026-12-08: email == phone, JD check for more boards, non-CS titles ----------------
+# Alex got "[Internship Watcher] 4 new role(s) just opened": Amazon SWE Intern
+# (JD: "Graduation Year: Winter 2027 or Spring/Summer 2028"), Amazon Applied
+# Scientist Intern, Prime Air Flight Sciences / Vehicle Design, Amazon ASIC
+# Engineer Intern, and NVIDIA Software Engineering Intern ("2 Locations" =
+# Yerevan). The phone held all four as undated; the sweep email sent them anyway.
+AMZN_SWE_JD = ("<p>Are you a student with Winter 2027 graduation dates? Join us.</p>"
+               "<br/>- Graduation Year: Winter 2027 or Spring/Summer 2028<br/>- Experience with Java")
+
+
+def test_non_cs_titles_dropped_cs_titles_kept():
+    drop = ["ASIC Engineer Intern", "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test",
+            "Hardware Engineering Intern", "FPGA Engineer Intern", "Electrical Engineering Intern - Summer 2028",
+            "Chip Design Intern", "Thermal Engineering Intern", "Quantum Hardware Intern", "RF Systems Intern",
+            "Physical Design Intern, 2028", "Data Center Technician Intern",
+            "Control Engineer Intern, AWS Data Center Controls Deployment & Services team",
+            "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+            "Associate Delivery Consultant Intern, National Security, AWS Professional Services"]
+    keep = ["Embedded Software Engineer Intern", "ML Systems Intern", "Applied Scientist Intern",
+            "Software Engineering Intern, Hardware Platforms", "Machine Learning Intern - Silicon",
+            "Quantitative Research Intern", "Software Engineer Intern, Low Latency Systems", "Data Science Intern",
+            "Systems Software Engineer Intern, Autonomous Vehicles", "Quant Trader Intern",
+            "Software Development Engineer in Test Intern", "Flight Software Intern",
+            "Embodied AI Intern - Advanced Manufacturing", "Research Intern - Data Center and AI Networking",
+            # review 2026-12-08: SWE-family titles that name hardware must stay
+            "Site Reliability Engineering Intern - Data Center Infrastructure", "Infrastructure Engineer Intern, Data Center Automation",
+            "Security Engineer Intern, Hardware Security", "Platform Engineer Intern - Hardware Acceleration",
+            "Backend Engineer Intern - Industrial IoT", "Algorithm Engineer Intern - Chip Placement",
+            "Reinforcement Learning Research Intern, Chip Design", "NLP Research Intern - Materials"]
+    w.DROP_COUNTS.clear()
+    for t in drop:
+        assert not w.is_relevant({"title": t, "content": ""}, FILTERS), t
+    for t in keep:
+        assert w.is_relevant({"title": t, "content": ""}, FILTERS), t
+    assert w.DROP_COUNTS.get("non-cs-domain:asic") == 1 and w.DROP_COUNTS.get("non-cs-domain:vehicle design") == 1
+    assert not w._non_cs_title("electrical and computer engineering intern", FILTERS)   # rescued here; title_require_any decides
+
+
+def test_grad_window_date_before_graduation_word():
+    wins, _ = w._grad_windows(w._plain(AMZN_SWE_JD))
+    assert ((2027, 12), (2027, 12)) in wins and ((2027, 12), (2028, 8)) in wins
+    # the "Winter 2027" there is a graduation date, not the role's (off-cycle) term
+    assert w._target_cycle({"title": "Software Engineering Intern", "content": AMZN_SWE_JD}, FILTERS)[0] is None
+    ok = "Graduation Year: Winter 2028 or Spring/Summer 2029. Students with December 2028 graduation dates."
+    assert w._target_cycle({"title": "Software Engineering Intern", "content": ok}, FILTERS)[:2] == ("dated", "grad-window")
+    # Amazon's general intern JDs: "expected degree conferral date between October 2027 - September 2029"
+    amzn = "fall 2027 (start august/september). expected degree conferral date between october 2027 \u2013 september 2029"
+    assert w._target_cycle({"title": "Software Development Engineer Intern", "content": amzn,
+                            "terms": "summer 2027 fall 2027"}, FILTERS)[:2] == ("dated", "grad-window")
+    # a window that closes before Fall 2027 starts fits no target term, off-cycle labels or not
+    gone = "students graduating between december 2026 and june 2027"
+    assert w._target_cycle({"title": "Off-Cycle Quant Intern", "content": gone, "terms": "fall 2027"}, FILTERS)[0] is None
+
+
+def test_jd_supported_and_workday_detail_url(monkeypatch):
+    nv = "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+    snap = "https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Los-Angeles/Software-Engineer-Intern_R1"
+    for u in (nv, snap, "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+              "https://job-boards.greenhouse.io/janestreet/jobs/123", "https://jobs.lever.co/palantir/0f7cd6c6-6c1e-4b54-9a0c-1d2f3e4a5b6c",
+              "https://jobs.ashbyhq.com/openai/0f7cd6c6-6c1e-4b54-9a0c-1d2f3e4a5b6c", "https://jobs.smartrecruiters.com/LinkedIn3/744000012345678"):
+        assert w._jd_supported(u), u
+    assert not w._jd_supported("https://www.metacareers.com/jobs/4529244430625751")
+    calls = []
+
+    class R:
+        status_code, ok = 200, True
+        def __init__(self, url): calls.append(url)
+        def json(self):
+            return {"jobPostingInfo": {"jobDescription": "<p>Graduating in 2027.</p>", "location": "Armenia, Yerevan",
+                                       "additionalLocations": ["Armenia, Remote"]}}
+    monkeypatch.setattr(w.requests, "get", lambda url, **k: R(url))
+    out = w._fetch_jd(nv)
+    assert calls[-1] == ("https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/nvidiaexternalcareersite"
+                         "/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226")
+    assert out["status"] == "ok" and out["loc"] == "Armenia, Yerevan; Armenia, Remote"
+    w._fetch_jd(snap)
+    assert calls[-1] == "https://wd1.myworkdaysite.com/wday/cxs/snapchat/snap/job/Los-Angeles/Software-Engineer-Intern_R1"
+
+
+def _fake_jd(monkeypatch, table):
+    calls = []
+
+    def fetch(url):
+        calls.append(url)
+        return table[url]
+    monkeypatch.setattr(w, "_fetch_jd", fetch)
+    monkeypatch.setattr(w, "JD_BUDGET", {"seconds": 30.0, "fetches": 50})
+    monkeypatch.setattr(w, "_JD_TRIED", set())
+    return calls
+
+
+def test_verify_with_jd_amazon_workday_cache_and_budget(monkeypatch):
+    amzn = "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern"
+    nv = "https://nvidia.wd5.myworkdayjobs.com/en-US/x/job/Armenia-Yerevan/Software-Engineering-Intern_JR1"
+    good = "https://nvidia.wd5.myworkdayjobs.com/en-US/x/job/US-CA-Santa-Clara/Software-Engineering-Intern_JR2"
+    calls = _fake_jd(monkeypatch, {
+        amzn: {"status": "ok", "text": AMZN_SWE_JD, "loc": "San Francisco, California, USA"},
+        nv: {"status": "ok", "text": "<p>Build CUDA tools.</p>", "loc": "Armenia, Yerevan; Armenia, Remote"},
+        good: {"status": "ok", "text": "<p>Students graduating between December 2028 and June 2029.</p>", "loc": "US, CA, Santa Clara"}})
+    jobs = lambda: [{"title": "Software Engineering Intern", "company": "Amazon", "url": amzn, "content": ""},  # noqa: E731
+                    {"title": "Software Engineering Intern", "company": "nvidia", "url": nv, "location": "2 Locations", "content": ""},
+                    {"title": "Software Engineering Intern", "company": "nvidia", "url": good, "location": "2 Locations", "content": ""}]
+    w.DROP_COUNTS.clear()
+    state = {}
+    kept, dropped = w._verify_with_jd(jobs(), FILTERS, state=state)
+    assert [j["url"] for j in kept] == [good] and kept[0]["_cycle"] == "dated" and kept[0]["location"] == "US, CA, Santa Clara"
+    assert {j["url"] for j in dropped} == {amzn, nv}
+    assert w.DROP_COUNTS.get("not-target-cycle:jd-grad-window") == 1 and w.DROP_COUNTS.get("non-US:jd-location") == 1
+    assert "graduation year: winter 2027" in state["jd::amazon:10622153"]["t"]
+    kept2, dropped2 = w._verify_with_jd(jobs(), FILTERS, state=state)       # cached: no new fetches
+    assert len(calls) == 3 and [j["url"] for j in kept2] == [good] and len(dropped2) == 2
+    j = {"title": "Software Engineering Intern", "company": "nvidia", "url": good.replace("JR2", "JR3"), "content": ""}
+    kept3, _ = w._verify_with_jd([j], FILTERS, state={}, budget=0)          # over budget: kept, waits
+    assert kept3 == [j] and j["_jd_pending"] and len(calls) == 3
+
+
+def test_verify_with_jd_one_try_per_run_then_settles(monkeypatch):
+    u = "https://job-boards.greenhouse.io/citadel/jobs/9"
+    calls = _fake_jd(monkeypatch, {u: {"status": "retry", "text": "", "loc": ""}})
+    state = {}
+    job = lambda: {"title": "SWE Intern", "company": "Citadel", "url": u, "content": ""}  # noqa: E731
+    for n in range(1, w.JD_MAX_TRIES):
+        w._JD_TRIED.clear()                                                # a new run
+        for _ in range(2):                                                 # sweep + run_alerts in one run
+            j = job()
+            w._verify_with_jd([j], FILTERS, state=state)
+            assert j.get("_jd_pending") and state["jd::greenhouse:9"]["fail"] == n
+        assert len(calls) == n                                             # one fetch per run
+    w._JD_TRIED.clear()
+    j = job()
+    kept, _ = w._verify_with_jd([j], FILTERS, state=state)
+    assert kept == [j] and j.get("_jd_unread") and not j.get("_jd_pending")   # last miss: goes ahead, marked unread
+
+
+def test_jd_digest_keeps_every_grad_window_and_the_gate_agrees():
+    bullets = "".join(f"<li>Experience with tool {i} and systems design in production</li>" for i in range(8))
+    ugly = ("<p>Join our Summer 2028 internship class.</p><ul>" + bullets
+            + "<li>Bachelor's degree, graduating between December 2027 and August 2028</li></ul>")
+    years = "".join(f"<p>In {2000 + i} we opened office number {i}.</p>" for i in range(12)) + \
+        "<p>Students graduating between December 2027 and August 2028.</p>"
+    for jd in (ugly, years, AMZN_SWE_JD, "<p>Summer 2028 SWE intern. Graduating May 2029 or later.</p>"):
+        for terms in ("summer 2028", "winter 2028 spring 2028 summer 2028", ""):
+            full = w._target_cycle({"title": "Quantitative Research Intern", "content": jd, "terms": terms}, FILTERS)
+            dig = w._target_cycle({"title": "Quantitative Research Intern", "content": w._jd_digest(jd), "terms": terms}, FILTERS)
+            assert full == dig, (jd[:40], terms, full, dig)
+    assert w._target_cycle({"title": "QR Intern", "content": w._jd_digest(ugly), "terms": "summer 2028"}, FILTERS)[0] is None
+
+
+def test_failed_refetch_keeps_the_cached_verdict(monkeypatch):
+    u = "https://job-boards.greenhouse.io/drweng/jobs/9"
+    _fake_jd(monkeypatch, {u: {"status": "gone", "text": "", "loc": ""}})
+    old = (dt.date.today() - dt.timedelta(days=w.JD_TTL_DAYS + 1)).isoformat()
+    state = {"jd::greenhouse:9": {"d": old, "t": "graduating between december 2027 and august 2028", "loc": "Chicago"}}
+    j = {"title": "Quantitative Research Intern", "company": "DRW", "url": u, "content": "", "terms": "summer 2028"}
+    kept, dropped = w._verify_with_jd([j], FILTERS, state=state)
+    assert dropped == [j] and kept == [] and "fail" not in state["jd::greenhouse:9"]
+
+
+def test_reverse_grad_regex_does_not_eat_the_roles_own_term():
+    for body in ("Join our Summer 2028 graduate and undergraduate internship program",
+                 "<li>Internship term: Summer 2028</li><li>Graduate students are welcome</li>",
+                 "This Summer 2028 grad-level internship", "The internship runs May 2028 - August 2028 Graduates of the program get offers"):
+        assert w._target_cycle({"title": "Software Engineer Intern", "content": body}, FILTERS)[0] == "dated", body
+    assert w._grad_windows("open to december 2027 graduates or later")[0] == [((2027, 12), (9999, 12))]
+    assert w.prune_jd_cache({"jd::x": {"d": "garbage"}, "jd::y": {"d": 5}, "jd::z": {"d": dt.date.today().isoformat()}}) == 2
+
+
+def _alert_env(monkeypatch, progs=()):
+    pushed, emails = [], []
+    monkeypatch.setattr(w, "notify", lambda title, body, url=None, **k: pushed.append((title, url)) or True)
+    monkeypatch.setattr(w, "sweep_firm_programs", lambda *a, **k: list(progs))
+    for name in ("_load_opps", "digest_mlh", "digest_hackathons", "digest_local_events", "check_tracker_repos"):
+        monkeypatch.setattr(w, name, lambda *a, **k: [])
+    monkeypatch.setenv("SMTP_USERNAME", "bot@example.com")
+    monkeypatch.setenv("SMTP_PASSWORD", "x")
+    monkeypatch.setenv("EMAIL_TO", "alex@example.com")
+    monkeypatch.setattr(w, "_smtp_deliver", lambda msg, to: emails.append(msg))
+    monkeypatch.setattr(w, "JD_BUDGET", {"seconds": 30.0, "fetches": 50})
+    return pushed, emails
+
+
+def _email_links(msg):
+    import base64
+    html = base64.b64decode(msg.get_payload()[0].get_payload()).decode()
+    return re.findall(r"href='([^']+)'", html), html
+
+
+def test_email_carries_exactly_the_push_set_and_never_repeats(monkeypatch):
+    pushed, emails = _alert_env(monkeypatch)
+    cfg = {"alerts": {"max_per_run": 1}, "firms": []}
+    filters = dict(FILTERS, target_cycle=dict(FILTERS["target_cycle"], undated_alert_from="2099-01-01"))
+    state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
+    role = lambda n, comp, title, cyc="dated": {"title": title, "company": comp, "location": "New York, NY",  # noqa: E731
+                                                "url": f"https://example.com/{n}", "_cycle": cyc, "content": "x"}
+    roles = [role(1, "Palantir", "Software Engineer Intern, Summer 2028"),
+             role(2, "Citadel", "Quantitative Research Intern, Fall 2027"),
+             role(3, "Amazon", "Software Engineering Intern", "undated"),     # held: neither channel
+             role(4, "Acme Corp", "SWE Intern, Summer 2028")]                  # not a top firm: neither
+    w.run_alerts(cfg, filters, state, roles=roles)
+    assert len(emails) == 1
+    links, html = _email_links(emails[0])
+    assert sorted(links[:-1]) == ["https://example.com/1", "https://example.com/2"]   # last link: OPEN_ROLES.md
+    assert links[-1].endswith("/OPEN_ROLES.md") and "Tap to open" not in html
+    assert emails[0]["Subject"].startswith("[Watcher] OPEN: Citadel Quant Research Intern") and emails[0]["Subject"].endswith("(+1 more)")
+    # phone: 1 individual push (cap 1) + the "+1 more" batch: the same two roles
+    assert pushed[0][1] == "https://example.com/2" and pushed[1][0] == "+1 more opportunities"
+    assert state["alert::role::example.com/1"]["emailed"] and state["alert::role::example.com/3"]["held"] == "undated"
+    w.run_alerts(cfg, filters, state, roles=roles)
+    assert len(emails) == 1                                                    # emailed once, never again
+    # a held-over item that was already emailed, plus the same key twice: nothing new to send
+    state[w.EMAIL_PENDING] = {"items": [{"t": "OPEN: x", "b": "", "u": "https://example.com/1", "k": "alert::role::example.com/1"}]}
+    assert w._email_alerts(state, [(0, "OPEN: x", "", "https://example.com/1", "alert::role::example.com/1")]) is False
+    state.pop(w.EMAIL_PENDING)
+    state["alert::due1::z"] = {"title": "z"}
+    item = (0, "DUE tomorrow: z", "", "https://z", "alert::due1::z")
+    state[w.EMAIL_PENDING] = {"items": [{"t": item[1], "b": "", "u": item[3], "k": item[4]}]}
+    assert w._email_alerts(state, [item]) and len(emails) == 2
+    assert _email_links(emails[1])[0].count("https://z") == 1               # once, not twice
+
+
+def test_unread_jd_waits_then_held_role_is_redecided_once_readable(monkeypatch):
+    pushed, emails = _alert_env(monkeypatch)
+    u = "https://job-boards.greenhouse.io/citadel/jobs/77"
+    table = {u: {"status": "retry", "text": "", "loc": ""}}
+    calls = _fake_jd(monkeypatch, table)
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+    state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
+    role = lambda: {"title": "Software Engineer Intern", "company": "Citadel", "location": "Chicago",  # noqa: E731
+                    "url": u, "_cycle": "undated", "content": ""}
+    w.run_alerts(cfg, FILTERS, state, roles=[role()])
+    assert "alert::role::greenhouse:77" not in state and len(calls) == 1      # JD unread: nothing recorded yet
+    for _ in range(w.JD_MAX_TRIES):
+        w._JD_TRIED.clear()
+        w.run_alerts(cfg, FILTERS, state, roles=[role()])
+    assert state["alert::role::greenhouse:77"]["held"] == "undated" and state["alert::role::greenhouse:77"]["jd"] == "unread"
+    table[u] = {"status": "ok", "text": "<p>Students graduating between December 2028 and June 2029.</p>", "loc": "Chicago"}
+    state["jd::greenhouse:77"]["d"] = "2000-01-01"                            # retry window passed
+    w._JD_TRIED.clear()
+    w.run_alerts(cfg, FILTERS, state, roles=[role()])
+    assert [x for _, x in pushed] == [u] and len(emails) == 1                 # readable now: dated, both channels
+    assert "jd" not in state["alert::role::greenhouse:77"] and state["alert::role::greenhouse:77"]["emailed"]
+
+
+def test_email_includes_program_pushes_and_retries_a_failed_send(monkeypatch):
+    prog = {"company": "Five Rings", "title": "LINK 2028", "url": "https://gh/fr/9", "location": "New York", "_board": "gh:fr"}
+    pushed, emails = _alert_env(monkeypatch, progs=[prog])
+    monkeypatch.setattr(w, "_BOARD_OK", {"gh:fr"})
+    state = {"alert::prog::https://gh/fr/1": {"title": "old"}, "alertbase::boards::prog": {"ids": ["gh:fr"]}}
+    boom = {"n": 0}
+
+    def flaky(msg, to):
+        boom["n"] += 1
+        if boom["n"] == 1:
+            raise OSError("smtp down")
+        emails.append(msg)
+    monkeypatch.setattr(w, "_smtp_deliver", flaky)
+    cfg = {"alerts": {"max_per_run": 6}, "firms": []}
+    w.run_alerts(cfg, FILTERS, state, roles=[])
+    assert [u for _, u in pushed] == ["https://gh/fr/9"] and emails == [] and w.EMAIL_PENDING in state
+    w.run_alerts(cfg, FILTERS, state, roles=[])                                # nothing new: the held email goes out
+    assert len(emails) == 1 and emails[0]["Subject"] == "[Watcher] PROGRAM OPEN: Five Rings LINK 2028"
+    assert w.EMAIL_PENDING not in state and state["alert::prog::https://gh/fr/9"]["emailed"]
+
+
+def test_the_four_bs_roles_from_dec_8_reach_neither_channel(monkeypatch):
+    pushed, emails = _alert_env(monkeypatch)
+    amzn = "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern"
+    nv = "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+    _fake_jd(monkeypatch, {
+        amzn: {"status": "ok", "text": AMZN_SWE_JD, "loc": "San Francisco, California, USA"},
+        nv: {"status": "ok", "text": "<p>Work on CUDA libraries.</p>", "loc": "Armenia, Yerevan; Armenia, Remote"}})
+    four = [{"title": "Software Engineering Intern", "company": "Amazon", "location": "San Francisco, CA", "url": amzn, "content": ""},
+            {"title": "Applied Scientist Intern, Prime Air Flight Sciences \u2014 Vehicle Design, Modeling, & Test",
+             "company": "Amazon (AWS / Robotics / all)", "location": "Seattle, Washington, USA",
+             "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern", "content": "no year here"},
+            {"title": "ASIC Engineer Intern", "company": "Amazon", "location": "Cupertino, CA",
+             "url": "https://amazon.jobs/en/jobs/10532796/asic-engineer", "content": ""},
+            {"title": "Software Engineering Intern", "company": "nvidia", "location": "2 Locations", "url": nv, "content": ""}]
+    # the sweep's gates, in main()'s order
+    relevant = [j for j in four if w.is_relevant(j, FILTERS) and w._is_us_location(j["location"])
+                and w._is_top_firm(j["company"]) and w._is_target_cycle(j, FILTERS)]
+    assert [j["url"] for j in relevant] == [amzn, nv]                          # ASIC + Prime Air: non-CS title
+    kept, dropped = w._verify_with_jd(relevant, FILTERS, state={})
+    assert kept == [] and len(dropped) == 2                                   # 2027 grad window; Yerevan
+    # the fast path / run_alerts' own JD check: same two content-less roles, fresh state
+    state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
+    again = [dict(four[0], content="", _cycle="undated"), dict(four[3], content="", location="2 Locations", _cycle="undated")]
+    for j in again:
+        j.pop("_jd", None)
+    monkeypatch.setattr(w, "_JD_TRIED", set())
+    w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state, roles=again)
+    assert pushed == [] and emails == []
+    assert state["alert::role::amazon:10622153"]["dropped"] == "grad-window"
+    assert state["alert::role::" + w._role_key(again[1])]["dropped"] == "jd-location"
+
+
+def test_merge_remote_alert_state_takes_newer_records():
+    local = {"alert::role::a": {"title": "a", "baseline": True}, "alert::email_pending": {"items": [1]},
+             "jd::x": {"d": "2026-12-08", "t": "local"}, "https://role/1": {"title": "r"}}
+    remote = {"alert::role::a": {"title": "a", "baseline": True}, "alert::role::b": {"title": "b", "emailed": "2026-12-08"},
+              "alertpw::https://p": {"h": "new", "sent": "2026-12-08"}, "jd::x": {"d": "2026-12-01", "t": "remote"},
+              "jd::y": {"d": "2026-12-08", "t": "y"}, "https://role/2": {"title": "not merged"}}
+    assert w.merge_remote_alert_state(local, remote=remote) == 4
+    assert local["alert::role::b"]["emailed"] and local["alertpw::https://p"]["h"] == "new"
+    assert local["jd::x"]["t"] == "local" and local["jd::y"]["t"] == "y"
+    assert "alert::email_pending" not in local and "https://role/2" not in local

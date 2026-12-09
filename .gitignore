@@ -10,6 +10,7 @@ TOMORROW.md
 WITHDRAWALS.md
 WATCHLIST.md
 digest_preview.html
+alert_email_preview.html
 .pytest_cache/
 __pycache__/
 .backups/

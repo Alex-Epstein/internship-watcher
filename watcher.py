@@ -790,6 +790,11 @@ def fetch_ashby(firm):
     return out
 
 
+def _amazon_text(j):
+    return " ".join(j.get(k) or "" for k in ("description", "basic_qualifications",
+                                             "preferred_qualifications")).lower()
+
+
 def fetch_amazon(firm):
     """
     Amazon publishes no official jobs API; this calls the same undocumented
@@ -815,7 +820,9 @@ def fetch_amazon(firm):
                 "title": j.get("title", "") or "",
                 "location": (j.get("normalized_location") or j.get("location") or ""),
                 "url": f"https://www.amazon.jobs{path}" if path else base,
-                "content": (j.get("description", "") or "").lower(),
+                # the grad window lives in basic_qualifications ("Graduation
+                # Year: Winter 2027 or Spring/Summer 2028"), not the description
+                "content": _amazon_text(j),
             })
         total = data.get("hits", 0) or 0
         offset += limit
@@ -1593,6 +1600,37 @@ def _has_term(title, term):
     return re.search(r"\b" + re.escape(term), title) is not None
 
 
+_DOMAIN_RES = {}
+
+
+def _domain_hit(title, terms):
+    """First term found in `title` (word-boundary). Terms of 5 chars or fewer
+    must be whole words, plural allowed ('chip' is not 'chipotle', 'quant' is
+    not 'quantum'); longer ones match as a word prefix ('electrical' also
+    hits 'electrical engineering')."""
+    for t in terms or []:
+        t = t.lower()
+        rx = _DOMAIN_RES.get(t)
+        if rx is None:
+            rx = _DOMAIN_RES[t] = re.compile(r"\b" + re.escape(t) + (r"s?\b" if len(t) <= 5 else ""))
+        if rx.search(title):
+            return t
+    return None
+
+
+def _non_cs_title(title, filters):
+    """2026-12-08: 'ASIC Engineer Intern' and Amazon's 'Applied Scientist Intern,
+    Prime Air Flight Sciences, Vehicle Design' reached Alex because 'asic' and
+    'model' counted as domain words. A hardware / non-CS word in the title
+    drops the role unless a CS word is there too (Embedded Software, Software
+    Engineer Intern, Hardware, Machine Learning Intern, Silicon all stay).
+    Returns the hardware word, or None."""
+    hw = _domain_hit(title, filters.get("title_exclude_domain"))
+    if hw and not _domain_hit(title, filters.get("title_domain_keep")):
+        return hw
+    return None
+
+
 def is_relevant(job, filters):
     title = job["title"].lower()
 
@@ -1600,6 +1638,12 @@ def is_relevant(job, filters):
     keywords = filters.get("title_keywords", [])
     if keywords and not _title_is_internship(title, keywords):
         return _drop("no-intern-word", title)
+
+    # 1b) hardware / non-CS domain (ASIC, vehicle design, electrical...).
+    #     Before the domain check so the drop is logged under its real reason.
+    hw = _non_cs_title(title, filters)
+    if hw:
+        return _drop(f"non-cs-domain:{hw}", title)
 
     # 2) must be in a domain you care about (skip this gate if the list is empty)
     require = filters.get("title_require_any", [])
@@ -1881,9 +1925,21 @@ _DATE_ONE = (rf"(?:\b(?:{_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*(?:{_SEASON_ALT}
 _DATE_TOKEN_RE = re.compile(
     rf"(?:\b({_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*({_SEASON_ALT}))?\s*(?:of\s+)?)?\b(20\d\d)\b", re.I)
 _GRAD_RE = re.compile(
-    rf"\b(?:graduat\w*|class of|grad date)(?P<pre>[^.;\d]{{0,45}}?)"
+    rf"\b(?:graduat\w*|class of|grad date|conferral)(?P<pre>[^.;\d]{{0,45}}?)"
     rf"(?P<dates>{_DATE_ONE}(?:\s*(?:,|and|to|through|until|or|-|–|—|/|&)\s*(?:the\s+)?(?:between\s+)?{_DATE_ONE})*)"
     rf"(?P<post>\s*,?\s*(?:or\s+(?:later|after|beyond)|and\s+(?:later|beyond|after)|onwards?))?",
+    re.I)
+# The date can also come first: Amazon's "students ... with Winter 2027
+# graduation dates", "December 2027 graduates". Left unread, that "Winter 2027"
+# looked like the role's own (off-cycle) term.
+_GRAD_REV_RE = re.compile(
+    rf"(?P<dates>{_DATE_ONE}(?:\s*(?:,|and|to|through|or|-|\u2013|\u2014|/|&)\s*{_DATE_ONE})*)\s+"
+    r"(?:graduation(?:\s+dates?)?|graduates?|grads?)\b"
+    # not "Summer 2028 graduate and undergraduate internship", "graduate
+    # students", "grad-level", "graduates of the program"
+    r"(?![\s-]*(?:(?:and|or|&|/)\s*(?:under)?grad|students?|programs?|interns?(?:hips?)?|of\b|level|"
+    r"schools?|degrees?|courses?|positions?|roles?|hiring|recruit|assistant|research))"
+    r"(?P<post>\s*,?\s*(?:or\s+(?:later|after|beyond)|and\s+(?:later|beyond|after)|onwards?))?",
     re.I)
 _OPEN_START_RE = re.compile(r"\b(by|before|no later than|prior to|up to)\b", re.I)
 _CYCLE_PHRASE_RE = re.compile(
@@ -1936,6 +1992,14 @@ def _grad_windows(text):
             end = (9999, 12)
         wins.append((start, end))
         spans.append(m.span())
+    for m in _GRAD_REV_RE.finditer(text or ""):
+        if any(a < m.end() and m.start() < b for a, b in spans):
+            continue   # already read by the forward pattern
+        toks = [_token_range(a, b, y) for a, b, y in _DATE_TOKEN_RE.findall(m.group("dates"))]
+        if toks:
+            wins.append((min(t[0] for t in toks), (9999, 12) if m.group("post") else max(t[1] for t in toks)))
+            spans.append(m.span())
+    spans.sort()
     return wins, spans
 
 
@@ -2022,6 +2086,11 @@ def _target_cycle(job, filters):
         if any(a != (0, 0) and b != (9999, 12) for a, b in fits):
             return "dated", "grad-window", title_term
         if not fits:
+            # A window that closes before the earliest target term even starts
+            # ("graduating Dec 2026 - Jun 2027") fits no term, off-cycle or not.
+            first_start = min(((int(y), _SEASONS[s_][0]) for s_, y in acc), default=(2027, 9))
+            if all(b < first_start for _, b in wins):
+                return None, "grad-window", None
             if all(b <= (2028, 8) for _, b in wins) and not offc:
                 return None, "grad-window", None
             _note("kept:grad-window-miss" + (":offcycle" if offc else ":unsure"), job.get("title", ""))
@@ -2125,117 +2194,78 @@ def _collapse_locations(jobs):
     return out
 
 
-def _job_li(job, with_company=True):
-    company = job.get("company") if with_company else None
-    pin = "&#128205; " if job.get("_ploc") else ""
-    label = pin + (f"{escape(company)} &mdash; {escape(job['title'])}"
-             if company else escape(job["title"]))
-    loc = f" &mdash; {escape(job['location'])}" if job["location"] else ""
-    return f"<li><a href='{escape(job['url'])}'>{label}</a>{loc}</li>"
+# 2026-12-08: the role email is the phone's twin. One email per run (sweep or
+# fast poll) listing exactly that run's push-worthy items: roles that passed
+# the push gates (top firm, dated or off-cycle, JD-checked), programs, new
+# opportunities, page changes, hackathons, deadlines. Sent any time of day
+# (quiet hours only delay pushes and texts). Each item's alert:: record gets
+# `emailed`, so nothing is emailed twice; a failed send waits in
+# alert::email_pending for the next run.
+ALERT_PREVIEW_FILE = "alert_email_preview.html"
+EMAIL_PENDING = "alert::email_pending"
+_TAP_RE = re.compile(r"\s*Tap to open[^.]*\.?", re.I)
 
 
-def _mark_and_sort_priority(jobs, filters):
-    """Pin-mark and float roles in Alex's priority cities (NYC/SF/SD/Boston/
-    Miami/Philly) to the top of each group. Display-only."""
-    plocs = [p.lower() for p in (filters or {}).get("priority_locations", [])]
-    for j in jobs:
-        j["_ploc"] = bool(plocs) and any(p in (j.get("location") or "").lower() for p in plocs)
-    return sorted(jobs, key=lambda j: not j.get("_ploc"))
+def alert_email_subject(items):
+    """'[Watcher] OPEN: Palantir SWE Intern 2028 (+2 more)'."""
+    first = re.sub(r"\s+", " ", items[0]["t"]).strip()
+    return f"[Watcher] {first}" + (f" (+{len(items) - 1} more)" if len(items) > 1 else "")
 
 
-# Secondary US hubs (after NYC) for sorting roles within a category.
-_HUB_RE = re.compile(
-    r"san francisco|\bsf\b|bay area|palo alto|menlo|mountain view|sunnyvale|"
-    r"santa clara|san jose|boston|cambridge|chicago|evanston|seattle|bellevue|"
-    r"austin|dallas|houston|los angeles|santa monica|el segundo|philadelphia|"
-    r"bala cynwyd|radnor|jersey city|san diego|washington|arlington|mclean|"
-    r"reston|stamford|greenwich|atlanta|denver|miami", re.I)
+def build_alert_email_html(items):
+    repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
+    rows = []
+    for it in items:
+        body = _TAP_RE.sub("", it.get("b") or "").strip()
+        title = escape(it["t"])
+        link = f"<a href='{escape(it['u'])}'><b>{title}</b></a>" if it.get("u") else f"<b>{title}</b>"
+        rows.append(f"<li style='margin:8px 0'>{link}"
+                    + (f"<br><span style='color:#444'>{escape(body)}</span>" if body else "") + "</li>")
+    n = len(items)
+    return (f"<p>{'This went' if n == 1 else f'These {n} went'} to your phone too "
+            "(or into its '+N more' push):</p><ul>" + "".join(rows) + "</ul>"
+            "<p style='color:#888;font-size:12px'>Only push-worthy items: top firms, target cycles "
+            "(Fall 2027 to Fall 2028, off-cycle included), JD grad window checked where the board "
+            "allows. Every open top-firm role, undated ones too, is in "
+            f"<a href='https://github.com/{repo}/blob/main/OPEN_ROLES.md'>OPEN_ROLES.md</a>.</p>")
 
 
-# Broad SWE/ML/AI title matcher for the email's category 3 (wider than WANT_RE,
-# which needs the literal word "software" -- this also catches bare "Developer
-# Internship", "Systems Engineer", "Controls/Robotics Engineer", etc.).
-SWE_RE = re.compile(
-    r"software|developer|\bdev\b|engineer|programmer|backend|back-end|"
-    r"full.?stack|front.?end|machine learning|deep learning|\bml\b|\bai\b|"
-    r"artificial intelligence|data scien|data eng|computer vision|\bnlp\b|"
-    r"\bllm\b|infrastructure|platform|\bsre\b|devops|research|robotics|"
-    r"embedded|systems|algorithm|cloud|perception", re.I)
-
-
-def _is_quant(company, title):
-    """A role is 'quant' if the title reads quant/trading OR it's at a known
-    quant firm (sweet-spot or elite tier)."""
-    return bool(QUANT_RE.search(title or "") or _tier(company) in (0, 2))
-
-
-def _loc_rank(loc):
-    """Lower = more desirable location, so best cities float to the top of a
-    category. NYC first (Alex's #1 target), then other US hubs, then the rest."""
-    s = loc or ""
-    if NYC_RE.search(s):
-        return 0
-    if _HUB_RE.search(s):
-        return 1
-    return 2 if s.strip() else 3
-
-
-def build_email_html(grouped, baseline=False, filters=None):
-    intro = (
-        "Baseline of currently-open roles. Future emails will contain only "
-        "<b>newly opened</b> postings."
-        if baseline
-        else "These internship postings just opened:"
-    )
-    parts = [f"<p>{intro}</p>"]
-
-    # Alex's 4 categories (2026-07-22), in priority order. US-only is already
-    # enforced upstream, so every role here is US.
-    #   0) Quant in NYC   1) Quant elsewhere   2) SWE/ML/AI   3) everything else
-    cats = {0: [], 1: [], 2: [], 3: []}
-    for firm in grouped:
-        for j in grouped[firm]:
-            j = dict(j)
-            j.setdefault("company", firm)
-            comp, title = j.get("company") or firm, j.get("title", "")
-            loc = j.get("location") or ""
-            if _is_quant(comp, title):
-                cats[0 if NYC_RE.search(loc) else 1].append(j)
-            elif SWE_RE.search(title):
-                cats[2].append(j)
-            else:
-                cats[3].append(j)
-
-    meta = [
-        (0, "&#128509; Quant &mdash; New York", "#1553b0",
-         "Your #1 target: quant roles in NYC."),
-        (1, "&#128200; Quant &mdash; other US locations", "#2f6f4f",
-         "Quant everywhere else in the US."),
-        (2, "&#128187; SWE / ML / AI", "#5b3fa0",
-         "Software, machine-learning and AI roles, best locations first."),
-        (3, "Other matched roles", "#777", None),
-    ]
-    for cid, header, color, sub in meta:
-        jobs = _collapse_locations(cats[cid])
-        if not jobs:
-            continue
-        jobs.sort(key=lambda j: (_loc_rank(j.get("location") or ""),
-                                  (j.get("company") or "").lower()))
-        parts.append(
-            f"<div style='border-left:4px solid {color};padding:4px 12px;margin:16px 0'>"
-            f"<h3 style='margin:4px 0'>{header} &mdash; {len(jobs)} role(s)</h3>"
-            + (f"<p style='margin:2px 0;color:#888;font-size:12px'>{sub}</p>" if sub else "")
-            + "<ul>"
-        )
-        for j in jobs:
-            parts.append(_job_li(j))
-        parts.append("</ul></div>")
-
-    parts.append(
-        "<p style='color:#888;font-size:12px'>Sent automatically by your "
-        "internship watcher.</p>"
-    )
-    return "\n".join(parts)
+def _email_alerts(state, items, today_iso=""):
+    """Email this run's push-worthy queue items (tuples or dicts with t/b/u/k)
+    plus any held from a failed send. Inert without the SMTP secrets."""
+    import datetime as _dt
+    today_iso = today_iso or _dt.date.today().isoformat()
+    if not DRY_RUN and not (os.environ.get("SMTP_USERNAME") and os.environ.get("SMTP_PASSWORD")):
+        if items:
+            print(f"  email: SMTP secrets unset, {len(items)} alert item(s) not emailed")
+        return False
+    todo, keys = [], set()
+    for it in list((state.get(EMAIL_PENDING) or {}).get("items") or []) + [
+            it if isinstance(it, dict) else {"t": it[1], "b": it[2], "u": it[3] or "", "k": it[4]} for it in items]:
+        rec = state.get(it.get("k"))
+        if it.get("k") in keys or (isinstance(rec, dict) and rec.get("emailed")):
+            continue   # emailed once, never again
+        keys.add(it.get("k"))
+        todo.append(it)
+    if not todo:
+        return False
+    try:
+        ok = send_email(alert_email_subject(todo), build_alert_email_html(todo), preview=ALERT_PREVIEW_FILE)
+    except Exception as e:  # noqa: BLE001 -- a failed email must never break the alert run
+        print(f"  ! alert email failed: {str(e)[:120]}")
+        ok = False
+    if not ok:
+        if len(todo) > 60:
+            print(f"  ! email: {len(todo) - 60} oldest held item(s) dropped (pending cap 60)")
+        state[EMAIL_PENDING] = {"items": todo[-60:]}
+        print(f"  email: {len(todo[-60:])} item(s) held for the next run")
+        return False
+    for it in todo:
+        rec = state.get(it.get("k"))
+        if isinstance(rec, dict):
+            rec["emailed"] = today_iso
+    state.pop(EMAIL_PENDING, None)
+    return True
 
 
 DRY_RUN = os.environ.get("DRY_RUN") == "1" or "--dry-run" in sys.argv
@@ -2252,13 +2282,16 @@ def _log_poll(name, url, ok, err=""):
     POLL_LOG.append((name or "", url or "", bool(ok), str(err)[:140]))
 
 
-def send_email(subject, html):
+def send_email(subject, html, preview=None):
+    """Send one HTML email to EMAIL_TO. `preview` (alert emails) also means
+    "optional": missing secrets return False instead of failing the run."""
     if DRY_RUN:
-        with open(PREVIEW_FILE, "w", encoding="utf-8") as fh:
+        path = preview or PREVIEW_FILE
+        with open(path, "w", encoding="utf-8") as fh:
             fh.write(f"<title>{escape(subject)}</title><body style='font-family:-apple-system,"
                      f"Helvetica,Arial;max-width:860px;margin:24px auto;line-height:1.4'>{html}</body>")
-        print(f"DRY RUN: not sending. Subject: {subject!r} -> {PREVIEW_FILE} ({len(html):,} bytes)")
-        return
+        print(f"DRY RUN: not sending. Subject: {subject!r} -> {path} ({len(html):,} bytes)")
+        return True
     host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
     port = int(os.environ.get("SMTP_PORT") or "465")
     user = os.environ.get("SMTP_USERNAME")
@@ -2269,6 +2302,9 @@ def send_email(subject, html):
     to_addrs = [a.strip() for a in re.split(r"[,;\s]+", os.environ.get("EMAIL_TO") or user or "") if a.strip()]
 
     if not (user and password and to_addrs):
+        if preview:
+            print("  email: SMTP_USERNAME / SMTP_PASSWORD / EMAIL_TO not set, not sent")
+            return False
         print("ERROR: set SMTP_USERNAME, SMTP_PASSWORD, and EMAIL_TO.", file=sys.stderr)
         sys.exit(1)
     to_addr = ", ".join(to_addrs)
@@ -2279,7 +2315,10 @@ def send_email(subject, html):
     msg["To"] = to_addr
     msg.attach(MIMEText(html, "html", "utf-8"))
     _smtp_deliver(msg, to_addrs)
-    print(f"Email sent to {to_addr}: {subject}")
+    # a count, not the addresses: Actions logs are public and a re-joined
+    # EMAIL_TO list may not match the masked secret
+    print(f"Email sent to {len(to_addrs)} recipient(s): {subject}")
+    return True
 
 
 def _smtp_deliver(msg, to_addrs):
@@ -2558,7 +2597,9 @@ NON_US_RE = re.compile(
     r"serbia|belgrade|croatia|zagreb|slovenia|slovakia|czech|prague|hungary|budapest|greece|cyprus|"
     r"ukraine|kyiv|\bkiev\b|lithuania|vilnius|latvia|\briga\b|estonia|tallinn|"
     r"nigeria|lagos|kenya|nairobi|ghana|morocco|pakistan|karachi|lahore|bangladesh|dhaka|nepal|"
-    r"qatar|\bdoha\b|\buae\b|abu dhabi|bahrain|kuwait",
+    r"qatar|\bdoha\b|\buae\b|abu dhabi|bahrain|kuwait|"
+    # 2026-12-08: NVIDIA's "Software Engineering Intern (2 Locations)" was Yerevan
+    r"armenia|yerevan|kazakhstan|almaty|azerbaijan|\bbaku\b",
     re.I,
 )
 US_LOC_RE = re.compile(
@@ -4027,59 +4068,265 @@ def _role_key(j):
 
 _GH_JOB_RE = re.compile(r"greenhouse\.io/([A-Za-z0-9_.-]+)/jobs/(\d+)")
 _LEVER_JOB_RE = re.compile(r"jobs\.lever\.co/([A-Za-z0-9_.-]+)/([0-9a-f-]{36})")
-_ENRICH_CACHE = {}
+# 2026-12-08: Amazon, Workday (NVIDIA, Snap, Peak6...), Ashby and SmartRecruiters
+# postings get their JD checked too. Amazon tracker rows and Workday listings
+# carry no description, so "graduating Winter 2027 or Spring/Summer 2028"
+# roles sat in the undated bucket and were emailed.
+_WD_JOB_RE = re.compile(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[a-z]{2}/)?([\w-]+)(/job/[^?#]+)", re.I)
+_WDSITE_JOB_RE = re.compile(r"https?://(wd\d+\.myworkdaysite\.com)/(?:[a-z]{2}-[a-z]{2}/)?recruiting/([\w-]+)/([\w-]+)(/job/[^?#]+)", re.I)
+_ASHBY_JOB_RE = re.compile(r"jobs\.ashbyhq\.com/([^/?#]+)/([0-9a-f]{8}-[0-9a-f-]{27})", re.I)
+_SR_JOB_RE = re.compile(r"jobs\.smartrecruiters\.com/([^/?#]+)/(\d{6,})", re.I)
+_JD_RES = (_GH_JOB_RE, _LEVER_JOB_RE, _AMZN_ID_RE, _WD_JOB_RE, _WDSITE_JOB_RE, _ASHBY_JOB_RE, _SR_JOB_RE)
+_ASHBY_BOARDS = {}   # org -> {job id: job}, one board fetch per org per process
+
+
+def _jd_supported(url):
+    u = url or ""
+    return any(rx.search(u.lower() if rx is _AMZN_ID_RE else u) for rx in _JD_RES)
 
 
 def _fetch_jd(url):
-    """Fetch one posting's description (Greenhouse / Lever) so a tracker row
-    with no body can still be checked for its graduation window. '' if not
-    a supported board or the fetch fails."""
-    if url in _ENRICH_CACHE:
-        return _ENRICH_CACHE[url]
-    txt = ""
+    """Fetch one posting's description and location so a role with no body
+    (tracker row, Workday / SmartRecruiters listing) can be checked for its
+    graduation window. Returns {"text", "loc", "status"}: status "ok",
+    "gone" (unsupported, 404, posting not found) or "retry" (429, 5xx, network)."""
+    out = {"text": "", "loc": "", "status": "gone"}
+    u = (url or "").strip()
+
+    def get(api, **kw):
+        r = requests.get(api, headers=HEADERS, timeout=TIMEOUT, **kw)
+        if r.status_code in (401, 403, 429) or r.status_code >= 500:
+            out["status"] = "retry"
+            return None
+        return r.json() if r.ok else None
+
     try:
-        m = _GH_JOB_RE.search(url or "")
+        m = _GH_JOB_RE.search(u)
         if m:
-            r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{m.group(1)}/jobs/{m.group(2)}?content=true",
-                             headers=HEADERS, timeout=TIMEOUT)
-            if r.ok:
-                txt = (r.json().get("content") or "").lower()
-        m = None if txt else _LEVER_JOB_RE.search(url or "")
+            api = "boards-api.eu.greenhouse.io" if ".eu.greenhouse.io" in u.lower() else "boards-api.greenhouse.io"
+            d = get(f"https://{api}/v1/boards/{m.group(1)}/jobs/{m.group(2)}?content=true")
+            if d:
+                out.update(text=d.get("content") or "", loc=(d.get("location") or {}).get("name") or "")
+            return dict(out, status="ok") if out["text"] else out
+        m = _LEVER_JOB_RE.search(u)
         if m:
-            r = requests.get(f"https://api.lever.co/v0/postings/{m.group(1)}/{m.group(2)}", headers=HEADERS, timeout=TIMEOUT)
-            if r.ok:
-                d = r.json()
-                txt = " ".join([d.get("descriptionPlain") or "", d.get("additionalPlain") or ""]
-                               + [" ".join(str(x) for x in (l.get("content") or "")) if isinstance(l, dict) else ""
-                                  for l in (d.get("lists") or [])]).lower()
-    except Exception as e:  # noqa: BLE001
-        print(f"    jd fetch failed {url[:70]}: {e}")
-    _ENRICH_CACHE[url] = txt
-    return txt
+            d = get(f"https://api.lever.co/v0/postings/{m.group(1)}/{m.group(2)}")
+            if d:
+                lists = [f"{l.get('text') or ''} {l.get('content') or ''}" for l in (d.get("lists") or []) if isinstance(l, dict)]
+                cats = d.get("categories") or {}
+                out.update(text=" ".join([d.get("descriptionPlain") or "", d.get("additionalPlain") or ""] + lists),
+                           loc="; ".join(cats.get("allLocations") or []) or cats.get("location") or "")
+            return dict(out, status="ok") if out["text"] else out
+        m = _AMZN_ID_RE.search(u.lower())
+        if m:
+            d = get("https://www.amazon.jobs/en/search.json", params={"base_query": m.group(1), "result_limit": 10})
+            for j in (d or {}).get("jobs") or []:
+                if str(j.get("id_icims")) == m.group(1):
+                    out.update(text=_amazon_text(j), loc=j.get("normalized_location") or j.get("location") or "")
+            return dict(out, status="ok") if out["text"] else out
+        m = _WD_JOB_RE.search(u)
+        wd = (f"{m.group(1)}.{m.group(2)}.myworkdayjobs.com", m.group(1), m.group(3), m.group(4)) if m else None
+        m = None if wd else _WDSITE_JOB_RE.search(u)
+        wd = wd or ((m.group(1), m.group(2), m.group(3), m.group(4)) if m else None)
+        if wd:
+            host, tenant, site, path = wd
+            d = get(f"https://{host}/wday/cxs/{tenant}/{site}{path}")
+            jp = (d or {}).get("jobPostingInfo") or {}
+            if jp:
+                out.update(text=jp.get("jobDescription") or "",
+                           loc="; ".join(x for x in [jp.get("location")] + list(jp.get("additionalLocations") or []) if x))
+            return dict(out, status="ok") if out["text"] else out
+        m = _ASHBY_JOB_RE.search(u)
+        if m:
+            org = m.group(1).lower()
+            if org not in _ASHBY_BOARDS:
+                d = get(f"https://api.ashbyhq.com/posting-api/job-board/{m.group(1)}?includeCompensation=false")
+                if d is None:
+                    return out
+                _ASHBY_BOARDS[org] = {str(j.get("id")).lower(): j for j in d.get("jobs") or []}
+            j = _ASHBY_BOARDS[org].get(m.group(2).lower()) or {}
+            locs = [j.get("location")] + [x.get("location") for x in j.get("secondaryLocations") or [] if isinstance(x, dict)]
+            out.update(text=j.get("descriptionPlain") or "", loc="; ".join(x for x in locs if x))
+            return dict(out, status="ok") if out["text"] else out
+        m = _SR_JOB_RE.search(u)
+        if m:
+            d = get(f"https://api.smartrecruiters.com/v1/companies/{m.group(1)}/postings/{m.group(2)}")
+            if d:
+                secs = ((d.get("jobAd") or {}).get("sections") or {})
+                out.update(text=" ".join((v or {}).get("text") or "" for k, v in secs.items() if k != "companyDescription"),
+                           loc=(d.get("location") or {}).get("fullLocation") or "")
+            return dict(out, status="ok") if out["text"] else out
+    except Exception as e:  # noqa: BLE001 -- any surprise is a retry, never a crash
+        print(f"    jd fetch failed {u[:70]}: {str(e)[:80]}")
+        out["status"] = "retry"
+    return out
 
 
-def _verify_with_jd(jobs, filters, limit=40):
-    """Tracker rows (Simplify etc.) carry no description, and their term labels
-    can be wrong (DRW 'Summer 2028' = Dec 2027-Aug 2028 grads). For up to
-    `limit` content-less jobs, pull the JD and re-run the cycle gate.
-    Returns (kept, dropped)."""
-    need = [j for j in jobs if not j.get("content") and (_GH_JOB_RE.search(j.get("url") or "")
-                                                          or _LEVER_JOB_RE.search(j.get("url") or ""))][:limit]
-    if need:
-        with ThreadPoolExecutor(max_workers=8) as pool:
-            for j, txt in zip(need, pool.map(lambda x: _fetch_jd(x.get("url") or ""), need)):
-                if txt:
-                    j["content"] = txt
-    need_ids = {id(j) for j in need}
+# What a JD says is cached in state as jd::<role key>, reduced to the evidence
+# the cycle gate reads: every graduation-window phrase, then the first
+# season+year phrase outside them, then the bare years outside them.
+# _target_cycle() reads this digest exactly like the full JD (review
+# 2026-12-08: a "first matching sentences" digest lost a window that sat in a
+# long bullet list).
+JD_PREFIX = "jd::"
+JD_TTL_DAYS = 45          # re-read a live posting's JD this often
+JD_RETRY_DAYS = 3         # an unreadable JD is tried again after this
+JD_MAX_TRIES = 6          # failed runs (one try per run) before a role goes ahead unread
+JD_BUDGET = {"seconds": 90.0, "fetches": 150}   # per process; set from config.alerts
+_JD_TRIED = set()         # jd:: keys fetched this process: one try per run
+
+
+def _jd_digest(text, cap=1500):
+    body = _plain(text)[:10000]
+    _, spans = _grad_windows(body)
+    parts = [body[a:b].strip() for a, b in spans]
+    masked = body
+    for a, b in reversed(spans):
+        masked = masked[:a] + " " + masked[b:]
+    bm = _CYCLE_PHRASE_RE.search(masked)
+    if bm:
+        parts.append(bm.group(0))
+    parts += sorted(set(_ANY_YEAR_RE.findall(masked)))
+    return ". ".join(parts)[:cap]
+
+
+def _jd_budget_init(config):
+    cfg = (config or {}).get("alerts", {})
+    JD_BUDGET["seconds"] = float(cfg.get("jd_check_budget_seconds", 90))
+    JD_BUDGET["fetches"] = int(cfg.get("jd_check_max_per_run", 150))
+
+
+def _jd_settled(rec, today):
+    """A cached jd:: record that can be used as is (None = fetch again)."""
+    import datetime as _dt
+    if not isinstance(rec, dict):
+        return None
+    try:
+        age = (today - _dt.date.fromisoformat(str(rec.get("d") or ""))).days
+    except (ValueError, TypeError):
+        return None
+    if "fail" in rec:
+        return rec if rec["fail"] >= JD_MAX_TRIES and age <= JD_RETRY_DAYS else None
+    return rec if age <= JD_TTL_DAYS else None
+
+
+_VAGUE_LOC_RE = re.compile(r"^\s*(\d+\s+locations?|multiple( locations)?|various|see (post|posting|description)|n/?a|tbd)?\s*$", re.I)
+
+
+def _apply_jd(j, rec):
+    j["_jd"] = True
+    j.pop("_jd_pending", None)
+    if "fail" in rec:
+        j["_jd_unread"] = True
+    if rec.get("t"):
+        j["content"] = rec["t"]
+    loc = (rec.get("loc") or "").strip()
+    # only a vague listing location ("2 Locations", blank) is replaced
+    if loc and _VAGUE_LOC_RE.match(j.get("location") or ""):
+        j["location"] = loc
+        j["_jd_loc"] = True
+
+
+def prune_jd_cache(state, today=None):
+    """Drop jd:: records nobody has refreshed in 2x the TTL (closed roles)."""
+    import datetime as _dt
+    today = today or _dt.date.today()
+    def age(v):
+        try:
+            return (today - _dt.date.fromisoformat(str(v.get("d")))).days
+        except (ValueError, TypeError, AttributeError):
+            return 10 ** 6   # unreadable stamp: stale
+    old = [k for k, v in state.items() if k.startswith(JD_PREFIX) and (not isinstance(v, dict) or age(v) > 2 * JD_TTL_DAYS)]
+    for k in old:
+        del state[k]
+    return len(old)
+
+
+def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
+    """Roles with no description (tracker rows, Workday / SmartRecruiters /
+    Amazon-tracker listings) get their real JD read before they can be listed,
+    emailed or pushed: tracker term labels can be wrong (DRW 'Summer 2028' =
+    Dec 2027-Aug 2028 grads) and an undated listing can say "Graduation Year:
+    Winter 2027 or Spring/Summer 2028". The JD's location replaces vague ones
+    ("2 Locations" was Yerevan). Parallel, under JD_BUDGET (seconds + fetches
+    per process). What it read is cached in `state` as jd::<role key>
+    (the gate's evidence only, see _jd_digest), so each posting is fetched
+    about once. Every drop is logged. A role whose JD is still unread (budget
+    hit, or a transient error, one try per run) is kept and tagged
+    _jd_pending: run_alerts waits for it.
+    Returns (kept, dropped); a dropped job carries _cycle_why."""
+    import concurrent.futures as _cf
+    import datetime as _dt
+    today = _dt.date.today()
+    cache = state if state is not None else {}
+    need = [j for j in jobs if not j.get("content") and not j.get("_jd") and not j.get("pagewatch")
+            and not j.get("bypass_filters") and _jd_supported(j.get("url"))]
+    by_key = {}
+    for j in need:
+        k = JD_PREFIX + _role_key(j)
+        rec = _jd_settled(cache.get(k), today)
+        if rec is not None:
+            _apply_jd(j, rec)
+        elif k not in _JD_TRIED:   # tried earlier this run and unsettled: wait for the next run
+            by_key.setdefault(k, []).append(j)
+    left_s = JD_BUDGET["seconds"] if budget is None else budget
+    n_max = min(JD_BUDGET["fetches"], len(by_key) if limit is None else limit)
+    fetch = list(by_key)[:max(0, n_max)] if left_s >= 1 else []
+    if fetch:
+        t0 = time.time()
+        pool = ThreadPoolExecutor(max_workers=8)
+        futs = {pool.submit(_fetch_jd, by_key[k][0].get("url") or ""): k for k in fetch}
+        done, pending = _cf.wait(futs, timeout=left_s)
+        pool.shutdown(wait=False, cancel_futures=True)
+        if budget is None:
+            JD_BUDGET["seconds"] = max(0.0, JD_BUDGET["seconds"] - (time.time() - t0))
+            JD_BUDGET["fetches"] -= len(fetch)
+        n_ok = n_fail = 0
+        _JD_TRIED.update(fetch)
+        for fut in done:
+            k = futs[fut]
+            try:
+                res = fut.result()
+            except Exception as e:  # noqa: BLE001
+                res = {"status": "retry", "text": "", "loc": ""}
+                print(f"    jd check error {k[:60]}: {str(e)[:80]}")
+            prev = cache.get(k) if isinstance(cache.get(k), dict) else {}
+            if res["status"] == "ok":
+                rec = {"d": today.isoformat(), "t": _jd_digest(res["text"]), "loc": (res["loc"] or "")[:200]}
+                n_ok += 1
+            elif "t" in prev and "fail" not in prev:
+                rec = dict(prev, d=today.isoformat())   # a re-read failed: keep what the JD said
+                n_fail += 1
+            else:
+                tries = int(prev.get("fail", 0) or 0) if "fail" in prev else 0
+                rec = {"d": today.isoformat(), "fail": JD_MAX_TRIES if res["status"] == "gone" else tries + 1}
+                n_fail += 1
+            cache[k] = rec
+            if _jd_settled(rec, today) is not None:
+                for j in by_key[k]:
+                    _apply_jd(j, rec)
+        print(f"  JD check: {len(fetch)} fetched ({n_ok} read, {n_fail} unreadable"
+              + (f", {len(pending)} over the time budget" if pending else "") + f") in {time.time() - t0:.0f}s"
+              + (f"; {len(by_key) - len(fetch)} left for the next run" if len(by_key) > len(fetch) else ""))
+    for j in need:
+        if not j.get("_jd"):
+            j["_jd_pending"] = True
     kept, dropped = [], []
     for j in jobs:
-        if id(j) in need_ids and j.get("content"):
-            if _is_target_cycle(j, filters):
-                kept.append(j)
-            else:
+        if j.get("_jd") and j.get("_jd_loc") and not _is_us_location(j.get("location")):
+            _drop("non-US:jd-location", f"{j.get('title', '')} ({j.get('location', '')[:40]})")
+            j["_cycle_why"] = "jd-location"
+            dropped.append(j)
+            continue
+        if j.get("_jd") and j.get("content") and filters.get("target_cycle_only", True):
+            kind, why, term = _target_cycle(j, filters)
+            if kind is None:
+                _drop(f"not-target-cycle:jd-{why}", j.get("title", ""))
+                j["_cycle_why"] = why
                 dropped.append(j)
-        else:
-            kept.append(j)
+                continue
+            j["_cycle"], j["_cycle_why"], j["_term"] = kind, why, term
+        kept.append(j)
     return kept, dropped
 
 
@@ -4104,10 +4351,11 @@ def _dedup_prefer_dated(jobs):
     return [best[k] for k in order]
 
 
-def alerts_role_check(config, filters, budget=None):
+def alerts_role_check(config, filters, budget=None, state=None):
     """Role check for the fast ALERTS_ONLY poll: every top-firm board (shared
     cache with the programs sweep) plus `alert_source` feeds (Simplify,
-    OpenQuant), through the same gates as the hourly sweep. Returns the jobs."""
+    OpenQuant), through the same gates as the hourly sweep, JD check included
+    (cached in `state`). Returns the jobs."""
     cfg = config.get("alerts", {})
     budget = budget or int(cfg.get("role_check_budget_seconds", 150))
     boards = [f for f in config.get("firms", [])
@@ -4131,9 +4379,12 @@ def alerts_role_check(config, filters, budget=None):
             if filters.get("target_cycle_only", True) and not _is_target_cycle(j, filters):
                 continue
             out.append(j)
+    n_gated = len(out)
+    out, jd_dropped = _verify_with_jd(out, filters, state=state)
     out = _dedup_prefer_dated(out)
-    print(f"Role check: {len(boards)} boards/feeds, {n_raw} raw, {len(out)} top-firm target-cycle role(s), "
-          f"{int(time.time() - t0)}s")
+    print(f"Role check: {len(boards)} boards/feeds, {n_raw} raw, {len(out)} top-firm target-cycle role(s)"
+          + (f" ({len(jd_dropped)} of {n_gated} dropped after JD check)" if jd_dropped else "")
+          + f", {int(time.time() - t0)}s")
     return out
 
 
@@ -4371,7 +4622,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     try:
         path = "sweep"
         if roles is None and cfg.get("role_check_in_fast_poll", True):
-            roles, path = alerts_role_check(config, filters), "fast"
+            roles, path = alerts_role_check(config, filters, state=state), "fast"
             checked.update(roles=roles, roles_complete=not POLL_TIMEOUTS.get("roles"))
         if roles is not None:
             mark = f"alertbase::role::{path}"
@@ -4381,7 +4632,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             fresh = _fresh_boards(roles, state, "role", rkey)
             # a role also reported by an already-known board is not baseline material
             vouched = {rkey(j) for j in roles if not (_job_boards(j) and _job_boards(j) <= fresh)}
-            cand, n_held, n_base = [], 0, 0
+            pre, n_held, n_base, n_wait = [], 0, 0, 0
             # 2026-12-07 role-key change (see _role_key_legacy): on each path's
             # first run with the new keys, a role already known under its old
             # key is recorded silently instead of buzzing again.
@@ -4395,7 +4646,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 if not _is_top_firm(comp):
                     continue
                 key = rkey(j)
-                if key in state:
+                prev = state.get(key)
+                if prev is not None:
+                    # held only because its JD could not be read: decide again
+                    # (the JD is retried every JD_RETRY_DAYS); anything else is final
+                    if isinstance(prev, dict) and prev.get("held") and prev.get("jd") == "unread":
+                        pre.append((j, key, {k: v for k, v in prev.items() if k not in ("held", "jd")}))
                     continue
                 rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
                 if migrating and f"alert::role::{_role_key_legacy(j)}" in state:
@@ -4407,18 +4663,25 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     if not first:
                         n_base += 1
                     continue
-                if not _cycle_alertable(j.get("_cycle", "undated"), filters, today):
-                    state[key] = dict(rec, held="undated")
-                    n_held += 1
-                    continue
-                cand.append((j, key, rec))
-            # Tracker rows have no JD; check the real posting's grad window first.
-            kept, dropped = _verify_with_jd([c[0] for c in cand], filters)
+                pre.append((j, key, rec))
+            # Roles with no description: read the real posting's grad window
+            # BEFORE deciding (2026-12-08: an undated Amazon / Workday listing
+            # can turn out to be the 2027 cycle, or a dated 2028 one). Usually
+            # already done upstream and cached (jd::), so this is cheap.
+            kept, dropped = _verify_with_jd([c[0] for c in pre], filters, state=state)
             keep_ids = {id(j) for j in kept}
-            for j, key, rec in cand:
+            cand = []
+            for j, key, rec in pre:
                 if id(j) not in keep_ids:
                     state[key] = dict(rec, dropped=j.get("_cycle_why") or "grad-window")
-            cand = [c for c in cand if id(c[0]) in keep_ids]
+                elif j.get("_jd_pending"):
+                    n_wait += 1   # JD unread (budget / transient error): decide next run, record nothing
+                elif not _cycle_alertable(j.get("_cycle", "undated"), filters, today):
+                    if not (state.get(key) or {}).get("held"):
+                        n_held += 1
+                    state[key] = dict(rec, held="undated", **({"jd": "unread"} if j.get("_jd_unread") else {}))
+                else:
+                    cand.append((j, key, rec))
             cand.sort(key=lambda c: (not _is_quant_firm(_display_company(c[0])), _display_company(c[0]).lower()))
             for j, key, rec in cand:
                 state[key] = rec
@@ -4437,7 +4700,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                   + (f", {n_mig} re-keyed silently (role-key migration)" if n_mig else "")
                   + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
                   + (f", {n_held} undated held" if n_held else "")
-                  + (f", {len(dropped)} dropped after JD check" if dropped else ""))
+                  + (f", {len(dropped)} dropped after JD check" if dropped else "")
+                  + (f", {n_wait} waiting for their JD" if n_wait else ""))
             # Only boards whose roles THIS path processed: the sweep's own loop,
             # or the fast poll's shared cache. (A board the sweep never reached
             # but the programs poll did must not count as role-baselined.)
@@ -4454,6 +4718,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     if not queue:
         print("Alerts: nothing new.")
         _sms_alerts(state, filters, [])   # still deliver texts held overnight
+        _email_alerts(state, [])          # and an email a failed send held
         return checked
     queue.sort(key=lambda q: q[0])
     send, rest = queue[:cap], queue[cap:]
@@ -4467,17 +4732,23 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
         notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
                f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
-    print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else ""))
+    # the email: every item of this run's queue, batched ones included, any hour
+    emailed = _email_alerts(state, queue, today.isoformat())
+    print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else "")
+          + (f", {len(queue)} emailed" if emailed else ""))
     return checked
 
 
 def alerts_only():
-    """Fast path (~1-2 min) run every ~30 min: poll boards/pages/feeds and text
-    Alex. No internship sweep, no email. State saved like any other run."""
+    """Fast path (~1-2 min) run every ~30 min: poll boards/pages/feeds, push,
+    text and email Alex (run_alerts). No full internship sweep. State saved
+    like any other run."""
     config = load_json(CONFIG_FILE, None) or {}
     filters = config.get("filters", {})
     state = load_json(SEEN_FILE, {}) or {}
+    _jd_budget_init(config)
     checked = run_alerts(config, filters, state) or {}
+    prune_jd_cache(state)
     # The "+N more" push links to OPEN_ROLES.md, and GitHub fires only a few
     # hourly sweeps a day, so this fast poll refreshes it too (2026-12-07: the
     # file was 5 h stale and still showed pre-gate roles). Only from a complete
@@ -4498,6 +4769,43 @@ def alerts_only():
     if not DRY_RUN:
         save_json(SEEN_FILE, state)
     print(f"Alerts-only run done; state {len(state)} keys.")
+
+
+_ALERT_STATE_PREFIXES = ("alert::", "alertbase::", "alertpw::")
+_PENDING_KEYS = ("alert::sms_pending", "alert::email_pending")
+
+
+def merge_remote_alert_state(state, remote=None):
+    """The hourly sweep loads seen_jobs.json at its start and decides alerts
+    ~20 min later; a fast ALERTS_ONLY run may have pushed, texted and emailed
+    in between and committed its state. Before run_alerts, take the latest
+    committed alert records (they are newer than ours) and any jd:: records we
+    lack, so the same item is never pushed or emailed twice. In Actions only
+    (or with `remote` given, for tests); best effort, never fatal."""
+    if remote is None:
+        if DRY_RUN or os.environ.get("GITHUB_ACTIONS") != "true":
+            return 0
+        import subprocess
+        try:
+            subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60, capture_output=True)
+            out = subprocess.run(["git", "show", f"origin/main:{SEEN_FILE}"], check=True, timeout=60,
+                                 capture_output=True).stdout
+            remote = json.loads(out)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! remote alert-state merge skipped: {str(e)[:100]}")
+            return 0
+    n = 0
+    for k, v in remote.items():
+        if (k.startswith(_ALERT_STATE_PREFIXES) and state.get(k) != v) or (k.startswith(JD_PREFIX) and k not in state):
+            state[k] = v
+            n += 1
+    for k in _PENDING_KEYS:   # sent and cleared by the other run since we loaded
+        if k in state and k not in remote:
+            del state[k]
+            n += 1
+    if n:
+        print(f"Merged {n} newer alert record(s) from the committed state (a fast poll ran meanwhile)")
+    return n
 
 
 def _print_drop_summary():
@@ -4540,8 +4848,9 @@ def main():
               f" fall_2027_only={fall_only} ({len(TOP_FIRMS)} firms on the top list)")
     seen = load_json(SEEN_FILE, {}) or {}
     first_run = len(seen) == 0
-    # Switching the cycle gate makes every open role "unseen" at once; send that
-    # first run as a labelled baseline email instead of a giant "new roles" one.
+    _jd_budget_init(config)
+    # Switching the cycle gate makes every open role "unseen" at once (logged
+    # as a baseline; run_alerts' own per-path baseline keeps the phone quiet).
     mode_mark = "mode::target_cycle_2028" if cycle_only else None
     mode_baseline = bool(mode_mark) and not first_run and mode_mark not in seen
 
@@ -4618,13 +4927,12 @@ def main():
             # Target-cycle gate (2026-12-06: Fall 2027 through Fall 2028). Pagewatch exempt.
             kept = [j for j in relevant if j.get("pagewatch") or _is_target_cycle(j, filters)]
             n_not2028 = len(relevant) - len(kept)
-            # Tracker rows claiming 2028 get their real JD checked (DRW trap).
-            dated_bare = [j for j in kept if j.get("_cycle") == "dated" and not j.get("content")]
-            if dated_bare:
-                _, dropped = _verify_with_jd(dated_bare, filters)
-                bad = {id(j) for j in dropped}
-                n_jd = len(bad)
-                kept = [j for j in kept if id(j) not in bad]
+            # Roles with no description (tracker rows, Workday, Amazon-tracker
+            # links...) get their real JD's grad window checked (DRW trap;
+            # Amazon "Graduation Year: Winter 2027 or Spring/Summer 2028").
+            # Cached in state as jd::, so each posting is fetched about once.
+            kept, dropped = _verify_with_jd(kept, filters, state=seen)
+            n_jd = len(dropped)
             relevant = kept
         for j in relevant:
             # Direct-board fetchers carry no company; role pushes need one.
@@ -4637,7 +4945,7 @@ def main():
               + (f" [-{n_nontop} not-top-firm]" if n_nontop else "")
               + (f" [-{n_notfall} not-fall-2027]" if n_notfall else "")
               + (f" [-{n_not2028} not-target-cycle]" if n_not2028 else "")
-              + (f" [-{n_jd} not-target-cycle after JD check]" if n_jd else ""))
+              + (f" [-{n_jd} after JD check: 2027 grad window / non-US]" if n_jd else ""))
         for j in relevant:
             url = (j.get("url") or "").strip().lower()
             gkey = url if url else f"{name}:{j['id']}"
@@ -4678,27 +4986,17 @@ def main():
 
     if mode_mark:
         new_seen[mode_mark] = {"title": "2028 cycle gate switched on", "url": ""}
-    if first_run or mode_baseline:
-        grouped = {}
-        for gkey, rec in current.items():
-            grouped.setdefault(rec["src"], []).append(rec["job"])
-        if grouped:
-            send_email(
-                f"[Internship Watcher] Baseline{' (Fall 2027 to Fall 2028 cycles)' if mode_baseline else ''}: "
-                f"{len(current)} open role(s)",
-                build_email_html(grouped, baseline=True, filters=filters),
-            )
-        else:
-            print("Baseline run: no relevant roles open right now.")
-    else:
-        total_new = sum(len(v) for v in grouped_new.values())
-        if total_new:
-            send_email(
-                f"[Internship Watcher] {total_new} new role(s) just opened",
-                build_email_html(grouped_new, filters=filters),
-            )
-        else:
-            print("No new roles this run.")
+    # 2026-12-08: no per-sweep role email any more. It listed every new
+    # relevant role, undated ones included (Amazon / NVIDIA interns whose JDs
+    # said 2027 grads), while the phone held them back. The email now comes
+    # from run_alerts and carries exactly the push-worthy items (same gates as
+    # the pushes). Everything relevant is still listed in OPEN_ROLES.md.
+    total_new = sum(len(v) for v in grouped_new.values())
+    print(f"New relevant roles this run: {total_new}" + (" (first run: baseline)" if first_run or mode_baseline else "")
+          + ". Listed in OPEN_ROLES.md; push-worthy ones are pushed and emailed by the alerts step.")
+    n_pruned = prune_jd_cache(new_seen, today)
+    if n_pruned:
+        print(f"JD cache: {n_pruned} stale jd:: record(s) pruned")
 
     # Only rewrite the snapshot after a FULL sweep -- a budget-truncated run
     # would shrink the file to just the sources it reached.
@@ -4720,6 +5018,7 @@ def main():
     # scheduled job via DIGEST_MODE=1 (see send_weekly_digest). Firing it from
     # inside the sweep too would double-email on any Sunday 13:00 UTC run.
 
+    merge_remote_alert_state(new_seen)
     try:
         run_alerts(config, filters, new_seen,
                    roles=[rec["job"] for rec in current.values()])

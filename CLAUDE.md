@@ -17,6 +17,7 @@ graduates May 2029.
 2. **Phone pushes** (the channel he reads): one urgent (ntfy priority 5) push
    per new top-firm or big-tech role, short title like "OPEN: Citadel SWE
    Intern Fall 2028", tapping opens the posting (see "Phone alerts").
+   **The email is the phone's twin (2026-12-08)**: see "Alert email" below.
 3. **Wed + Sun opportunities digest** (see "Opportunities digest").
 
 **The target-cycle gate (`_target_cycle`)**, accepted terms in
@@ -34,14 +35,19 @@ b. **The graduation window.** `_grad_windows()` parses "graduating between
    2029 → dated. A window ending by Aug 2028 drops the role ONLY when nothing
    about it is off-cycle (title, tracker terms, or the JD's first term phrase);
    any other miss is unsure → kept and logged. Open-ended windows ("2027 or
-   later") decide nothing.
+   later") decide nothing. Date-first wording counts too (`_GRAD_REV_RE`:
+   Amazon's "with Winter 2027 graduation dates"); before 2026-12-08 that
+   "Winter 2027" was read as the role's own off-cycle term. So does "degree
+   conferral date between October 2027 and September 2029" (Amazon). A window
+   that closes before the earliest target term starts (Sep 2027: "graduating
+   Dec 2026 to Jun 2027") drops the role even with off-cycle labels.
 c. Tracker `terms` (Simplify per-row labels; a repo's `cycle_year` fills in
    when a row's season has no year).
 d. Body: the FIRST season+year phrase is the role's own term (later ones are
    usually return offers). Bare "2028" in the body → dated.
 e. No year anywhere → **kept** (gotcha #1). Off-cycle / co-op / season wording
-   → `offcycle`, buzzes now. Otherwise `undated`: in OPEN_ROLES and the sweep
-   email, but it only buzzes from `target_cycle.undated_alert_from`
+   → `offcycle`, buzzes now. Otherwise `undated`: in OPEN_ROLES only (never
+   emailed since 2026-12-08), and it only buzzes from `target_cycle.undated_alert_from`
    (2027-06-01); before then an undated top-firm intern posting is almost
    always Summer 2027.
 `title_exclude` no longer drops spring/winter co-ops or internships, Winter
@@ -51,8 +57,28 @@ e. No year anywhere → **kept** (gotcha #1). Off-cycle / co-op / season wording
 "Quantitative Research Intern" is tagged Summer 2028 on Simplify, but its JD
 says "graduating between December 2027 and August 2028" (the 2027 cycle for
 juniors). Tracker rows have no JD, so `_verify_with_jd()` fetches the real
-Greenhouse/Lever posting for dated tracker rows (sweep) and for every push
-candidate (alerts) and re-runs the gate before anything buzzes.
+posting and re-runs the gate before anything is listed, emailed or pushed.
+**Extended 2026-12-08** (Amazon "Software Engineering Intern" said "Graduation
+Year: Winter 2027 or Spring/Summer 2028"; NVIDIA "2 Locations" was Yerevan):
+every content-less role (sweep, fast poll, push candidates), dated or not, on
+Greenhouse, Lever, Amazon (`search.json?base_query=<id>`), Workday (CXS
+`/wday/cxs/<tenant>/<site>/job/...`, also replaces "2 Locations" with the real
+list), Ashby and SmartRecruiters. Not covered: Meta (bot-blocked), Microsoft
+Eightfold, Google, Two Sigma Avature, D. E. Shaw. `fetch_amazon` now puts
+`basic_qualifications` in `content`. What a JD said is cached in
+`seen_jobs.json` as `jd::<role key>`: `_jd_digest()` keeps only the gate's
+evidence (every grad-window phrase, the first season+year phrase outside
+them, bare years), and `_target_cycle` reads it exactly like the full JD
+(tested). Each posting is fetched about once (re-read after 45 days, pruned
+after 90); a failed re-read keeps the old verdict. Bounded per process by
+`alerts.jd_check_budget_seconds` (90) and `jd_check_max_per_run` (150), 8
+threads, one try per key per run (`_JD_TRIED`). A role whose JD is still
+unread is `_jd_pending`: run_alerts records nothing and decides next run.
+After 6 failed runs it goes ahead unread; an undated one is then held with
+`jd: "unread"` and re-decided whenever its JD becomes readable (retried every
+3 days). The JD location replaces only a vague listing location ("2
+Locations", blank). Drops are logged as `not-target-cycle:jd-<why>` and
+`non-US:jd-location`.
 
 `_is_fall_2027()` (legacy) gotcha, same pattern as gate step a: a title naming
 another cycle is that cycle no matter what the body says.
@@ -196,6 +222,27 @@ gitignored); the digest in CI can only see **opportunities.json**. Rules:
    `python3 sync_status.py --push` yourself.
 5. Restore a clobbered tracker from `.backups/applications/<timestamp>.md`.
 
+## Alert email (2026-12-08): exactly the push set
+
+Alex, 2026-12-08: "why am I getting so many BS emails... some of these said
+2027 graduation dates." The hourly sweep emailed every NEW relevant role
+(`build_email_html`, "N new role(s) just opened"), undated ones included, while
+the phone held those back. That email is gone. `run_alerts()` now sends one
+email per run (hourly sweep AND fast ALERTS_ONLY poll) with exactly that run's
+queue: every role, program, opportunity, page change, hackathon, deadline and
+tracker item that pushed, batched "+N more" ones included. Subject is the top
+item: "[Watcher] OPEN: Palantir SWE Intern 2028 (+2 more)". Sent at any hour
+(quiet hours only delay pushes and texts). Each item's `alert::` record gets
+`emailed: <date>` and is never emailed again; a failed send waits in
+`alert::email_pending` and goes out with the next run. The hourly sweep loads
+state ~20 min before it alerts, so right before `run_alerts` it merges the
+newer committed `alert::` / `alertbase::` / `alertpw::` / `jd::` records
+(`merge_remote_alert_state`, Actions only): a role the fast poll already
+pushed and emailed is not sent twice. The log prints a recipient count, never
+the addresses (public logs). Inert without
+`SMTP_USERNAME` / `SMTP_PASSWORD` / `EMAIL_TO`. `DRY_RUN=1` writes
+`alert_email_preview.html` (gitignored). Undated roles are in OPEN_ROLES.md only.
+
 ## Phone alerts (2026-12-04) — the channel Alex actually reads
 
 Alex: "the emails aren't valuable, I never go through them. Text me the SECOND
@@ -288,10 +335,9 @@ every 2 days; anything it adds gets texted on the next hourly run.
   defense/gov roles, but as of 2026-07-22 clearance roles are **no longer broken into
   their own email section** (Alex's call). `clearance_keywords` / `is_clearance()` are
   still computed for logging, they just don't drive the email layout anymore.
-- **Email is ranked into 4 categories, in this exact order** (Alex's priority — he's
-  locked on quant, NYC first): ① Quant in NYC ② Quant in other US locations
-  ③ SWE / ML / AI (best location first) ④ everything else. Within each, NYC floats
-  to the top, then other US hubs. See `build_email_html`.
+- **Role email (2026-12-08)**: no longer a ranked list of every new role
+  (`build_email_html` and its 4 categories were removed). It carries exactly the
+  push set, quant firms first; see "Alert email".
 - Targets: quant (dev / research / trading), SWE, ML / AI / CV, robotics, defense
   primes & defense tech, national labs, REUs / research programs.
 - **Fall 2027 through Fall 2028 only (see CURRENT MODE). US-only** (2026-07-22): non-US roles are dropped from the email,
@@ -340,7 +386,20 @@ Read the Actions log to see which sources actually resolved.
 ## Filtering (`config.json` → `filters`)
 
 1. `title_keywords` — must look like an internship
-2. `title_require_any` — must be a CS/math domain (73 keywords)
+1b. **Non-CS titles (2026-12-08)**: `title_exclude_domain` (asic, fpga, chip,
+   hardware, electrical, mechanical, vehicle design, flight science, thermal,
+   battery, data center...) drops a title unless it also has a
+   `title_domain_keep` word (software, developer, swe, machine learning, ai,
+   ml, data scien, quant, trading, compiler, backend, infrastructure,
+   platform, sre, algorithm, nlp...). `_non_cs_title()`,
+   word-boundary (terms of 5 chars or fewer are whole words, so "quant" is not
+   "quantum"). Logged `non-cs-domain:<word>`. "ASIC Engineer Intern" and
+   Amazon's "Applied Scientist Intern, Prime Air Flight Sciences, Vehicle
+   Design" got through before because `asic` was a domain word and "Modeling"
+   matched `model`. `asic` / `fpga` / `hardware` are out of `title_require_any`.
+   FPGA drops on purpose (RTL work); delete it from the list to get HFT FPGA
+   internships back.
+2. `title_require_any`: must be a CS/math domain
 3. `title_exclude` — PhD/Masters, off-cycle (spring/winter/fall), non-CS engineering
 4. **Cycle check** — see gotcha #1 below
 5. **US-only gate** (`_is_us_location`) — clearly-non-US roles are dropped after the
