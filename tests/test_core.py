@@ -1030,3 +1030,5 @@ def test_merge_remote_alert_state_takes_newer_records():
     assert local["alert::role::b"]["emailed"] and local["alertpw::https://p"]["h"] == "new"
     assert local["jd::x"]["t"] == "local" and local["jd::y"]["t"] == "y"
     assert "alert::email_pending" not in local and "https://role/2" not in local
+
+# alert channel check marker (2026-12-08): commits tagged [ntfy-check] send a test push and a test text
