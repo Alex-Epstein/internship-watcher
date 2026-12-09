@@ -319,7 +319,7 @@ always at least apply". `alert_priority(job, is_new, company)` is the sort key
    0 `TIER1_QUANT` (Jane Street, Citadel incl. Citadel Securities, HRT, Jump,
    Two Sigma, D. E. Shaw, SIG, Optiver, IMC, Five Rings, Tower, XTX), 1 any
    other `QUANT_FIRM_NAMES` firm, 2 `TOP_TECH` (Google/DeepMind, Meta, OpenAI,
-   Anthropic, NVIDIA, Apple, Microsoft, Amazon, Stripe, Netflix), 3 the rest.
+   Anthropic, NVIDIA, Apple, Microsoft, Amazon, Stripe, Netflix, Ramp), 3 the rest.
    New curated opportunities get a tier from their name.
 3. (Removed 2026-12-09 evening: "Fall 2027 last within a tier". Fall 2027
    now ranks after a 2028 term only through `cycle_rank`, the last key.)
@@ -527,7 +527,7 @@ every 2 days; anything it adds gets texted on the next hourly run.
   I almost definitely don't want defense." See Filtering 0.
   **Fall 2027 is wanted again at big names** (revised 2026-12-09) and
   **programs abroad rank last** (see "What the user sees first"). Allocation:
-  about 75% top quant, 20% top big tech, 5% anything else.
+  about 70% top quant, nearly as much for top big tech (Ramp, Stripe), the rest anything else (2026-12-09).
   **2026-12-08:** anything technical, off-cycle especially; NOT investment or
   finance-business roles, no PhD-only or Master's-only roles (Filtering 1a, 3b).
 - **Fall 2027 through Fall 2028 only (see CURRENT MODE). US-only** (2026-07-22): non-US roles are dropped from the email,

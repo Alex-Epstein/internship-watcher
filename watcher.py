@@ -2643,7 +2643,7 @@ def _md(s):
 TIER1_QUANT = ("Jane Street", "Citadel", "Hudson River Trading", "Jump Trading", "Two Sigma",
                "D. E. Shaw", "SIG", "Optiver", "IMC", "Five Rings", "Tower Research", "XTX Markets")
 TOP_TECH = ("Google", "Meta", "OpenAI", "Anthropic", "NVIDIA", "Apple", "Microsoft", "Amazon",
-            "Stripe", "Netflix")
+            "Stripe", "Netflix", "Ramp")
 _LOC_HUB_RE = re.compile(
     r"chicago|evanston|san francisco|\bsf\b|bay area|palo alto|menlo park|mountain view|sunnyvale|"
     r"santa clara|san jose|cupertino|redwood city|san mateo|foster city|berkeley|oakland|"
