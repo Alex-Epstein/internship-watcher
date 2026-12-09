@@ -18361,7 +18361,7 @@
   },
   "jd::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
     "d": "2026-12-09",
-    "fail": 2
+    "fail": 3
   },
   "jd::amazon:10529525": {
     "d": "2026-12-09",
@@ -18817,5 +18817,20 @@
     "h": "e3b0c44298fc1c14",
     "sent": "",
     "title": "Program: Point72 news (2028 internship announcement)"
+  },
+  "alert::prog::https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002": {
+    "title": "Point72 Academy Coffee Chats — Class of 2029 (EMEA)",
+    "url": "https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002",
+    "seen": "2026-12-09",
+    "emailed": "2026-12-09"
+  },
+  "alert::opp::hacklytics-2027": {
+    "title": "Hacklytics 2027 (Digital Bloom)",
+    "url": "https://hacklytics.io/"
+  },
+  "alert::opp::stevens-hftc-2027": {
+    "title": "Stevens High Frequency Trading Competition 2027",
+    "url": "https://fsc.stevens.edu/hftc/",
+    "emailed": "2026-12-09"
   }
 }
