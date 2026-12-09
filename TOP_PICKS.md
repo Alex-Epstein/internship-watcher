@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 215 of 347 open roles. Rebuilt every sweep: 2026-12-08 13:22 UTC._
+_Quant / SWE / ML roles in target cities. 215 of 349 open roles. Rebuilt every sweep: 2026-12-09 00:16 UTC._
 
 Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -106,6 +106,7 @@ Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant els
 
 - [Amazon — Applied Science Intern - Computer Vision](https://amazon.jobs/en/jobs/10564601/2027-applied-science-internship-computer-vision-united-states-phd-student-science-recruiting) — Seattle, WA
 - [Amazon — Applied Scientist Intern - Automated Reasoning](https://amazon.jobs/en/jobs/10552930/2027-applied-science-internship-automated-reasoning-united-states-phd-student-science-recruiting-automated-reasoning) — Seattle, WA
+- [Amazon — Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev](https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev) — Seattle, Washington, USA
 - [Amazon — Data Engineer Intern](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) — Seattle, WA
 - [Amazon — Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) — Seattle, WA
 - [Amazon — Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, San Jose, CRI
@@ -117,7 +118,7 @@ Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant els
 - [Amazon — Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) — United States
 - [Amazon — Software Engineer Intern - Embedded Systems](https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa) — Redmond, WA, Northridge, LA
 - [Amazon — Software Engineer Intern - Embedded Systems](https://amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa) — United States
-- [Amazon — Software Engineering Intern](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) — San Francisco, California, USA
+- [Amazon — Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern) — San Francisco, California, USA
 - [Apple — Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships) — United States
 - [Apple — Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780-3810/machine-learning-and-artificial-intelligence-undergrad-internships) — Various Locations within United States
 - [Coinbase — Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) — Hybrid - San Francisco, CA
@@ -180,7 +181,6 @@ Ranked by Alex's criteria: NYC quant first, Chicago quant second, then quant els
 - [Meta — Research Scientist Intern - Spatial Audio Capture and Reproduction](https://www.metacareers.com/jobs/1674394627579563) — Redmond, WA
 - [Meta — Research Scientist Intern - Spatial Reasoning & Localization](https://www.metacareers.com/jobs/1218542847568705) — Boston, MA, Redmond, WA
 - [Meta — Research Scientist Intern - Spatial-temporal Consistent 4D Generation](https://www.metacareers.com/jobs/2357948038329505) — Redmond, WA
-- [Meta — Research Scientist Intern - Synthetic Data for Computer Use Agents](https://www.metacareers.com/jobs/1667187061776108) — Menlo Park, CA
 - [Meta — Research Scientist Intern - User Modeling and Reinforcement Learning](https://www.metacareers.com/jobs/1751935042548465) — Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - VLM and Omni Model Post-Training](https://www.metacareers.com/jobs/2988199118196184) — Sunnyvale, CA
 - [Meta — Research Scientist Intern - Video Generation Self-Improvement](https://www.metacareers.com/jobs/29358420983776961) — Seattle, WA, Menlo Park, CA

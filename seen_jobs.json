@@ -17045,7 +17045,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-08"
+    "at": "2026-12-09"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18223,7 +18223,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-08"
+    "at": "2026-12-09"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -18274,5 +18274,45 @@
     "title": "Portal Sydney 2027 - Trading & Research",
     "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8968126002",
     "held": "region"
+  },
+  "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev": {
+    "title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+    "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev"
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/en-us/nvidiaexternalcareersite/job/armenia-yerevan/software-engineering-intern_jr2030226": {
+    "title": "Software Engineering Intern",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+  },
+  "https://amazon.jobs/en/jobs/10532796/asic-engineer": {
+    "title": "ASIC Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10532796/asic-engineer"
+  },
+  "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern": {
+    "title": "Software Engineering Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern"
+  },
+  "alert::role::amazon:10623992": {
+    "title": "Amazon (AWS / Robotics / all): Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+    "url": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+    "seen": "2026-12-09",
+    "held": "undated"
+  },
+  "alert::role::nvidia.wd5.myworkdayjobs.com/en-us/nvidiaexternalcareersite/job/armenia-yerevan/software-engineering-intern_jr2030226": {
+    "title": "nvidia: Software Engineering Intern",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226",
+    "seen": "2026-12-09",
+    "held": "undated"
+  },
+  "alert::role::amazon:10532796": {
+    "title": "Amazon: ASIC Engineer Intern",
+    "url": "https://amazon.jobs/en/jobs/10532796/asic-engineer",
+    "seen": "2026-12-09",
+    "held": "undated"
+  },
+  "alert::role::amazon:10622153": {
+    "title": "Amazon: Software Engineering Intern",
+    "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+    "seen": "2026-12-09",
+    "held": "undated"
   }
 }
