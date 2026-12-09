@@ -16,7 +16,8 @@ graduates May 2029.
    skipped here since the digest covers them.
 2. **Phone pushes** (the channel he reads): one urgent (ntfy priority 5) push
    per new top-firm or big-tech role, short title like "OPEN: Citadel SWE
-   Intern Fall 2028", tapping opens the posting (see "Phone alerts").
+   Intern Fall 2028", tapping opens the posting (see "Phone alerts"). The
+   same urgent set also goes to a Discord webhook (2026-12-08).
    **The email is the phone's twin (2026-12-08)**: see "Alert email" below.
 3. **Wed + Sun opportunities digest** (see "Opportunities digest").
 
@@ -78,7 +79,8 @@ After 6 failed runs it goes ahead unread; an undated one is then held with
 `jd: "unread"` and re-decided whenever its JD becomes readable (retried every
 3 days). The JD location replaces only a vague listing location ("2
 Locations", blank). Drops are logged as `not-target-cycle:jd-<why>` and
-`non-US:jd-location`.
+`non-US:jd-location`. The same pass drops PhD-only / Master's-only JDs
+(`jd-degree:<kind>-only`, see Filtering 3b).
 
 `_is_fall_2027()` (legacy) gotcha, same pattern as gate step a: a title naming
 another cycle is that cycle no matter what the body says.
@@ -258,8 +260,39 @@ prove the secret end to end. Original categories: new program posting on a
 top-firm board, new opportunities.json entry, watched Event:/Program: page
 keyword change (7-day cooldown), DUE in 3d / 1d for unapplied items.
 
-**Loud channel: SMS (2026-12-07, primary).** Alex wants alerts he can't miss
-and has Verizon, so urgent (rank-0) alerts, the same ones ntfy sends at
+**Loud channel: Discord webhook (2026-12-08, primary).** Verizon killed
+email-to-text (below), and Alex lives on Discord. Every urgent (rank-0) alert,
+the same set ntfy sends at priority urgent, is POSTed to the `DISCORD_WEBHOOK`
+secret (a webhook in a private one-person server; the channel's notifications
+are set to All Messages) as `{"content": "**OPEN: Citadel SWE Intern Fall
+2028**\nSoftware Engineer Intern · New York, NY\n<url>"}` (`discord_payload()`;
+line 2 is a queue item's 7th field, `Title · Location`, for roles and
+programs, else its body). `allowed_mentions` is empty, so nothing in a posting
+title can ping, and title markdown is escaped. Urgent overflow past
+`alerts.max_per_run` goes as ONE "+N more" message linking OPEN_ROLES.md
+(`discord_batch_payload()`). **Quiet hours: sent anyway**, unlike ntfy and
+SMS: Discord follows the phone's own Do Not Disturb / Sleep Focus, and the
+messages wait at the top of the channel for the morning, so there is no hold
+queue. Both paths (hourly sweep, fast poll) send; dedup is the `alert::` keys,
+since run_alerts only queues items it has never recorded. The webhook URL is
+a credential (anyone with it can post): it is never printed, request errors
+are logged by exception type only (a requests error message contains the
+URL), and a value that isn't a discord.com webhook URL is refused. 429s
+(after `retry_after`) and 5xx are retried, 3 tries; any error is caught
+(type logged only) so a Discord outage never costs the state save. A message
+that still fails is not retried later (ntfy and the email still carry it).
+Inert without the secret; `DRY_RUN` prints the message. The `[ntfy-check]` step sends "TEST: Discord
+alerts work". Setup: private server, channel, Edit Channel → Integrations →
+Webhooks → New Webhook → Copy Webhook URL → repo secret `DISCORD_WEBHOOK`.
+
+**SMS (2026-12-07; dead for Verizon since 2026-12-08).** Verizon decommissioned
+email-to-text: the test text to `@vtext.com` bounced "550 5.1.1 Blocked.
+Decommission of Email to Text Vtext/VZWPix", and `vzwpix.com` is gone too.
+`sms_gateway_dead()` makes `send_sms()` / `_sms_alerts()` skip an `SMS_TO` on
+either domain (one log line per run, "Verizon email-to-text is decommissioned;
+SMS skipped", no address; nothing is held), so Gmail stops collecting a
+bounce every run. The code stays for other carriers' gateways. Original
+design: urgent (rank-0) alerts, the same ones ntfy sends at
 priority urgent, also go out as a plain text through Verizon's email-to-SMS
 gateway: `send_sms()` mails `sms_text()` (short title + link, at most 160
 ASCII characters; a long link becomes `_short_url()`, e.g. a Greenhouse job by
@@ -272,7 +305,7 @@ DRY_RUN prints. The `[ntfy-check]` step also sends a test text.
 **Pushover (optional, parked):** urgent alerts also go to Pushover emergency
 priority via `_pushover_emergency()` (repeats every 60 s until acknowledged)
 when the `PUSHOVER_TOKEN` + `PUSHOVER_USER` secrets are set ($5 iOS app).
-Skipped in quiet hours. SMS replaced it as the main loud channel.
+Skipped in quiet hours. SMS, then Discord, replaced it as the main loud channel.
 
 **Role pushes (2026-12-06):** ntfy priority 5 (`urgent`) with tags, a short
 title from `_short_alert_title()` ("OPEN: Citadel SWE Intern Fall 2028";
@@ -340,6 +373,8 @@ every 2 days; anything it adds gets texted on the next hourly run.
   push set, quant firms first; see "Alert email".
 - Targets: quant (dev / research / trading), SWE, ML / AI / CV, robotics, defense
   primes & defense tech, national labs, REUs / research programs.
+  **2026-12-08:** anything technical, off-cycle especially; NOT investment or
+  finance-business roles, no PhD-only or Master's-only roles (Filtering 1a, 3b).
 - **Fall 2027 through Fall 2028 only (see CURRENT MODE). US-only** (2026-07-22): non-US roles are dropped from the email,
   TOP_PICKS, and OPEN_ROLES via `_is_us_location()` at the sweep's `relevant` stage
   (drops are logged `[-N non-US]`). Western Europe/AUS/Brazil, previously allowed, are
@@ -358,7 +393,9 @@ every 2 days; anything it adds gets texted on the next hourly run.
 
 **Secrets (repo → Settings → Secrets → Actions):** `SMTP_USERNAME` (a Gmail
 address), `SMTP_PASSWORD` (Gmail **App Password**, not the account password),
-`EMAIL_TO`. Optional: `USAJOBS_API_KEY` + `USAJOBS_EMAIL`.
+`EMAIL_TO`. Optional: `USAJOBS_API_KEY` + `USAJOBS_EMAIL`, `NTFY_TOPIC`,
+`DISCORD_WEBHOOK` (the loud channel, see "Phone alerts"), `SMS_TO` (inert for
+Verizon), `PUSHOVER_TOKEN` + `PUSHOVER_USER`.
 
 ## Architecture
 
@@ -386,6 +423,25 @@ Read the Actions log to see which sources actually resolved.
 ## Filtering (`config.json` → `filters`)
 
 1. `title_keywords` — must look like an internship
+1a. **Investment / finance-business titles (2026-12-08)**: Alex: "I'm down for
+   ANYTHING technical: SWE, big tech, engineering, ML, CV, quant dev, quant
+   research, quant trading... keep all of them open, especially off-cycle.
+   NOT investments. No PhD." `title_exclude_business` (investment associate /
+   analyst / banking / banker, private equity, equity research, wealth, sales,
+   capital markets, hedge fund associate) drops a title, whole word with plural
+   allowed (`_business_title()`), logged `business:<term>`, unless the title
+   also has a `title_business_keep` word (software, swe, developer, data
+   engineer / scien, machine learning, ml, ai, quant, quantitative,
+   systematic, algorithm), as `title_domain_keep` does for hardware: "Software
+   Engineer Intern, Sales Technology", "Quant Capital Markets Intern",
+   "Systematic Equity Research Intern" are technical and stay. A tech word
+   right before "sales" names the product ("Software Sales Intern",
+   `_TECH_SALES_RE`) and still drops; so does "Sales Engineer Intern".
+   Bridgewater's "2028 Investment Associate Intern" had been let in on purpose
+   (`investment associate` was in `title_require_any`; removed). `sales` moved
+   here from `title_exclude`, whose substring match also dropped "Salesforce
+   Developer Intern" (gotcha #7). Quant research / trader / developer,
+   research engineer and ML / CV / AI titles all pass (tested).
 1b. **Non-CS titles (2026-12-08)**: `title_exclude_domain` (asic, fpga, chip,
    hardware, electrical, mechanical, vehicle design, flight science, thermal,
    battery, data center...) drops a title unless it also has a
@@ -400,7 +456,33 @@ Read the Actions log to see which sources actually resolved.
    FPGA drops on purpose (RTL work); delete it from the list to get HFT FPGA
    internships back.
 2. `title_require_any`: must be a CS/math domain
-3. `title_exclude` — PhD/Masters, off-cycle (spring/winter/fall), non-CS engineering
+3. `title_exclude` (substring): PhD / Ph.D / Doctoral / Doctorate / Postdoc /
+   Masters titles, non-CS engineering, staff levels.
+3b. **PhD-only / Master's-only JDs (2026-12-08)**: Amazon's "Robotics Applied
+   Scientist II Intern" passes every title gate; its JD wants "current PhD
+   students" who "are enrolled in a PhD". `_degree_only()` reads the JD the
+   gates already have (no extra fetch): the board's own description, or the
+   posting `_verify_with_jd` fetched, whose verdict is cached as `deg` on the
+   `jd::` record ("phd", "masters" or ""). A record from before the check
+   (`_jd_pre_degree`: no `deg`) keeps its cycle verdict for the run and is read
+   once more for the degree; a transient error leaves it unsettled (never
+   "not PhD-only" unread), a gone posting settles with `deg: ""`.
+   `merge_remote_alert_state` prefers a committed record that has `deg`.
+   "currently enrolled in / pursuing a PhD", "PhD students /
+   candidates", "doctoral candidates", and the Master's equivalents drop the
+   role, logged `jd-degree:<kind>-only` (run_alerts records
+   `dropped: phd-only`), unless the JD also takes undergraduates (Bachelor's,
+   undergraduate, BS/MS/PhD, B.A. or Ph.D., sophomores, "juniors, seniors",
+   college students, penultimate-year, class of 20xx, all degree levels).
+   "Who hold a Bachelor's" is a credential, not an opening ("a bachelor's in
+   progress" is one). A PhD line that points elsewhere or isn't a requirement
+   ("should apply to ... instead", "not eligible", "may apply", "welcome")
+   doesn't count. Up to two words may sit before the degree ("enrolled in a
+   full-time PhD program", "in a graduate (MS/PhD) program"). Biased to keep: a
+   stray "undergraduate" anywhere in the JD rescues it.
+   First live run: 13 drops, all real (Amazon AS / Research Science, Point72
+   QR "MS or PhD candidates", Pinterest UX Quant Research, Sierra, NVIDIA
+   research, Amazon SDE "enrolled in a master's degree").
 4. **Cycle check** — see gotcha #1 below
 5. **US-only gate** (`_is_us_location`) — clearly-non-US roles are dropped after the
    relevance check; empty/ambiguous locations are kept (never silent-drop a US role)

@@ -1031,4 +1031,264 @@ def test_merge_remote_alert_state_takes_newer_records():
     assert local["jd::x"]["t"] == "local" and local["jd::y"]["t"] == "y"
     assert "alert::email_pending" not in local and "https://role/2" not in local
 
-# alert channel check marker (2026-12-08): commits tagged [ntfy-check] send a test push and a test text
+
+# ---------------- 2026-12-08: Verizon gateway gone, Discord webhook, role scope ----------------
+def test_verizon_email_to_text_is_skipped_other_carriers_still_send(monkeypatch, capsys):
+    sent = []
+    monkeypatch.setattr(w, "_smtp_deliver", lambda msg, to: sent.append(to))
+    monkeypatch.setattr(w, "_SMS_DEAD_LOGGED", [])
+    monkeypatch.setattr(w, "DRY_RUN", False)
+    monkeypatch.setenv("SMTP_USERNAME", "bot@example.com")
+    monkeypatch.setenv("SMTP_PASSWORD", "x")
+    for gw in ("5550001111@vtext.com", "5550001111@VZWPIX.com"):
+        monkeypatch.setenv("SMS_TO", gw)
+        assert w.send_sms("OPEN: x https://a") is False
+    state = {w.SMS_PENDING: {"items": [{"t": "OPEN: old", "u": ""}]}}
+    w._sms_alerts(state, FILTERS, [("OPEN: y", "https://b")], local=dt.datetime(2026, 12, 8, 9, 0))
+    assert sent == [] and w.SMS_PENDING not in state                      # nothing mailed, nothing held
+    out = capsys.readouterr().out
+    assert out.count("Verizon email-to-text is decommissioned; SMS skipped") == 1 and "5550001111" not in out
+    monkeypatch.setenv("SMS_TO", "5550001111@tmomail.net")                  # other carriers keep working
+    assert w.send_sms("OPEN: x https://a") and sent == [["5550001111@tmomail.net"]]
+
+
+def test_discord_payload_builder():
+    p = w.discord_payload("OPEN: Citadel SWE Intern Fall 2028", "Software Engineer Intern · New York, NY",
+                          "https://www.citadel.com/careers/details/swe-intern/")
+    assert p == {"content": "**OPEN: Citadel SWE Intern Fall 2028**\nSoftware Engineer Intern · New York, NY\n"
+                            "https://www.citadel.com/careers/details/swe-intern/", "allowed_mentions": {"parse": []}}
+    # posting titles are third-party text: markdown escaped, and no mention can ping
+    p = w.discord_payload("OPEN: Acme *Quant* Intern @everyone", "a_b · NYC")
+    assert p["content"] == "**OPEN: Acme \\*Quant\\* Intern @everyone**\na\\_b · NYC" and p["allowed_mentions"] == {"parse": []}
+    p = w.discord_payload("OPEN: X", "y" * 5000, "https://x.example/1")
+    assert len(p["content"]) <= 2000 and p["content"].startswith("**OPEN: X**\ny") and p["content"].endswith("...\nhttps://x.example/1")
+    b = w.discord_batch_payload(["OPEN: A", "PROGRAM OPEN: B"], "https://github.com/r/blob/main/OPEN_ROLES.md")
+    assert b["content"] == "**+2 more**\n- OPEN: A\n- PROGRAM OPEN: B\nhttps://github.com/r/blob/main/OPEN_ROLES.md"
+    b = w.discord_batch_payload([f"OPEN: {'z' * 80} {i}" for i in range(60)], "https://l")
+    assert len(b["content"]) <= 2000 and "\n- ...and " in b["content"] and b["content"].endswith("\nhttps://l")
+    # line 2: a queue item's 7th field, else its body minus the 'Tap to open' sentence
+    assert w._queue_detail((0, "t", "Deadline 2026-12-10. Tap to open the posting.", "u", "k")) == "Deadline 2026-12-10."
+    assert w._queue_detail((0, "t", "b", "u", "k", "tags", "Title · Loc")) == "Title · Loc"
+
+
+def test_discord_every_urgent_alert_once_any_hour_overflow_batched_url_never_printed(monkeypatch, capsys):
+    pushed, emails = _alert_env(monkeypatch)
+    posts = []
+
+    class R:
+        status_code = 204
+    monkeypatch.setattr(w.requests, "post", lambda url, json=None, **k: posts.append((url, json)) or R())
+    monkeypatch.setattr(w, "DRY_RUN", False)
+    monkeypatch.setattr(w, "_local_now", lambda f: (None, dt.datetime(2026, 12, 9, 3, 0), -5))   # 3am: Discord still sends
+    hook = "https://discord.com/api/webhooks/123456/s3cr3t-T0KEN"
+    monkeypatch.setenv("DISCORD_WEBHOOK", hook)
+    cfg = {"alerts": {"max_per_run": 2}, "firms": []}
+    state = {f"alertbase::{k}::{p}": {"at": "2026-12-07"} for k in ("role", "rolekey2") for p in ("sweep", "fast")}
+    role = lambda n, comp, title: {"title": title, "company": comp, "location": "New York, NY",  # noqa: E731
+                                   "url": f"https://example.com/{n}", "_cycle": "dated", "content": "x"}
+    roles = [role(1, "Palantir", "Software Engineer Intern, Summer 2028"),
+             role(2, "Citadel", "Software Engineer Intern, Fall 2028"),
+             role(3, "Jane Street", "Quantitative Researcher Intern, Summer 2028")]
+    w.run_alerts(cfg, FILTERS, state, roles=roles)
+    msgs = [j["content"] for _, j in posts]
+    assert all(u == hook for u, _ in posts) and len(msgs) == 3              # 2 individual + one "+1 more"
+    assert msgs[0] == ("**OPEN: Citadel SWE Intern, Fall 2028**\nSoftware Engineer Intern, Fall 2028 · New York, NY\n"
+                       "https://example.com/2")
+    assert msgs[1].startswith("**OPEN: Jane Street Quant Research Intern, Summer 2028**\n")
+    assert msgs[2].startswith("**+1 more**\n- OPEN: Palantir SWE Intern, Summer 2028\nhttps://github.com/") \
+        and msgs[2].endswith("/OPEN_ROLES.md")
+    # the fast poll sees the same roles plus one new one: only the new one goes out (same alert:: keys)
+    monkeypatch.setattr(w, "alerts_role_check", lambda *a, **k: roles + [role(4, "Two Sigma", "Quantitative Researcher Intern, Fall 2027")])
+    w.run_alerts(cfg, FILTERS, state)
+    assert len(posts) == 4 and posts[3][1]["content"].startswith("**OPEN: Two Sigma Quant Research Intern, Fall 2027**")
+    w.run_alerts(cfg, FILTERS, state)
+    assert len(posts) == 4
+    # a network error's message carries the URL: logged by type only
+    def boom(url, **k):
+        raise w.requests.ConnectionError(f"Max retries exceeded with url: {url}")
+    monkeypatch.setattr(w.requests, "post", boom)
+    assert w.send_discord(w.discord_payload("OPEN: x")) is False
+    out = capsys.readouterr().out
+    assert "s3cr3t" not in out and "ConnectionError" in out
+    # not a Discord webhook URL: refused; DRY_RUN: printed, not posted; unset: inert
+    monkeypatch.setenv("DISCORD_WEBHOOK", "https://evil.example/api/webhooks/1/x")
+    assert w.send_discord(w.discord_payload("OPEN: x")) is False
+    monkeypatch.setenv("DISCORD_WEBHOOK", hook)
+    monkeypatch.setattr(w, "DRY_RUN", True)
+    assert w.send_discord(w.discord_payload("OPEN: y", "T · L", "https://u")) is True
+    assert "DRY RUN discord -> **OPEN: y** | T · L | https://u" in capsys.readouterr().out
+    monkeypatch.delenv("DISCORD_WEBHOOK")
+    assert w._discord_alerts([(0, "OPEN: z", "", "https://z", "k")]) == 0
+
+
+def test_technical_roles_pass_quant_research_trading_dev_ml():
+    keep = ["Quantitative Researcher Intern", "Quant Trader Intern", "Trading Intern (Quant)", "Quantitative Trader Intern",
+            "Quantitative Trading Intern", "Quant Developer Intern", "Quantitative Developer Intern", "Research Engineer Intern",
+            "Machine Learning Research Intern", "Computer Vision Intern", "AI Research Intern", "Algorithmic Trading Intern",
+            "Salesforce Developer Intern",                      # the old substring 'sales' dropped this
+            # technical roles on finance-named teams (review 2026-12-08): a title_business_keep word keeps them
+            "Quant Research Intern - Capital Markets", "Software Engineer Intern, Sales Technology",
+            "Machine Learning Intern, Sales AI", "Software Engineering Intern - Wealth Management Technology",
+            "Software Engineer Intern (Capital Markets)", "Quantitative Equity Research Intern",
+            "Systematic Equity Research Intern (Quant)", "Quant Developer Intern, Private Equity Tech"]
+    w.DROP_COUNTS.clear()
+    for t in keep:
+        job = {"title": t, "content": "<p>Summer 2028 internship in New York.</p>", "location": "New York, NY"}
+        assert w.is_relevant(job, FILTERS), (t, dict(w.DROP_COUNTS))
+        assert w._target_cycle(job, FILTERS)[:2] == ("dated", "body-cycle"), t
+
+
+def test_investment_and_finance_business_titles_drop():
+    drop = {"2028 Investment Associate Intern": "investment associate",          # Bridgewater
+            "2028 Investment Associate Intern - Hackathon Immersion": "investment associate",
+            "Investment Analyst Intern": "investment analyst", "Investment Banking Summer Intern": "investment banking",
+            "Private Equity Intern": "private equity", "Equity Research Intern": "equity research",
+            "Wealth Management Intern": "wealth", "Sales Intern": "sales", "Sales & Trading Intern": "sales",
+            "Capital Markets Intern": "capital markets", "Hedge Fund Associate Intern": "hedge fund associate",
+            "2028 Investment Associate Intern - Macro Research in Markets Immersion": "investment associate",
+            "2028 Point72 Academy Investment Analyst Summer Internship Program - US": "investment analyst",
+            "Software Sales Intern": "sales", "AI Sales Intern": "sales", "Sales Engineer Intern": "sales"}
+    w.DROP_COUNTS.clear()
+    for t, term in drop.items():
+        assert not w.is_relevant({"title": t, "content": "Summer 2028"}, FILTERS), t
+        assert w._business_title(t.lower(), FILTERS) == term, t
+    assert w.DROP_COUNTS["business:investment associate"] == 3 and w.DROP_COUNTS["business:sales"] == 5
+    assert "investment associate" not in FILTERS["title_require_any"]
+    assert w._business_title("software engineer intern, wealthfront", FILTERS) is None
+
+
+def test_phd_titles_drop():
+    w.DROP_COUNTS.clear()
+    for t in ["PhD Research Intern", "Ph.D. Software Engineer Intern", "Quantitative Researcher Intern, PhD",
+              "Doctoral Intern - Computer Vision", "Postdoc Intern - Machine Learning", "Postdoctoral Research Intern"]:
+        assert not w.is_relevant({"title": t, "content": ""}, FILTERS), t
+    assert all(k.startswith("excluded:") for k in w.DROP_COUNTS)
+
+
+# Amazon's "Robotics Applied Scientist II Intern/Co-op (2027)" (amazon.jobs 10604778),
+# trimmed: every title gate passes, the JD wants current PhD students.
+AMZN_AS2_JD = ("robotics applied scientist ii intern/co-op (2027)<br/><br/>are you passionate about robotics and research? "
+               "we’re looking for current phd students with a passion for robotic research and applications to join us "
+               "in 2027 as robotics applied scientist ii interns/co-ops. internship positions are available for multiple "
+               "locations, durations (3 to 6+ months), and year-round start dates (winter, spring, summer, fall).<br/>"
+               "- are 18 years of age or older<br/>- are enrolled in a phd in engineering, technology, computer science, "
+               "machine learning, robotics, operations research, statistics, mathematics or equivalent quantitative field"
+               "<br/>- experience programming in python, c++, or similar language")
+
+
+def test_degree_only_reads_phd_and_masters_requirements():
+    cases = {AMZN_AS2_JD: "phd",
+             "Currently enrolled in a PhD program in CS.": "phd", "PhD candidate in machine learning.": "phd",
+             "Doctoral candidates in statistics.": "phd", "Current Ph.D. students in robotics.": "phd",
+             "Doctoral candidates who hold a Bachelor's degree in CS.": "phd",      # a credential, not undergrads
+             "Pursuing a PhD; must have completed a bachelor's degree in math.": "phd",
+             "Master's students only.": "masters", "Currently pursuing a Master’s degree in CS.": "masters",
+             "Currently pursuing a Master's or PhD in CS.": "masters",
+             "Currently enrolled in a full-time PhD program.": "phd", "Enrolled in an accredited PhD program.": "phd",
+             "Currently in a PhD program.": "phd", "Currently enrolled in a graduate (MS/PhD) program.": "phd",
+             "Currently enrolled in a full-time master's program.": "masters",
+             "Work with senior and staff engineers. Currently enrolled in a PhD program.": "phd",
+             # undergraduates welcome, or the PhD line points elsewhere: kept
+             "Open to BS/MS/PhD students in CS.": None, "Pursuing a Bachelor's, Master's, or PhD in CS.": None,
+             "Undergraduate and PhD students are welcome.": None, "Pursuing a B.S. in Computer Science.": None,
+             "Rising sophomores and juniors, MS students welcome.": None,
+             "Graduating in 2029. PhD students should apply to our PhD Research Intern posting instead.": None,
+             "PhD students are not eligible for this role.": None,
+             "Our team includes PhD researchers and engineers.": None, "": None,
+             # review 2026-12-08: more ways a JD takes undergraduates
+             "Open to juniors, seniors, and PhD students.": None, "College students and PhD candidates.": None,
+             "Currently pursuing a B.A. or Ph.D.": None, "Penultimate-year students or PhD students.": None,
+             "Rising junior or senior, or pursuing a master's degree.": None,
+             "Class of 2029 students and MS candidates.": None, "Pursuing a BS or PhD in CS.": None,
+             "Graduating Dec 2028 to Jun 2029. Masters students in a one-year program may apply.": None,
+             "You have a bachelor's in progress, or you are pursuing a PhD.": None}
+    for text, want in cases.items():
+        assert w._degree_only(text) == want, text[:60]
+
+
+def test_phd_only_jd_drops_amazon_robotics_as2_in_every_path(monkeypatch):
+    pushed, emails = _alert_env(monkeypatch)
+    u = "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states"
+    calls = _fake_jd(monkeypatch, {u: {"status": "ok", "text": AMZN_AS2_JD, "loc": "North Reading, Massachusetts, USA"}})
+    job = lambda: {"title": "Robotics Applied Scientist 2 Intern - Robotics", "company": "Amazon",  # noqa: E731
+                   "location": "Seattle, WA", "url": u, "content": "", "terms": "fall 2027"}
+    assert w.is_relevant(job(), FILTERS) and w._is_target_cycle(job(), FILTERS)   # the title alone passes
+    w.DROP_COUNTS.clear()
+    state = {}
+    kept, dropped = w._verify_with_jd([job()], FILTERS, state=state)
+    assert kept == [] and dropped[0]["_cycle_why"] == "phd-only" and w.DROP_COUNTS["jd-degree:phd-only"] == 1
+    assert state["jd::amazon:10604778"]["deg"] == "phd"
+    kept, dropped = w._verify_with_jd([job()], FILTERS, state=state)           # cached verdict, no refetch
+    assert len(calls) == 1 and kept == [] and len(dropped) == 1
+    # a board role that came with its description is checked without a fetch
+    gh = {"title": "Quantitative Researcher Intern", "company": "Citadel", "url": "https://job-boards.greenhouse.io/citadel/jobs/1",
+          "content": "<p>Summer 2028.</p><p>Currently enrolled in a PhD program in mathematics.</p>"}
+    ok = dict(gh, url="https://job-boards.greenhouse.io/citadel/jobs/2",
+              content="<p>Summer 2028.</p><p>Pursuing a Bachelor's, Master's or PhD in mathematics.</p>")
+    kept, dropped = w._verify_with_jd([gh, ok], FILTERS, state=state)
+    assert kept == [ok] and dropped == [gh] and gh["_cycle_why"] == "phd-only" and len(calls) == 1
+    # a JD cached before the degree check existed is read once more
+    state["jd::amazon:10604778"].pop("deg")
+    w._JD_TRIED.clear()
+    w._verify_with_jd([job()], FILTERS, state=state)
+    assert len(calls) == 2 and state["jd::amazon:10604778"]["deg"] == "phd"
+    # run_alerts (its JD read is cached by now): recorded as dropped, never pushed or emailed
+    st = dict(state, **{"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}})
+    w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, st, roles=[dict(job(), _cycle="dated")])
+    assert pushed == [] and emails == [] and st["alert::role::amazon:10604778"]["dropped"] == "phd-only"
+
+
+def test_jd_record_from_before_the_degree_check_is_reread_never_marked_clean_unread(monkeypatch):
+    u = "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states"
+    table = {u: {"status": "retry", "text": "", "loc": ""}}
+    calls = _fake_jd(monkeypatch, table)
+    old = {"d": dt.date.today().isoformat(), "t": "fall 2027", "loc": "Seattle"}          # no "deg": pre-check record
+    job = lambda: {"title": "Robotics Applied Scientist 2 Intern - Robotics", "company": "Amazon",  # noqa: E731
+                   "location": "Seattle, WA", "url": u, "content": ""}
+    state = {"jd::amazon:10604778": dict(old)}
+    j = job()
+    kept, _ = w._verify_with_jd([j], FILTERS, state=state)
+    assert len(calls) == 1 and kept == [j] and not j.get("_jd_pending")    # old verdict used this run
+    assert state["jd::amazon:10604778"] == old                              # transient miss: still no "deg"
+    j = job()
+    kept, _ = w._verify_with_jd([j], FILTERS, state=state, budget=0)        # over budget: same, nothing pending
+    assert kept == [j] and not j.get("_jd_pending") and len(calls) == 1
+    table[u] = {"status": "ok", "text": AMZN_AS2_JD, "loc": "North Reading, Massachusetts, USA"}
+    w._JD_TRIED.clear()                                                    # next run: readable, learns the degree
+    kept, dropped = w._verify_with_jd([job()], FILTERS, state=state)
+    assert kept == [] and dropped[0]["_cycle_why"] == "phd-only" and state["jd::amazon:10604778"]["deg"] == "phd"
+    # a posting that is gone settles with no degree verdict (moot)
+    state = {"jd::amazon:10604778": dict(old)}
+    table[u] = {"status": "gone", "text": "", "loc": ""}
+    w._JD_TRIED.clear()
+    w._verify_with_jd([job()], FILTERS, state=state)
+    assert state["jd::amazon:10604778"]["deg"] == ""
+    # the sweep takes a fast-poll record that knows the degree over its own that doesn't
+    local = {"jd::a": dict(old), "jd::b": dict(old, deg="")}
+    w.merge_remote_alert_state(local, remote={"jd::a": dict(old, deg="phd"), "jd::b": dict(old, deg="phd")})
+    assert local["jd::a"]["deg"] == "phd" and local["jd::b"]["deg"] == ""
+
+
+def test_discord_survives_odd_429_bodies_and_retries_5xx(monkeypatch, capsys):
+    monkeypatch.setattr(w, "DRY_RUN", False)
+    monkeypatch.setattr(w.time, "sleep", lambda s: None)
+    monkeypatch.setenv("DISCORD_WEBHOOK", "https://discord.com/api/webhooks/1/s3cr3t")
+    seq = []
+
+    class R:
+        def __init__(self, code, body):
+            self.status_code, self.body = code, body
+        def json(self):
+            if isinstance(self.body, Exception):
+                raise self.body
+            return self.body
+    for script, want, n in (([R(429, {"retry_after": None}), R(429, ["x"]), R(204, None)], True, 3),
+                            ([R(503, None), R(502, ValueError("not json")), R(204, None)], True, 3),
+                            ([R(500, None)] * 3, False, 3), ([R(400, None)], False, 1)):
+        it = iter(script)
+        seq.clear()
+        monkeypatch.setattr(w.requests, "post", lambda url, **k: seq.append(1) or next(it))
+        assert w.send_discord(w.discord_payload("OPEN: x")) is want and len(seq) == n
+    assert "s3cr3t" not in capsys.readouterr().out
+
+# alert channel check marker (2026-12-08): commits tagged [ntfy-check] send a test push, a test text and a test Discord message

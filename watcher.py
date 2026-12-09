@@ -1631,6 +1631,33 @@ def _non_cs_title(title, filters):
     return None
 
 
+_BIZ_RES = {}
+# "Software Sales Intern", "AI Sales Intern": the tech word names what is sold
+_TECH_SALES_RE = re.compile(r"\b(?:software|saas|cloud|ai|ml|data|tech|technical|technology)\s+sales\b")
+
+
+def _business_title(title, filters):
+    """Alex (2026-12-08): "ANYTHING technical ... NOT investments." Investment
+    and finance-business titles (Bridgewater's "2028 Investment Associate
+    Intern", equity research, wealth, sales) are dropped. Whole-word match,
+    plural allowed, so "Salesforce Developer Intern" and "Wealthfront" stay
+    (the old substring "sales" in title_exclude dropped them; gotcha #7).
+    A title_business_keep word (software, developer, ML, AI, quant,
+    systematic...) keeps it, like title_domain_keep for hardware: "Software
+    Engineer Intern, Sales Technology", "Quant Capital Markets Intern" are
+    technical. A tech word right before "sales" doesn't count. Returns the
+    business term, or None."""
+    for t in filters.get("title_exclude_business") or []:
+        t = t.lower()
+        rx = _BIZ_RES.get(t)
+        if rx is None:
+            rx = _BIZ_RES[t] = re.compile(r"\b" + re.escape(t) + r"s?\b")
+        if rx.search(title):
+            if _TECH_SALES_RE.search(title) or not _domain_hit(title, filters.get("title_business_keep")):
+                return t
+    return None
+
+
 def is_relevant(job, filters):
     title = job["title"].lower()
 
@@ -1638,6 +1665,12 @@ def is_relevant(job, filters):
     keywords = filters.get("title_keywords", [])
     if keywords and not _title_is_internship(title, keywords):
         return _drop("no-intern-word", title)
+
+    # 1a) investment / finance-business titles (not technical). Logged
+    #     business:<term>, before the domain check so the reason is the real one.
+    biz = _business_title(title, filters)
+    if biz:
+        return _drop(f"business:{biz}", title)
 
     # 1b) hardware / non-CS domain (ASIC, vehicle design, electrical...).
     #     Before the domain check so the drop is logged under its real reason.
@@ -3974,10 +4007,31 @@ def sms_batch_text(items, limit=SMS_LIMIT):
     return (f"{len(titles)} overnight alerts:" + link)[:limit]
 
 
+# 2026-12-08: Verizon shut down email-to-text. The test text to @vtext.com
+# bounced "550 5.1.1 Blocked. Decommission of Email to Text Vtext/VZWPix", and
+# vzwpix.com is dead too. Mailing them only puts a bounce in Gmail every run,
+# so an SMS_TO on these domains is skipped. Other carriers' gateways still send.
+_DEAD_SMS_DOMAINS = ("vtext.com", "vzwpix.com")
+_SMS_DEAD_LOGGED = []
+
+
+def sms_gateway_dead(to=None):
+    """True when SMS_TO (or `to`) is a decommissioned Verizon gateway. Logs one
+    line per process, never the address."""
+    to = (os.environ.get("SMS_TO", "") if to is None else to).strip().lower()
+    if to.rpartition("@")[2] not in _DEAD_SMS_DOMAINS:
+        return False
+    if not _SMS_DEAD_LOGGED:
+        _SMS_DEAD_LOGGED.append(1)
+        print("  sms: Verizon email-to-text is decommissioned; SMS skipped")
+    return True
+
+
 def send_sms(text):
-    """One plain text to SMS_TO through the SMTP secrets. Inert without SMS_TO."""
+    """One plain text to SMS_TO through the SMTP secrets. Inert without SMS_TO
+    and for Verizon's dead gateways (sms_gateway_dead)."""
     to = os.environ.get("SMS_TO", "").strip()
-    if not to:
+    if not to or sms_gateway_dead(to):
         return False
     if DRY_RUN:
         print(f"  DRY RUN sms -> {text}")
@@ -3994,15 +4048,19 @@ def send_sms(text):
         print(f"  sms sent: {text[:60]}")
         return True
     except Exception as e:  # noqa: BLE001 -- a failed text must never break the alert run
-        print(f"  ! sms failed: {str(e)[:120]}")
+        print(f"  ! sms failed: {type(e).__name__}")   # an SMTP error's text can carry the number
         return False
 
 
 def _sms_alerts(state, filters, items, local=None):
     """Text the urgent items `[(title, url)]`. In quiet hours (23:00-08:00
     local) they wait in state[SMS_PENDING]; the first run after 08:00 sends the
-    held ones as one batched text, then today's. Inert without SMS_TO."""
+    held ones as one batched text, then today's. Inert without SMS_TO, and for
+    a dead Verizon gateway (nothing is held either)."""
     if not os.environ.get("SMS_TO", "").strip():
+        return
+    if sms_gateway_dead():
+        state.pop(SMS_PENDING, None)   # texts held for vtext would never go out
         return
     if local is None:
         local = _local_now(filters or {})[1]
@@ -4017,6 +4075,112 @@ def _sms_alerts(state, filters, items, local=None):
         state.pop(SMS_PENDING, None)
     for it in new:
         send_sms(sms_text(it["t"], it["u"]))
+
+
+# ---- Discord webhook: the free loud channel (2026-12-08) ----
+# Verizon killed email-to-text, and Alex lives on Discord. Every urgent
+# (rank-0) alert, the same set ntfy sends at priority urgent, is also POSTed
+# to the DISCORD_WEBHOOK secret (a private one-person server; the channel is
+# set to "All messages" so each one notifies). Overflow past alerts.max_per_run
+# goes as ONE "+N more" message. Quiet hours: sent anyway. Discord follows the
+# phone's own Do Not Disturb / Sleep Focus, and the messages wait at the top of
+# the channel for the morning, so no hold queue is needed. Dedup is the alert::
+# keys: run_alerts only queues items it has never recorded, in both paths.
+# The webhook URL is a credential (anyone holding it can post): it is never
+# printed, and request errors are logged by type only, because a requests
+# exception message contains the URL. Actions logs are public.
+DISCORD_LIMIT = 2000      # Discord's max message length
+_DISCORD_URL_RE = re.compile(r"^https://(?:(?:canary|ptb)\.)?discord(?:app)?\.com/api/(?:v\d+/)?webhooks/\d+/[\w-]+/?$")
+_DISCORD_MD_RE = re.compile(r"([\\*_~`|>\[\]])")
+
+
+def _discord_escape(s):
+    """Job titles are third-party text: keep their * _ ~ ` | [ ] from turning
+    into markdown (a '[text](url)' title would render as a masked link)."""
+    return _DISCORD_MD_RE.sub(r"\\\1", re.sub(r"\s+", " ", s or "").strip())
+
+
+def discord_payload(title, detail=None, url=None):
+    """'**OPEN: Citadel SWE Intern Fall 2028**\\nTitle · Location\\nurl'. No pings:
+    allowed_mentions is empty, so an '@everyone' inside a posting title stays text."""
+    head = f"**{_discord_escape(title)}**"
+    tail = f"\n{url.strip()}" if url else ""
+    mid = f"\n{_discord_escape(detail)}" if detail else ""
+    room = DISCORD_LIMIT - len(head) - len(tail)
+    if len(mid) > room:
+        mid = mid[:max(0, room - 3)].rstrip() + "..." if room > 3 else ""
+    return {"content": (head + mid + tail)[:DISCORD_LIMIT], "allowed_mentions": {"parse": []}}
+
+
+def discord_batch_payload(titles, link):
+    """The '+N more' overflow as one message: a bold count, one line per item, the link."""
+    titles = list(titles)
+    head = f"**+{len(titles)} more**"
+    tail = f"\n{link}" if link else ""
+    lines = [f"- {_discord_escape(t)}" for t in titles]
+    body = ""
+    for k in range(len(lines), -1, -1):
+        rest = f"\n- ...and {len(lines) - k} more" if k < len(lines) else ""
+        body = "".join("\n" + ln for ln in lines[:k]) + rest
+        if len(head) + len(body) + len(tail) <= DISCORD_LIMIT:
+            break
+    return {"content": (head + body + tail)[:DISCORD_LIMIT], "allowed_mentions": {"parse": []}}
+
+
+def send_discord(payload):
+    """POST one message to DISCORD_WEBHOOK. Inert when the secret is unset;
+    DRY_RUN prints the message instead. Never prints the webhook URL."""
+    hook = os.environ.get("DISCORD_WEBHOOK", "").strip()
+    if not hook:
+        return False
+    if not _DISCORD_URL_RE.match(hook):
+        print("  ! discord: DISCORD_WEBHOOK is not a Discord webhook URL; not sent")
+        return False
+    first = payload["content"].split("\n", 1)[0]
+    if DRY_RUN:
+        print("  DRY RUN discord -> " + payload["content"].replace("\n", " | "))
+        return True
+    for attempt in (1, 2, 3):
+        try:
+            r = requests.post(hook, json=payload, timeout=20)
+            if r.status_code < 300:
+                print(f"  discord sent: {first[:80]}")
+                return True
+            if attempt < 3 and (r.status_code == 429 or r.status_code >= 500):
+                wait = 1.0   # 429: the webhook rate limit (~5 messages / 2 s) says how long
+                try:
+                    wait = float(r.json().get("retry_after") or 1) if r.status_code == 429 else 1.0
+                except Exception:  # noqa: BLE001 -- odd body: default wait
+                    pass
+                time.sleep(min(max(wait, 0.5), 5.0))
+                continue
+            print(f"  ! discord HTTP {r.status_code}")
+            return False
+        except Exception as e:  # noqa: BLE001 -- by type only: a requests error's text carries the URL
+            print(f"  ! discord attempt {attempt}: {type(e).__name__}")
+    return False
+
+
+def _queue_detail(item):
+    """Line 2 of a Discord alert: a queue item's 7th field ('Title · Location')
+    when it has one, else its body without the 'Tap to open' sentence."""
+    if len(item) > 6 and item[6]:
+        return item[6]
+    return _TAP_RE.sub("", item[2] or "").strip()[:300]
+
+
+def _discord_alerts(items, batched=()):
+    """Urgent queue items: one message each, then the overflow as one '+N more'
+    message linking OPEN_ROLES.md. Inert without DISCORD_WEBHOOK. Returns the
+    number of messages sent."""
+    if not os.environ.get("DISCORD_WEBHOOK", "").strip() or not (items or batched):
+        return 0
+    n = sum(bool(send_discord(discord_payload(it[1], _queue_detail(it), it[3]))) for it in items)
+    if batched:
+        repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
+        n += bool(send_discord(discord_batch_payload([it[1] for it in batched],
+                                                     f"https://github.com/{repo}/blob/main/OPEN_ROLES.md")))
+    return n
 
 
 # ---- per-role phone pushes for the 2028 cycle (2026-12-06) ----
@@ -4190,10 +4354,74 @@ def _jd_digest(text, cap=1500):
     return ". ".join(parts)[:cap]
 
 
+# 2026-12-08, Alex: "No PhD." Amazon's "Robotics Applied Scientist II
+# Intern" passes every title gate, but its JD says "we're looking for current
+# PhD students" and "are enrolled in a PhD in engineering...". A JD that asks
+# for current PhD (or Master's) enrollment drops the role, unless it also
+# clearly takes undergraduates (Bachelor's, undergraduate, BS/MS/PhD). Read
+# from the JD text the gates already have: the board's content, or the posting
+# _verify_with_jd fetched (its verdict is cached as `deg` on the jd:: record).
+# up to two words between the verb and the degree ("a full-time", "an accredited"),
+# never "or" / "and" (those are lists: "a BS or PhD")
+_DEG_ADJ = r"(?:an?\s+|your\s+)?(?:(?!or\b|and\b)[\w-]+\s+){0,2}?"
+_DEG_VERB = r"(?:enrolled|pursuing|working\s+towards?)\s+(?:in\s+)?"
+_PHD = r"\(?(?:m\.?s\.?\s*/\s*)?(?:ph\.?\s?d|doctora(?:l|te))"          # PhD, Ph.D, doctoral, (MS/PhD)
+_MS = r"(?:master[\u2019']?s|m\.?s\.?(?=\s+(?:degree|program|in)\b))"
+_PHD_REQ_RE = re.compile(
+    r"\b(?:" + _DEG_VERB + _DEG_ADJ + _PHD + r"|in\s+" + _DEG_ADJ + _PHD + r"\)?\s+program"
+    r"|ph\.?\s?d\.?\s+(?:students?|candidates?)\b|doctoral\s+(?:students?|candidates?)\b)")
+_MS_REQ_RE = re.compile(
+    r"\b(?:" + _DEG_VERB + _DEG_ADJ + _MS + r"|in\s+" + _DEG_ADJ + r"master[\u2019']?s\s+program"
+    r"|master[\u2019']?s\s+(?:degree\s+)?(?:students?|candidates?)\b|m\.?s\.?\s+(?:students?|candidates?)\b)")
+_UG_OK_RE = re.compile(
+    r"\b(?:bachelor|undergrad|sophomores?\b|freshm[ae]n\b|penultimate|class of 20\d\d"
+    r"|rising (?:sophomores?|juniors?|seniors?)\b|college (?:students?|juniors?|seniors?|sophomores?)\b"
+    r"|(?:juniors?|seniors?)\s*(?:,|/|\band\b|\bor\b)\s*(?:and\s+|or\s+)?(?:juniors?|seniors?|sophomores?|freshm|ph\.?\s?d|master|grad|m\.?s\b)"
+    r"|(?:all|any) (?:degree|academic|education(?:al)?) levels?\b"
+    r"|b\.?[sa]\.?c?\.?\s*(?:/|,|\bor\b|\band\b)\s*(?:b\.?s|m\.?s|master|ph\.?\s?d)"    # BS/MS/PhD, B.A. or Ph.D.
+    r"|b\.?s\.?\s+(?:degree|students?|candidates?|in)\b)")
+# "who hold a Bachelor's degree" is a credential a PhD student already has,
+# not an opening for undergraduates ("have a bachelor's in progress" is one)
+_UG_HELD_RE = re.compile(r"\b(?:hold|holds|have|has|completed|obtained|earned|possess(?:es)?)\s+(?:an?\s+|the\s+|their\s+|your\s+)?(?:\w+\s+)?$")
+_UG_INPROGRESS_RE = re.compile(r"[\u2019']?s?\s+(?:degree\s+)?(?:\(?in progress|candidates?|students?|program)")
+# not a requirement: "PhD students should apply to the X posting instead",
+# "not eligible", "Master's students in a one-year program may apply"
+_DEG_REDIRECT_RE = re.compile(
+    r"\b(?:should apply|please apply|apply (?:to|for|via) (?:our|the|a)\b|see (?:our|the)\b|visit (?:our|the)\b"
+    r"|instead\b|separate (?:posting|role|listing|application|program)|not (?:eligible|open|for)\b"
+    r"|may (?:also )?apply\b|(?:are|is) (?:also )?welcome\b|welcome to apply\b|encouraged to apply\b"
+    r"|also (?:welcome|encouraged|eligible|considered)\b)")
+
+
+def _degree_only(text):
+    """'phd' or 'masters' when the JD wants current PhD / Master's students
+    and nothing in it takes undergraduates; else None. Biased to keep: a
+    stray "undergraduate" anywhere rescues the role (a false keep is cheaper
+    than a silently dropped role he wanted)."""
+    t = _plain(text)[:30000]
+    if not t:
+        return None
+    for m in _UG_OK_RE.finditer(t):
+        if not _UG_HELD_RE.search(t[max(0, m.start() - 40):m.start()]) or _UG_INPROGRESS_RE.match(t, m.end()):
+            return None
+    for kind, rx in (("phd", _PHD_REQ_RE), ("masters", _MS_REQ_RE)):
+        for m in rx.finditer(t):
+            before = re.split(r"[.!?;]\s", t[max(0, m.start() - 80):m.start()])[-1]
+            after = re.split(r"[.!?;]\s", t[m.end():m.end() + 120])[0]
+            if not _DEG_REDIRECT_RE.search(f"{before} {after}"):
+                return kind
+    return None
+
+
 def _jd_budget_init(config):
     cfg = (config or {}).get("alerts", {})
     JD_BUDGET["seconds"] = float(cfg.get("jd_check_budget_seconds", 90))
     JD_BUDGET["fetches"] = int(cfg.get("jd_check_max_per_run", 150))
+
+
+def _jd_pre_degree(rec):
+    """A readable jd:: record written before the degree check existed (no `deg`)."""
+    return isinstance(rec, dict) and "t" in rec and "fail" not in rec and "deg" not in rec
 
 
 def _jd_settled(rec, today):
@@ -4207,6 +4435,8 @@ def _jd_settled(rec, today):
         return None
     if "fail" in rec:
         return rec if rec["fail"] >= JD_MAX_TRIES and age <= JD_RETRY_DAYS else None
+    if "deg" not in rec:
+        return None   # read before the degree check existed (2026-12-08): read once more
     return rec if age <= JD_TTL_DAYS else None
 
 
@@ -4218,6 +4448,8 @@ def _apply_jd(j, rec):
     j.pop("_jd_pending", None)
     if "fail" in rec:
         j["_jd_unread"] = True
+    if rec.get("deg"):
+        j["_deg_only"] = rec["deg"]
     if rec.get("t"):
         j["content"] = rec["t"]
     loc = (rec.get("loc") or "").strip()
@@ -4250,8 +4482,11 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
     Winter 2027 or Spring/Summer 2028". The JD's location replaces vague ones
     ("2 Locations" was Yerevan). Parallel, under JD_BUDGET (seconds + fetches
     per process). What it read is cached in `state` as jd::<role key>
-    (the gate's evidence only, see _jd_digest), so each posting is fetched
-    about once. Every drop is logged. A role whose JD is still unread (budget
+    (the gate's evidence only, see _jd_digest, plus `deg`, the PhD-only /
+    Master's-only verdict of _degree_only), so each posting is fetched about
+    once. Every role here, JD fetched or carried by the board, is also dropped
+    when its JD wants current PhD / Master's students only (jd-degree:<kind>-only).
+    Every drop is logged. A role whose JD is still unread (budget
     hit, or a transient error, one try per run) is kept and tagged
     _jd_pending: run_alerts waits for it.
     Returns (kept, dropped); a dropped job carries _cycle_why."""
@@ -4264,10 +4499,16 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
     by_key = {}
     for j in need:
         k = JD_PREFIX + _role_key(j)
-        rec = _jd_settled(cache.get(k), today)
+        old = cache.get(k)
+        rec = _jd_settled(old, today)
         if rec is not None:
             _apply_jd(j, rec)
-        elif k not in _JD_TRIED:   # tried earlier this run and unsettled: wait for the next run
+            continue
+        if _jd_pre_degree(old):
+            # read before the degree check (2026-12-08): its cycle verdict holds
+            # now; it is read again (budget allowing) to learn the degree
+            _apply_jd(j, old)
+        if k not in _JD_TRIED:   # tried earlier this run and unsettled: wait for the next run
             by_key.setdefault(k, []).append(j)
     left_s = JD_BUDGET["seconds"] if budget is None else budget
     n_max = min(JD_BUDGET["fetches"], len(by_key) if limit is None else limit)
@@ -4292,11 +4533,18 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
                 print(f"    jd check error {k[:60]}: {str(e)[:80]}")
             prev = cache.get(k) if isinstance(cache.get(k), dict) else {}
             if res["status"] == "ok":
-                rec = {"d": today.isoformat(), "t": _jd_digest(res["text"]), "loc": (res["loc"] or "")[:200]}
+                rec = {"d": today.isoformat(), "t": _jd_digest(res["text"]), "loc": (res["loc"] or "")[:200],
+                       "deg": _degree_only(res["text"]) or ""}
                 n_ok += 1
             elif "t" in prev and "fail" not in prev:
-                rec = dict(prev, d=today.isoformat())   # a re-read failed: keep what the JD said
                 n_fail += 1
+                if _jd_pre_degree(prev) and res["status"] == "retry":
+                    # a transient error: leave the record unsettled so the next run
+                    # reads it again (never mark it "not PhD-only" unread); its jobs
+                    # already use what it said (above)
+                    continue
+                # a re-read failed: keep what the JD said ("gone": the degree is moot)
+                rec = dict(prev, d=today.isoformat(), deg=prev.get("deg", ""))
             else:
                 tries = int(prev.get("fail", 0) or 0) if "fail" in prev else 0
                 rec = {"d": today.isoformat(), "fail": JD_MAX_TRIES if res["status"] == "gone" else tries + 1}
@@ -4316,6 +4564,14 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
         if j.get("_jd") and j.get("_jd_loc") and not _is_us_location(j.get("location")):
             _drop("non-US:jd-location", f"{j.get('title', '')} ({j.get('location', '')[:40]})")
             j["_cycle_why"] = "jd-location"
+            dropped.append(j)
+            continue
+        # PhD-only / Master's-only (2026-12-08): the fetched JD's cached verdict,
+        # or the board's own description when the role came with one
+        deg = j.get("_deg_only") if j.get("_jd") else (_degree_only(j.get("content")) if j.get("content") else None)
+        if deg:
+            _drop(f"jd-degree:{deg}-only", j.get("title", ""))
+            j["_cycle_why"] = f"{deg}-only"
             dropped.append(j)
             continue
         if j.get("_jd") and j.get("content") and filters.get("target_cycle_only", True):
@@ -4492,7 +4748,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         queue.append((0, _short_alert_title(p["company"], p["title"], prefix="PROGRAM OPEN"),
                       f"{p['title']} ({p.get('location') or 'see post'}). "
                       "Early programs fill in days. Tap to open the posting and apply today.",
-                      p.get("apply_url") or p["url"], key, "rotating_light,mortar_board"))
+                      p.get("apply_url") or p["url"], key, "rotating_light,mortar_board",
+                      f"{p['title']} · {p.get('location') or 'see post'}"))
     if fresh:
         print(f"Program alerts: {n_base} posting(s) on {len(fresh)} newly added board(s) recorded silently "
               f"(per-board baseline): {', '.join(sorted(fresh))}")
@@ -4693,7 +4950,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 queue.append((0, _short_alert_title(comp, j.get("title", ""), j.get("_term")),
                               f"{comp}: {j.get('title','')}. {(j.get('location') or 'location n/a')[:60]}. "
                               f"{why}. Tap to open the posting and apply today.",
-                              j.get("url"), key, "rotating_light,briefcase"))
+                              j.get("url"), key, "rotating_light,briefcase",
+                              f"{j.get('title', '')} · {(j.get('location') or 'location n/a')[:120]}"))
             state[mig] = {"at": today.isoformat()}
             print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
                   + (" [baseline, silent]" if first else "")
@@ -4726,8 +4984,14 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         rank, title, body, url, key = item[:5]
         tags = item[5] if len(item) > 5 else "rotating_light"
         notify(title, body, url, priority="urgent" if rank == 0 else "high", tags=tags, filters=filters)
-    # the same urgent (rank-0) items also go out as a text (Verizon email-to-SMS)
+    # the same urgent (rank-0) items also go out as a text (email-to-SMS;
+    # skipped for Verizon, whose gateway is gone) and to the Discord webhook,
+    # the urgent overflow as one "+N more" message (any hour, see send_discord)
     _sms_alerts(state, filters, [(it[1], it[3]) for it in send if it[0] == 0])
+    try:
+        _discord_alerts([it for it in send if it[0] == 0], [it for it in rest if it[0] == 0])
+    except Exception as e:  # noqa: BLE001 -- never lose the state save; type only (no URL)
+        print(f"  ! discord alerts failed: {type(e).__name__}")
     if rest:
         repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
         notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
@@ -4796,7 +5060,8 @@ def merge_remote_alert_state(state, remote=None):
             return 0
     n = 0
     for k, v in remote.items():
-        if (k.startswith(_ALERT_STATE_PREFIXES) and state.get(k) != v) or (k.startswith(JD_PREFIX) and k not in state):
+        newer_jd = k.startswith(JD_PREFIX) and (k not in state or (_jd_pre_degree(state.get(k)) and isinstance(v, dict) and "deg" in v))
+        if (k.startswith(_ALERT_STATE_PREFIXES) and state.get(k) != v) or newer_jd:
             state[k] = v
             n += 1
     for k in _PENDING_KEYS:   # sent and cleared by the other run since we loaded
@@ -4945,7 +5210,7 @@ def main():
               + (f" [-{n_nontop} not-top-firm]" if n_nontop else "")
               + (f" [-{n_notfall} not-fall-2027]" if n_notfall else "")
               + (f" [-{n_not2028} not-target-cycle]" if n_not2028 else "")
-              + (f" [-{n_jd} after JD check: 2027 grad window / non-US]" if n_jd else ""))
+              + (f" [-{n_jd} after JD check: 2027 grad window / non-US / PhD-only]" if n_jd else ""))
         for j in relevant:
             url = (j.get("url") or "").strip().lower()
             gkey = url if url else f"{name}:{j['id']}"

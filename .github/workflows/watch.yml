@@ -73,8 +73,11 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
-          # SMS through Verizon's email-to-SMS gateway, sent with the SMTP secrets
+          # SMS through a carrier's email-to-SMS gateway, sent with the SMTP secrets
+          # (Verizon's vtext.com / vzwpix.com are decommissioned and skipped)
           SMS_TO: ${{ secrets.SMS_TO }}
+          # Discord webhook URL (a credential: never echo it)
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
@@ -92,10 +95,21 @@ jobs:
               https://api.pushover.net/1/messages.json > /dev/null && echo "pushover check sent"
           fi
           if [ -n "$SMS_TO" ]; then
-            python -c "import sys, watcher; sys.exit(0 if watcher.send_sms('TEST: SMS alerts work https://github.com/${{ github.repository }}/blob/main/OPEN_ROLES.md') else 1)" \
-              && echo "sms check sent" || echo "::error::SMS_TO is set but the test text failed"
+            # a Verizon gateway (decommissioned): sms_gateway_dead() prints the skip line itself
+            if python -c "import sys, watcher; sys.exit(0 if watcher.sms_gateway_dead() else 1)"; then
+              true
+            else
+              python -c "import sys, watcher; sys.exit(0 if watcher.send_sms('TEST: SMS alerts work https://github.com/${{ github.repository }}/blob/main/OPEN_ROLES.md') else 1)" \
+                && echo "sms check sent" || echo "::error::SMS_TO is set but the test text failed"
+            fi
           else
             echo "SMS_TO secret not set: SMS channel inactive"
+          fi
+          if [ -n "$DISCORD_WEBHOOK" ]; then
+            python -c "import sys, watcher; sys.exit(0 if watcher.send_discord(watcher.discord_payload('TEST: Discord alerts work', 'Same set as a real OPEN: role alert, one message each', 'https://github.com/${{ github.repository }}/blob/main/OPEN_ROLES.md')) else 1)" \
+              && echo "discord check sent" || echo "::error::DISCORD_WEBHOOK is set but the test message failed"
+          else
+            echo "DISCORD_WEBHOOK secret not set: Discord channel inactive"
           fi
       - name: Upload digest preview
         if: always()
@@ -131,9 +145,13 @@ jobs:
           USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          # Loud channel for urgent alerts: a text via Verizon's email-to-SMS
-          # gateway (<10-digit number>@vtext.com), sent with the SMTP secrets above.
+          # Text for urgent alerts via a carrier's email-to-SMS gateway, sent with
+          # the SMTP secrets above. Verizon's (vtext.com / vzwpix.com) was shut
+          # down 2026-12; watcher.py skips those addresses.
           SMS_TO: ${{ secrets.SMS_TO }}
+          # Loud channel for urgent alerts (2026-12-08): a Discord webhook URL.
+          # A credential: watcher.py never prints it.
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           # Optional loud channel for urgent alerts (repeats until acknowledged).
           PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
           PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}

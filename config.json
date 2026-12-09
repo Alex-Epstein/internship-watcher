@@ -74,13 +74,15 @@
       "ai",
       "ml",
       "cv",
-      "hpc",
-      "investment associate"
+      "hpc"
     ],
     "title_exclude": [
       "phd",
       "ph.d",
       "doctoral",
+      "postdoc",
+      "post-doc",
+      "doctorate",
       "masters",
       "master's",
       "fy26",
@@ -98,7 +100,6 @@
       "equipment engineer",
       "materials engineer",
       "business development",
-      "sales",
       "marketing",
       "recruitment",
       "human resources",
@@ -122,6 +123,34 @@
       "military veteran",
       "market development",
       "business analytics"
+    ],
+    "title_exclude_business_note": "2026-12-08, Alex: \"I'm down for ANYTHING technical: SWE, big tech, engineering, ML, CV, quant dev, quant research, quant trading... NOT investments. No PhD.\" A title with any of these terms (whole word, plural ok) is dropped and logged business:<term>, unless it also has a title_business_keep word (Software Engineer Intern, Sales Technology / Quant Capital Markets Intern / Systematic Equity Research Intern stay). A tech word right before 'sales' names the product (Software Sales Intern) and doesn't keep it. 'sales' moved here from title_exclude, where substring matching also dropped Salesforce roles. Keep words are matched like title_domain_keep (5 chars or fewer: whole word).",
+    "title_exclude_business": [
+      "investment associate",
+      "investment analyst",
+      "investment banking",
+      "investment banker",
+      "private equity",
+      "equity research",
+      "wealth",
+      "sales",
+      "capital markets",
+      "hedge fund associate"
+    ],
+    "title_business_keep": [
+      "software",
+      "swe",
+      "developer",
+      "data engineer",
+      "data scien",
+      "machine learning",
+      "ml",
+      "ai",
+      "quant",
+      "quantitative",
+      "systematic",
+      "algorithm",
+      "computer science"
     ],
     "title_exclude_domain_note": "2026-12-08: hardware / non-CS titles (ASIC Engineer Intern, Prime Air Vehicle Design) reached Alex. A title with any of these words is dropped (word-boundary match, logged as non-cs-domain:<word>) unless it also has a title_domain_keep word, so Embedded Software / ML Systems / Software Engineer, Hardware / Embodied AI Intern - Advanced Manufacturing stay. FPGA is in the drop list on purpose (RTL work); remove it here to get HFT FPGA internships back.",
     "title_exclude_domain": [
