@@ -834,7 +834,7 @@
       "prizes": "",
       "perks": "market + tech deep dives, simulations, mentoring",
       "eligibility": "undergrad + master's",
-      "notes": "Applications historically open ~February. Watch."
+      "notes": "mlp.com (checked 2026-12-09): applications for the 2026 Meet Millennium program were open throughout February 2026, so expect the 2027 window around February 2027. The program is an insight into Millennium's summer internship program. Watched by the config pagewatch 'Program: Meet Millennium' (this page) and the Millennium campus Eightfold board (polled with the firm boards)."
     },
     {
       "id": "o4u-business-2027",
@@ -1008,7 +1008,7 @@
       "prizes": "",
       "perks": "Quant talk, networking with quantitative researchers, interview and career prep sessions",
       "eligibility": "First- and second-year undergraduates in quantitative fields.",
-      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit (no 2027 dates or link posted yet). A Two Sigma careers snippet said the 2026 application ran until April 1. Online. Contact: m&tcampus@twosigma.com. Watch only: virtual, first/second-years, usually fall, no 2027 dates (planner 12/5).",
+      "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit. Checked 2026-12-09: the page has no apply link and no 2027 dates yet. A Two Sigma careers snippet said the 2026 application ran until April 1. Virtual, for first- and second-year undergraduates. Contact: m&tcampus@twosigma.com. Watched by the config pagewatch 'Program: Two Sigma New Seekers Summit', which pushes when the page's apply/date wording changes.",
       "pipeline": true,
       "always_show": false,
       "quiet_add": true
@@ -1074,7 +1074,8 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "dismissed_reason": "not interested (2026-12-09)"
     },
     {
       "id": "citadel-conference-travel-grant",

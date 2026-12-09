@@ -347,6 +347,97 @@
       "irvine"
     ],
     "top_firms_only": true,
+    "exclude_companies_note": "2026-12-09, the user: \"Morally and on my resume, I don't want to do Palantir, and I almost definitely don't want defense.\" A company matching any alias is dropped from roles (hourly sweep, fast poll, OPEN_ROLES.md), programs, new-opportunity and deadline pushes and the digest's top picks, logged excluded-company:<name>. Aliases match whole words; longer than 5 characters they also match the start of a board token (andurilindustries). An alias starting with ^ matches only at the start of the name (^rtx: the company RTX, not 'NVIDIA RTX AI Hackathon'). Their config sources are disabled with a dated note. Add a defense firm here to drop it everywhere.",
+    "exclude_companies": {
+      "Palantir": [
+        "palantir"
+      ],
+      "Anduril": [
+        "anduril"
+      ],
+      "Lockheed Martin": [
+        "lockheed"
+      ],
+      "Northrop Grumman": [
+        "northrop"
+      ],
+      "RTX / Raytheon": [
+        "^rtx",
+        "raytheon",
+        "collins aerospace"
+      ],
+      "General Dynamics": [
+        "general dynamics",
+        "gdit",
+        "gd mission systems",
+        "electric boat"
+      ],
+      "BAE Systems": [
+        "bae systems"
+      ],
+      "L3Harris": [
+        "l3harris",
+        "l3 harris"
+      ],
+      "Leidos": [
+        "leidos"
+      ],
+      "Booz Allen Hamilton": [
+        "booz allen"
+      ],
+      "SAIC": [
+        "saic",
+        "science applications international"
+      ],
+      "Shield AI": [
+        "shield ai",
+        "shieldai"
+      ],
+      "Saronic": [
+        "saronic"
+      ],
+      "Epirus": [
+        "epirus"
+      ],
+      "Huntington Ingalls": [
+        "huntington ingalls"
+      ],
+      "CACI": [
+        "caci"
+      ],
+      "ManTech": [
+        "mantech"
+      ],
+      "Peraton": [
+        "peraton"
+      ],
+      "Sierra Nevada Corporation": [
+        "sierra nevada corp",
+        "sierra nevada corporation"
+      ],
+      "Rebellion Defense": [
+        "rebellion defense"
+      ],
+      "Vannevar Labs": [
+        "vannevar"
+      ],
+      "Castelion": [
+        "castelion"
+      ],
+      "MITRE": [
+        "mitre"
+      ],
+      "Johns Hopkins APL": [
+        "applied physics laboratory",
+        "applied physics lab",
+        "jhuapl",
+        "jhu apl"
+      ],
+      "MIT Lincoln Laboratory": [
+        "lincoln laboratory",
+        "lincoln lab"
+      ]
+    },
     "fall_2027_only": false,
     "devpost_min_prize_online": 10000,
     "devpost_min_prize_inperson": 1000,
@@ -483,7 +574,9 @@
       "site": "REC_RTX_Ext_Gateway",
       "locale": "en-US",
       "search_text": "intern",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Northrop Grumman",
@@ -493,7 +586,9 @@
       "site": "Northrop_Grumman_External_Site",
       "locale": "en-US",
       "search_text": "intern",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Amazon (AWS / Robotics / all)",
@@ -576,19 +671,25 @@
       "name": "Anduril",
       "ats": "greenhouse",
       "token": "andurilindustries",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Palantir",
       "ats": "lever",
       "token": "palantir",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Shield AI",
       "ats": "lever",
       "token": "shieldai",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: Lockheed Martin (search)",
@@ -597,7 +698,9 @@
       "watch_keywords": [
         "2027",
         "intern"
-      ]
+      ],
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: L3Harris (new grads & interns)",
@@ -606,7 +709,9 @@
       "watch_keywords": [
         "2027",
         "intern"
-      ]
+      ],
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: Leidos careers",
@@ -615,7 +720,9 @@
       "watch_keywords": [
         "2027",
         "intern"
-      ]
+      ],
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: Booz Allen careers",
@@ -624,7 +731,9 @@
       "watch_keywords": [
         "2027",
         "intern"
-      ]
+      ],
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: General Dynamics Mission Systems",
@@ -633,7 +742,9 @@
       "watch_keywords": [
         "2027",
         "intern"
-      ]
+      ],
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Lab: MIT Lincoln Laboratory internships",
@@ -644,7 +755,9 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Lab: Johns Hopkins APL",
@@ -655,7 +768,9 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Page: GTRI student assistant roles",
@@ -676,7 +791,9 @@
         "intern"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Flow Traders",
@@ -863,7 +980,9 @@
         "now open"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "EXAMPLE Workday firm - EDIT or DELETE",
@@ -965,9 +1084,10 @@
         "register",
         "deadline"
       ],
-      "note": "",
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies).",
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false
     },
     {
       "name": "Trackers: underclassmen + research programs (zapplyjobs, JGCL)",
@@ -1261,7 +1381,9 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "NatSec: CIA student programs",
@@ -1274,7 +1396,9 @@
         "deadline"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "GT: CREATE-X Startup Launch",
@@ -1340,7 +1464,7 @@
       "digest": true
     },
     {
-      "name": "Abroad: G-Research Spring into Quant Finance",
+      "name": "Program: G-Research Spring into Quant Finance (London)",
       "ats": "pagewatch",
       "url": "https://www.gresearch.com/spring-into-quant-finance/",
       "watch_keywords": [
@@ -1350,7 +1474,8 @@
         "deadline",
         "2027"
       ],
-      "digest": true
+      "digest": true,
+      "note": "2026-12-09: was 'Abroad:' (digest only); 'Program:' also pushes when its wording changes."
     },
     {
       "name": "Abroad: AIT Budapest (Spring 2027 semester)",
@@ -1384,7 +1509,9 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Scholarship: Lockheed STEM (relaunch watch)",
@@ -1398,7 +1525,9 @@
         "2027"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Scholarship: GT cyber (SCP scholarships)",
@@ -4167,7 +4296,9 @@
       "name": "Competition: MITRE eCTF",
       "ats": "pagewatch",
       "url": "https://ectf.mitre.org/",
-      "digest": true
+      "digest": true,
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Competition: CSAW CTF (NYU)",
@@ -4239,7 +4370,9 @@
         "apply",
         "deadline"
       ],
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back.",
+      "enabled": false,
+      "note": "Disabled 2026-12-09: no Palantir, no defense (filters.exclude_companies)."
     },
     {
       "name": "Fellowship: Hertz (senior year)",
@@ -5070,6 +5203,20 @@
         "register",
         "deadline"
       ]
+    },
+    {
+      "name": "Program: Two Sigma New Seekers Summit",
+      "ats": "pagewatch",
+      "url": "https://www.twosigma.com/new-seekers-summit/",
+      "watch_keywords": [
+        "apply",
+        "applications",
+        "2027",
+        "deadline",
+        "register"
+      ],
+      "digest": true,
+      "note": "2026-12-09: first/second-year virtual summit. No apply link or dates on the page yet; pushes when that wording changes."
     },
     {
       "name": "Event: Point72 (Sophomore Summit etc)",
@@ -6239,6 +6386,20 @@
       "microsite": "campus-site",
       "verified": true,
       "note": "2026-12-07: 26 campus postings (2027 QR / QD / AI interns). careers.mlp.com no longer resolves"
+    },
+    {
+      "name": "Program: Meet Millennium",
+      "ats": "pagewatch",
+      "url": "https://www.mlp.com/life-at-millennium/inside-meet-millennium/",
+      "watch_keywords": [
+        "apply",
+        "applications",
+        "2027",
+        "deadline",
+        "register"
+      ],
+      "digest": true,
+      "note": "2026-12-09: the 2026 program took applications throughout February 2026; expect February 2027. The campus Eightfold board is polled too."
     },
     {
       "name": "Quant: Wolverine Trading",

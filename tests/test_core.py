@@ -354,9 +354,12 @@ def test_program_alerts_new_board_is_a_silent_baseline(monkeypatch):
     ldn = dict(js[0], title="LDN INSIGHT 2028", url="https://gh/js/97", location="London")
     sent = _stub_alert_feeds(monkeypatch, [link, qt, first_on_empty, js_new, hk, ldn] + js)
     w.run_alerts(cfg, FILTERS, state)
-    assert sorted(u for _, u in sent) == ["https://gh/fr/2", "https://gh/fre/1"] + ["https://janestreet.com/programs"] * 2
+    assert sorted(u for _, u in sent) == ["https://gh/fr/2", "https://gh/fre/1"] + ["https://janestreet.com/programs"] * 3
     assert all(t.startswith("PROGRAM OPEN:") for t, _ in sent)
-    assert state["alert::prog::https://gh/js/98"]["held"] == "region"      # Hong Kong: listed, not pushed
+    # 2026-12-09: programs abroad push too (Hong Kong, London), never held; ranked
+    # last, so they are pushed first (the phone shows the last push on top)
+    assert "held" not in state["alert::prog::https://gh/js/98"]
+    assert {t for t, _ in sent[:2]} == {"PROGRAM OPEN: Jane Street HKG FTTP 2028", "PROGRAM OPEN: Jane Street LDN INSIGHT 2028"}
 
 
 def test_role_alerts_new_board_is_a_silent_baseline(monkeypatch):
@@ -921,7 +924,7 @@ def test_email_carries_exactly_the_push_set_and_never_repeats(monkeypatch):
     state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
     role = lambda n, comp, title, cyc="dated": {"title": title, "company": comp, "location": "New York, NY",  # noqa: E731
                                                 "url": f"https://example.com/{n}", "_cycle": cyc, "content": "x"}
-    roles = [role(1, "Palantir", "Software Engineer Intern, Summer 2028"),
+    roles = [role(1, "Stripe", "Software Engineer Intern, Summer 2028"),
              role(2, "Citadel", "Quantitative Research Intern, Fall 2027"),
              role(3, "Amazon", "Software Engineering Intern", "undated"),     # held: neither channel
              role(4, "Acme Corp", "SWE Intern, Summer 2028")]                  # not a top firm: neither
@@ -1090,7 +1093,7 @@ def test_discord_every_urgent_alert_once_any_hour_overflow_batched_url_never_pri
     state = {f"alertbase::{k}::{p}": {"at": "2026-12-07"} for k in ("role", "rolekey2") for p in ("sweep", "fast")}
     role = lambda n, comp, title: {"title": title, "company": comp, "location": "New York, NY",  # noqa: E731
                                    "url": f"https://example.com/{n}", "_cycle": "dated", "content": "x"}
-    roles = [role(1, "Palantir", "Software Engineer Intern, Summer 2028"),
+    roles = [role(1, "Stripe", "Software Engineer Intern, Summer 2028"),
              role(2, "Citadel", "Software Engineer Intern, Fall 2028"),
              role(3, "Jane Street", "Quantitative Researcher Intern, Summer 2028")]
     w.run_alerts(cfg, FILTERS, state, roles=roles)
@@ -1099,7 +1102,7 @@ def test_discord_every_urgent_alert_once_any_hour_overflow_batched_url_never_pri
     assert msgs[0] == ("**OPEN: Citadel SWE Intern, Fall 2028**\nSoftware Engineer Intern, Fall 2028 · New York, NY\n"
                        "https://example.com/2")
     assert msgs[1].startswith("**OPEN: Jane Street Quant Research Intern, Summer 2028**\n")
-    assert msgs[2].startswith("**+1 more**\n- OPEN: Palantir SWE Intern, Summer 2028\nhttps://github.com/") \
+    assert msgs[2].startswith("**+1 more**\n- OPEN: Stripe SWE Intern, Summer 2028\nhttps://github.com/") \
         and msgs[2].endswith("/OPEN_ROLES.md")
     # the fast poll sees the same roles plus one new one: only the new one goes out (same alert:: keys)
     monkeypatch.setattr(w, "alerts_role_check", lambda *a, **k: roles + [role(4, "Two Sigma", "Quantitative Researcher Intern, Fall 2027")])
@@ -1330,7 +1333,7 @@ def _gates(title, company="Citadel", location="New York, NY", content="<p>Summer
 
 @pytest.mark.parametrize("title", TECHNICAL_TITLES)
 def test_technical_title_passes_every_gate_at_top_firms(title):
-    for comp in ("Jane Street", "Citadel Securities", "Google", "Palantir"):
+    for comp in ("Jane Street", "Citadel Securities", "Google", "OpenAI"):
         w.DROP_COUNTS.clear()
         assert _gates(title, comp), (title, comp, dict(w.DROP_COUNTS))
 
@@ -1391,7 +1394,7 @@ def test_firm_tier_location_and_cycle_ranks():
              "Five Rings": 0, "Tower Research": 0, "XTX Markets": 0,
              "DRW": 1, "Point72": 1, "Akuna Capital": 1, "Walleye Capital": 1, "The Voleon Group": 1,
              "Google DeepMind": 2, "Meta": 2, "OpenAI": 2, "Anthropic": 2, "NVIDIA": 2, "Apple": 2,
-             "Microsoft": 2, "Amazon (AWS / Robotics / all)": 2, "Stripe": 2, "Palantir": 2,
+             "Microsoft": 2, "Amazon (AWS / Robotics / all)": 2, "Stripe": 2, "Palantir": 3,
              "Databricks": 3, "Coinbase": 3, "Acme Robotics": 3, "": 3}
     for comp, want in tiers.items():
         assert w.firm_tier(comp) == want, comp
@@ -1401,8 +1404,11 @@ def test_firm_tier_location_and_cycle_ranks():
     for loc, want in locs.items():
         assert w.loc_rank(loc) == want, loc
     cyc = lambda kind, term: w.cycle_rank({"_cycle": kind, "_term": term})   # noqa: E731
-    assert [cyc("dated", "Summer 2028"), cyc("dated", "2028"), cyc("dated", "Fall 2027"), cyc("dated", "Spring 2028"),
-            cyc("dated", "2027"), cyc("offcycle", None), cyc("undated", None)] == [0, 1, 2, 2, 2, 3, 4]
+    # 2026-12-09: Winter / Spring 2028 above Fall 2028; Fall 2027 (and a co-op's bare 2027) below
+    # off-cycle with no year; no year last
+    assert [cyc("dated", "Summer 2028"), cyc("dated", "2028"), cyc("dated", "Spring 2028"), cyc("dated", "Winter 2028"),
+            cyc("dated", "Fall 2028"), cyc("dated", None), cyc("offcycle", None), cyc("dated", "Fall 2027"),
+            cyc("dated", "2027"), cyc("undated", None)] == [0, 1, 2, 2, 3, 3, 4, 5, 5, 6]
 
 
 def test_alert_priority_orders_new_then_tier_then_location_then_cycle():
@@ -1419,8 +1425,9 @@ def test_alert_priority_orders_new_then_tier_then_location_then_cycle():
         (j("Citadel", "Miami, FL", "Summer 2028"), True),
     ]
     order = [x["title"] for x, new in sorted(items, key=lambda t: w.alert_priority(t[0], t[1]))]
-    assert order == ["Citadel New York, NY Summer 2028", "Citadel New York, NY Fall 2027", "Citadel Chicago, IL Summer 2028",
-                     "Citadel Miami, FL Summer 2028", "DRW Chicago, IL Summer 2028", "Google New York, NY Summer 2028",
+    # tier first; within a tier Fall 2027 goes after every other term (2026-12-09), then location
+    assert order == ["Citadel New York, NY Summer 2028", "Citadel Chicago, IL Summer 2028", "Citadel Miami, FL Summer 2028",
+                     "Citadel New York, NY Fall 2027", "DRW Chicago, IL Summer 2028", "Google New York, NY Summer 2028",
                      "Acme Austin, TX Summer 2028", "Jane Street New York, NY Summer 2028"]
 
 
@@ -1441,7 +1448,8 @@ def test_run_alerts_pushes_emails_and_discord_follow_the_priority(monkeypatch):
              role(6, "Citadel", "SWE Intern, Summer 2028", "Chicago, IL")]
     w.run_alerts(cfg, FILTERS, state, roles=roles)
     links, _ = _email_links(emails[0])
-    want = ["https://example.com/5", "https://example.com/4", "https://example.com/6",
+    # Jane Street's Fall 2027 NYC role now ranks after Citadel's Summer 2028 Chicago one (2026-12-09)
+    want = ["https://example.com/5", "https://example.com/6", "https://example.com/4",
             "https://example.com/3", "https://example.com/2", "https://example.com/1"]
     assert links[:-1] == want                                       # email: best first
     assert emails[0]["Subject"].startswith("[Watcher] OPEN: Jane Street Quant Trader Intern, Summer 2028")
@@ -1528,3 +1536,260 @@ def test_due_reminder_is_never_batched_behind_new_roles(monkeypatch):
     individual = [t for t, _ in pushed if not t.startswith("+")]
     assert len(individual) == 6 and individual[-1] == "DUE tomorrow: Zeta Hackathon"   # sent last = top of the phone
     assert "alert::due3::z" in state                                        # recorded: fires once
+
+
+# ---------------- 2026-12-09: grad year read as the term; PhD-only; preferences ----------------
+# Pinterest "Software Engineer Intern, AI Enablement (USA)" (Greenhouse 8443043) was listed as 2028:
+# its "2028" is a graduation year and its start dates are Summer 2027.
+PINTEREST_JD = (
+    "&lt;p&gt;We're looking for curious, collaborative interns to join our Software Engineering teams.&lt;/p&gt;"
+    "&lt;p&gt;&lt;strong&gt;What we're looking for:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;"
+    "&lt;li&gt;Currently enrolled in a degree or education program working toward a Bachelor’s in Computer Science "
+    "or a related technical field&lt;/li&gt;"
+    "&lt;li&gt;On track to graduate with a Bachelor’s in Computer Science or a related technical field by June 2028&lt;/li&gt;"
+    "&lt;li&gt;Ability to demonstrate an understanding of computer science fundamentals&lt;/li&gt;&lt;/ul&gt;"
+    "&lt;p&gt;We offer 2 internship start dates:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;May 17, 2027 - August 6, 2027&lt;/li&gt;"
+    "&lt;li&gt;June 14, 2027 - September 3, 2027&lt;/li&gt;&lt;/ul&gt;"
+    "&lt;p&gt;&lt;strong&gt;Relocation Statement:&lt;/strong&gt;&lt;/p&gt;&lt;ul&gt;&lt;li&gt;This position is remote "
+    "and not eligible for relocation assistance.&lt;/li&gt;&lt;/ul&gt;")
+PINTEREST_TITLE = "Software Engineer Intern, AI Enablement (USA)"
+
+
+def test_pinterest_grad_by_june_2028_is_a_grad_window_not_the_term():
+    body = w._plain(PINTEREST_JD)
+    assert w._grad_windows(body)[0] == [((0, 0), (2028, 6))]          # "graduate with a Bachelor's ... by June 2028"
+    assert w._start_terms(body) == [("summer", "2027")]               # both start dates are Summer 2027
+    assert w._target_cycle({"title": PINTEREST_TITLE, "content": PINTEREST_JD}, FILTERS)[:2] == (None, "start-date")
+    # even a tracker label can't save it: the JD's start dates name the term
+    assert _cyc(PINTEREST_TITLE, PINTEREST_JD, terms="summer 2028") is None
+    # without the start dates, the grad window (ends June 2028, nothing off-cycle) drops it
+    no_dates = PINTEREST_JD.split("We offer 2")[0]
+    assert w._target_cycle({"title": PINTEREST_TITLE, "content": no_dates}, FILTERS)[:2] == (None, "grad-window")
+    # the cached JD digest gives the same verdict as the full JD
+    assert w._target_cycle({"title": PINTEREST_TITLE, "content": w._jd_digest(PINTEREST_JD)}, FILTERS)[:2] == (None, "start-date")
+    # and the gate drops it, logged
+    w.DROP_COUNTS.clear()
+    assert w._is_target_cycle({"title": PINTEREST_TITLE, "content": PINTEREST_JD}, FILTERS) is False
+    assert w.DROP_COUNTS == {"not-target-cycle:start-date": 1}
+
+
+def test_bare_year_in_a_degree_context_is_not_the_term():
+    # before 2026-12-09 any bare "2028" in the body made a role "dated 2028"
+    assert _cyc("Software Engineer Intern", "Candidates expecting to complete their degree in 2028.") == "undated"
+    assert _cyc("Research Intern", "Expecting to attain a Ph.D. degree in December 2027, or anytime in 2028.") == "undated"
+    assert _cyc("Software Engineer Intern", "This internship is for the 2028 season in New York.") == "dated"
+    assert w._term_years("graduating in 2028. we hire for 2028 too") == {"2028"}
+
+
+def test_start_dates_name_the_term():
+    def cyc(content, title="Software Engineer Intern", terms=""):
+        return w._target_cycle({"title": title, "content": content, "terms": terms}, FILTERS)
+    assert cyc("Internship start dates: June 1, 2028 - August 21, 2028.")[::2] == ("dated", "Summer 2028")
+    # Amazon: several periods; Summer 2028 is the one shown first when it is offered
+    amzn = ("start dates for our internships in this posting include the following periods: 1. winter (starts "
+            "january/february 2028) 2. summer (starts may/june 2028) 3. fall (starts august/september 2028) do you love data?")
+    assert cyc(amzn)[::2] == ("dated", "Summer 2028")
+    amzn27 = ("considered for summer 2027 internship roles. there may be additional openings that include the following "
+              "periods: 1.winter 2027 (start january/february; end april/may) 2.fall 2027 (start august/september; end "
+              "november/december) during the application process")
+    assert cyc(amzn27)[::2] == ("dated", "Fall 2027")                 # the only target period it offers
+    assert cyc(amzn27.replace("2.fall 2027 (start august/september; end november/december)", ""))[0] is None
+    # a range's END date is not a start: June - September 2027 is a summer internship, not Fall 2027
+    assert cyc("Program dates: June 1, 2027 - September 15, 2027.")[:2] == (None, "start-date")
+    assert cyc("We are open to accepting interns who can start in summer 2027.", terms="Fall 2027")[:2] == (None, "start-date")
+    # a full-time start date is not the internship's; the title still wins
+    assert cyc("Return offers come with a full-time start date of July 2029.")[0] == "undated"
+    assert cyc("Internship start date: May 2027.", title="Software Engineer Intern, Summer 2028")[::2] == ("dated", "Summer 2028")
+    assert w._start_terms("start date: flexible; graduation date: may 2028") == []
+
+
+def test_voleon_phd_only_research_intern_drops():
+    voleon = ("<p>REQUIREMENTS</p><ul><li>Current graduate student in a quantitative discipline, expecting to attain a "
+              "Ph.D. degree in December 2027, or anytime in 2028</li><li>Background in modern statistical methods and "
+              "machine learning</li><li>Key contributions to multiple top tier publications</li></ul>")
+    assert w._degree_only(voleon) == "phd"
+    for t in ("Applicants should be expecting to receive a PhD in 2028.", "Currently completing a Ph.D. in statistics.",
+              "Must be a current graduate student working on a doctorate or Ph.D. in physics.",
+              "Expected to graduate with a PhD by June 2028."):
+        assert w._degree_only(t) == "phd", t
+    assert w._degree_only("Expected to complete a Master's degree in 2028.") == "masters"
+    # undergraduates welcome: kept
+    assert w._degree_only("Current undergraduate or graduate students expecting to attain a B.S., M.S. or Ph.D.") is None
+    job = {"title": "Research Intern", "company": "The Voleon Group", "location": "Berkeley, CA",
+           "url": "https://jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9", "content": voleon}
+    w.DROP_COUNTS.clear()
+    kept, dropped = w._verify_with_jd([job], FILTERS, state={})
+    assert kept == [] and dropped[0]["_cycle_why"] == "phd-only" and w.DROP_COUNTS == {"jd-degree:phd-only": 1}
+
+
+def test_jd_records_from_an_older_reader_are_read_again():
+    today = dt.date.today()
+    v1 = {"d": today.isoformat(), "t": "2028", "loc": "", "deg": ""}
+    assert w._jd_settled(v1, today) is None and w._jd_pre_degree(v1)           # digest may hold a grad year
+    v2 = dict(v1, v=w.JD_VERSION)
+    assert w._jd_settled(v2, today) == v2 and not w._jd_pre_degree(v2)
+    local = {"jd::a": dict(v1)}
+    w.merge_remote_alert_state(local, remote={"jd::a": dict(v2, t="summer 2027")})
+    assert local["jd::a"]["v"] == w.JD_VERSION
+    w.merge_remote_alert_state(local, remote={"jd::a": dict(v1)})              # an older record never wins
+    assert local["jd::a"]["v"] == w.JD_VERSION
+
+
+def test_no_palantir_no_defense():
+    hit = {"Palantir": "Palantir", "palantir": "Palantir", "andurilindustries": "Anduril",
+           "Anduril Industries": "Anduril", "RTX (Raytheon)": "RTX / Raytheon", "Lockheed Martin": "Lockheed Martin",
+           "Northrop Grumman": "Northrop Grumman", "L3Harris Technologies": "L3Harris", "Booz Allen Hamilton":
+           "Booz Allen Hamilton", "SAIC": "SAIC", "Shield AI": "Shield AI", "shieldai": "Shield AI",
+           "Saronic Technologies": "Saronic", "Epirus": "Epirus", "The MITRE Corporation": "MITRE",
+           "General Dynamics Mission Systems": "General Dynamics", "BAE Systems": "BAE Systems",
+           "Palantir American Tech Fellowship (Jan 2027 cohort, virtual)": "Palantir"}
+    for comp, want in hit.items():
+        assert w._excluded_company(comp, FILTERS) == want, comp
+    for comp in ("Citadel", "Jane Street", "Mosaic", "Sierra Space", "Scale AI", "SpaceX", "Google", "Artx Labs",
+                 "Mitred Inc", "", None):
+        assert w._excluded_company(comp, FILTERS) is None, comp
+    assert not w._is_top_firm("Palantir") and not w._is_top_firm("Anduril") and w.firm_tier("Palantir") == 3
+    w.DROP_COUNTS.clear()
+    job = {"title": "Software Engineer Intern - Summer 2028", "company": "Palantir", "location": "New York, NY",
+           "content": "", "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f"}
+    assert w.is_relevant(dict(job), FILTERS) is False
+    assert w.open_roles_roles([dict(job), dict(job, company="Anduril", url="https://x/2")], FILTERS) == []
+    assert w.DROP_COUNTS.get("excluded-company:Palantir") == 2 and w.DROP_COUNTS.get("excluded-company:Anduril") == 1
+    # every config source for an excluded company is off; none of the enabled ones is one
+    for f in CFG["firms"]:
+        if f.get("enabled", True):
+            assert not w._excluded_company(re.sub(r"^[^:]+:\s*", "", f["name"]), FILTERS), f["name"]
+    opps = json.load(open(os.path.join(ROOT, "opportunities.json")))["opportunities"]
+    for o in opps:
+        if "palantir" in o["name"].lower():
+            assert o["status"] == "dismissed" and o["dismissed_reason"] == "not interested (2026-12-09)"
+
+
+def test_excluded_programs_and_opportunities_never_push(monkeypatch):
+    progs = [{"company": "Palantir", "title": "Meritocracy Fellowship", "location": "New York, NY",
+              "url": "https://jobs.lever.co/palantir/1", "_board": "b"}]
+    monkeypatch.setattr(w, "_poll_boards", lambda boards, **k: [({"name": "Palantir"}, [dict(p) for p in progs])])
+    assert w.sweep_firm_programs({"firms": [], "filters": FILTERS}) == []
+    pushed, emails = _alert_env(monkeypatch)
+    due = (dt.date.today() + dt.timedelta(days=1)).isoformat()
+    monkeypatch.setattr(w, "_load_opps", lambda: [
+        {"id": "p1", "name": "Palantir Builders Fellowship", "deadline": due, "url": "https://p.example", "location": "NYC"},
+        {"id": "z1", "name": "Zeta Quant Challenge", "url": "https://z.example", "location": "New York, NY"}])
+    state = {"alert::opp::old": {"title": "x"}}
+    w.run_alerts({"alerts": {}, "firms": []}, FILTERS, state, roles=[])
+    assert [t for t, _ in pushed] == ["NEW: Zeta Quant Challenge"] and "alert::due1::p1" not in state
+
+
+def test_fall_2027_pushes_only_at_tier1_quant_but_stays_listed(monkeypatch):
+    pushed, emails = _alert_env(monkeypatch)
+    sent_discord = []
+    monkeypatch.setattr(w, "_discord_alerts", lambda send, rest=(): sent_discord.extend(it[1] for it in list(send) + list(rest)))
+    state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
+    role = lambda n, comp, title, term: {"title": title, "company": comp, "location": "New York, NY", "content": "x",  # noqa: E731
+                                         "url": f"https://example.com/{n}", "_cycle": "dated", "_term": term}
+    roles = [role(1, "Citadel", "Quant Research Intern, Fall 2027", "Fall 2027"),            # tier 1: pushes
+             role(2, "Amazon", "Software Engineer Intern", "Fall 2027"),                     # listed only
+             role(3, "DRW", "Quant Trader Co-op", "2027"),                                   # bare 2027 co-op: listed only
+             role(4, "Stripe", "Software Engineer Intern, Spring 2028", "Spring 2028")]      # pushes
+    w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state, roles=roles)
+    assert sorted(u for _, u in pushed) == ["https://example.com/1", "https://example.com/4"]
+    assert len(sent_discord) == 2 and len(emails) == 1 and len(_email_links(emails[0])[0]) == 3   # 2 roles + OPEN_ROLES
+    assert state["alert::role::example.com/2"]["held"] == "fall-2027" and state["alert::role::example.com/3"]["held"] == "fall-2027"
+    w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state, roles=roles)   # recorded: never later
+    assert len(pushed) == 2
+    md = w.render_open_roles(w.open_roles_roles(roles, FILTERS), since={}, today=dt.date.today())
+    assert "example.com/2)" in md and "example.com/3)" in md                  # still in OPEN_ROLES.md
+    # Spring 2028 above Fall 2027 at the same firm, whatever the city
+    sp = {"company": "Citadel", "title": "SWE Intern", "location": "Miami, FL", "_cycle": "dated", "_term": "Spring 2028"}
+    fa = dict(sp, location="New York, NY", _term="Fall 2027")
+    assert w.alert_priority(sp) < w.alert_priority(fa)
+
+
+def test_programs_abroad_alert_last_and_batch_never_drop(monkeypatch):
+    def prog(n, title, loc):
+        return {"company": "Jane Street", "title": title, "location": loc, "url": f"https://gh/js/{n}", "_board": "b"}
+    progs = [prog(1, "LDN SEE 2027 - Software Engineering", "London"), prog(2, "Portal Sydney 2027", "Sydney, Australia"),
+             prog(3, "HKG FTTP March 2027", "Hong Kong"), prog(4, "NY FTTP 2027", "New York"),
+             prog(5, "QT Connect 2027 - EU/UK", "New York")]
+    pushed, emails = _alert_env(monkeypatch, progs=progs)
+    discord = []
+    monkeypatch.setattr(w, "_discord_alerts", lambda send, rest=(): discord.append(([it[3] for it in send], [it[3] for it in rest])))
+    state = {"alert::prog::https://old/1": {"title": "x"}, "alertbase::boards::prog": {"ids": ["b"]}}
+    monkeypatch.setattr(w, "_fresh_boards", lambda *a, **k: set())
+    w.run_alerts({"alerts": {"max_per_run": 2}, "firms": []}, FILTERS, state, roles=[])
+    send, rest = discord[0]
+    assert send[0] == "https://gh/js/4"                                       # the US program leads
+    assert set(send[1:] + rest) == {"https://gh/js/1", "https://gh/js/2", "https://gh/js/3", "https://gh/js/5"}
+    assert len(rest) == 3 and pushed[0][0] == "+3 more opportunities"          # abroad batched, not dropped
+    assert not any(state[f"alert::prog::https://gh/js/{n}"].get("held") for n in range(1, 6))
+    assert len(_email_links(emails[0])[0]) == 6                               # all 5 + OPEN_ROLES.md
+    assert w.intl_rank({"title": "QT Connect 2027 - EU/UK", "location": "New York"}) == 1
+    assert w.intl_rank({"title": "QT Connect 2027 - US", "location": "New York"}) == 0
+    assert w.intl_rank({"title": "Anthropic Fellows Program",
+                        "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA"}) == 0
+    md = w.render_open_roles([], programs=progs, since={}, today=dt.date.today())
+    rows = [ln for ln in md.splitlines() if ln.startswith("| Jane Street")]
+    assert "NY FTTP 2027" in rows[0] and all("NY FTTP" not in r for r in rows[1:])
+
+
+def test_liked_role_types_rank_first_within_a_firm():
+    base = {"company": "Citadel", "location": "Chicago, IL", "_cycle": "dated", "_term": "Summer 2028"}
+    ranked = sorted(["Data Engineer Intern", "Machine Learning Engineer Intern", "Trading Systems Developer Intern",
+                     "Risk Technology Intern"], key=lambda t: w.alert_priority(dict(base, title=t)))
+    assert ranked[-2:] == ["Data Engineer Intern", "Risk Technology Intern"]
+    assert w.role_rank("Member of Technical Staff Intern") == 0 and w.role_rank("Forward Deployed Engineer Intern") == 0
+
+
+def test_digest_top_picks_skip_excluded_and_rank_programs_abroad_low():
+    today = dt.date.today()
+    progs = [{"company": "Palantir", "title": "Meritocracy Fellowship", "location": "New York, NY", "url": "u1"},
+             {"company": "Jane Street", "title": "LDN INSIGHT 2027", "location": "London", "url": "u2"},
+             {"company": "Jane Street", "title": "NY FTTP 2027", "location": "New York", "url": "u3"}]
+    names = [c["name"] for c in w._rank_candidates(today, FILTERS, [], progs, [], [])]
+    assert names == ["Jane Street: NY FTTP 2027", "Jane Street: LDN INSIGHT 2027"]
+
+
+def test_start_dates_and_grad_windows_never_steal_a_real_2028_term():
+    # independent review 2026-12-09: each of these was Summer 2028 / 2028 before and must stay so
+    def cyc(content):
+        return w._target_cycle({"title": "Software Engineer Intern", "company": "Stripe", "content": content}, FILTERS)
+    # an application deadline after a start keyword is not a start date
+    assert cyc("Our Summer 2028 internship program runs for 10 weeks and applications close October 15, 2027.")[::2] \
+        == ("dated", "Summer 2028")
+    assert cyc("Our 2028 internship program begins with a week of training and applications close January 15, 2027.")[::2] \
+        == ("dated", "2028")
+    # a target term as the JD's first season+year phrase beats a stray start date
+    assert cyc("Summer 2028 internship. To be eligible you would start in your penultimate year in September 2027.")[::2] \
+        == ("dated", "Summer 2028")
+    # "graduate ... students ... join us in Summer 2028" is a term, not a grad window
+    assert cyc("We are looking for graduate or undergraduate students in computer science, mathematics or a related "
+               "quantitative field to join us in Summer 2028.")[::2] == ("dated", "Summer 2028")
+    assert cyc("Recent graduates and current students in computer science are welcome to apply for roles in Summer 2028.")[::2] \
+        == ("dated", "Summer 2028")
+    # a degree word before the year, but the year is the internship's
+    assert cyc("Currently pursuing a bachelor's degree and available for our 2028 internship program in New York")[::2] \
+        == ("dated", "2028")
+
+
+def test_fall_2027_hold_covers_undated_fall_titles_and_grad_window_roles():
+    fall = w._target_cycle({"title": "Software Engineer Intern (Fall)", "content": ""}, FILTERS)
+    job = {"title": "Software Engineer Intern (Fall)", "_cycle": fall[0], "_term": fall[2]}
+    assert fall[0] == "offcycle" and w.fall27_rank(job, today=dt.date(2027, 3, 1)) == 1
+    assert w.fall27_rank(job, today=dt.date(2027, 10, 1)) == 0                # by then an undated fall is Fall 2028
+    assert w.fall27_rank(dict(job, title="Software Engineer Intern (Fall / Spring)"), today=dt.date(2027, 3, 1)) == 0
+    gw = w._target_cycle({"title": "Software Engineer Co-op", "content":
+                          "Fall 2027 co-op. Graduating between December 2028 and June 2029."}, FILTERS)
+    assert gw == ("dated", "grad-window", "Fall 2027")                         # the term is named, so it is held below tier 1
+
+
+def test_exclusion_does_not_hit_lookalikes_and_covers_campus_events(monkeypatch):
+    for name in ("NVIDIA RTX AI Hackathon", "HumanTech Hackathon 2027", "Mosaic ML"):
+        assert w._excluded_company(name, FILTERS) is None, name
+    assert w._excluded_company("RTX", FILTERS) == "RTX / Raytheon"
+    pushed, emails = _alert_env(monkeypatch)
+    ev = lambda i, title: {"id": i, "title": title, "url": f"https://e/{i}", "company": "", "location": "Klaus"}  # noqa: E731
+    monkeypatch.setattr(w, "digest_local_events", lambda *a, **k: [ev(1, "Lockheed Martin career fair"),
+                                                                   ev(2, "Jane Street tech talk")])
+    state = {"alert::gtev::old": {"title": "x"}}
+    w.run_alerts({"alerts": {}, "firms": []}, FILTERS, state, roles=[])
+    assert [t for t, _ in pushed] == ["Near you: Jane Street tech talk"]

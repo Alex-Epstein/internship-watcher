@@ -565,7 +565,7 @@ DOMAIN_RE = re.compile(
     r"startup|founder|venture|vc\b|pitch|demo day|entrepreneur|create-x|atdc|invent|"
     r"math|mathematic|putnam|statistic|probability|algorithm|competitive programming|coding|software|computing|cs\b|"
     r"career fair|info session|information session|tech talk|recruit|hiring|company visit|"
-    r"google|nvidia|openai|anthropic|microsoft|amazon|meta\b|apple|citadel|jane street|two sigma|optiver|imc\b|sig\b|jump trading|hrt\b|de shaw|point72|palantir|"
+    r"google|nvidia|openai|anthropic|microsoft|amazon|meta\b|apple|citadel|jane street|two sigma|optiver|imc\b|sig\b|jump trading|hrt\b|de shaw|point72|"
     r"climb|bouldering|gymnastics|hike|hiking|kayak|ski|backpack|orgt|symphony|orchestra|museum|festival|comedy)\b", re.I)
 INTEREST_RE = re.compile(
     r"\b(ai|a\.i\.|ml|machine learning|llm|agent|hack|hackathon|datathon|quant|trading|trader|markets?|finance|fintech|"
@@ -1662,6 +1662,11 @@ def _business_title(title, filters):
 def is_relevant(job, filters):
     title = job["title"].lower()
 
+    # 0) companies the user won't work for (filters.exclude_companies, 2026-12-09)
+    excl = _excluded_company(job.get("company"), filters)
+    if excl:
+        return _drop(f"excluded-company:{excl}", title)
+
     # 1) must look like an internship (word-boundary: 'intern' != 'internal')
     keywords = filters.get("title_keywords", [])
     if keywords and not _title_is_internship(title, keywords):
@@ -1793,7 +1798,9 @@ QUANT_FIRM_NAMES = {
 # Big tech + AI labs (added 2026-08-25; Alex leans big tech / AI too). They
 # count as "top" for the sweep AND for per-role phone pushes (Spring 2028
 # co-op target lives here). "cruise" dropped 2026-12-07: GM folded Cruise in,
-# and the alias matched "Windstar Cruises".
+# and the alias matched "Windstar Cruises". Palantir and Anduril removed
+# 2026-12-09 (no Palantir, no defense): filters.exclude_companies drops them
+# everywhere, logged excluded-company:<name>.
 BIG_TECH_NAMES = {
     "Google": ["google", "deepmind"],
     "Meta": ["meta", "facebook"],
@@ -1814,7 +1821,6 @@ BIG_TECH_NAMES = {
     "Uber": ["uber"],
     "Lyft": ["lyft"],
     "LinkedIn": ["linkedin"],
-    "Palantir": ["palantir"],
     "Cohere": ["cohere"],
     "Mistral": ["mistral"],
     "Hugging Face": ["hugging face"],
@@ -1832,7 +1838,6 @@ BIG_TECH_NAMES = {
     "Waymo": ["waymo"],
     "Tesla": ["tesla"],
     "SpaceX": ["spacex"],
-    "Anduril": ["anduril"],
     "Applied Intuition": ["applied intuition"],
     "Figure AI": ["figure ai"],
 }
@@ -1919,6 +1924,59 @@ def _canonical_company(company):
     return c.strip() or (company or "").strip()
 
 
+# ---- companies the user won't work for (2026-12-09) ----
+# The user: "Morally and on my resume, I don't want to do Palantir, and I almost
+# definitely don't want defense." filters.exclude_companies maps a display
+# name to aliases. Roles (hourly sweep, fast poll, OPEN_ROLES.md), programs,
+# new-opportunity and deadline pushes and the digest's top picks all skip a
+# match, logged excluded-company:<name>. Aliases match whole words; longer
+# than 5 characters they also match the START of the compacted name, so board
+# tokens ("andurilindustries") count and "HumanTech" is not ManTech. An alias
+# starting with "^" matches only at the start of the name ("^rtx": the
+# company RTX, not "NVIDIA RTX AI Hackathon").
+_EXCL_CACHE = {}
+
+
+def _excluded_company(company, filters):
+    """Display name from filters.exclude_companies that `company` (or any
+    name-like text, e.g. an opportunity's name) matches, else None. Pure."""
+    table = (filters or {}).get("exclude_companies") or {}
+    c = (company or "").lower()
+    if not table or not c:
+        return None
+    key = id(table)
+    rules = _EXCL_CACHE.get(key)
+    if rules is None or rules[0] is not table:
+        built = []
+        for name, aliases in table.items():
+            for al in [name] + list(aliases or []):
+                al = al.strip().lower()
+                anchored = al.startswith("^")
+                al = al.lstrip("^").strip()
+                compact = re.sub(r"[^a-z0-9]", "", al)
+                if not compact:
+                    continue
+                rx = re.compile((r"^\W*" if anchored else r"(?<![a-z0-9])") + re.escape(al) + r"(?![a-z0-9])")
+                built.append((name, rx, compact if len(compact) > 5 and not anchored else None))
+        rules = (table, built)
+        _EXCL_CACHE[key] = rules
+    compact_c = re.sub(r"[^a-z0-9]", "", c)
+    for name, rx, compact in rules[1]:
+        # board tokens start with the name ("andurilindustries", "shieldai");
+        # a prefix, not a substring, so "HumanTech" is not ManTech
+        if rx.search(c) or (compact and compact_c.startswith(compact)):
+            return name
+    return None
+
+
+def _excluded_job(j, firm_name, filters):
+    """True (and logged) when a role's company is on filters.exclude_companies."""
+    name = _excluded_company(_display_company(j, firm_name), filters)
+    if name:
+        _drop(f"excluded-company:{name}", j.get("title", ""))
+    return bool(name)
+
+
 def _is_fall_2027(job):
     """LEGACY (Fall 2027 mode, `fall_2027_only`). True for Fall-2027-cycle roles.
 
@@ -1958,8 +2016,19 @@ _SEASON_ALT = r"spring|summer|fall|autumn|winter"
 _DATE_ONE = (rf"(?:\b(?:{_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*(?:{_SEASON_ALT}))?\s*(?:of\s+)?)?\b20\d\d\b")
 _DATE_TOKEN_RE = re.compile(
     rf"(?:\b({_MONTH_ALT}|{_SEASON_ALT})\.?(?:\s*/\s*({_SEASON_ALT}))?\s*(?:of\s+)?)?\b(20\d\d)\b", re.I)
+# `pre` (the words between "graduate" and the date) is short, or longer when it
+# names a degree and ends in a date word: Pinterest's "On track to graduate
+# with a Bachelor's in Computer Science or a related technical field by June
+# 2028" (2026-12-09) has 70 characters before "by" and was missed, so its
+# "2028" read as the term. The long form never crosses a start / availability
+# / join / role / apply / student phrase ("graduate or undergraduate students
+# ... to join us in Summer 2028" is a term, not a grad window).
 _GRAD_RE = re.compile(
-    rf"\b(?:graduat\w*|class of|grad date|conferral)(?P<pre>[^.;\d]{{0,45}}?)"
+    rf"\b(?:graduat\w*|class of|grad date|conferral)"
+    rf"(?P<pre>[^.;\d]{{0,45}}?"
+    rf"|(?=[^.;\d]{{0,120}}?\b(?:bachelor|degree|b\.?[as]\.?\b|m\.?s\.?\b|master|ph\.?\s?d|diploma))"
+    rf"(?:(?!start|begin|intern|availab|join|role|work|team|program|apply|position|opportunit|student)[^.;\d]){{46,120}}?"
+    rf"\b(?:by|before|in|between|from|until|through|of)\s+)"
     rf"(?P<dates>{_DATE_ONE}(?:\s*(?:,|and|to|through|until|or|-|–|—|/|&)\s*(?:the\s+)?(?:between\s+)?{_DATE_ONE})*)"
     rf"(?P<post>\s*,?\s*(?:or\s+(?:later|after|beyond)|and\s+(?:later|beyond|after)|onwards?))?",
     re.I)
@@ -2037,8 +2106,143 @@ def _grad_windows(text):
     return wins, spans
 
 
+# ---- explicit start dates in the JD (2026-12-09) ----
+# Pinterest "Software Engineer Intern, AI Enablement (USA)": "We offer 2
+# internship start dates: May 17, 2027 - August 6, 2027 / June 14, 2027 -
+# September 3, 2027". That is the Summer 2027 cycle, whatever bare years the
+# JD also has. Amazon: "start dates for our internships in this posting
+# include ... winter (starts january/february 2027) ... fall (starts
+# august/september 2027)". A start date names the role's own term.
+_START_KW_RE = re.compile(
+    r"\bstart(?:ing)?\s+dates?\b"
+    r"|\b(?:internship|program(?:me)?|co-?op)\s+(?:dates?|period|session)s?\b"
+    r"|\b(?:internship|program(?:me)?|co-?op)\s+(?:runs?|will\s+run|takes?\s+place|will\s+take\s+place|"
+    r"(?:is|will\s+be)\s+held|begins?|starts?|will\s+(?:begin|start))\b"
+    r"|\b(?:can|able\s+to|available\s+to|will|would)\s+(?:start|begin)\s+(?:in|on|from|between)\b"
+    r"|\(\s*starts?\b")
+# a start date for full-time / return offers is not the internship's
+_START_NOT_RE = re.compile(r"full[- ]time|new grad|return offer|after graduation|post[- ]?grad|conversion|"
+                           r"graduate (?:program|role|position)")
+_START_DATE_RE = re.compile(
+    rf"\b((?:{_MONTH_ALT}|{_SEASON_ALT})(?:\s*/\s*(?:{_MONTH_ALT}|{_SEASON_ALT}))*)\.?\s+"
+    rf"(?:\d{{1,2}}(?:st|nd|rd|th)?,?\s+)?(?:of\s+)?(20\d\d)\b"
+    rf"|\b\d{{1,2}}(?:st|nd|rd|th)?\s+({_MONTH_ALT})\.?,?\s+(20\d\d)\b")
+_RANGE_END_RE = re.compile(r"(?:-|\u2013|\u2014|\bto|\bthrough|\bthru|\buntil)\s*$")
+# Amazon lists periods as "1.winter 2027 (start january/february; end april/may)
+# 2.fall 2027 (start august/september; ...)": the season + year before "(start".
+_SEASON_START_RE = re.compile(
+    rf"\b({_SEASON_ALT})\s+(?:of\s+)?(20\d\d)\s*\(\s*(?:starts?|starting|begins?|beginning)\b")
+
+
+def _month_terms(word, year):
+    """Term(s) an internship starting in this month / season belongs to."""
+    w = word.lower().rstrip(".").replace("autumn", "fall")
+    y = int(year)
+    if w in _SEASONS:
+        return [(w, str(y))]
+    m = _MONTHS.get(w[:3])
+    if not m:
+        return []
+    if m <= 2:
+        return [("winter", str(y)), ("spring", str(y))]
+    if m <= 4:
+        return [("spring", str(y))]
+    if m <= 7:
+        return [("summer", str(y))]
+    if m <= 11:
+        return [("fall", str(y))]
+    return [("winter", str(y + 1))]   # a December start is the next winter term
+
+
+def _start_clauses(text):
+    """[(start, end)] spans of start-date clauses ('internship start dates:
+    May 17, 2027 - ...') up to the sentence end (a numbered list's "1." is not
+    one) or 260 characters."""
+    out = []
+    for m in _START_KW_RE.finditer(text or ""):
+        if _START_NOT_RE.search(text[max(0, m.start() - 50):m.end()]):
+            continue
+        tail = text[m.end():m.end() + 260]
+        stop = re.search(r"(?<!\d)[.;!?](?:\s|$)", tail)
+        end = m.end() + (stop.start() if stop else len(tail))
+        if out and m.start() < out[-1][1]:
+            out[-1] = (out[-1][0], max(out[-1][1], end))
+        else:
+            out.append((m.start(), end))
+    # only clauses that actually state a dated start ("start date during the
+    # application process" says nothing)
+    return [(a, b) for a, b in out if _START_DATE_RE.search(text[a:b])]
+
+
+def _start_spans(text):
+    """Every span of `text` that states a start date (what _jd_digest keeps)."""
+    return sorted(_start_clauses(text) + [m.span() for m in _SEASON_START_RE.finditer(text or "")])
+
+
+# Between a start keyword and its date: an application deadline, a review or
+# assessment date is not a start ("the program runs for 10 weeks and
+# applications close October 15, 2027").
+_START_BLOCK_RE = re.compile(r"appl(?:y|ication)|deadline|\bclos|\bdue\b|\bopen|review|notif|decision|"
+                             r"assessment|interview|submit|regist|graduat")
+_START_GAP = 45   # characters allowed between a start keyword (or the previous start date) and a date
+
+
+def _start_terms(text):
+    """(season, year) terms of every internship START date the JD states.
+    A date counts only right after a start keyword or the previous start date
+    (at most _START_GAP characters, no deadline / review words between);
+    range end dates are skipped ("May 17, 2027 - August 6, 2027" starts in
+    May). Empty when the JD states none."""
+    terms = []
+
+    def add(word, year):
+        for t in _month_terms(word, year):
+            if t not in terms:
+                terms.append(t)
+    for m in _SEASON_START_RE.finditer(text or ""):
+        add(m.group(1), m.group(2))
+    for a, b in _start_clauses(text):
+        clause = text[a:b]
+        anchors = [k.end() for k in _START_KW_RE.finditer(clause)]
+        for m in _START_DATE_RE.finditer(clause):
+            prior = [x for x in anchors if x <= m.start()]
+            if not prior:
+                continue
+            gap = clause[max(prior):m.start()]
+            if len(gap) > _START_GAP or _START_BLOCK_RE.search(gap):
+                continue
+            anchors.append(m.end())
+            if _RANGE_END_RE.search(gap[-12:]):
+                continue   # the end of a range
+            words, year = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+            for word in re.split(r"\s*/\s*", words):
+                add(word, year)
+    return terms
+
+
+# A bare year right after a degree / graduation word is a graduation year,
+# not the term ("expecting to attain a Ph.D. degree ... anytime in 2028").
+# Not when role words sit between them or follow the year: "pursuing a
+# bachelor's degree and available for our 2028 internship program" is a term.
+_GRAD_CTX_RE = re.compile(r"graduat|class of|conferral|diploma|degree\b|expected to (?:complete|finish|attain|earn|receive)")
+_GRAD_CTX_BREAK_RE = re.compile(r"intern|program|availab|join|team|role|position|work|summer|start|begin|season|cohort")
+_YEAR_IS_TERM_RE = re.compile(r"\s*[-\u2013]?\s*(?:intern|program|cohort|season|co-?op|summer|class\b)")
+
+
+def _term_years(text):
+    """Bare 20xx years in `text` that are not in a graduation context."""
+    out = set()
+    for m in _ANY_YEAR_RE.finditer(text or ""):
+        before = re.split(r"[.;!?]\s", text[max(0, m.start() - 60):m.start()])[-1]
+        ctx = list(_GRAD_CTX_RE.finditer(before))
+        grad = bool(ctx) and not _GRAD_CTX_BREAK_RE.search(before[ctx[-1].end():])
+        if not grad or _YEAR_IS_TERM_RE.match(text, m.end()):
+            out.add(m.group(1))
+    return out
+
+
 _OFFCYCLE_RE = re.compile(r"\boff[- ]?cycle\b|\bco-?op\b|\bfall\b|\bautumn\b|\bwinter\b|\bspring\b", re.I)
-_DEFAULT_TERMS = ["fall 2027", "winter 2028", "spring 2028", "summer 2028", "fall 2028"]
+_DEFAULT_TERMS =["fall 2027", "winter 2028", "spring 2028", "summer 2028", "fall 2028"]
 NOTE_COUNTS = {}   # kept-but-doubtful roles ("when unsure, KEEP and log")
 NOTE_SAMPLES = {}
 
@@ -2104,9 +2308,6 @@ def _target_cycle(job, filters):
             if not ok:
                 return None, "title-year", None
             title_term = ok[-1]
-    # b) the graduation window. A closed window around May 2029 is decisive.
-    #    One that ends by Aug 2028 drops the role (the DRW trap) ONLY when
-    #    nothing about it is off-cycle; otherwise / when unsure: keep + log.
     body = _plain(job.get("content"))[:10000]
     wins, spans = _grad_windows(body)
     masked = body
@@ -2114,11 +2315,30 @@ def _target_cycle(job, filters):
         masked = masked[:a] + " " + masked[b:]
     bm = _CYCLE_PHRASE_RE.search(masked)
     body_season = (bm.group(1) or bm.group(4)).lower().replace("autumn", "fall") if bm else None
+    body_term = (body_season, bm.group(2) or bm.group(3)) if bm else None
+    # a2) explicit internship start dates in the JD name the term (2026-12-09,
+    #     Pinterest: "2 internship start dates: May 17, 2027 - ..."). None of
+    #     them a target term: dropped, whatever the grad window or a tracker
+    #     label says. The title still wins (rule a), and so does a target term
+    #     as the JD's first season+year phrase ("Our Summer 2028 internship ...").
+    start_term = None
+    if not title_term and body_term not in acc:
+        starts = _start_terms(masked)
+        if starts:
+            hits = [p for p in starts if p in acc]
+            if not hits:
+                return None, "start-date", None
+            pick = min(hits, key=lambda p: ({"summer": 0, "winter": 1, "spring": 1}.get(p[0], 2), -int(p[1])))
+            start_term = label(*pick)
+    # b) the graduation window. A closed window around May 2029 is decisive.
+    #    One that ends by Aug 2028 drops the role (the DRW trap) ONLY when
+    #    nothing about it is off-cycle; otherwise / when unsure: keep + log.
     offc = offc_title or bool(_OFFCYCLE_RE.search(terms)) or (body_season in ("fall", "winter", "spring"))
     if wins:
         fits = [(a, b) for a, b in wins if a <= grad <= b]
         if any(a != (0, 0) and b != (9999, 12) for a, b in fits):
-            return "dated", "grad-window", title_term
+            # name the term when the JD does (a Fall 2027 one ranks and pushes as such)
+            return "dated", "grad-window", title_term or start_term or (label(*body_term) if body_term in acc else None)
         if not fits:
             # A window that closes before the earliest target term even starts
             # ("graduating Dec 2026 - Jun 2027") fits no term, off-cycle or not.
@@ -2130,6 +2350,8 @@ def _target_cycle(job, filters):
             _note("kept:grad-window-miss" + (":offcycle" if offc else ":unsure"), job.get("title", ""))
     if title_term:
         return "dated", "title", title_term
+    if start_term:
+        return "dated", "start-date", start_term
     # c) tracker term labels (Simplify `terms`, or a repo's cycle_year)
     pairs = [(s.replace("autumn", "fall"), y) for s, y in _TERM_PAIR_RE.findall(terms)]
     if pairs:
@@ -2149,9 +2371,14 @@ def _target_cycle(job, filters):
         if (body_season, y) in acc:
             return "dated", "body-cycle", label(body_season, y)
         return None, "body-cycle", None
+    # A bare year counts only outside a graduation / degree context (2026-12-09:
+    # Pinterest's "graduate ... by June 2028" made it "2028").
+    years = _term_years(masked)
     for y in sorted({y for _, y in acc}, reverse=True):
-        if year_ok(y) == "full" and re.search(rf"\b{y}\b", masked):
+        if year_ok(y) == "full" and y in years:
             return "dated", "body-year", y
+    if any(year_ok(y) == "full" for y in set(_ANY_YEAR_RE.findall(masked)) - years):
+        _note("kept:grad-context-year", job.get("title", ""))
     if offc:
         return "offcycle", "off-cycle-no-year", None
     return "undated", "no-year", None
@@ -2241,7 +2468,7 @@ _TAP_RE = re.compile(r"\s*Tap to open[^.]*\.?", re.I)
 
 
 def alert_email_subject(items):
-    """'[Watcher] OPEN: Palantir SWE Intern 2028 (+2 more)'."""
+    """'[Watcher] OPEN: Stripe SWE Intern 2028 (+2 more)'."""
     first = re.sub(r"\s+", " ", items[0]["t"]).strip()
     return f"[Watcher] {first}" + (f" (+{len(items) - 1} more)" if len(items) > 1 else "")
 
@@ -2390,24 +2617,43 @@ def _md(s):
     return (s or "").replace("[", "(").replace("]", ")").replace("|", "/").strip()
 
 
-# ---- What the user sees first (2026-12-08) ----
+# ---- What the user sees first (2026-12-08, revised 2026-12-09) ----
 # The user: "prioritize the things that just came out that I need to apply to
-# quickly, but also the best ones: NYC, best companies." One order for the
-# pushes, Discord, the alert email and OPEN_ROLES.md:
-#   1. new (this run for alerts; first seen under NEW_DAYS days for OPEN_ROLES)
-#   2. firm tier: tier-1 quant, other quant, top big tech / AI labs, the rest
-#   3. location: NYC, then Chicago / SF Bay / Seattle / Boston / London, other
-#   4. cycle: Summer 2028 first, then off-cycle terms, then no year
+# quickly, but also the best ones: NYC, best companies." 2026-12-09: "stick to
+# the top and the top of the top, aim high" (tier matters most); "I'd rather
+# not do Fall 2027 ... don't prioritize F27 unless it's amazing like Citadel;
+# I'd rather jump on Spring 2028"; "def do not prioritize international roles"
+# (programs abroad still alert, last). One order for the pushes, Discord, the
+# alert email and OPEN_ROLES.md:
+#   1. outside the US last (programs: London, Dublin, Hong Kong, Sydney...)
+#   2. new (this run for alerts; first seen under NEW_DAYS days for OPEN_ROLES)
+#   3. firm tier: tier-1 quant, other quant, top big tech / AI labs, the rest
+#   4. Fall 2027 after every other term of the same tier
+#   5. location: NYC, then Chicago / SF Bay / Seattle / Boston / London, other
+#   6. liked role types first (ML / AI engineer, trading systems, low latency,
+#      member of technical staff, forward deployed, quant, SWE)
+#   7. cycle: Summer 2028, a bare 2028, Winter / Spring 2028, Fall 2028,
+#      off-cycle with no year, Fall 2027, no year
 # Display names as _canonical_company() returns them (QUANT_FIRM_NAMES /
 # BIG_TECH_NAMES keys), so "Citadel Securities" and "janestreet" map in.
 TIER1_QUANT = ("Jane Street", "Citadel", "Hudson River Trading", "Jump Trading", "Two Sigma",
                "D. E. Shaw", "SIG", "Optiver", "IMC", "Five Rings", "Tower Research", "XTX Markets")
 TOP_TECH = ("Google", "Meta", "OpenAI", "Anthropic", "NVIDIA", "Apple", "Microsoft", "Amazon",
-            "Stripe", "Palantir", "Netflix")
+            "Stripe", "Netflix")
 _LOC_HUB_RE = re.compile(
     r"chicago|evanston|san francisco|\bsf\b|bay area|palo alto|menlo park|mountain view|sunnyvale|"
     r"santa clara|san jose|cupertino|redwood city|san mateo|foster city|berkeley|oakland|"
     r"seattle|bellevue|redmond|kirkland|boston|cambridge,? (?:ma\b|massachusetts)|somerville|london", re.I)
+# A title that names a place abroad ("QT Connect 2027 - EU/UK" sits on a New
+# York board; "LDN SEE 2027", "HKG FTTP") is abroad unless it also names the US.
+_INTL_TITLE_RE = re.compile(
+    r"\b(?:emea|eu|uk|europe|european|london|ldn|dublin|amsterdam|paris|zurich|hong kong|hkg|sydney|syd|"
+    r"singapore|sgp|apac|anz|asia|australia|tokyo|india|mumbai|shanghai)\b", re.I)
+_US_TITLE_RE = re.compile(r"\b(?:US|USA|U\.S\.)\b|(?i:\b(?:united states|new york|nyc|chicago|americas?|north america)\b)")
+_LIKED_ROLE_RE = re.compile(
+    r"\b(?:machine learning|ml|ai|artificial intelligence|llm)\s+(?:engineer|research)|"
+    r"trading systems?|low[- ]latency|member of (?:the )?technical staff|\bmts\b|forward[- ]deployed|"
+    r"\bquant|software (?:engineer|developer|development)|\bswe\b|\bsde\b", re.I)
 
 
 def firm_tier(company):
@@ -2420,6 +2666,40 @@ def firm_tier(company):
     return 2 if c in TOP_TECH else 3
 
 
+def intl_rank(job):
+    """1 when the item is outside the US: its location names no US place, or
+    its title names a place abroad and not the US. Roles are US-only already
+    (the US gate), so in practice this ranks programs abroad last."""
+    title = job.get("title") or ""
+    if _INTL_TITLE_RE.search(title) and not _US_TITLE_RE.search(title):
+        return 1
+    return 0 if _is_us_location(job.get("location")) else 1
+
+
+FALL27_UNTIL = "2027-09-01"   # before this, an undated "Fall" internship is the Fall 2027 one
+
+
+def fall27_rank(job, today=None):
+    """1 for a Fall 2027 role, low priority since 2026-12-09: a "Fall 2027"
+    term, a co-op's bare "2027" (Winter / Spring 2027 are not targets), or,
+    before FALL27_UNTIL, an off-cycle role with no year whose title says Fall
+    / Autumn and no other season."""
+    import datetime as _dt
+    term = (job.get("_term") or "").strip().lower()
+    if term in ("fall 2027", "2027"):
+        return 1
+    title = job.get("title") or ""
+    if (not term and job.get("_cycle") == "offcycle" and re.search(r"\b(?:fall|autumn)\b", title, re.I)
+            and not re.search(r"\b(?:spring|winter|summer)\b", title, re.I)):
+        return 1 if (today or _dt.date.today()) < _dt.date.fromisoformat(FALL27_UNTIL) else 0
+    return 0
+
+
+def role_rank(title):
+    """0 for the role types the user likes most, 1 otherwise."""
+    return 0 if _LIKED_ROLE_RE.search(title or "") else 1
+
+
 def loc_rank(location):
     """0 NYC anywhere in the list, 1 Chicago / SF Bay / Seattle / Boston / London, 2 other."""
     loc = location or ""
@@ -2429,24 +2709,35 @@ def loc_rank(location):
 
 
 def cycle_rank(job):
-    """0 Summer 2028, 1 a bare "2028" (usually that summer), 2 an off-cycle term
-    (Fall 2027, Winter / Spring / Fall 2028, a co-op's bare 2027), 3 off-cycle
-    wording with no year, 4 no year posted."""
+    """0 Summer 2028, 1 a bare "2028" (usually that summer), 2 Winter / Spring
+    2028, 3 Fall 2028 (or a fitting grad window with no term named), 4
+    off-cycle wording with no year, 5 Fall 2027 (a co-op's bare 2027 too),
+    6 no year posted."""
     term = (job.get("_term") or "").strip().lower()
     kind = job.get("_cycle")
     if term == "summer 2028":
         return 0
     if term == "2028":
         return 1
-    if kind == "dated":
+    if term in ("winter 2028", "spring 2028"):
         return 2
-    return 3 if kind == "offcycle" else 4
+    if term in ("fall 2027", "2027"):
+        return 5
+    if kind == "dated":
+        return 3
+    return 4 if kind == "offcycle" else 6
 
 
 def alert_priority(job, is_new=True, company=None):
-    """Sort key (lower first): new, firm tier, location, cycle. Pure."""
+    """Sort key (lower first): abroad last, new, firm tier, Fall 2027 last
+    within a tier, location, liked role type, cycle. Pure."""
     comp = company if company is not None else (job.get("company") or "")
-    return (0 if is_new else 1, firm_tier(comp), loc_rank(job.get("location")), cycle_rank(job))
+    return (intl_rank(job), 0 if is_new else 1, firm_tier(comp), fall27_rank(job),
+            loc_rank(job.get("location")), role_rank(job.get("title")), cycle_rank(job))
+
+
+# run_alerts: queue items with no ranking entry (pages, hackathons, trackers)
+PRIO_DEFAULT = (0, 0, 3, 0, 2, 1, 6)
 
 
 def _days_old(iso, today):
@@ -2508,6 +2799,8 @@ def open_roles_roles(roles, filters):
         if j.get("pagewatch") or j.get("bypass_filters"):
             continue
         comp = _canonical_company(_display_company(j))
+        if _excluded_job(j, "", filters):
+            continue
         if not _is_top_firm(comp):
             _drop("open-roles:not-top-firm", f"{comp}: {j.get('title', '')}")
             continue
@@ -2623,9 +2916,12 @@ def render_open_roles(roles, programs=None, pages=None, stamp="", since=None, to
         "Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. "
         "Auto-generated by the watcher; do not hand-edit.",
         "",
-        f"Order: **new** first (first seen under {NEW_DAYS} days ago), then tier-1 quant, other quant, "
-        "top big tech / AI labs, the rest; NYC first, then Chicago / SF Bay / Seattle / Boston / London; "
-        "Summer 2028 before off-cycle. \"Open since\" is the day the watcher first saw the role; "
+        f"Order: anything outside the US last; **new** first (first seen under {NEW_DAYS} days ago); then "
+        "tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of "
+        "the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading "
+        "systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. "
+        "Fall 2027 roles below tier-1 quant are listed here but don't push. "
+        "\"Open since\" is the day the watcher first saw the role; "
         "\"by\" means it was already open when the watcher started tracking it.",
         "",
         f"{OPEN_ROLES_STAMP}{stamp}. {len(roles)} role(s): {len(dated)} with a target term, "
@@ -3231,6 +3527,7 @@ def sweep_firm_programs(config):
               if f.get("enabled", True) and f.get("ats") in PROGRAM_ATS
               and _is_top_firm(f.get("name", ""))]
     results = _poll_boards(boards, label="programs")
+    filters = config.get("filters", {})
     out, seen_urls = [], set()
     for f, jobs in results:
         for j in jobs:
@@ -3241,7 +3538,12 @@ def sweep_firm_programs(config):
             if not u or u.lower() in seen_urls:
                 continue
             seen_urls.add(u.lower())
-            out.append({"company": j.get("company") or f.get("company") or re.sub(r"^[^:]+:\s*", "", f.get("name", "")),
+            comp = j.get("company") or f.get("company") or re.sub(r"^[^:]+:\s*", "", f.get("name", ""))
+            excl = _excluded_company(comp, filters)
+            if excl:
+                _drop(f"excluded-company:{excl}", j.get("title", ""))
+                continue
+            out.append({"company": comp,
                         "title": j.get("title", ""), "location": j.get("location", ""),
                         "url": u, "content": (j.get("content") or "")[:400],
                         "apply_url": f.get("apply_url", ""), "_board": j.get("_board") or _board_id(f)})
@@ -3550,6 +3852,8 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
     def add(kind, name, url, place, date, deadline, prize_txt, travel_txt, is_new, applied, elig, conflict, base, pipe=False):
         if applied or _NOTELIG_RE.search(elig or "") or _NOTELIG_RE.search(travel_txt or ""):
             return
+        if _excluded_company(name, filters):   # no Palantir, no defense (2026-12-09)
+            return
         why, score = [], base
         d_dead, d_ev = _days_to(deadline, today), _days_to(date, today)
         if d_dead is not None and d_dead < 0:
@@ -3591,6 +3895,10 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
         if not date and not deadline:
             score -= 22; why.append("no date posted")
         if conflict: score -= 30; why.append(f"calendar conflict: {conflict}")
+        # 2026-12-09, the user: "def do not prioritize international roles, my
+        # chances are so much lower." Firm programs abroad stay listed, ranked low.
+        if kind == "firm-program" and intl_rank({"title": name, "location": place}):
+            score -= 30; why.append("outside the US (lower odds)")
         cands.append({"kind": kind, "name": name, "url": url, "place": place, "date": date, "deadline": deadline,
                       "score": score, "why": ", ".join(why) or kind.replace("-", " "), "is_new": is_new, "d_dead": d_dead})
     for o in opps_vis:
@@ -4490,11 +4798,16 @@ JD_PREFIX = "jd::"
 JD_TTL_DAYS = 45          # re-read a live posting's JD this often
 JD_RETRY_DAYS = 3         # an unreadable JD is tried again after this
 JD_MAX_TRIES = 6          # failed runs (one try per run) before a role goes ahead unread
+JD_VERSION = 2            # 2: the digest keeps start dates, drops grad-context years (2026-12-09)
 JD_BUDGET = {"seconds": 90.0, "fetches": 150}   # per process; set from config.alerts
 _JD_TRIED = set()         # jd:: keys fetched this process: one try per run
 
 
 def _jd_digest(text, cap=1500):
+    """The cycle gate's evidence from a JD, small enough to cache: every
+    grad-window phrase, the first season+year phrase outside them, the
+    start-date phrases, and the bare years outside a graduation context
+    (JD_VERSION 2, 2026-12-09). _target_cycle reads it like the full JD."""
     body = _plain(text)[:10000]
     _, spans = _grad_windows(body)
     parts = [body[a:b].strip() for a, b in spans]
@@ -4504,7 +4817,8 @@ def _jd_digest(text, cap=1500):
     bm = _CYCLE_PHRASE_RE.search(masked)
     if bm:
         parts.append(bm.group(0))
-    parts += sorted(set(_ANY_YEAR_RE.findall(masked)))
+    parts += [masked[a:b].strip(" .;") for a, b in _start_spans(masked)]
+    parts += sorted(_term_years(masked))
     return ". ".join(parts)[:cap]
 
 
@@ -4518,12 +4832,21 @@ def _jd_digest(text, cap=1500):
 # up to two words between the verb and the degree ("a full-time", "an accredited"),
 # never "or" / "and" (those are lists: "a BS or PhD")
 _DEG_ADJ = r"(?:an?\s+|your\s+)?(?:(?!or\b|and\b)[\w-]+\s+){0,2}?"
-_DEG_VERB = r"(?:enrolled|pursuing|working\s+towards?)\s+(?:in\s+)?"
+# 2026-12-09: Voleon's "Research Intern" wants a "Current graduate student in
+# a quantitative discipline, expecting to attain a Ph.D. degree in December
+# 2027, or anytime in 2028" and got through: "expecting to attain / receive /
+# complete", "currently completing" and "graduate with" count as enrollment.
+_DEG_VERB = (r"(?:enrolled|pursuing|working\s+towards?"
+             r"|expect(?:s|ed|ing)?\s+to\s+(?:attain|receive|complete|earn|obtain|finish|graduate\s+with)"
+             r"|(?:currently\s+)?(?:completing|attaining|earning|obtaining|finishing)"
+             r"|graduat(?:e|ing)\s+with)\s+(?:in\s+)?")
 _PHD = r"\(?(?:m\.?s\.?\s*/\s*)?(?:ph\.?\s?d|doctora(?:l|te))"          # PhD, Ph.D, doctoral, (MS/PhD)
 _MS = r"(?:master[\u2019']?s|m\.?s\.?(?=\s+(?:degree|program|in)\b))"
 _PHD_REQ_RE = re.compile(
     r"\b(?:" + _DEG_VERB + _DEG_ADJ + _PHD + r"|in\s+" + _DEG_ADJ + _PHD + r"\)?\s+program"
-    r"|ph\.?\s?d\.?\s+(?:students?|candidates?)\b|doctoral\s+(?:students?|candidates?)\b)")
+    r"|ph\.?\s?d\.?\s+(?:students?|candidates?)\b|doctoral\s+(?:students?|candidates?)\b"
+    # "current graduate student ... Ph.D." in one sentence
+    r"|current(?:ly)?\s+(?:an?\s+)?graduate\s+students?\b[^.;]{0,100}?\b(?:ph\.?\s?d|doctora(?:l|te)))")
 _MS_REQ_RE = re.compile(
     r"\b(?:" + _DEG_VERB + _DEG_ADJ + _MS + r"|in\s+" + _DEG_ADJ + r"master[\u2019']?s\s+program"
     r"|master[\u2019']?s\s+(?:degree\s+)?(?:students?|candidates?)\b|m\.?s\.?\s+(?:students?|candidates?)\b)")
@@ -4574,8 +4897,27 @@ def _jd_budget_init(config):
 
 
 def _jd_pre_degree(rec):
-    """A readable jd:: record written before the degree check existed (no `deg`)."""
-    return isinstance(rec, dict) and "t" in rec and "fail" not in rec and "deg" not in rec
+    """A readable jd:: record from an older reader: written before the degree
+    check existed (no `deg`) or before JD_VERSION (its digest may lack the
+    start dates, or count a graduation year as the term). Its verdict holds
+    for the run; it is read again to settle."""
+    return (isinstance(rec, dict) and "t" in rec and "fail" not in rec
+            and ("deg" not in rec or _jd_version(rec) < JD_VERSION))
+
+
+def _jd_rank(rec):
+    """How settled a readable jd:: record is: 0 no degree verdict, 1 an older
+    JD_VERSION, 2 current. (merge_remote_alert_state keeps the higher one.)"""
+    if not (isinstance(rec, dict) and "t" in rec and "fail" not in rec and "deg" in rec):
+        return 0
+    return 2 if _jd_version(rec) >= JD_VERSION else 1
+
+
+def _jd_version(rec):
+    try:
+        return int(rec.get("v") or 1)
+    except (TypeError, ValueError):
+        return 1
 
 
 def _jd_settled(rec, today):
@@ -4589,8 +4931,8 @@ def _jd_settled(rec, today):
         return None
     if "fail" in rec:
         return rec if rec["fail"] >= JD_MAX_TRIES and age <= JD_RETRY_DAYS else None
-    if "deg" not in rec:
-        return None   # read before the degree check existed (2026-12-08): read once more
+    if "deg" not in rec or _jd_version(rec) < JD_VERSION:
+        return None   # read by an older reader (no degree check / JD_VERSION): read once more
     return rec if age <= JD_TTL_DAYS else None
 
 
@@ -4688,7 +5030,7 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
             prev = cache.get(k) if isinstance(cache.get(k), dict) else {}
             if res["status"] == "ok":
                 rec = {"d": today.isoformat(), "t": _jd_digest(res["text"]), "loc": (res["loc"] or "")[:200],
-                       "deg": _degree_only(res["text"]) or ""}
+                       "deg": _degree_only(res["text"]) or "", "v": JD_VERSION}
                 n_ok += 1
             elif "t" in prev and "fail" not in prev:
                 n_fail += 1
@@ -4698,7 +5040,7 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
                     # already use what it said (above)
                     continue
                 # a re-read failed: keep what the JD said ("gone": the degree is moot)
-                rec = dict(prev, d=today.isoformat(), deg=prev.get("deg", ""))
+                rec = dict(prev, d=today.isoformat(), deg=prev.get("deg", ""), v=JD_VERSION)
             else:
                 tries = int(prev.get("fail", 0) or 0) if "fail" in prev else 0
                 rec = {"d": today.isoformat(), "fail": JD_MAX_TRIES if res["status"] == "gone" else tries + 1}
@@ -4779,6 +5121,8 @@ def alerts_role_check(config, filters, budget=None, state=None):
         for j in jobs:
             n_raw += 1
             j.setdefault("company", _display_company(j, f.get("name", "")))
+            if _excluded_job(j, f.get("name", ""), filters):
+                continue
             if not _is_top_firm(j.get("company")):
                 continue
             if not is_relevant(j, filters):
@@ -4897,14 +5241,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             state[key]["baseline"] = True
             n_base += 1
             continue
-        # Pushes are for programs he could attend: US, Europe (IMC Launchpad,
-        # Optiver FutureFocus), or no location. Hong Kong / Sydney / India ones
-        # stay in the digest and OPEN_ROLES.md but don't buzz.
-        loc = p.get("location") or ""
-        if not (_is_us_location(loc) or EU_LOC_RE.search(loc)):
-            state[key]["held"] = "region"
-            far.append(f"{p['company']}: {p['title']} ({loc})")
-            continue
+        # 2026-12-09, the user: "Sydney/London would be sick... true to my rule I
+        # should always at least apply." Programs abroad (London, Dublin, Hong
+        # Kong, Sydney...) still push, Discord and email, but rank LAST: after
+        # every US item, so they are the first to fall into "+N more".
+        if intl_rank(p):
+            far.append(f"{p['company']}: {p['title']} ({p.get('location') or 'see post'})")
         queue.append((0, _short_alert_title(p["company"], p["title"], prefix="PROGRAM OPEN"),
                       f"{p['title']} ({p.get('location') or 'see post'}). "
                       "Early programs fill in days. Tap to open the posting and apply today.",
@@ -4915,7 +5257,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         print(f"Program alerts: {n_base} posting(s) on {len(fresh)} newly added board(s) recorded silently "
               f"(per-board baseline): {', '.join(sorted(fresh))}")
     if far:
-        print(f"Program alerts: {len(far)} new outside US/Europe listed, not pushed: " + " | ".join(far[:5]))
+        print(f"Program alerts: {len(far)} new outside the US, queued last: " + " | ".join(far[:5]))
     if progs_ok:
         _mark_boards(state, "prog", _BOARD_OK, today.isoformat())
     checked.update(programs=progs, programs_ok=progs_ok and not POLL_TIMEOUTS.get("programs"))
@@ -4932,13 +5274,17 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         # without 36 buzzes; deadline reminders still fire for them.
         if first or o.get("quiet_add") or (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done"):
             continue
+        excl = _excluded_company(o.get("name"), filters)
+        if excl:
+            _drop(f"excluded-company:{excl}", o.get("name", ""))
+            continue
         if _opp_state(o, today)[0] == "expired" or _hidden_season(o, filters):
             continue
         dl = f" Due {o['deadline']}." if o.get("deadline") else ""
         rank = 0 if o.get("pipeline") or o.get("type") in ("firm-program", "hackathon", "trading-competition") else 2
         queue.append((rank, f"NEW: {o['name'][:60]}", f"{(o.get('location') or '')[:50]}.{dl} "
                       f"{(o.get('travel') or '')[:60]}".strip(), o.get("apply_url") or o.get("url"), key))
-        prio[key] = alert_priority({"location": o.get("location")}, True, o.get("name") or "")
+        prio[key] = alert_priority({"location": o.get("location"), "title": o.get("name")}, True, o.get("name") or "")
 
     # 3. watched firm/event pages that changed (keyword fingerprints)
     pre = tuple(cfg.get("page_prefixes", ["Event:", "Program:"]))
@@ -4988,6 +5334,10 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 hk.append(("dp", h["id"], h["title"], f"{h['prize_cur']}{h['prize']:,} prizes, {h['dates']}, {'online' if h['online'] else h['location']}", h["url"]))
         first = baseline("alert::hack::")
         for src, hid, title, body, url in hk:
+            excl = _excluded_company(title, filters)
+            if excl:
+                _drop(f"excluded-company:{excl}", title)
+                continue
             key = f"alert::hack::{src}::{hid}"
             if key in state:
                 continue
@@ -5001,10 +5351,14 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     try:
         firm_re = re.compile(r"\b(jane street|citadel|hudson river|hrt|two sigma|d\.? ?e\.? shaw|sig\b|susquehanna|optiver|imc\b|"
                              r"five rings|jump trading|akuna|point72|millennium|google|deepmind|openai|anthropic|nvidia|meta\b|"
-                             r"apple|microsoft|amazon|palantir|hackathon|hack day|datathon|career fair)\b", re.I)
+                             r"apple|microsoft|amazon|hackathon|hack day|datathon|career fair)\b", re.I)
         first = baseline("alert::gtev::")
         for e in digest_local_events(config, filters):
             if not firm_re.search(f"{e['title']} {e.get('company','')}"):
+                continue
+            excl = _excluded_company(f"{e.get('company', '')} {e['title']}", filters)
+            if excl:
+                _drop(f"excluded-company:{excl}", e["title"])
                 continue
             key = f"alert::gtev::{e['id']}"
             if key in state:
@@ -5019,7 +5373,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     for o in opps:
         if (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done") or not o.get("deadline"):
             continue
-        if _hidden_season(o, filters):
+        if _hidden_season(o, filters) or _excluded_company(o.get("name"), filters):
             continue
         d = _days_to(o["deadline"], today)
         if d is None or d < 0:
@@ -5034,7 +5388,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                                   o.get("apply_url") or o.get("url"), key))
                     # A due date is the most apply-now item there is, and a DUE key
                     # fires once: lead rank 0 so it never lands in the "+N more" batch.
-                    prio[key] = (-1,) + alert_priority({"location": o.get("location")}, False, o.get("name") or "")[1:]
+                    # (abroad or not: a deadline always leads)
+                    prio[key] = (0, -1) + alert_priority({"location": o.get("location")}, False, o.get("name") or "")[2:]
                 break
 
     # 5. new top-firm / big-tech roles in the 2028 cycle, one push each.
@@ -5054,7 +5409,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             fresh = _fresh_boards(roles, state, "role", rkey)
             # a role also reported by an already-known board is not baseline material
             vouched = {rkey(j) for j in roles if not (_job_boards(j) and _job_boards(j) <= fresh)}
-            pre, n_held, n_base, n_wait = [], 0, 0, 0
+            pre, n_held, n_base, n_wait, n_f27 = [], 0, 0, 0, 0
             # 2026-12-07 role-key change (see _role_key_legacy): on each path's
             # first run with the new keys, a role already known under its old
             # key is recorded silently instead of buzzing again.
@@ -5102,6 +5457,13 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     if not (state.get(key) or {}).get("held"):
                         n_held += 1
                     state[key] = dict(rec, held="undated", **({"jd": "unread"} if j.get("_jd_unread") else {}))
+                elif fall27_rank(j) and firm_tier(_display_company(j)) != 0:
+                    # 2026-12-09, the user: "I'd rather not do Fall 2027 ... don't
+                    # prioritize F27 unless it's amazing like Citadel." Fall 2027
+                    # pushes only at tier-1 quant firms; the rest stay in
+                    # OPEN_ROLES.md (no push, Discord or email), recorded once.
+                    state[key] = dict(rec, held="fall-2027")
+                    n_f27 += 1
                 else:
                     cand.append((j, key, rec))
             cand.sort(key=lambda c: (alert_priority(c[0], True, _display_company(c[0])),
@@ -5111,6 +5473,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 comp = _display_company(j)
                 why = {"grad-window": "grad window fits May 2029", "title": "term in the title",
                        "terms": "tracker term label", "body-cycle": "term in the JD", "body-year": "year in the JD",
+                       "start-date": "start date in the JD",
                        "off-cycle-no-year": "off-cycle, no year posted",
                        "no-year": "no year posted"}.get(j.get("_cycle_why"), "target cycle")
                 queue.append((0, _short_alert_title(comp, j.get("title", ""), j.get("_term")),
@@ -5125,6 +5488,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                   + (f", {n_mig} re-keyed silently (role-key migration)" if n_mig else "")
                   + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
                   + (f", {n_held} undated held" if n_held else "")
+                  + (f", {n_f27} Fall 2027 below tier 1 listed only" if n_f27 else "")
                   + (f", {len(dropped)} dropped after JD check" if dropped else "")
                   + (f", {n_wait} waiting for their JD" if n_wait else ""))
             # Only boards whose roles THIS path processed: the sweep's own loop,
@@ -5145,7 +5509,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         _sms_alerts(state, filters, [])   # still deliver texts held overnight
         _email_alerts(state, [])          # and an email a failed send held
         return checked
-    queue.sort(key=lambda q: (q[0],) + prio.get(q[4], (0, 3, 2, 4)))
+    # abroad last of all (after every US item, whatever its urgency), then
+    # urgency, then the ranking (alert_priority)
+    def qkey(q):
+        p = prio.get(q[4], PRIO_DEFAULT)
+        return (p[0], q[0]) + p[1:]
+    queue.sort(key=qkey)
     send, rest = queue[:cap], queue[cap:]
     if rest:
         repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
@@ -5233,7 +5602,7 @@ def merge_remote_alert_state(state, remote=None):
             return 0
     n = 0
     for k, v in remote.items():
-        newer_jd = k.startswith(JD_PREFIX) and (k not in state or (_jd_pre_degree(state.get(k)) and isinstance(v, dict) and "deg" in v))
+        newer_jd = k.startswith(JD_PREFIX) and (k not in state or _jd_rank(v) > _jd_rank(state.get(k)))
         if (k.startswith(_ALERT_STATE_PREFIXES) and state.get(k) != v) or newer_jd:
             state[k] = v
             n += 1
@@ -5339,7 +5708,8 @@ def main():
             if firm.get("company"):
                 j.setdefault("company", firm["company"])
 
-        relevant = [j for j in jobs if j.get("bypass_filters") or is_relevant(j, filters)]
+        relevant = [j for j in jobs if j.get("bypass_filters")
+                    or (not _excluded_job(j, name, filters) and is_relevant(j, filters))]
         # US-only (Alex, 2026-07-22): drop clearly-non-US roles from everything
         # downstream (email, TOP_PICKS, OPEN_ROLES). Keep bypass alerts as-is.
         us_relevant = [j for j in relevant
