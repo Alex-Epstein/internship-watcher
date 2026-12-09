@@ -180,7 +180,8 @@
       "prizes": "",
       "perks": "",
       "eligibility": "",
-      "notes": "Estimate based on 2026 (Jan 23-25). Hidden: spring."
+      "notes": "Estimate based on 2026 (Jan 23-25). Hidden: spring.",
+      "conflict": "personal calendar"
     },
     {
       "id": "advent-of-code-2026",
@@ -617,14 +618,14 @@
       "apply_url": "https://luma.com/9j6zoc6n",
       "event_date": "2027-02-27",
       "deadline": null,
-      "location": "Online plus 15+ in-person hubs (named: Harvard, MIT, Stanford, NYC, London, Munich, ETH Zurich)",
+      "location": "Online plus 18 in-person hubs incl. Madrid, Paris, Milan, Munich, Berlin, Zurich, Vienna, Stockholm, Oxford, New York, Boston, Stanford",
       "format": "hybrid",
       "season": "spring",
-      "travel": "none stated; join online or at the London / Munich / Zurich hub",
+      "travel": "none needed: Madrid hub (the user is in Madrid then), or online",
       "prizes": "$30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA)",
       "perks": "top 1% of teams go to the Venture Lab ($1M+ in startup benefits); finalist pitches and awards Sat Mar 6, 2027 (virtual)",
       "eligibility": "no restriction stated; hub spots are application-only with host approval, no walk-ins",
-      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early."
+      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early. Re-checked 2026-12-09: hub list now includes Madrid."
     },
     {
       "id": "discover-citadel-us-2027",
@@ -1613,7 +1614,8 @@
       "eligibility": "Open to anyone 18+; teams up to 4.",
       "notes": "Scout find 2026-12-05: hackathonhub.eu 2027 list, confirmed on sprintd organizer page. Jan 22-24, 2027, doors 17:00 CET. Same venue runs Longevity (Mar 12), Tourism (Apr 16) and Future City (May 21) editions.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "conflict": "personal calendar"
     },
     {
       "id": "hack-winterthur-2027",
@@ -1946,6 +1948,39 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true
+    },
+    {
+      "id": "hacklytics-2027",
+      "name": "Hacklytics 2027 (Digital Bloom)",
+      "type": "datathon",
+      "url": "https://hacklytics.io/",
+      "apply_url": "https://datasciencegt.org/hackathons/hacklytics-digital-bloom",
+      "event_date": "2027-02-26",
+      "deadline": "2027-01-20",
+      "location": "Klaus Advanced Computing Building, Georgia Tech, Atlanta",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "none needed for GT students (local)",
+      "prizes": "tracks and prizes listed on the page (not captured)",
+      "perks": "free; meals and swag covered",
+      "eligibility": "not captured from page",
+      "notes": "Scout find 2026-12-09: hacklytics.io. 36-hour data science + AI hackathon run by Data Science @ GT, Feb 26-28, 2027; applications close Jan 20, 2027. The user is in Madrid that weekend, so only worth it if plans change."
+    },
+    {
+      "id": "stevens-hftc-2027",
+      "name": "Stevens High Frequency Trading Competition 2027",
+      "type": "trading-competition",
+      "url": "https://fsc.stevens.edu/hftc/",
+      "event_date": "2027-04-02",
+      "deadline": "2027-02-15",
+      "location": "SHIFT simulated exchange (no physical venue listed)",
+      "format": "online",
+      "season": "spring",
+      "travel": "none",
+      "prizes": "$4,800 pool: $1,800 / $1,200 / $900 / $600 / $300 for top 5 teams",
+      "perks": "",
+      "eligibility": "undergrad + grad students at accredited universities worldwide; teams of 1-4, cross-university OK; all members must know Python + GitHub; $250/team fee if selected",
+      "notes": "Scout find 2026-12-09: fsc.stevens.edu/hftc. Competition days Apr 2, 9, 16, 23, 30, 2027; awards May 7. Apply by Feb 15, notified Mar 3, register by Mar 8. Format inferred: page lists no venue, trading runs on the SHIFT platform; confirm before relying on remote participation. Doable from Madrid if remote."
     }
   ]
 }
