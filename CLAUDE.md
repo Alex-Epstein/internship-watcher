@@ -3,9 +3,11 @@
 **CURRENT MODE (2026-12-06): every cycle from Fall 2027 through Fall 2028.**
 Targets: Summer 2028 internships (tier-1 quant first), a Spring 2028 big-tech
 co-op, and off-cycle internships (Fall 2027, Winter/Spring 2028, Fall 2028),
-kept open but not prioritized since 2026-12-08: Spring 2028 ranks before Fall
-2027, which pushes only at tier-1 quant firms. Aim high: top firms, no
-Palantir, no defense. The user graduates May 2029 (`filters.profile`).
+kept open. Fall 2027 is wanted again (2026-12-09, revised the same day: "I'd
+rather just GET something in the fall than risk not getting summer / spring"):
+it pushes at tier-1 quant anywhere and at any other top firm in NYC / Chicago /
+California / a hub city (`fall27_pushes`). Aim high: top firms, no Palantir,
+no defense. The user graduates May 2029 (`filters.profile`).
 
 **This repo is PUBLIC (and forked).** Read the private, gitignored
 `recruiting/CLAUDE-PRIVATE-CONTEXT.md` at the start of every session: the
@@ -319,10 +321,8 @@ always at least apply". `alert_priority(job, is_new, company)` is the sort key
    other `QUANT_FIRM_NAMES` firm, 2 `TOP_TECH` (Google/DeepMind, Meta, OpenAI,
    Anthropic, NVIDIA, Apple, Microsoft, Amazon, Stripe, Netflix), 3 the rest.
    New curated opportunities get a tier from their name.
-3. **Fall 2027 last within a tier** (`fall27_rank()`: a "Fall 2027" term, a
-   co-op's bare "2027" since Winter / Spring 2027 are not targets, or before
-   `FALL27_UNTIL` (2027-09-01) an off-cycle role with no year whose title says
-   Fall / Autumn and no other season).
+3. (Removed 2026-12-09 evening: "Fall 2027 last within a tier". Fall 2027
+   now ranks after a 2028 term only through `cycle_rank`, the last key.)
 4. **location** (`loc_rank()`): 0 NYC anywhere in the list (`NYC_RE`), 1
    Chicago / SF Bay / Seattle / Boston / London (`_LOC_HUB_RE`), 2 other.
 5. **liked role types** (`role_rank()`, `_LIKED_ROLE_RE`): ML / AI engineer
@@ -333,11 +333,15 @@ always at least apply". `alert_priority(job, is_new, company)` is the sort key
    4 off-cycle wording with no year, 5 Fall 2027 (a co-op's "2027" too),
    6 no year.
 
-**Fall 2027 pushes only at tier-1 quant (2026-12-09).** In `run_alerts` a
-Fall 2027 role (`fall27_rank`) at a firm below tier 0 is recorded
-`held: "fall-2027"` and never pushed, sent to Discord or emailed; it stays in
-OPEN_ROLES.md (tested). Citadel / Jane Street / HRT... Fall 2027 roles still
-push.
+**Fall 2027 pushes (2026-12-09, revised).** A Fall 2027 role (`fall27_rank`:
+a "Fall 2027" term, a co-op's bare "2027", or before `FALL27_UNTIL` an
+off-cycle role with no year whose title says Fall only) pushes when
+`fall27_pushes()`: tier-1 quant anywhere, any other top firm in NYC, a
+`_LOC_HUB_RE` city (Chicago, SF Bay, Seattle, Boston) or California
+(`_F27_LOC_RE`), or a blank location. The rest are recorded
+`held: "fall-2027", f27v: F27_RULE` and stay in OPEN_ROLES.md only. A record
+held under an older rule (no or older `f27v`) is decided again once, so the
+morning's tier-1-only holds pushed when the rule widened (tested).
 
 `run_alerts` sorts on abroad-last first (an item abroad goes after every US
 item, whatever its urgency), then the urgency rank (0 urgent, 1 high, 2),
@@ -521,8 +525,9 @@ every 2 days; anything it adds gets texted on the next hourly run.
   national labs, REUs / research programs. **No Palantir and no defense
   (2026-12-09)**: "Morally and on my resume, I don't want to do Palantir, and
   I almost definitely don't want defense." See Filtering 0.
-  **Fall 2027 is low priority** and **programs abroad rank last** (see "What
-  the user sees first").
+  **Fall 2027 is wanted again at big names** (revised 2026-12-09) and
+  **programs abroad rank last** (see "What the user sees first"). Allocation:
+  about 75% top quant, 20% top big tech, 5% anything else.
   **2026-12-08:** anything technical, off-cycle especially; NOT investment or
   finance-business roles, no PhD-only or Master's-only roles (Filtering 1a, 3b).
 - **Fall 2027 through Fall 2028 only (see CURRENT MODE). US-only** (2026-07-22): non-US roles are dropped from the email,

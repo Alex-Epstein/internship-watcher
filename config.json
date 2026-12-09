@@ -885,7 +885,8 @@
         "apply"
       ],
       "digest": false,
-      "note_gov": "Off 2026-12-05 (the user's call: no govt for now). Set digest true to bring back."
+      "enabled": false,
+      "note_gov": "Off 2026-12-05 (the user's call: no govt for now); fully disabled 2026-12-09 (the user: no Sandia)."
     },
     {
       "name": "Lab: LLNL Data Science Institute",

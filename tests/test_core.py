@@ -1437,9 +1437,9 @@ def test_alert_priority_orders_new_then_tier_then_location_then_cycle():
         (j("Citadel", "Miami, FL", "Summer 2028"), True),
     ]
     order = [x["title"] for x, new in sorted(items, key=lambda t: w.alert_priority(t[0], t[1]))]
-    # tier first; within a tier Fall 2027 goes after every other term (2026-12-09), then location
-    assert order == ["Citadel New York, NY Summer 2028", "Citadel Chicago, IL Summer 2028", "Citadel Miami, FL Summer 2028",
-                     "Citadel New York, NY Fall 2027", "DRW Chicago, IL Summer 2028", "Google New York, NY Summer 2028",
+    # tier first, then location; Fall 2027 only sinks behind a 2028 term in the same city (2026-12-09, revised)
+    assert order == ["Citadel New York, NY Summer 2028", "Citadel New York, NY Fall 2027", "Citadel Chicago, IL Summer 2028",
+                     "Citadel Miami, FL Summer 2028", "DRW Chicago, IL Summer 2028", "Google New York, NY Summer 2028",
                      "Acme Austin, TX Summer 2028", "Jane Street New York, NY Summer 2028"]
 
 
@@ -1460,8 +1460,8 @@ def test_run_alerts_pushes_emails_and_discord_follow_the_priority(monkeypatch):
              role(6, "Citadel", "SWE Intern, Summer 2028", "Chicago, IL")]
     w.run_alerts(cfg, FILTERS, state, roles=roles)
     links, _ = _email_links(emails[0])
-    # Jane Street's Fall 2027 NYC role now ranks after Citadel's Summer 2028 Chicago one (2026-12-09)
-    want = ["https://example.com/5", "https://example.com/6", "https://example.com/4",
+    # Jane Street's Fall 2027 NYC role ranks before Citadel's Summer 2028 Chicago one (NYC first; 2026-12-09, revised)
+    want = ["https://example.com/5", "https://example.com/4", "https://example.com/6",
             "https://example.com/3", "https://example.com/2", "https://example.com/1"]
     assert links[:-1] == want                                       # email: best first
     assert emails[0]["Subject"].startswith("[Watcher] OPEN: Jane Street Quant Trader Intern, Summer 2028")
@@ -1692,29 +1692,43 @@ def test_excluded_programs_and_opportunities_never_push(monkeypatch):
     assert [t for t, _ in pushed] == ["NEW: Zeta Quant Challenge"] and "alert::due1::p1" not in state
 
 
-def test_fall_2027_pushes_only_at_tier1_quant_but_stays_listed(monkeypatch):
+def test_fall_2027_pushes_at_tier1_anywhere_and_top_firms_in_hub_cities(monkeypatch):
     pushed, emails = _alert_env(monkeypatch)
     sent_discord = []
     monkeypatch.setattr(w, "_discord_alerts", lambda send, rest=(): sent_discord.extend(it[1] for it in list(send) + list(rest)))
     state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
-    role = lambda n, comp, title, term: {"title": title, "company": comp, "location": "New York, NY", "content": "x",  # noqa: E731
-                                         "url": f"https://example.com/{n}", "_cycle": "dated", "_term": term}
-    roles = [role(1, "Citadel", "Quant Research Intern, Fall 2027", "Fall 2027"),            # tier 1: pushes
-             role(2, "Amazon", "Software Engineer Intern", "Fall 2027"),                     # listed only
-             role(3, "DRW", "Quant Trader Co-op", "2027"),                                   # bare 2027 co-op: listed only
-             role(4, "Stripe", "Software Engineer Intern, Spring 2028", "Spring 2028")]      # pushes
+    role = lambda n, comp, title, term, loc="New York, NY": {  # noqa: E731
+        "title": title, "company": comp, "location": loc, "content": "x",
+        "url": f"https://example.com/{n}", "_cycle": "dated", "_term": term}
+    roles = [role(1, "Citadel", "Quant Research Intern, Fall 2027", "Fall 2027", "Miami, FL"),   # tier 1 anywhere: pushes
+             role(2, "Amazon", "Software Engineer Intern", "Fall 2027", "Seattle, WA"),          # big tech, hub: pushes
+             role(3, "DRW", "Quant Trader Co-op", "2027", "Chicago, IL"),                        # other quant, Chicago: pushes
+             role(4, "Stripe", "Software Engineer Intern, Spring 2028", "Spring 2028"),          # pushes
+             role(5, "Amazon", "SDE Intern", "Fall 2027", "Des Moines, IA"),                     # bad city: listed only
+             role(6, "Google", "SWE Intern", "Fall 2027", "Irvine, CA")]                         # California: pushes
     w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state, roles=roles)
-    assert sorted(u for _, u in pushed) == ["https://example.com/1", "https://example.com/4"]
-    assert len(sent_discord) == 2 and len(emails) == 1 and len(_email_links(emails[0])[0]) == 3   # 2 roles + OPEN_ROLES
-    assert state["alert::role::example.com/2"]["held"] == "fall-2027" and state["alert::role::example.com/3"]["held"] == "fall-2027"
+    assert sorted(u for _, u in pushed) == [f"https://example.com/{n}" for n in (1, 2, 3, 4, 6)]
+    assert len(sent_discord) == 5 and len(emails) == 1
+    assert state["alert::role::example.com/5"]["held"] == "fall-2027" and state["alert::role::example.com/5"]["f27v"] == w.F27_RULE
     w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state, roles=roles)   # recorded: never later
-    assert len(pushed) == 2
+    assert len(pushed) == 5
     md = w.render_open_roles(w.open_roles_roles(roles, FILTERS), since={}, today=dt.date.today())
-    assert "example.com/2)" in md and "example.com/3)" in md                  # still in OPEN_ROLES.md
-    # Spring 2028 above Fall 2027 at the same firm, whatever the city
+    assert "example.com/5)" in md                                              # still in OPEN_ROLES.md
+    # a role held under the old rule (no f27v) is decided again, once
+    state2 = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"},
+              "alert::role::example.com/2": {"title": "Amazon: SWE", "url": "https://example.com/2", "seen": "2026-12-09",
+                                             "held": "fall-2027"}}
+    pushed.clear()
+    w.run_alerts({"alerts": {"max_per_run": 6}, "firms": []}, FILTERS, state2, roles=[roles[1]])
+    assert [u for _, u in pushed] == ["https://example.com/2"] and "held" not in state2["alert::role::example.com/2"]
+    # Fall 2027 no longer sinks within a tier: an NYC Fall 2027 role beats a Miami Spring 2028 one
     sp = {"company": "Citadel", "title": "SWE Intern", "location": "Miami, FL", "_cycle": "dated", "_term": "Spring 2028"}
     fa = dict(sp, location="New York, NY", _term="Fall 2027")
-    assert w.alert_priority(sp) < w.alert_priority(fa)
+    assert w.alert_priority(fa) < w.alert_priority(sp)
+    assert w.alert_priority(dict(sp, location="New York, NY")) < w.alert_priority(fa)       # same city: 2028 first
+    assert not w.fall27_pushes({"company": "Amazon", "location": "Des Moines, IA"})
+    assert w.fall27_pushes({"company": "Jane Street", "location": "Des Moines, IA"})
+    assert w.fall27_pushes({"company": "Meta", "location": ""})
 
 
 def test_programs_abroad_alert_last_and_batch_never_drop(monkeypatch):

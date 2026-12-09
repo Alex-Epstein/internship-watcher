@@ -2684,7 +2684,7 @@ FALL27_UNTIL = "2027-09-01"   # before this, an undated "Fall" internship is the
 
 
 def fall27_rank(job, today=None):
-    """1 for a Fall 2027 role, low priority since 2026-12-09: a "Fall 2027"
+    """1 for a Fall 2027 role (it pushes only where fall27_pushes says): a "Fall 2027"
     term, a co-op's bare "2027" (Winter / Spring 2027 are not targets), or,
     before FALL27_UNTIL, an off-cycle role with no year whose title says Fall
     / Autumn and no other season."""
@@ -2697,6 +2697,28 @@ def fall27_rank(job, today=None):
             and not re.search(r"\b(?:spring|winter|summer)\b", title, re.I)):
         return 1 if (today or _dt.date.today()) < _dt.date.fromisoformat(FALL27_UNTIL) else 0
     return 0
+
+
+# Fall 2027 roles push (2026-12-09, revised): tier-1 quant anywhere; any other
+# top firm when the role is in NYC, Chicago, California or another hub city
+# (Seattle, Boston), or the location is blank. The user: "I would def take a
+# tier 2-3 quant or amazing big tech one for fall ... don't let ANYTHING slip
+# under the radar unless it's REALLY bad like ... bad pay in Iowa."
+_F27_LOC_RE = re.compile(
+    r"california|,\s*CA\b|los angeles|santa monica|culver city|el segundo|pasadena|irvine|san diego|la jolla",
+    re.I)
+F27_RULE = 2   # bump when the Fall 2027 push rule changes: held records are decided again
+
+
+def fall27_pushes(job, company=None):
+    """True when a Fall 2027 role should push (see _F27_LOC_RE). Pure."""
+    comp = company if company is not None else (job.get("company") or "")
+    if firm_tier(comp) == 0:
+        return True
+    loc = (job.get("location") or "").strip()
+    if not loc or loc.lower() in ("n/a", "tbd", "multiple locations", "various"):
+        return True
+    return bool(NYC_RE.search(loc) or _LOC_HUB_RE.search(loc) or _F27_LOC_RE.search(loc))
 
 
 def role_rank(title):
@@ -2733,15 +2755,17 @@ def cycle_rank(job):
 
 
 def alert_priority(job, is_new=True, company=None):
-    """Sort key (lower first): abroad last, new, firm tier, Fall 2027 last
-    within a tier, location, liked role type, cycle. Pure."""
+    """Sort key (lower first): abroad last, new, firm tier, location, liked
+    role type, cycle. Pure. Fall 2027 no longer drops within a tier (it did
+    2026-12-09 morning only; the user changed his mind the same day): it ranks
+    after the 2028 terms only through cycle_rank."""
     comp = company if company is not None else (job.get("company") or "")
-    return (intl_rank(job), 0 if is_new else 1, firm_tier(comp), fall27_rank(job),
+    return (intl_rank(job), 0 if is_new else 1, firm_tier(comp),
             loc_rank(job.get("location")), role_rank(job.get("title")), cycle_rank(job))
 
 
 # run_alerts: queue items with no ranking entry (pages, hackathons, trackers)
-PRIO_DEFAULT = (0, 0, 3, 0, 2, 1, 6)
+PRIO_DEFAULT = (0, 0, 3, 2, 1, 6)
 
 
 def _days_old(iso, today):
@@ -5436,6 +5460,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     # (the JD is retried every JD_RETRY_DAYS); anything else is final
                     if isinstance(prev, dict) and prev.get("held") and prev.get("jd") == "unread":
                         pre.append((j, key, {k: v for k, v in prev.items() if k not in ("held", "jd")}))
+                    # held under an older Fall 2027 rule: decide again under the current one
+                    elif isinstance(prev, dict) and prev.get("held") == "fall-2027" and prev.get("f27v") != F27_RULE:
+                        pre.append((j, key, {k: v for k, v in prev.items() if k not in ("held", "f27v")}))
                     continue
                 rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
                 if migrating and f"alert::role::{_role_key_legacy(j)}" in state:
@@ -5464,12 +5491,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     if not (state.get(key) or {}).get("held"):
                         n_held += 1
                     state[key] = dict(rec, held="undated", **({"jd": "unread"} if j.get("_jd_unread") else {}))
-                elif fall27_rank(j) and firm_tier(_display_company(j)) != 0:
-                    # 2026-12-09, the user: "I'd rather not do Fall 2027 ... don't
-                    # prioritize F27 unless it's amazing like Citadel." Fall 2027
-                    # pushes only at tier-1 quant firms; the rest stay in
-                    # OPEN_ROLES.md (no push, Discord or email), recorded once.
-                    state[key] = dict(rec, held="fall-2027")
+                elif fall27_rank(j) and not fall27_pushes(j, _display_company(j)):
+                    # Fall 2027 pushes at tier-1 quant anywhere and at any other
+                    # top firm in NYC / Chicago / California / a hub city
+                    # (fall27_pushes, 2026-12-09). The rest stay in OPEN_ROLES.md
+                    # (no push, Discord or email), recorded once per rule version.
+                    state[key] = dict(rec, held="fall-2027", f27v=F27_RULE)
                     n_f27 += 1
                 else:
                     cand.append((j, key, rec))
@@ -5495,7 +5522,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                   + (f", {n_mig} re-keyed silently (role-key migration)" if n_mig else "")
                   + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
                   + (f", {n_held} undated held" if n_held else "")
-                  + (f", {n_f27} Fall 2027 below tier 1 listed only" if n_f27 else "")
+                  + (f", {n_f27} Fall 2027 outside the hub cities listed only" if n_f27 else "")
                   + (f", {len(dropped)} dropped after JD check" if dropped else "")
                   + (f", {n_wait} waiting for their JD" if n_wait else ""))
             # Only boards whose roles THIS path processed: the sweep's own loop,
