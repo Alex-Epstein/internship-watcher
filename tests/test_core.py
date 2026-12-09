@@ -72,7 +72,11 @@ def test_cycle_drw_trap_grad_window_beats_summer_2028_label():
 
 def test_cycle_offcycle_survives_a_short_grad_window():
     drw = "graduating between december 2027 and august 2028"
-    assert _cyc("Quantitative Research Intern", drw, terms="winter 2028 spring 2028 summer 2028") == "dated"
+    # tracker labels alone don't rescue it (2026-12-09: DRW QR tagged Winter / Spring / Summer 2028)
+    assert _cyc("Quantitative Research Intern", drw, terms="winter 2028 spring 2028 summer 2028") is None
+    assert _cyc("Quantitative Research Intern", drw, terms="fall 2027, summer 2028") is None
+    # the JD's own off-cycle term phrase still does
+    assert _cyc("Quantitative Research Intern", "our winter 2028 off-cycle program. " + drw) == "dated"
     assert _cyc("Off-Cycle Quant Research Intern", drw) == "offcycle"
     assert _cyc("Quant Trader Intern, Fall 2027", drw) == "dated"
 
@@ -679,6 +683,14 @@ def test_us_gate_catches_latam_balkans_africa():
     assert not any(w._is_us_location(x) for x in ["Belgrade, Serbia", "Santiago, Chile", "Medellín, Colombia",
                                                   "Lima, Peru", "Lagos, Nigeria", "Abu Dhabi"])
     assert all(w._is_us_location(x) for x in ["Lima, Ohio", "Athens, GA", "Panama City, FL", "Chicago, IL"])
+
+
+def test_us_gate_state_codes_need_capitals_and_position():
+    # WorldQuant "Beijing OR Shanghai" passed as Oregon before 2026-12-09
+    assert not any(w._is_us_location(x) for x in ["Beijing OR Shanghai", "Shanghai or Beijing", "London or Paris",
+                                                  "Hong Kong, China; Singapore"])
+    assert all(w._is_us_location(x) for x in ["Portland, OR", "Portland OR", "Denver, CO; London", "Toronto, ON; Austin, TX",
+                                              "Lima, OH 45801", "Shanghai; Seattle, WA", "London, UK | New York, NY"])
 
 
 def test_fetch_oracle_hcm_pages(monkeypatch):

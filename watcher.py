@@ -2332,8 +2332,12 @@ def _target_cycle(job, filters):
             start_term = label(*pick)
     # b) the graduation window. A closed window around May 2029 is decisive.
     #    One that ends by Aug 2028 drops the role (the DRW trap) ONLY when
-    #    nothing about it is off-cycle; otherwise / when unsure: keep + log.
-    offc = offc_title or bool(_OFFCYCLE_RE.search(terms)) or (body_season in ("fall", "winter", "spring"))
+    #    neither the title nor the JD's own first term phrase is off-cycle;
+    #    otherwise / when unsure: keep + log. A tracker's term labels don't
+    #    count here (gotcha #13, 2026-12-09): DRW's QR intern, one posting
+    #    "graduating between December 2027 and August 2028", was kept because
+    #    a tracker also tagged it Winter / Spring 2028.
+    offc = offc_title or (body_season in ("fall", "winter", "spring"))
     if wins:
         fits = [(a, b) for a, b in wins if a <= grad <= b]
         if any(a != (0, 0) and b != (9999, 12) for a, b in fits):
@@ -3096,7 +3100,10 @@ US_LOC_RE = re.compile(
     r"washington|arlington|mclean|reston|chantilly|bethesda|d\.c\.|"
     r"atlanta|denver|boulder|stamford|greenwich|"
     r"united states|\busa\b|u\.s\.|remote - us|remote us|us remote|remote, us|"
-    r"\b(ny|ca|ma|il|tx|wa|fl|pa|va|md|ga|co|ct|nj|az|nc|oh|mi|mn|or|nm|dc)\b",
+    # A state code counts only in capitals after a comma or space and not
+    # followed by another capitalized word: "Beijing OR Shanghai" (WorldQuant,
+    # 2026-12-09) read "OR" as Oregon under the old case-blind match.
+    r"(?-i:(?:,\s*|\s)(?:NY|CA|MA|IL|TX|WA|FL|PA|VA|MD|GA|CO|CT|NJ|AZ|NC|OH|MI|MN|OR|NM|DC)\b(?!\s+[A-Z][a-z]))",
     re.I,
 )
 

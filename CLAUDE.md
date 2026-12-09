@@ -64,8 +64,11 @@ b. **The graduation window.** `_grad_windows()` parses "graduating between
    December 2027 and August 2028", "graduate by August 2028", "graduating
    Winter 2028 - Spring 2029", "class of 2029". A closed window containing May
    2029 → dated. A window ending by Aug 2028 drops the role ONLY when nothing
-   about it is off-cycle (title, tracker terms, or the JD's first term phrase);
-   any other miss is unsure → kept and logged. Open-ended windows ("2027 or
+   about it is off-cycle (title, or the JD's first term phrase; since
+   2026-12-09 a tracker's term labels no longer count: DRW's QR intern,
+   "graduating between December 2027 and August 2028", stayed listed because
+   a tracker also tagged it Winter / Spring 2028); any other miss is unsure →
+   kept and logged. Open-ended windows ("2027 or
    later") decide nothing. Date-first wording counts too (`_GRAD_REV_RE`:
    Amazon's "with Winter 2027 graduation dates"); before 2026-12-08 that
    "Winter 2027" was read as the role's own off-cycle term. So does "degree
@@ -687,7 +690,10 @@ Read the Actions log to see which sources actually resolved.
    "current graduate student ... Ph.D." in one sentence counts (tested).
 4. **Cycle check** — see gotcha #1 below
 5. **US-only gate** (`_is_us_location`) — clearly-non-US roles are dropped after the
-   relevance check; empty/ambiguous locations are kept (never silent-drop a US role)
+   relevance check; empty/ambiguous locations are kept (never silent-drop a US role).
+   A state code counts as US only in capitals after a comma or space and not
+   followed by another capitalized word (2026-12-09: WorldQuant "Beijing OR
+   Shanghai" passed as Oregon).
 6. `clearance_keywords` — still computed by `is_clearance()` for the run log, but no
    longer creates an email section (see "Who this is for")
 
