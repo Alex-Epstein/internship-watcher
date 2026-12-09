@@ -6403,6 +6403,75 @@
       "note": "2026-12-09: the 2026 program took applications throughout February 2026; expect February 2027. The campus Eightfold board is polled too."
     },
     {
+      "name": "Program: Jane Street Preview",
+      "ats": "pagewatch",
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/preview/",
+      "watch_keywords": [
+        "apply",
+        "applications",
+        "2027",
+        "deadline",
+        "session"
+      ],
+      "digest": true,
+      "note": "2026-12-09: day-long program for students at any stage. Only a notify-me form on the page; pushes when dates or an apply link appear."
+    },
+    {
+      "name": "Program: Jane Street IN FOCUS",
+      "ats": "pagewatch",
+      "url": "https://www.janestreet.com/join-jane-street/programs-and-events/in-focus/",
+      "watch_keywords": [
+        "apply",
+        "applications",
+        "2027",
+        "deadline",
+        "re-open"
+      ],
+      "digest": true,
+      "note": "2026-12-09: page says dates are moving to May 2027 and applications will re-open later."
+    },
+    {
+      "name": "Fellowship: f(Lux) Fellowship (Lux Capital)",
+      "ats": "pagewatch",
+      "url": "https://www.luxcapital.com/fellowship",
+      "watch_keywords": [
+        "2027",
+        "applications due",
+        "apply",
+        "deadline"
+      ],
+      "digest": true,
+      "note": "2026-12-09: page still shows the 2026 edition (undergrad grants, applications due June 13, 2026, New York kick-off in late July). Watches for the 2027 edition."
+    },
+    {
+      "name": "Program: Cursor Campus Leads",
+      "ats": "pagewatch",
+      "url": "https://cursor.com/campus-leads",
+      "watch_keywords": [
+        "apply",
+        "applications",
+        "january",
+        "deadline",
+        "open"
+      ],
+      "digest": true,
+      "note": "2026-12-09: page says applications will open again in January."
+    },
+    {
+      "name": "Program: Claude Builder Club (campus)",
+      "ats": "pagewatch",
+      "url": "https://claude.com/programs/campus",
+      "watch_keywords": [
+        "apply",
+        "applications open",
+        "2027",
+        "closed",
+        "deadline"
+      ],
+      "digest": true,
+      "note": "2026-12-09: closed for Fall 2026; this cycle's applications ran September 1 to 12."
+    },
+    {
       "name": "Quant: Wolverine Trading",
       "ats": "pinpoint",
       "token": "wolve",
