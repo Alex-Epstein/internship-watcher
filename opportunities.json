@@ -1783,7 +1783,8 @@
       "notes": "Program hunt 2026-12-09: bridgewater.com says Hackathon 'Coming Soon', apps open Feb 2027, event April 2027. The Greenhouse posting is an early-interest form and shows last year's details for reference. Tied to the Investment Associate internship track, not a software role.",
       "pipeline": true,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed"
     },
     {
       "id": "apple-swift-student-challenge-2027",
