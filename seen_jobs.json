@@ -14490,7 +14490,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-08"
+    "at": "2026-12-09"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -16191,9 +16191,10 @@
       "workable:tibra",
       "workable:trexquant",
       "workable:universa",
+      "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-08"
+    "at": "2026-12-09"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -17595,7 +17596,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-08"
+    "at": "2026-12-09"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
@@ -18314,5 +18315,206 @@
     "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
     "seen": "2026-12-09",
     "held": "undated"
+  },
+  "alertpw::https://www.gresearch.com/spring-into-quant-finance/": {
+    "h": "ece535a6fdb79961",
+    "sent": "",
+    "title": "Program: G-Research Spring into Quant Finance (London)"
+  },
+  "alertpw::https://www.twosigma.com/new-seekers-summit/": {
+    "h": "97a5e41b45ddd2b2",
+    "sent": "",
+    "title": "Program: Two Sigma New Seekers Summit"
+  },
+  "alertpw::https://www.mlp.com/life-at-millennium/inside-meet-millennium/": {
+    "h": "a6b220cce5b00d2f",
+    "sent": "",
+    "title": "Program: Meet Millennium"
+  },
+  "jd::amazon:10604778": {
+    "d": "2026-12-09",
+    "t": "2027",
+    "loc": "North Reading, Massachusetts, USA",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10565667": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. winter 2027 (start. fall 2027 (start. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10609992": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – december 2030. start dates for our internships in this posting include the following periods: 1. winter (starts january/february 2027) 2. summer (starts may/june 2027) 3. fall (starts august/september 2027) key job responsibilities as a front-end engineer intern, you will/may: • deliver software components and improvements to software features with your team’s software. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7818540": {
+    "d": "2026-12-09",
+    "t": "graduating between december 2027 and august 2028",
+    "loc": "Chicago, New York City",
+    "deg": "",
+    "v": 2
+  },
+  "jd::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
+    "d": "2026-12-09",
+    "fail": 1
+  },
+  "jd::amazon:10529525": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "North Reading, Massachusetts, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10553907": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – december 2030. start dates for our internships in this posting include the following periods: 1. winter (starts january/february 2027) 2. summer (starts may/june 2027) 3. fall (starts august/september 2027) do you love building data pipelines. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10567914": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. winter 2027 (start. fall 2027 (start. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10552937": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. winter 2027 (start. fall 2027 (start. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10617199": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "San Jose, San Jose, CRI",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10587999": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. winter 2027 (start. fall 2027 (start. 2027",
+    "loc": "Redmond, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:5242196007": {
+    "d": "2026-12-09",
+    "t": "2026",
+    "loc": "Chicago Office",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7848317": {
+    "d": "2026-12-09",
+    "t": "fall 2026. 2026",
+    "loc": "San Francisco, CA",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::greenhouse:4744402005": {
+    "d": "2026-12-09",
+    "t": "2026",
+    "loc": "United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10593521": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. fall 2027 (start. 2027",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:8498547002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York, New York, United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10564601": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Seattle, Washington, USA",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10593872": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Cupertino, California, USA",
+    "deg": "masters",
+    "v": 2
+  },
+  "jd::greenhouse:8631973002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York, New York, United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10564602": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Seattle, Washington, USA",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/voleon/57f1b666-2f4b-4bad-aac0-fa42a1c8fdf6": {
+    "d": "2026-12-09",
+    "t": "graduate in 2028. summer 2027. can start in summer 2027. responsibilities - designing complex systems. 2027",
+    "loc": "Berkeley, CA; New York City, NY",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10571374": {
+    "d": "2026-12-09",
+    "t": "conferral date between october 2027 – september 2029. summer 2027. fall 2027 (start. 2027",
+    "loc": "Redmond, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10556927": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Seattle, Washington, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/sierra/ef896ee9-e903-4a1f-84c2-537373cb9081": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "San Francisco, CA",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10564599": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/voleon/e182a100-56cb-4949-9f33-3c26786b41d9": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Berkeley, CA; New York City, NY",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10552930": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "Seattle, Washington, USA",
+    "deg": "phd",
+    "v": 2
   }
 }
