@@ -3,7 +3,9 @@
 **CURRENT MODE (2026-12-06): every cycle from Fall 2027 through Fall 2028.**
 Targets: Summer 2028 internships (tier-1 quant first), a Spring 2028 big-tech
 co-op, and off-cycle internships (Fall 2027, Winter/Spring 2028, Fall 2028),
-which are a top strategy. The user graduates May 2029 (`filters.profile`).
+kept open but not prioritized since 2026-12-08: Spring 2028 ranks before Fall
+2027, which pushes only at tier-1 quant firms. Aim high: top firms, no
+Palantir, no defense. The user graduates May 2029 (`filters.profile`).
 
 **This repo is PUBLIC (and forked).** Read the private, gitignored
 `recruiting/CLAUDE-PRIVATE-CONTEXT.md` at the start of every session: the
