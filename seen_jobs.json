@@ -18361,7 +18361,7 @@
   },
   "jd::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
     "d": "2026-12-09",
-    "fail": 1
+    "fail": 2
   },
   "jd::amazon:10529525": {
     "d": "2026-12-09",
@@ -18516,5 +18516,306 @@
     "loc": "Seattle, Washington, USA",
     "deg": "phd",
     "v": 2
+  },
+  "jd::amazon:10587087": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "North Reading, Massachusetts, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:8384490002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York, New York, United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:5151581007": {
+    "d": "2026-12-09",
+    "t": "graduation date between december 2027 and spring 2028",
+    "loc": "Chicago, Illinois, United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7668776": {
+    "d": "2026-12-09",
+    "t": "graduation date between december 2027 and june 2028",
+    "loc": "Chicago, Illinois",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:243853": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "London, Paris, New York, Singapore, Hong Kong",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:5827302002": {
+    "d": "2026-12-09",
+    "t": "2027",
+    "loc": "New York",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:8018862002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:5151569007": {
+    "d": "2026-12-09",
+    "t": "graduation date between december 2027 and spring 2028",
+    "loc": "Chicago, Illinois, United States",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10619681": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621264": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9": {
+    "d": "2026-12-09",
+    "t": "graduating december 2027 or later",
+    "loc": "New York, NY (HQ)",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7609197002": {
+    "d": "2026-12-09",
+    "t": "summer 2027. 2027",
+    "loc": "New York",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621263": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7297667002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York, Seattle",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10622151": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8": {
+    "d": "2026-12-09",
+    "t": "graduating december 2027 or later",
+    "loc": "New York, NY (HQ)",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74": {
+    "d": "2026-12-09",
+    "t": "graduating december 2027 or later",
+    "loc": "New York, NY (HQ)",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10622150": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621265": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10622153": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7586061002": {
+    "d": "2026-12-09",
+    "t": "fall 2026. 2026. 2027",
+    "loc": "New York",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10622148": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956": {
+    "d": "2026-12-09",
+    "t": "graduation date between dec 2027 - 2029",
+    "loc": "New York, NY (HQ)",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10622149": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621262": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621266": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10621267": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10622152": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04": {
+    "d": "2026-12-09",
+    "t": "graduating december 2027 or later",
+    "loc": "New York, NY (HQ)",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7297666002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York",
+    "deg": "",
+    "v": 2
+  },
+  "jd::amazon:10594714": {
+    "d": "2026-12-09",
+    "t": "graduation date between december 2027 and june 2028. summer 2027. 2027",
+    "loc": "Arlington, Virginia, USA",
+    "deg": "",
+    "v": 2
+  },
+  "jd::greenhouse:7302611002": {
+    "d": "2026-12-09",
+    "t": "",
+    "loc": "New York",
+    "deg": "phd",
+    "v": 2
+  },
+  "jd::amazon:10622155": {
+    "d": "2026-12-09",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "alert::opp::seven-research-spring-camp-2027": {
+    "title": "Seven Research Spring Camp 2027 (undergrad quant research program, NYC)",
+    "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/5013551008"
+  },
+  "alert::opp::jane-street-preview": {
+    "title": "Jane Street Preview (day-long program, sign up for session notices)",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/preview/",
+    "emailed": "2026-12-09"
+  },
+  "alert::opp::bridgewater-hackathon-immersion-2027": {
+    "title": "Bridgewater Hackathon Immersion 2027 (sophomores, NYC)",
+    "url": "https://www.bridgewater.com/working-at-bridgewater"
+  },
+  "alert::opp::apple-swift-student-challenge-2027": {
+    "title": "Apple Swift Student Challenge 2027",
+    "url": "https://developer.apple.com/swift-student-challenge/"
+  },
+  "alert::opp::bluedot-technical-ai-safety-jan-2027": {
+    "title": "BlueDot Technical AI Safety course (free, online, Jan 2027 cohorts)",
+    "url": "https://bluedot.org/courses/technical-ai-safety"
+  },
+  "alert::opp::mlh-fellowship-spring-2027": {
+    "title": "MLH Fellowship Spring 2027 (remote, 12 weeks)",
+    "url": "https://fellowship.mlh.com/programs/software-engineering"
+  },
+  "alert::opp::pear-prime-2027": {
+    "title": "Pear Prime 2027 (Pear VC talent network for CS students)",
+    "url": "https://pear.vc/pear-prime-2027/"
+  },
+  "alert::opp::cursor-campus-leads-2027": {
+    "title": "Cursor Campus Leads (applications reopen January 2027)",
+    "url": "https://cursor.com/campus-leads"
+  },
+  "alert::opp::claude-builder-club-2027": {
+    "title": "Claude Builder Club campus lead (Anthropic, applications Sep 2027)",
+    "url": "https://claude.com/programs/campus"
+  },
+  "alert::opp::dorm-room-fund-partner": {
+    "title": "Dorm Room Fund student partner (rolling)",
+    "url": "https://www.dormroomfund.com/join"
+  },
+  "alert::opp::gt-virtual-career-fair-spring-2027": {
+    "title": "Georgia Tech All-Majors Virtual Career Fair (Spring 2027)",
+    "url": "https://careerfair.gatech.edu/frm_display/career-fair-list/"
+  },
+  "alertpw::https://www.janestreet.com/join-jane-street/programs-and-events/preview/": {
+    "h": "3f3af1ecebbd1410",
+    "sent": "",
+    "title": "Program: Jane Street Preview"
+  },
+  "alertpw::https://www.janestreet.com/join-jane-street/programs-and-events/in-focus/": {
+    "h": "07be1c379737e526",
+    "sent": "",
+    "title": "Program: Jane Street IN FOCUS"
+  },
+  "alertpw::https://cursor.com/campus-leads": {
+    "h": "48931aa949291d81",
+    "sent": "",
+    "title": "Program: Cursor Campus Leads"
+  },
+  "alertpw::https://claude.com/programs/campus": {
+    "h": "26dbbffdd1385b6e",
+    "sent": "",
+    "title": "Program: Claude Builder Club (campus)"
+  },
+  "alertpw::https://www.point72.com/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Point72 news (2028 internship announcement)"
   }
 }
