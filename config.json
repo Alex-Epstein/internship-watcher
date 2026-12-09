@@ -904,7 +904,9 @@
       "ats": "github_md",
       "url": "https://raw.githubusercontent.com/sndsh404/summer-2027-internships/main/README.md",
       "cycle_year": "2027",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "2026-12-09 (scout): repo last pushed 2026-08-03 (frozen 4 months, gotcha 5), so its rows are a stale Summer 2027 snapshot. Still harvested by autodiscover for board links."
     },
     {
       "name": "Tracker: speedyapply 2027 SWE (US)",
@@ -1736,7 +1738,8 @@
       "program_board": true,
       "apply_url": "https://www.janestreet.com/join-jane-street/programs-and-events/",
       "verified": true,
-      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Empty on 2026-12-07."
+      "note": "Events-only Greenhouse board (found 2026-12-07). program_board: every posting is a program; the programs sweep owns it (digest section 4, PROGRAM OPEN pushes), the role sweep skips it. Empty on 2026-12-07. 2026-12-09 (scout): board root and /jobs both 404 on every run; Jane Street's live events board is jshiddenevents (15 postings today, configured).",
+      "enabled": false
     },
     {
       "name": "Quant: Five Rings (events board)",
@@ -6636,6 +6639,20 @@
       "company": "XTX Markets",
       "verified": true,
       "note": "2026-12-07: found by a paced token probe (2,910 secondary-board guesses); 1 posting (NY), unlisted on the public board"
+    },
+    {
+      "name": "Program: Point72 news (2028 internship announcement)",
+      "ats": "pagewatch",
+      "url": "https://www.point72.com/",
+      "digest": true,
+      "watch_keywords": [
+        "2028 point72",
+        "2028 summer internship",
+        "sophomore summit",
+        "2028 academy"
+      ],
+      "verified": true,
+      "note": "2026-12-09 (scout): Point72 announced Summer 2027 apps as a homepage news item ('2027 Point72 Summer Internship Applications Open', Oct 22, 2026; post at point72.com/blog/2027-point72-summer-internship-applications-open/). Homepage 200, none of these keywords present today, so this fires when the 2028 post goes up."
     }
   ],
   "alerts": {
