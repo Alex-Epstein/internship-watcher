@@ -5,7 +5,7 @@ X-WR-CALNAME:Opportunities (watcher)
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:opp-palantir-american-tech-fellowship-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Palantir American Tech Fellowship (Jan 2027 cohort\, virtual)
@@ -14,7 +14,7 @@ URL:https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-palantir-american-tech-fellowship-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:DEADLINE: Palantir American Tech Fellowship (Jan 2027 cohort\, virtual)
@@ -23,7 +23,7 @@ URL:https://jobs.lever.co/palantir/0ccbe620-a3ef-41d1-a5c4-68e56b3c91d0
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-apart-agent-attribution-hackathon-2026@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Apart Research Agent Attribution Hackathon
@@ -32,7 +32,7 @@ URL:https://apartresearch.com/sprints/agent-attribution-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-apart-agent-attribution-hackathon-2026@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:DEADLINE: Apart Research Agent Attribution Hackathon
@@ -40,8 +40,26 @@ DESCRIPTION:Online (local hubs incl. Barcelona\, Nottingham\, Vancouver) | $8\,0
 URL:https://apartresearch.com/sprints/agent-attribution-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-seven-research-spring-camp-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Seven Research Spring Camp 2027 (undergrad quant research program\, NYC)
+DESCRIPTION:Seven Research\, SoHo\, New York\, NY | None stated | Travel\, meals and lodging fully covered | Full-time Bachelor's students in computationally rigorous fields (CS\, applied math\, statistics\, physics)\, graduating in 2028 or later.
+URL:https://job-boards.greenhouse.io/sevenresearch/jobs/5013551008
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-seven-research-spring-camp-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:DEADLINE: Seven Research Spring Camp 2027 (undergrad quant research program\, NYC)
+DESCRIPTION:Seven Research\, SoHo\, New York\, NY | None stated | Travel\, meals and lodging fully covered | Full-time Bachelor's students in computationally rigorous fields (CS\, applied math\, statistics\, physics)\, graduating in 2028 or later.
+URL:https://job-boards.greenhouse.io/sevenresearch/jobs/5013551008
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-jane-street-bridge-london-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Jane Street Bridge (London\, first/second-year program)
@@ -50,7 +68,7 @@ URL:https://www.janestreet.com/join-jane-street/programs-and-events/bridge/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-jane-street-bridge-london-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:DEADLINE: Jane Street Bridge (London\, first/second-year program)
@@ -58,8 +76,35 @@ DESCRIPTION:Jane Street office\, London\, UK | Jane Street provides travel to an
 URL:https://www.janestreet.com/apply-bridge-ldn/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-mlh-fellowship-spring-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:MLH Fellowship Spring 2027 (remote\, 12 weeks)
+DESCRIPTION:Remote | n/a (remote) | Over 18\; at least 20 hours per week for the full 12 weeks\; open to current students and non-students.
+URL:https://fellowship.mlh.com/programs/software-engineering
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-mlh-fellowship-spring-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DEADLINE: MLH Fellowship Spring 2027 (remote\, 12 weeks)
+DESCRIPTION:Remote | n/a (remote) | Over 18\; at least 20 hours per week for the full 12 weeks\; open to current students and non-students.
+URL:https://fellowship.mlh.com/programs/software-engineering
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-pear-prime-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:DEADLINE: Pear Prime 2027 (Pear VC talent network for CS students)
+DESCRIPTION:Remote / Bay Area network | Not stated | A small cohort of CS students\, new graduates and early-career engineers. The page does not say whether it places interns.
+URL:https://pear.vc/pear-prime-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-kaggle-physical-engineerings-last-exam@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:DEADLINE: Google: Agent Harness on Physical-Engineering's Last Exam (Kaggle\, $400k)
@@ -68,7 +113,7 @@ URL:https://www.kaggle.com/competitions/physical-engineerings-last-exam
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-kaggle-nfl-big-data-bowl-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:DEADLINE: NFL Big Data Bowl 2027 (Kaggle\, student track)
@@ -76,8 +121,26 @@ DESCRIPTION:Online | $100\,000 shared prize pool | Finalists present at the 2027
 URL:https://www.kaggle.com/competitions/nfl-big-data-bowl-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-bluedot-technical-ai-safety-jan-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:BlueDot Technical AI Safety course (free\, online\, Jan 2027 cohorts)
+DESCRIPTION:Online | n/a (online) | Technical people who want to work on AI alignment and control\; background in ML\, CS\, math or adjacent.
+URL:https://bluedot.org/courses/technical-ai-safety
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-bluedot-technical-ai-safety-jan-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:DEADLINE: BlueDot Technical AI Safety course (free\, online\, Jan 2027 cohorts)
+DESCRIPTION:Online | n/a (online) | Technical people who want to work on AI alignment and control\; background in ML\, CS\, math or adjacent.
+URL:https://bluedot.org/courses/technical-ai-safety
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-spar-spring-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:SPAR Spring 2027 (remote AI safety research mentorship)
@@ -86,7 +149,7 @@ URL:https://sparai.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-spar-spring-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:DEADLINE: SPAR Spring 2027 (remote AI safety research mentorship)
@@ -95,7 +158,7 @@ URL:https://forms.sparai.org/spar/interest
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-citadel-fi-macro-central-bank-challenge-nyc-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Citadel Fixed Income & Macro Central Bank Challenge 2027 (New York)
@@ -104,7 +167,7 @@ URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-c
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-citadel-fi-macro-central-bank-challenge-nyc-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:DEADLINE: Citadel Fixed Income & Macro Central Bank Challenge 2027 (New York)
@@ -113,7 +176,7 @@ URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-c
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-kaggle-name-that-llm@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:DEADLINE: Name That LLM (Kaggle code competition)
@@ -122,7 +185,7 @@ URL:https://www.kaggle.com/competitions/name-that-llm
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-etherlaken-sprints-ai-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:ETHERLAKEN Sprints: AI Edition (Interlaken\, CHF 2k)
@@ -131,7 +194,7 @@ URL:https://app.sprintd.org/events/etherlaken-ai
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-etherlaken-sprints-ai-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:DEADLINE: ETHERLAKEN Sprints: AI Edition (Interlaken\, CHF 2k)
@@ -140,7 +203,7 @@ URL:https://app.sprintd.org/events/etherlaken-ai
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-kaggle-google-quantum-circuit-compilation@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:DEADLINE: Google Quantum AI: Verifiable Quantum Circuit Compilation (Kaggle)
@@ -149,7 +212,7 @@ URL:https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compil
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-nsa-codebreaker-2026@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:NSA Codebreaker Challenge 2026
@@ -158,7 +221,7 @@ URL:https://nsa-codebreaker.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-nsa-codebreaker-2026@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:DEADLINE: NSA Codebreaker Challenge 2026
@@ -167,7 +230,7 @@ URL:https://nsa-codebreaker.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-optiver-quantfocus-performance-research-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Optiver QuantFocus: Performance Research 2027 (Chicago)
@@ -176,7 +239,7 @@ URL:https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-optiver-quantfocus-performance-research-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:DEADLINE: Optiver QuantFocus: Performance Research 2027 (Chicago)
@@ -185,7 +248,7 @@ URL:https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-kaggle-santa-2026@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:DEADLINE: Santa 2026: The Elf Calculator (Kaggle optimization)
@@ -194,7 +257,7 @@ URL:https://www.kaggle.com/competitions/santa-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-goldwater-scholarship-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:DEADLINE: Barry Goldwater Scholarship (2027 cycle\, GT nomination)
@@ -203,7 +266,7 @@ URL:https://www.success.gatech.edu/prestigious-fellowships/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-citadel-fi-macro-central-bank-challenge-london-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 SUMMARY:Citadel Fixed Income & Macro Central Bank Challenge 2027 (London)
@@ -212,7 +275,7 @@ URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-c
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-citadel-fi-macro-central-bank-challenge-london-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:DEADLINE: Citadel Fixed Income & Macro Central Bank Challenge 2027 (London)
@@ -221,7 +284,7 @@ URL:https://www.citadel.com/careers/programs-and-events/the-fixed-income-macro-c
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-mitre-ectf-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:MITRE Embedded Capture the Flag (eCTF) 2027
@@ -230,7 +293,7 @@ URL:https://ectf.mitre.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-mitre-ectf-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:DEADLINE: MITRE Embedded Capture the Flag (eCTF) 2027
@@ -239,7 +302,7 @@ URL:https://ectf.mitre.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-optiver-futurefocus-quants-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
 SUMMARY:Optiver FutureFocus: Quants 2027 (5-day program\, Amsterdam)
@@ -248,7 +311,7 @@ URL:https://www.optiver.com/join-us/jobs/8745619002?gh_jid=8745619002
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-optiver-futurefocus-quants-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:DEADLINE: Optiver FutureFocus: Quants 2027 (5-day program\, Amsterdam)
@@ -257,7 +320,7 @@ URL:https://www.optiver.com/join-us/jobs/8745619002?gh_jid=8745619002
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-hack-winterthur-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Hack Winterthur 2027 (ZHAW\, 48h)
@@ -266,7 +329,7 @@ URL:https://www.entrepreneurship.zhaw.ch/de/events/hack-winterthur
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-hack-winterthur-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:DEADLINE: Hack Winterthur 2027 (ZHAW\, 48h)
@@ -275,7 +338,7 @@ URL:https://hackwinterthur.ch/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-developerweek-2027-hackathon@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:DeveloperWeek 2027 Hackathon (online + Santa Clara)
@@ -284,7 +347,7 @@ URL:https://www.developerweek.com/NYC/hackathon/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-developerweek-2027-hackathon@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:DEADLINE: DeveloperWeek 2027 Hackathon (online + Santa Clara)
@@ -292,8 +355,26 @@ DESCRIPTION:Online (finals in person at Santa Clara Convention Center Feb 10-11)
 URL:https://developerweek-2027-hackathon.devpost.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-stevens-hftc-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Stevens High Frequency Trading Competition 2027
+DESCRIPTION:SHIFT simulated exchange (no physical venue listed) | $4\,800 pool: $1\,800 / $1\,200 / $900 / $600 / $300 for top 5 teams | none | undergrad + grad students at accredited universities worldwide\; teams of 1-4\, cross-university OK\; all members must know Python + GitHub\; $250/team fee if selected
+URL:https://fsc.stevens.edu/hftc/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-stevens-hftc-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:DEADLINE: Stevens High Frequency Trading Competition 2027
+DESCRIPTION:SHIFT simulated exchange (no physical venue listed) | $4\,800 pool: $1\,800 / $1\,200 / $900 / $600 / $300 for top 5 teams | none | undergrad + grad students at accredited universities worldwide\; teams of 1-4\, cross-university OK\; all members must know Python + GitHub\; $250/team fee if selected
+URL:https://fsc.stevens.edu/hftc/
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-citadel-securities-emea-quant-invitational-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:DEADLINE: Citadel Securities EMEA Quant Invitational (London\, mid-April 2027)
@@ -301,8 +382,26 @@ DESCRIPTION:London\, UK (in person\, mid-April 2027\; exact dates not posted) | 
 URL:https://www.citadelsecurities.com/careers/programs-and-events/the-citadel-securities-quant-invitational/apply-emea-quant-invitational/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-apple-swift-student-challenge-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Apple Swift Student Challenge 2027
+DESCRIPTION:Online | Winners get a year of Apple Developer Program membership and a gift | n/a (online)\; Distinguished Winners are invited to an experience at Apple in Cupertino | Enrolled in (or graduated within 90 days from) an accredited academic institution\, not employed full time as a developer\, registered Apple developer. Individual work only\, no group entries.
+URL:https://developer.apple.com/swift-student-challenge/
+END:VEVENT
+BEGIN:VEVENT
+UID:dl-apple-swift-student-challenge-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:DEADLINE: Apple Swift Student Challenge 2027
+DESCRIPTION:Online | Winners get a year of Apple Developer Program membership and a gift | n/a (online)\; Distinguished Winners are invited to an experience at Apple in Cupertino | Enrolled in (or graduated within 90 days from) an accredited academic institution\, not employed full time as a developer\, registered Apple developer. Individual work only\, no group entries.
+URL:https://developer.apple.com/swift-student-challenge/
+END:VEVENT
+BEGIN:VEVENT
 UID:dl-kaggle-generalist-gaming-agent@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:DEADLINE: Generalist Gaming Agent (Kaggle research competition)
@@ -311,7 +410,7 @@ URL:https://www.kaggle.com/competitions/generalist-gaming-agent
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-discover-citadel-us-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:DEADLINE: Discover Citadel and Citadel Securities (U.S.\, New York)
@@ -320,7 +419,7 @@ URL:https://www.citadel.com/careers/programs-and-events/discover-citadel/apply/
 END:VEVENT
 BEGIN:VEVENT
 UID:dl-kaggle-squares-in-squares@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:DEADLINE: Squares in Squares (Kaggle math packing\, staged prizes)
@@ -329,7 +428,7 @@ URL:https://www.kaggle.com/competitions/squares-in-squares
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-arena-10-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:ARENA 10.0 (AI safety ML engineering bootcamp\, London)
@@ -338,7 +437,7 @@ URL:https://www.arena.education/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-barcelona-hackathon-feb-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Barcelona Hackathon (48h\, €10k pool)
@@ -347,7 +446,7 @@ URL:https://hackathonhub.eu/events/barcelona-hackathon-barcelona-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-codeburg-hackathon-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:CODEBURG Hackathon 2027 (Coburg area\, EUR 6k)
@@ -356,7 +455,7 @@ URL:https://www.eventbrite.de/e/hackathon-2027-tickets-2004880385202
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-deltahacks-13@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DeltaHacks 13 (McMaster\, Hamilton ON)
@@ -365,7 +464,7 @@ URL:https://deltahacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-developerweek-ny-hack-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 SUMMARY:DeveloperWeek New York Hackathon 2027
@@ -374,7 +473,7 @@ URL:https://www.developerweek.com/newyork/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-g-research-spring-into-quant-finance-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:G-Research Spring into Quant Finance 2027 (fully funded residential)
@@ -382,17 +481,26 @@ DESCRIPTION:French Riviera\, France | Fully funded: travel and accommodation cov
 URL:https://www.gresearch.com/spring-into-quant-finance/
 END:VEVENT
 BEGIN:VEVENT
+UID:opp-gt-virtual-career-fair-spring-2027@internship-watcher
+DTSTAMP:20261210T042551Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Georgia Tech All-Majors Virtual Career Fair (Spring 2027)
+DESCRIPTION:Online (CareerEco) | n/a (online) | Georgia Tech students.
+URL:https://careerfair.gatech.edu/frm_display/career-fair-list/
+END:VEVENT
+BEGIN:VEVENT
 UID:opp-hack-nation-global-ai-hackathon-8-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Hack-Nation 8th Global AI Hackathon
-DESCRIPTION:Online plus 15+ in-person hubs (named: Harvard\, MIT\, Stanford\, NYC\, London\, Munich\, ETH Zurich) | $30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA) | none stated\; join online or at the London / Munich / Zurich hub | no restriction stated\; hub spots are application-only with host approval\, no walk-ins
+DESCRIPTION:Online plus 18 in-person hubs incl. Madrid\, Paris\, Milan\, Munich\, Berlin\, Zurich\, Vienna\, Stockholm\, Oxford\, New York\, Boston\, Stanford | $30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA) | none needed: Madrid hub (the user is in Madrid then)\, or online | no restriction stated\; hub spots are application-only with host approval\, no walk-ins
 URL:https://hack-nation.ai/
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-ise-hackathon-barcelona-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:ISE Hackathon 2027 (Barcelona\, at ISE trade show)
@@ -401,7 +509,7 @@ URL:https://www.iseurope.org/ise-hackathon
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-optiver-futurefocus-quants-chicago-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Optiver FutureFocus: Quants 2027 (Chicago)
@@ -410,7 +518,7 @@ URL:https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trad
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-o4u-business-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270910
 SUMMARY:Out for Undergrad (O4U) Business Conference 2027
@@ -419,7 +527,7 @@ URL:https://www.outforundergrad.org/business
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-start-hack-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:START Hack 2027 (St. Gallen\, 600+ hackers\, 36h)
@@ -428,7 +536,7 @@ URL:https://www.startglobal.org/start-hack
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-talent-arena-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Talent Arena 2027 (Barcelona\, alongside MWC\, 10 hackathons)
@@ -437,7 +545,7 @@ URL:https://www.mwcbarcelona.com/talent-arena
 END:VEVENT
 BEGIN:VEVENT
 UID:opp-tech-riders-league-final-madrid-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Tech Riders League Hackathon Final (Madrid)
@@ -445,17 +553,8 @@ DESCRIPTION:Tajamar FP+\, Puente de Vallecas\, Madrid | Prizes promised\, amount
 URL:https://luma.com/gg7e7g5o
 END:VEVENT
 BEGIN:VEVENT
-UID:opp-ai-summit-ny-hackathon-2026@internship-watcher
-DTSTAMP:20261209T031022Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-SUMMARY:The AI Summit New York Hackathon
-DESCRIPTION:Javits Center\, New York\, NY | not stated\; two categories: Best App for Agentic AI\, Best App for Computer Vision | none listed (must travel to Javits Center) | current US-based university students (undergrad/master's/PhD) or early-career pros\, 18+\; must be available in person Dec 9\, 10 and 11
-URL:https://newyork.theaisummit.com/hackathon/
-END:VEVENT
-BEGIN:VEVENT
 UID:opp-nwhacks-2027@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:nwHacks 2027 (UBC\, Vancouver)
@@ -464,7 +563,7 @@ URL:https://nwhacks.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1eb17-3f68-91c9-50ae-d0c0402dbc6e@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Hack Canada 2027 (Toronto\, Ontario)
@@ -473,7 +572,7 @@ URL:https://hackcanada.org
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a21426-826c-bf81-ff88-7a006e9b89bf@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:SheHacks+ 11 (London\, Ontario)
@@ -482,7 +581,7 @@ URL:https://www.shehacks.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019ec393-69be-a63b-04c3-db014796cd27@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:DeltaHacks (Hamilton\, Ontario)
@@ -491,7 +590,7 @@ URL:https://www.deltahacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a220c0-103b-3810-1593-f2522b21d38c@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:SB Hacks XIII (Isla Vista\, CA)
@@ -500,7 +599,7 @@ URL:https://sbhacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019ebdcf-0a9f-874f-6be7-bd6b1ec311be@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:UofTHacks (Toronto\, Ontario)
@@ -509,7 +608,7 @@ URL:https://uofthacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019efa0f-7a9a-554b-48cf-dfd63de84b85@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:uOttaHack 9 (Ottawa\, Ontario )
@@ -518,7 +617,7 @@ URL:https://2027.uottahack.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1cc2b-a0fe-102d-d789-d5a782efaca6@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:DataHacks (La Jolla\, California)
@@ -527,7 +626,7 @@ URL:https://datahacks.ds3ucsd.com
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1a778-7fed-245a-9c81-2ae2863a623b@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:McHacks 14 (Montreal\, Quebec)
@@ -536,7 +635,7 @@ URL:https://mchacks.ca/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-019ed5df-8f65-6d9c-3d59-c1ec15fbeff8@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:nwHacks (Vancouver\, British Columbia)
@@ -545,7 +644,7 @@ URL:https://nwhacks.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1315e-f6a6-dd0f-237b-3ecdf0027f3c@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:QWER Hacks (Los Angeles\, CA)
@@ -554,7 +653,7 @@ URL:https://www.qwerhacks.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a19e3c-786a-47c1-3cc5-c28a9a8c4429@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:HackBI X (Alexandria\, Virginia)
@@ -563,7 +662,7 @@ URL:https://hackbi.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a233ae-6e4a-c3b4-6ba8-07f304ed628b@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:LeedsHack 2027 (Leeds\, West Yorkshire)
@@ -572,7 +671,7 @@ URL:https://leedshack.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:mlh-01a1456b-e3fd-791d-2d70-f96efa81449e@internship-watcher
-DTSTAMP:20261209T031022Z
+DTSTAMP:20261210T042551Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:HackUDC (A Coruña\, A Coruña)
