@@ -13739,9 +13739,10 @@
     "title": "Event: ESN Madrid"
   },
   "alertpw::https://www.campus.co/madrid/": {
-    "h": "97a5e41b45ddd2b2",
-    "sent": "",
-    "title": "Event: Google for Startups Campus Madrid"
+    "h": "d66f0e035ae45ff6",
+    "sent": "2026-12-10",
+    "title": "Event: Google for Startups Campus Madrid",
+    "emailed": "2026-12-10"
   },
   "alertpw::https://www.southsummit.io/": {
     "h": "22f2f28883cf10ed",
@@ -14465,7 +14466,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-09"
+    "at": "2026-12-10"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -17572,7 +17573,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-09"
+    "at": "2026-12-10"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
@@ -18337,7 +18338,7 @@
   },
   "jd::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
     "d": "2026-12-10",
-    "fail": 4
+    "fail": 5
   },
   "jd::amazon:10529525": {
     "d": "2026-12-09",
