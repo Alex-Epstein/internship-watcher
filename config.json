@@ -1813,7 +1813,16 @@
       "name": "Quant: Marshall Wace",
       "ats": "greenhouse",
       "token": "marshallwace",
-      "verified": true
+      "verified": true,
+      "note": "2026-12-10: main board returns 0 postings; interns live on mwinternshipprogram"
+    },
+    {
+      "name": "Quant: Marshall Wace (internship board)",
+      "ats": "greenhouse",
+      "token": "mwinternshipprogram",
+      "company": "Marshall Wace",
+      "verified": true,
+      "note": "2026-12-10: board 'Marshall Wace Internship Programmes', 8 postings incl. Technology Intern - New York - 2027, Quant Research Intern - London - 2027, QD Intern HK. Found via quantt.co.uk tracker. Marshall Wace is not in QUANT_FIRM_NAMES yet, so it alerts only once added there."
     },
     {
       "name": "Quant: Old Mission (old Greenhouse board, dead)",
