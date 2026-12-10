@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 151 of 238 open roles. Rebuilt every sweep: 2026-12-09 11:35 UTC._
+_Quant / SWE / ML roles in target cities. 152 of 238 open roles. Rebuilt every sweep: 2026-12-10 03:12 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -18,7 +18,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Jane Street — Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) ⚡elite — NYC
 - [Jane Street — Quantitative Trader Intern](https://www.janestreet.com/join-jane-street/apply/8617344002) ⚡elite — New York, NY
 - [Jump Trading — Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281) ⚡elite — Chicago; New York
-- [Jump Trading — Campus AI Research Engineer - Deep Learning (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052338) ⚡elite — Chicago; New York
 - [Jump Trading — Campus AI Research Engineer – Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351) ⚡elite — Chicago; New York
 - [Point72 / Cubist — Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) ⚡elite — New York
 - [Point72 / Cubist — Quantitative Research Intern (NLP)](https://job-boards.greenhouse.io/point72/jobs/8018862002) ⚡elite — New York, NY
@@ -64,6 +63,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 
 - [Microsoft — Research Intern - Quantum Algorithms](https://apply.careers.microsoft.com/careers/job/1970393557021663) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Quantum Applications](https://apply.careers.microsoft.com/careers/job/1970393557076525) — United States, Washington, Redmond
+- [Microsoft — Research Intern - Quantum Error Correction](https://apply.careers.microsoft.com/careers/job/1970393557132215) — Redmond, WA
 - [SIG — Trading Operations Co-op with Drexel University](https://careers.sig.com/jobs/11666) — Bala Cynwyd
 
 ## Other SWE / ML in target cities
@@ -112,6 +112,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2862704290847533) — Redmond, WA
 - [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2572072169967580) — Cambridge, MA, Burlingame, CA, Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
+- [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
 - [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
 - [Meta — Research Scientist Intern - Language and Agents](https://www.metacareers.com/jobs/2168438160696161) — Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - ML Innovation for Products](https://www.metacareers.com/jobs/1060093353751700) — Menlo Park, CA, Sunnyvale, CA
