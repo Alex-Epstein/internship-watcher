@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 152 of 238 open roles. Rebuilt every sweep: 2026-12-10 03:12 UTC._
+_Quant / SWE / ML roles in target cities. 150 of 235 open roles. Rebuilt every sweep: 2026-12-10 18:24 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -57,7 +57,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Transmarket — DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) — Chicago, Illinois, United States
 - [Jump Trading — Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) ⚡elite — Chicago
 - [Jump Trading — Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) ⚡elite — Chicago
-- [Radix — Quantitative Technologist (C++ Intern) ](https://job-boards.greenhouse.io/radixuniversity/jobs/8500265002) ⚡elite — Chicago
 
 ## Quant elsewhere (other US / Europe)
 
@@ -114,7 +113,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
 - [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
-- [Meta — Research Scientist Intern - Language and Agents](https://www.metacareers.com/jobs/2168438160696161) — Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - ML Innovation for Products](https://www.metacareers.com/jobs/1060093353751700) — Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception](https://www.metacareers.com/jobs/1482835147112669) — Redmond, WA
 - [Meta — Research Scientist Intern - Meta Recommendation Systems - Core ML](https://www.metacareers.com/jobs/1023154190171838) — Seattle, WA, Menlo Park, CA, Bellevue, WA

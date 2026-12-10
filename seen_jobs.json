@@ -13741,8 +13741,7 @@
   "alertpw::https://www.campus.co/madrid/": {
     "h": "d66f0e035ae45ff6",
     "sent": "2026-12-10",
-    "title": "Event: Google for Startups Campus Madrid",
-    "emailed": "2026-12-10"
+    "title": "Event: Google for Startups Campus Madrid"
   },
   "alertpw::https://www.southsummit.io/": {
     "h": "22f2f28883cf10ed",
@@ -15954,6 +15953,7 @@
       "greenhouse:maverickderivatives",
       "greenhouse:memx",
       "greenhouse:modoenergy",
+      "greenhouse:mwinternshipprogram",
       "greenhouse:optiverprivate",
       "greenhouse:optiverus",
       "greenhouse:optiveruscampusevents",
@@ -18338,7 +18338,7 @@
   },
   "jd::nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/us-ca-santa-clara/research-intern--efficient-deep-learning---2027_jr2025478": {
     "d": "2026-12-10",
-    "fail": 5
+    "fail": 6
   },
   "jd::amazon:10529525": {
     "d": "2026-12-09",
