@@ -432,6 +432,43 @@ def test_pagewatch_count_mode_sees_new_entries(monkeypatch):
     assert w.fetch_pagewatch(presence)[0]["id"] == b
 
 
+def test_pagewatch_retries_as_html_on_404_406(monkeypatch):
+    # Audit 2026-12-10: YC events / Startup School / GJ Open answered the JSON
+    # Accept header with 404/406 and failed every run.
+    calls = []
+
+    def get(url, headers=None, **k):
+        calls.append(headers["Accept"])
+        class R:
+            status_code = 406 if headers["Accept"] == "application/json" else 200
+            text = "<p>Applications open 2027</p>"
+            def raise_for_status(self):
+                if self.status_code >= 400:
+                    raise w.requests.HTTPError(str(self.status_code))
+        return R()
+    monkeypatch.setattr(w.requests, "get", get)
+    f = {"name": "Program: x", "url": "https://x/p", "watch_keywords": ["2027"]}
+    assert w.fetch_pagewatch(f)[0]["id"]
+    assert calls[0] == "application/json" and calls[1].startswith("text/html")
+
+
+def test_workday_sends_applied_facets(monkeypatch):
+    # NVIDIA (audit 2026-12-10): the worker-type facet returns interns newest
+    # first; a search_text "intern" sorted 1117 hits by relevance.
+    sent = []
+
+    class R:
+        def raise_for_status(self): pass
+        def json(self): return {"total": 1, "jobPostings": [{"title": "SWE Intern", "externalPath": "/job/x"}]}
+    monkeypatch.setattr(w.requests, "post", lambda url, json=None, **k: sent.append(json) or R())
+    f = {"host": "n.wd5.myworkdayjobs.com", "tenant": "n", "site": "S",
+         "applied_facets": {"workerSubType": ["abc"]}}
+    assert len(w.fetch_workday(f)) == 1
+    assert sent[0]["appliedFacets"] == {"workerSubType": ["abc"]} and sent[0]["searchText"] == ""
+    w.fetch_workday({"host": "n.wd5.myworkdayjobs.com", "tenant": "n", "site": "S"})
+    assert sent[1]["appliedFacets"] == {}
+
+
 def test_role_baseline_marks_only_boards_this_path_processed(monkeypatch):
     b = "greenhouse:hrtcampus"
     monkeypatch.setattr(w, "_BOARD_OK", {b})          # polled OK by the programs sweep only

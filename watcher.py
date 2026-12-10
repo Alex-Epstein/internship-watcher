@@ -37,6 +37,7 @@ HEADERS = {
     ),
     "Accept": "application/json",
 }
+_HTML_HEADERS = dict(HEADERS, Accept="text/html,application/xhtml+xml,*/*;q=0.8")
 
 
 # ----------------------------- small helpers ------------------------------- #
@@ -104,6 +105,9 @@ def fetch_workday(firm):
     Find these in DevTools: the careers page POSTs to
     https://{host}/wday/cxs/{tenant}/{site}/jobs
     where host = {tenant}.wd{N}.myworkdayjobs.com
+    `applied_facets` ({"workerSubType": ["<id>"]}) filters server-side; with an
+    empty search_text the results come newest first (a search_text sorts by
+    relevance, so a page cap can miss a new posting: NVIDIA, audit 2026-12-10).
     """
     host = firm["host"]
     tenant = firm["tenant"]
@@ -120,7 +124,7 @@ def fetch_workday(firm):
     for _ in range(max_pages):
         r = requests.post(
             api,
-            json={"appliedFacets": {}, "limit": limit, "offset": offset,
+            json={"appliedFacets": firm.get("applied_facets") or {}, "limit": limit, "offset": offset,
                   "searchText": firm.get("search_text", "")},
             headers=HEADERS,
             timeout=TIMEOUT,
@@ -747,6 +751,12 @@ def fetch_pagewatch(firm):
     """
     import hashlib
     r = requests.get(firm["url"], headers=HEADERS, timeout=TIMEOUT)
+    if getattr(r, "status_code", 200) in (404, 406):
+        # HEADERS asks for JSON; some HTML sites answer that with 404/406
+        # (audit 2026-12-10: YC events, Startup School, GJ Open, AI Tinkerers
+        # had failed every run). Retry as a browser. Only on those codes, so
+        # pages that already work keep their exact fingerprint.
+        r = requests.get(firm["url"], headers=_HTML_HEADERS, timeout=TIMEOUT)
     r.raise_for_status()
     html = re.sub(r"(?is)<(script|style).*?</\1>", " ", r.text)
     text = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", html)).strip().lower()
@@ -3516,7 +3526,7 @@ def _poll_boards(boards, budget=120, workers=12, label="boards"):
     def poll(f):
         g = dict(f)
         if g.get("ats") == "workday":
-            g["max_pages"] = min(int(g.get("max_pages", 25)), 5)
+            g["max_pages"] = min(int(g.get("max_pages", 25)), int(g.get("fast_max_pages", 5)))
         try:
             items = FETCHERS[g["ats"]](g)
             _log_poll(f.get("name"), f.get("url") or f.get("token"), True)
@@ -5704,6 +5714,7 @@ def main():
     run_budget = int(os.environ.get("RUN_BUDGET_SECONDS", "1500"))
     started = time.time()
     sweep_complete = True
+    n_pw_skipped = 0
 
     for firm in config.get("firms", []):
         if not firm.get("enabled", True):
@@ -5718,6 +5729,12 @@ def main():
         # section 4, PROGRAM OPEN pushes, OPEN_ROLES programs list) owns them.
         if firm.get("program_board"):
             print(f"  - {firm.get('name', '?')}: program board, left to the programs sweep")
+            continue
+        # A watched page has no company, so the top-firm gate below judges it by
+        # its config name and drops every non-top one. Don't fetch those at all
+        # (audit 2026-12-10: 133 such pages, minutes of every sweep).
+        if top_only and firm.get("ats") == "pagewatch" and not _is_top_firm(firm.get("company") or firm.get("name", "")):
+            n_pw_skipped += 1
             continue
         if time.time() - started > run_budget:
             print("  ! run budget hit -- skipping remaining sources this run")
@@ -5814,6 +5831,8 @@ def main():
             if gkey not in seen:
                 grouped_new.setdefault(name, []).append(j)
         time.sleep(0.3)  # be polite between firms
+    if n_pw_skipped:
+        print(f"  - {n_pw_skipped} watched page(s) of non-top firms not fetched (top_firms_only)")
 
     # Remember everything currently relevant (merge so closed roles stay "seen")
     new_seen = dict(seen)

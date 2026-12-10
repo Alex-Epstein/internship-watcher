@@ -545,7 +545,9 @@
       "name": "HAP Capital",
       "ats": "lever",
       "token": "hap-capital",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "2026-12-10 audit: Lever board 404s; hapcapital.com/career has no ATS board"
     },
     {
       "name": "Arrowstreet Capital",
@@ -563,8 +565,16 @@
       "tenant": "nvidia",
       "site": "NVIDIAExternalCareerSite",
       "locale": "en-US",
-      "search_text": "intern",
-      "verified": true
+      "search_text": "",
+      "applied_facets": {
+        "workerSubType": [
+          "0c40f6bd1d8f10adf6dae42e46d44a17"
+        ]
+      },
+      "max_pages": 15,
+      "fast_max_pages": 15,
+      "verified": true,
+      "note": "2026-12-10 audit: was search_text 'intern' (1117 hits, relevance order; the sweep saw 500, the fast poll 100). Now the 'Intern (Fixed Term)' worker-type facet: ~233 postings, newest first, all read"
     },
     {
       "name": "RTX (Raytheon)",
@@ -2247,9 +2257,10 @@
     },
     {
       "name": "Quant/Tech: Kraken",
-      "ats": "lever",
-      "token": "kraken",
-      "verified": true
+      "ats": "ashby",
+      "token": "kraken.com",
+      "verified": true,
+      "note": "2026-12-10 audit: Lever board 404s; moved to Ashby kraken.com (46 postings)"
     },
     {
       "name": "Quant/Tech: Ramp",
@@ -2475,9 +2486,10 @@
     },
     {
       "name": "Quant: TransFICC",
-      "ats": "greenhouse",
+      "ats": "ashby",
       "token": "transficc",
-      "verified": true
+      "verified": true,
+      "note": "2026-12-10 audit: Greenhouse board 404s; moved to Ashby transficc (7 postings)"
     },
     {
       "name": "Quant: Gelber Group (Handshake board)",
@@ -2501,7 +2513,9 @@
       "name": "Quant: BlueCrest Capital Management",
       "ats": "greenhouse",
       "token": "bluecrestcapitalmanagement",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "2026-12-10 audit: Greenhouse board 404s; no replacement board found"
     },
     {
       "name": "Quant: Capital Fund Management (CFM)",
@@ -2651,7 +2665,9 @@
       "name": "Quant: Gridmatic",
       "ats": "lever",
       "token": "gridmatic",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "2026-12-10 audit: Lever board 404s; no replacement board found"
     },
     {
       "name": "Quant: Spearmint Energy",
@@ -2693,7 +2709,9 @@
       "name": "Quant: Ascend Analytics",
       "ats": "greenhouse",
       "token": "ascendanalytics",
-      "verified": true
+      "verified": true,
+      "enabled": false,
+      "note": "2026-12-10 audit: Greenhouse board 404s; no replacement board found"
     },
     {
       "name": "Quant: Kpler",
@@ -2769,9 +2787,10 @@
     },
     {
       "name": "Quant: DriveWealth",
-      "ats": "greenhouse",
+      "ats": "ashby",
       "token": "drivewealth",
-      "verified": true
+      "verified": true,
+      "note": "2026-12-10 audit: Greenhouse board 404s; moved to Ashby drivewealth (31 postings)"
     },
     {
       "name": "Quant: Alpaca",
@@ -3308,6 +3327,8 @@
       "name": "Quant SPA: GTS",
       "ats": "pagewatch",
       "url": "https://gtsx.com/careers/",
+      "enabled": false,
+      "note": "2026-12-10 audit: duplicate of the www.gtsx.com/careers watch (and GTS's iCIMS board is polled directly)",
       "watch_keywords": [
         "intern",
         "2027",
@@ -4233,6 +4254,8 @@
       "name": "Competition: Optiver Ready Trader Go",
       "ats": "pagewatch",
       "url": "https://readytradergo.optiver.com/",
+      "enabled": false,
+      "note": "2026-12-10 audit: the readytradergo.optiver.com host no longer resolves (failed 11 digests in a row)",
       "digest": true,
       "watch_keywords": [
         "register",
@@ -4359,6 +4382,8 @@
       "name": "Hackathon: Devpost featured",
       "ats": "pagewatch",
       "url": "https://devpost.com/hackathons?open_to[]=public",
+      "enabled": false,
+      "note": "2026-12-10 audit: 406/403 to scripts (failed 11 digests in a row); the Devpost JSON API (fetch_devpost) already lists every open hackathon",
       "digest": true
     },
     {
@@ -4934,7 +4959,8 @@
     {
       "name": "Event: Traders at Berkeley competition",
       "ats": "pagewatch",
-      "url": "https://traders.studentorg.berkeley.edu/competition.html",
+      "url": "https://traders.studentorg.berkeley.edu/",
+      "note": "2026-12-10 audit: competition.html 404s; the home page carries the competition (13 mentions, 2027)",
       "digest": true,
       "watch_keywords": [
         "apply",
@@ -5451,6 +5477,8 @@
     {
       "name": "RSS: Reddit r/quant",
       "ats": "rss",
+      "enabled": false,
+      "note": "2026-12-10 audit: feed 404s (403 at new.rss); Reddit blocks scripts",
       "url": "https://www.reddit.com/r/quant/new/.rss",
       "digest": false,
       "watch_keywords": [
@@ -6718,7 +6746,10 @@
       "notify-careers/off-season-2028-internships-us",
       "Boardsweep/summer-2028-internships",
       "jobbie-bot/Summer-2028-Tech-Internships",
-      "sndsh404/summer-2028-internships"
+      "sndsh404/summer-2028-internships",
+      "quant-scraper/Quant-Internships-New-Grad-2028",
+      "quant-scraper/Big-Tech-Internships-New-Grad-2028",
+      "speedyapply/2028-AI-College-Jobs"
     ]
   }
 }
