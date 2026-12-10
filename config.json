@@ -6662,6 +6662,38 @@
       ],
       "verified": true,
       "note": "2026-12-09 (scout): Point72 announced Summer 2027 apps as a homepage news item ('2027 Point72 Summer Internship Applications Open', Oct 22, 2026; post at point72.com/blog/2027-point72-summer-internship-applications-open/). Homepage 200, none of these keywords present today, so this fires when the 2028 post goes up."
+    },
+    {
+      "name": "Program: FullHouse Hackathon (poker bots, London + Munich)",
+      "ats": "pagewatch",
+      "url": "https://fullhousehackathon.com/",
+      "digest": true,
+      "watch_keywords": [
+        "deadline",
+        "applications close",
+        "january",
+        "february",
+        "march",
+        "april",
+        "may",
+        "june"
+      ],
+      "verified": true,
+      "note": "2026-12-10 (hunt): 200 to a plain GET. Registration open, but the page gives only 'London in Q1 2027 and Munich in Q2 2027'. No month name or deadline on it today, so this fires when dates are posted."
+    },
+    {
+      "name": "Program: SAIR competitions (Susquehanna co-organized challenges)",
+      "ats": "pagewatch",
+      "url": "https://github.com/SAIRcompetition",
+      "digest": true,
+      "watch_counts": true,
+      "watch_keywords": [
+        "challenge",
+        "season",
+        "mathathon"
+      ],
+      "verified": true,
+      "note": "2026-12-10 (hunt): the Understanding Challenge (SAIR x Susquehanna) was announced on LinkedIn and Terence Tao's blog only; competition.sair.foundation is a JS app (empty to a plain GET), so this watches the organizers' GitHub org, where each new competition gets a rules repo. Counts change when a repo is added."
     }
   ],
   "alerts": {
