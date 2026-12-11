@@ -2099,7 +2099,9 @@
       "notes": "Scout find 2026-12-11: IMC Greenhouse 5040483101. Quant Trading track of the same Launchpad as imc-launchpad-swe-2027; the page says to apply to the role you most want for Summer 2028, so pick one track. No deadline shown. He is in Madrid then, so it means a flight back (IMC pays travel).",
       "pipeline": true,
       "always_show": true,
-      "conflict": "Polo Club weekly lab meeting Fri 3/19 noon ET (recurring)"
+      "conflict": "Polo Club weekly lab meeting Fri 3/19 noon ET (recurring)",
+      "status": "applied",
+      "applied_on": "2026-12-04"
     },
     {
       "id": "raise-27-rutgers",
