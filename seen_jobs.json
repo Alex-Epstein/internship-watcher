@@ -15836,8 +15836,10 @@
       "ashby:anyscale",
       "ashby:applied",
       "ashby:cohere",
+      "ashby:drivewealth",
       "ashby:keyrock",
       "ashby:kleinerperkinsfellows",
+      "ashby:kraken.com",
       "ashby:mistral.ai",
       "ashby:modal",
       "ashby:notion",
@@ -15852,6 +15854,7 @@
       "ashby:smarkets",
       "ashby:snowflake",
       "ashby:talos-trading",
+      "ashby:transficc",
       "ashby:tyba",
       "ashby:uniswap",
       "ashby:voleon",
@@ -16171,7 +16174,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-10"
+    "at": "2026-12-11"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -17023,7 +17026,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-10"
+    "at": "2026-12-11"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18201,7 +18204,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-10"
+    "at": "2026-12-11"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",

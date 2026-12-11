@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 150 of 235 open roles. Rebuilt every sweep: 2026-12-10 18:24 UTC._
+_Quant / SWE / ML roles in target cities. 147 of 230 open roles. Rebuilt every sweep: 2026-12-11 09:47 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -113,14 +113,12 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
 - [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
-- [Meta — Research Scientist Intern - ML Innovation for Products](https://www.metacareers.com/jobs/1060093353751700) — Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception](https://www.metacareers.com/jobs/1482835147112669) — Redmond, WA
 - [Meta — Research Scientist Intern - Meta Recommendation Systems - Core ML](https://www.metacareers.com/jobs/1023154190171838) — Seattle, WA, Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - Monetization Ranking & AI Foundations](https://www.metacareers.com/jobs/1920724172670221) — Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Multimodal Behavioral AI](https://www.metacareers.com/jobs/1428978125312655) — Redmond, WA
 - [Meta — Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science](https://www.metacareers.com/jobs/1141752241867684) — Redmond, WA
 - [Meta — Research Scientist Intern - Multimodal Generative AI and Robotics](https://www.metacareers.com/jobs/1139865145249047) — Redmond, WA, Sunnyvale, CA
-- [Meta — Research Scientist Intern - Multiple Teams](https://www.metacareers.com/jobs/1105933535765181) — Seattle, WA, Bellevue, WA
 - [Meta — Research Scientist Intern - Neural Representations Compression](https://www.metacareers.com/jobs/2368433610564528) — Redmond, WA
 - [Meta — Research Scientist Intern - On-Device AI Model Optimization](https://www.metacareers.com/jobs/4455569504707135) — Burlingame, CA, Menlo Park, CA
 - [Meta — Research Scientist Intern - Perception - Displays and Graphics](https://www.metacareers.com/jobs/1500136678656794) — Sunnyvale, CA
@@ -129,7 +127,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Robotic Control Policy](https://www.metacareers.com/jobs/1872420890835857) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/2586686598441521) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotics Foundation Models - Agentic RL](https://www.metacareers.com/jobs/1414987577372371) — Menlo Park, CA
-- [Meta — Research Scientist Intern - Robotics Sim-to-Real Learning](https://www.metacareers.com/jobs/2080894872740181) — Redmond, WA
 - [Meta — Research Scientist Intern - Search](https://www.metacareers.com/jobs/2171476533578976) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Smart Glasses in Wearables AI](https://www.metacareers.com/jobs/1584033410435097) — Burlingame, CA, Menlo Park, CA
 - [Meta — Research Scientist Intern - Spatial Audio Capture and Reproduction](https://www.metacareers.com/jobs/1674394627579563) — Redmond, WA
