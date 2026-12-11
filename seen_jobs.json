@@ -19311,5 +19311,25 @@
     "h": "e3b0c44298fc1c14",
     "sent": "",
     "title": "Program: FullHouse Hackathon (poker bots, London + Munich)"
+  },
+  "alert::prog::https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645": {
+    "title": "AQR Discovery - Early Engagement Program",
+    "url": "https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645",
+    "seen": "2026-12-11",
+    "emailed": "2026-12-11"
+  },
+  "alert::opp::imc-launchpad-quant-trading-2027": {
+    "title": "IMC Launchpad 2027: Quant Trading (sophomore program, Chicago)",
+    "url": "https://job-boards.greenhouse.io/imc/jobs/5040483101",
+    "emailed": "2026-12-11"
+  },
+  "alert::opp::raise-27-rutgers": {
+    "title": "RAISE-27 (Rutgers AI, informatics and data science student competition)",
+    "url": "https://sites.rutgers.edu/raise/raise-27/"
+  },
+  "alert::opp::lemanic-life-sciences-hackathon-2027": {
+    "title": "Lemanic Life Sciences Hackathon 2027 (EPFL, AI for health and biology)",
+    "url": "https://www.epfl.ch/schools/sv/lemanic-life-sciences-hackathon-2027/",
+    "emailed": "2026-12-11"
   }
 }
