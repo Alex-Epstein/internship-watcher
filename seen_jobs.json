@@ -14456,7 +14456,7 @@
     "title": "Competition: WorldQuant BRAIN"
   },
   "alertpw::https://quantvault.org/quant-early-insight-programs-2027.html": {
-    "h": "48ad2d239ace240f",
+    "h": "bc0f32a076fc2555",
     "sent": "2026-12-08",
     "title": "Program: QuantVault early insight programs 2027"
   },
@@ -14465,7 +14465,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-10"
+    "at": "2026-12-11"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -17573,7 +17573,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-10"
+    "at": "2026-12-11"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
@@ -19260,5 +19260,53 @@
     "n": 1,
     "title": "Big Tech: Microsoft (US interns)",
     "err": "429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&start=0&query=intern&l"
+  },
+  "alert::prog::https://job-boards.greenhouse.io/anthropic/jobs/5508116008": {
+    "title": "Policy Development, Competition",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008",
+    "seen": "2026-12-11",
+    "emailed": "2026-12-11"
+  },
+  "alert::opp::sair-susquehanna-understanding-challenge-s1": {
+    "title": "Understanding Challenge, Season 1 (SAIR x Susquehanna online math competition)",
+    "url": "https://competition.sair.foundation/competitions/understanding-challenge-s1",
+    "emailed": "2026-12-11"
+  },
+  "alert::opp::imc-eu-campus-programmes-2027": {
+    "title": "IMC Europe campus programmes 2027: Launchpad and Accelerate (Amsterdam, talent community form)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4940448101",
+    "emailed": "2026-12-11"
+  },
+  "alert::opp::imc-eu-chess-academy-2027": {
+    "title": "IMC Chess Academy Europe 2027 (interest form, finals in Amsterdam)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4981180101"
+  },
+  "alert::opp::retro-open-season-1-2027": {
+    "title": "The Retro Open, Season 1 (online algo trading competition; Susquehanna, Jane Street and Alpaca sponsors)",
+    "url": "https://retrotrading.app/open/"
+  },
+  "alert::opp::fullhouse-hackathon-2027": {
+    "title": "FullHouse Hackathon 2027 (student poker-bot competition, London and Munich)",
+    "url": "https://fullhousehackathon.com/"
+  },
+  "alertpw::https://traders.studentorg.berkeley.edu/": {
+    "h": "af8813e30c05acef",
+    "sent": "",
+    "title": "Event: Traders at Berkeley competition"
+  },
+  "alertpw::https://atlanta.aitinkerers.org/": {
+    "h": "72a32eb7b2bd78bd",
+    "sent": "",
+    "title": "Event: AI Tinkerers Atlanta"
+  },
+  "alertpw::https://www.startupschool.org/": {
+    "h": "97a5e41b45ddd2b2",
+    "sent": "",
+    "title": "Program: YC Startup School"
+  },
+  "alertpw::https://fullhousehackathon.com/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: FullHouse Hackathon (poker bots, London + Munich)"
   }
 }
