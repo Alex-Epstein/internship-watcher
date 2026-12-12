@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 147 of 228 open roles. Rebuilt every sweep: 2026-12-12 03:27 UTC._
+_Quant / SWE / ML roles in target cities. 145 of 223 open roles. Rebuilt every sweep: 2026-12-12 19:45 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -17,8 +17,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Jane Street — Machine Learning Researcher (Summer Internship)](https://job-boards.greenhouse.io/janestreet/jobs/8384490002) ⚡elite — New York, NY
 - [Jane Street — Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) ⚡elite — NYC
 - [Jane Street — Quantitative Trader Intern](https://www.janestreet.com/join-jane-street/apply/8617344002) ⚡elite — New York, NY
-- [Jump Trading — Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281) ⚡elite — Chicago; New York
-- [Jump Trading — Campus AI Research Engineer – Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351) ⚡elite — Chicago; New York
 - [Point72 / Cubist — Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) ⚡elite — New York
 - [Point72 / Cubist — Quantitative Research Intern (NLP)](https://job-boards.greenhouse.io/point72/jobs/8018862002) ⚡elite — New York, NY
 - [Point72 / Cubist — Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) ⚡elite — New York
