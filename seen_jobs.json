@@ -14426,6 +14426,7 @@
       "greenhouse:veritiongroupllc",
       "greenhouse:veritiongroupllcinternships",
       "greenhouse:virtu",
+      "greenhouse:virturecruitinghidden",
       "greenhouse:walleyecapital",
       "greenhouse:walleyecapital-external-students",
       "greenhouse:waymo",
@@ -14443,7 +14444,7 @@
       "workable:huggingface",
       "workable:trexquant"
     ],
-    "at": "2026-12-08"
+    "at": "2026-12-12"
   },
   "alertpw::https://prosperity.imc.com/": {
     "h": "a8d747931790dede",
@@ -14465,7 +14466,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-11"
+    "at": "2026-12-12"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -15991,6 +15992,7 @@
       "greenhouse:veritiongroupllc",
       "greenhouse:veritiongroupllcinternships",
       "greenhouse:virtu",
+      "greenhouse:virturecruitinghidden",
       "greenhouse:voloridgeinvestmentmanagement",
       "greenhouse:walleyecapital",
       "greenhouse:walleyecapital-external-students",
@@ -16174,7 +16176,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-11"
+    "at": "2026-12-12"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -17576,7 +17578,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-11"
+    "at": "2026-12-12"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
