@@ -17026,7 +17026,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-11"
+    "at": "2026-12-12"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18204,7 +18204,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-11"
+    "at": "2026-12-12"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -19331,5 +19331,15 @@
     "title": "Lemanic Life Sciences Hackathon 2027 (EPFL, AI for health and biology)",
     "url": "https://www.epfl.ch/schools/sv/lemanic-life-sciences-hackathon-2027/",
     "emailed": "2026-12-11"
+  },
+  "https://www.metacareers.com/jobs/1129574636745960": {
+    "title": "Research Scientist Intern - Machine Perception for Input and Interaction",
+    "url": "https://www.metacareers.com/jobs/1129574636745960"
+  },
+  "alert::role::metacareers.com/jobs/1129574636745960": {
+    "title": "Meta: Research Scientist Intern - Machine Perception for Input and Interaction",
+    "url": "https://www.metacareers.com/jobs/1129574636745960",
+    "seen": "2026-12-12",
+    "held": "undated"
   }
 }

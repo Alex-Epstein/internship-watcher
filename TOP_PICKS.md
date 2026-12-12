@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 147 of 230 open roles. Rebuilt every sweep: 2026-12-11 09:47 UTC._
+_Quant / SWE / ML roles in target cities. 147 of 228 open roles. Rebuilt every sweep: 2026-12-12 03:27 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -114,6 +114,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
 - [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
 - [Meta — Research Scientist Intern - Machine Learning for Robust 3D Perception](https://www.metacareers.com/jobs/1482835147112669) — Redmond, WA
+- [Meta — Research Scientist Intern - Machine Perception for Input and Interaction](https://www.metacareers.com/jobs/1129574636745960) — Burlingame, CA, Redmond, WA, Menlo Park, CA
 - [Meta — Research Scientist Intern - Meta Recommendation Systems - Core ML](https://www.metacareers.com/jobs/1023154190171838) — Seattle, WA, Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - Monetization Ranking & AI Foundations](https://www.metacareers.com/jobs/1920724172670221) — Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Multimodal Behavioral AI](https://www.metacareers.com/jobs/1428978125312655) — Redmond, WA
@@ -136,7 +137,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - VLM and Omni Model Post-Training](https://www.metacareers.com/jobs/2988199118196184) — Sunnyvale, CA
 - [Meta — Research Scientist Intern - Video Generation Self-Improvement](https://www.metacareers.com/jobs/29358420983776961) — Seattle, WA, Menlo Park, CA
 - [Meta — Research Scientist Intern - Video Recsys](https://www.metacareers.com/jobs/1553890293163197) — Menlo Park, CA
-- [Meta — Research Scientist Intern, FAIR Chemistry](https://www.metacareers.com/jobs/2162858564439476/) — San Francisco, CA
 - [Microsoft — Applied Scientist Intern](https://apply.careers.microsoft.com/careers/job/1970393557050150) — Redmond, WA
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) — Redmond, WA, Mountain View, CA
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) — United States, California, Mountain View; United States, Washington, Redmond
