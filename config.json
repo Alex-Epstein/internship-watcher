@@ -1944,6 +1944,14 @@
       "verified": true
     },
     {
+      "name": "Quant: Virtu (hidden recruiting board)",
+      "ats": "greenhouse",
+      "token": "virturecruitinghidden",
+      "company": "Virtu",
+      "verified": true,
+      "note": "2026-12-12 scout: 'Virtu Careers' board, 8 postings, found via a tracker link. Includes US interns the main virtu board lacks: '2027 Internship- Hardware Engineer (FPGA)' (Austin), 'Internship - Client Services Analyst' (New York), plus Austin/NYC trading roles."
+    },
+    {
       "name": "Quant: Voloridge",
       "ats": "greenhouse",
       "token": "voloridgeinvestmentmanagement",
