@@ -6835,6 +6835,360 @@
       ],
       "verified": true,
       "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Aggregator of AI safety fellowships, courses, hackathons and workshops worldwide."
+    },
+    {
+      "name": "Program: Gateway Network Founding Ambassadors (AI safety chapters)",
+      "ats": "pagewatch",
+      "url": "https://gatewaynetwork.us/ambassadors",
+      "digest": true,
+      "watch_keywords": [
+        "priority deadline",
+        "rolling admissions",
+        "spring 2027",
+        "founding cohort",
+        "start your application"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: lead a university AI safety chapter, Spring 2027 to Spring 2028, 5-10 hrs/wk. Juniors and exceptional sophomores. Priority deadline Dec 11, rolling through Dec 16, 2026."
+    },
+    {
+      "name": "Fellowship: ERA:AI Fellowship (Cambridge UK, AI safety)",
+      "ats": "pagewatch",
+      "url": "https://erafellowship.org/",
+      "digest": true,
+      "watch_keywords": [
+        "applications have closed",
+        "applications closed",
+        "winter 2027",
+        "next cycle",
+        "stipend"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: 10-week paid AI safety / governance research fellowship in Cambridge UK. Winter 2027 closed; fires when the next cycle opens."
+    },
+    {
+      "name": "Fellowship: Pivotal AI Safety Fellowship (London)",
+      "ats": "pagewatch",
+      "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+      "digest": true,
+      "watch_keywords": [
+        "applications closed",
+        "2027",
+        "stipend",
+        "housing, travel"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: London (LISA), stipend, housing, travel, compute covered. Anyone 18+. Jan-Apr 2027 cohort closed."
+    },
+    {
+      "name": "Fellowship: LASR Labs (London AI safety research)",
+      "ats": "pagewatch",
+      "url": "https://www.arcadiaimpact.org/lasr",
+      "digest": true,
+      "watch_keywords": [
+        "now closed",
+        "winter 2027",
+        "summer",
+        "£5,000"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: 13-week team AI safety research in London, GBP 5,000/month. Winter 2027 closed; next cohort ~June 2027."
+    },
+    {
+      "name": "Fellowship: Constellation programs (Berkeley, AI safety)",
+      "ats": "pagewatch",
+      "url": "https://constellation.org/programs",
+      "digest": true,
+      "watch_keywords": [
+        "applications are open",
+        "fellowship",
+        "residency",
+        "cohort"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-12 scout: Constellation program list (Astra, Visiting Fellowship, residencies). Count mode."
+    },
+    {
+      "name": "Fellowship: Constellation Astra Fellowship (Berkeley)",
+      "ats": "pagewatch",
+      "url": "https://constellation.org/programs/astra",
+      "digest": true,
+      "watch_keywords": [
+        "register your interest",
+        "applications open",
+        "applications close",
+        "next cohort"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: fully funded 5-month in-person AI safety program in Berkeley. Between cohorts. Long shot for a sophomore."
+    },
+    {
+      "name": "Program: CBAI CAMBRIA (AI safety bootcamp, Cambridge MA)",
+      "ats": "pagewatch",
+      "url": "https://www.cbai.ai/cambria",
+      "digest": true,
+      "watch_keywords": [
+        "participant applications closed",
+        "ta applications",
+        "2027",
+        "travel support"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: free 3-week AI safety engineering bootcamp in Cambridge MA, housing/meals/travel support. Several cohorts a year (Jan/May/Jul/Aug)."
+    },
+    {
+      "name": "Fellowship: Horizon Fellowship (AI policy, DC)",
+      "ats": "pagewatch",
+      "url": "https://horizonpublicservice.org/programs/become-a-fellow/",
+      "digest": true,
+      "watch_keywords": [
+        "applications are closed",
+        "2027",
+        "cohort",
+        "deadline"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: funded AI policy placements in DC. 2027 closed. Mostly post-undergrad."
+    },
+    {
+      "name": "Fellowship: GovAI Summer / Winter / DC Fellowships",
+      "ats": "pagewatch",
+      "url": "https://www.governance.ai/opportunities",
+      "digest": true,
+      "watch_keywords": [
+        "now closed",
+        "now open",
+        "summer fellowship",
+        "winter fellowship"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-12 scout: GovAI opportunities list. Summer 2027 closed. Count mode."
+    },
+    {
+      "name": "Fellowship: IAPS AI Policy Fellowship",
+      "ats": "pagewatch",
+      "url": "https://www.iaps.ai/fellowship",
+      "digest": true,
+      "watch_keywords": [
+        "now closed",
+        "spring 2027",
+        "stipend",
+        "info session"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: Feb-May 2027 (DC, London or remote), $18k stipend. Spring 2027 closed."
+    },
+    {
+      "name": "Program: CAIS AI Safety, Ethics and Society course",
+      "ats": "pagewatch",
+      "url": "https://www.aisafetybook.com/virtual-course",
+      "digest": true,
+      "watch_keywords": [
+        "not currently being run",
+        "express interest",
+        "course dates",
+        "cohort"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: free cohort-based online course. Not running now."
+    },
+    {
+      "name": "Fellowship: UChicago XLab Summer Research Fellowship",
+      "ats": "pagewatch",
+      "url": "https://xrisk.uchicago.edu/fellowship.html",
+      "digest": true,
+      "watch_keywords": [
+        "summer research fellowship 2026",
+        "applications due",
+        "apply here",
+        "stipend"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: 10 weeks in Chicago, undergrads OK, $10k + housing. Summer (clashes with Walleye 2027; target 2028). 2026 call was due Mar 15."
+    },
+    {
+      "name": "Program: AI Safety Camp (online, Jan-Apr)",
+      "ats": "pagewatch",
+      "url": "https://www.aisafety.camp/",
+      "digest": true,
+      "watch_keywords": [
+        "2027 program",
+        "deadline",
+        "opening weekend",
+        "project leads"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: online part-time research teams Jan-Apr. 2027 closed Nov 29."
+    },
+    {
+      "name": "Program: ML4Good AI safety bootcamps (free, housing)",
+      "ats": "pagewatch",
+      "url": "https://ml4good.org/find-a-bootcamp/",
+      "digest": true,
+      "watch_keywords": [
+        "opening soon",
+        "notified when applications open",
+        "technical",
+        "governance"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: 8-day in-person bootcamps, free food and housing, travel may be reimbursed. Europe ones reachable from Madrid."
+    },
+    {
+      "name": "Program: ARENA (London, AI safety engineering)",
+      "ats": "pagewatch",
+      "url": "https://www.arena.education/applications",
+      "digest": true,
+      "watch_keywords": [
+        "now closed",
+        "arena 10.0",
+        "expression of interest",
+        "arena 11.0"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: London ML-safety bootcamp, travel/visa/housing covered. 10.0 (Mar-Apr 2027) closed Dec 6; fires when 11.0 opens."
+    },
+    {
+      "name": "Fellowship: CLR Summer Research Fellowship",
+      "ats": "pagewatch",
+      "url": "https://longtermrisk.org/programs/summer-research-fellowship/",
+      "digest": true,
+      "watch_keywords": [
+        "applications are closed",
+        "summer research fellowship",
+        "undergraduate",
+        "2026"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: two months, flexible length/location, takes undergrads. Closed."
+    },
+    {
+      "name": "Fellowship: Future Impact Group (FIG) Fellowship",
+      "ats": "pagewatch",
+      "url": "https://futureimpact.group/",
+      "digest": true,
+      "watch_keywords": [
+        "next application round",
+        "mailing list",
+        "apply",
+        "students"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: part-time REMOTE AI policy/safety research, accepts students; rounds a few times a year. Works from Madrid."
+    },
+    {
+      "name": "Program: CHAI Internship (UC Berkeley)",
+      "ats": "pagewatch",
+      "url": "https://humancompatible.ai/jobs/",
+      "digest": true,
+      "watch_keywords": [
+        "applications for 2026 internships are now closed",
+        "chai internship",
+        "undergraduate",
+        "apply"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: Stuart Russell's lab, research internship open to undergrads. 2026 closed."
+    },
+    {
+      "name": "Program: CAISH MARS (AI safety research, Oxford kickoff)",
+      "ats": "pagewatch",
+      "url": "https://caish.org/mars",
+      "digest": true,
+      "watch_keywords": [
+        "express interest",
+        "applications open",
+        "mars vi",
+        "april 2027"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: mentored AI safety research, in-person Oxford kickoff week (travel/housing covered). MARS VI April 2027 if mentors sign up by Dec 19. Reachable from Madrid."
+    },
+    {
+      "name": "Event: EA Global conferences (travel support)",
+      "ats": "pagewatch",
+      "url": "https://www.effectivealtruism.org/ea-global",
+      "digest": true,
+      "watch_keywords": [
+        "apply now",
+        "2027",
+        "travel",
+        "ea global"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-12 scout: SF Mar 19-21, London May 28-30, DC Oct 15-17 2027, travel support on request, students welcome."
+    },
+    {
+      "name": "Program: CMU Robotics Institute Summer Scholars (RISS)",
+      "ats": "pagewatch",
+      "url": "https://riss.ri.cmu.edu/apply/",
+      "digest": true,
+      "watch_keywords": [
+        "2027 applications",
+        "january 20",
+        "apply now",
+        "riss 2027"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: paid summer robotics/AI research, Jun 1 - Aug 6 2027 (clashes with Walleye; watch for 2028). Due Jan 20, 2027."
+    },
+    {
+      "name": "Program: MIT Summer Research Program (MSRP)",
+      "ats": "pagewatch",
+      "url": "https://oge.mit.edu/msrp/application/",
+      "digest": true,
+      "watch_keywords": [
+        "application deadline",
+        "january 19, 2027",
+        "june 7",
+        "apply here"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: paid summer research at MIT, Jun 7 - Aug 7 2027 (clashes with Walleye; watch for 2028). Due Jan 19, 2027."
+    },
+    {
+      "name": "Program: Caltech WAVE Fellows (summer research)",
+      "ats": "pagewatch",
+      "url": "https://sfp.caltech.edu/undergraduate-research/programs/wavefellows",
+      "digest": true,
+      "watch_keywords": [
+        "2027 wave fellows",
+        "application",
+        "june 14",
+        "housing"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: 10-week summer research, $8,354 + $2,000 housing, Jun 14 - Aug 20 2027 (clashes with Walleye; watch for 2028)."
+    },
+    {
+      "name": "Program: Kleiner Perkins Fellows (Ashby board)",
+      "ats": "pagewatch",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/kleinerperkinsfellows",
+      "digest": true,
+      "watch_keywords": [
+        "jobs.ashbyhq.com/kleinerperkinsfellows/",
+        "2027 kleiner perkins"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-12 scout: KP Fellows board, 3 open 2027 postings (summer; clashes with Walleye). Titles say Fellow, so the role sweep drops them; count mode fires on new postings."
+    },
+    {
+      "name": "Program: Cohere internships (summer 2027 opens January)",
+      "ats": "pagewatch",
+      "url": "https://cohere.com/careers/internships",
+      "digest": true,
+      "watch_keywords": [
+        "will open january 2027",
+        "status: open",
+        "next deadline",
+        "summer internships"
+      ],
+      "verified": true,
+      "note": "2026-12-12 scout: Cohere internships open January 2027; undergrads eligible."
     }
   ],
   "alerts": {
