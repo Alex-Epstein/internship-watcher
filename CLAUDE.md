@@ -129,7 +129,8 @@ failed re-read keeps the old verdict. Bounded per process by
 `alerts.jd_check_budget_seconds` (90) and `jd_check_max_per_run` (150), 8
 threads, one try per key per run (`_JD_TRIED`). A role whose JD is still
 unread is `_jd_pending`: run_alerts records nothing and decides next run.
-After 6 failed runs it goes ahead unread; an undated one is then held with
+After 6 failed runs it goes ahead unread (failures count at most once per
+`JD_FAIL_SPACING`, 2 h, field `ft`, since the 10-minute loop: ~12 h); an undated one is then held with
 `jd: "unread"` and re-decided whenever its JD becomes readable (retried every
 3 days). The JD location replaces only a vague listing location ("2
 Locations", blank). Drops are logged as `not-target-cycle:jd-<why>` and
@@ -399,8 +400,8 @@ The user: "the emails aren't valuable, I never go through them. Text me the SECO
 something opens; apply-within-a-day is what matters." Free path: **ntfy.sh**
 push (iPhone ntfy app subscribed to the topic in the `NTFY_TOPIC` repo secret).
 `run_alerts()` runs at the end of every hourly sweep AND in a fast
-`ALERTS_ONLY` poll (cron `7,41 * * * *`, own `alerts` concurrency group, ~1-2
-min, no email). It also buzzes MLH in-person hackathons where the user will be (not
+`ALERTS_ONLY` poll (since 2026-12-12 a self-chaining loop polling every ~10
+min, see "Alerts loop" below; ~1-2 min per poll). It also buzzes MLH in-person hackathons where the user will be (not
 starting within 5 days unless local), Devpost in-person ≥$5k (location must be
 positively US/Canada/Europe) or online ≥$25k, and GT Engage events with top
 firms / hackathons / career fairs. Push a commit tagged `[ntfy-check]` to
@@ -482,10 +483,55 @@ speedyapply / NUFT / zapply / notify-careers / Boardsweep / jobbie / sndsh404
 2028 names; Ouckah and cvrve have no tracker repos as of 2026-12-07) are checked via the GitHub API
 (`GITHUB_TOKEN` in Actions) each alert run; the first 200 pushes "NEW 2028
 TRACKER LIVE" once. Then add that repo as a source.
-**External trigger:** GitHub fires only ~5-10% of scheduled runs (audit
-2026-12-06). `workflow_dispatch` takes `mode: alerts` (→ `ALERTS_ONLY`, `alerts`
-concurrency group) so cron-job.org can dispatch it every 10 min. Setup steps
-are in `recruiting/DISCOVERY-PLAN.md` ("Your 5-minute setup").
+**Alerts loop (2026-12-12).** GitHub fired 31 of ~504 scheduled slots in a
+week (~6%, `recruiting/SOURCE-AUDIT-2026-12-10.md`), so the twice-hourly cron
+polled 2-4 times a day. The poll now runs as a self-chaining loop: job
+`alerts-loop` (a `workflow_dispatch` with `mode=alerts, chain=1`, run name
+"Alerts loop", concurrency group `alerts`, `timeout-minutes: 350`) runs one
+poll every ~10 min (`POLL_EVERY_SECONDS`) and starts none after
+`LAST_START_MINUTES` (320; a poll is at most 17 min, so it ends inside the
+step's 340). Each poll does `git fetch` + `git reset --hard origin/main`
+(fresh state and config; skipped when the previous save failed, so unsaved
+records ride along to the next save), runs the unchanged `python watcher.py`
+with `ALERTS_ONLY=1` (`timeout 720`), then `save_state.py` commits and
+pushes; a failed or hung poll or save is logged and the loop goes on. The
+loop is inline YAML on purpose: a script in the repo would be rewritten under
+the running shell by that reset. At the end (`if: !cancelled()`, and only if
+the loop step ran at least 30 min, so a setup failure can't start a dispatch
+storm) it lists "Alerts loop" runs by status (in_progress / queued / pending /
+waiting / requested) through the API and dispatches its successor with
+`GITHUB_TOKEN` (`actions: write`; GitHub's documented exception: such
+dispatches DO start runs) unless one is already queued; a failed check
+dispatches anyway. The `alerts` group allows one running + one pending run
+(a newer pending cancels the older), so two loops never poll at once and a
+duplicate dies at its predecessor's check. Gap between loops ~1-2 min every
+~5.5 h. **Backstop:** the `7,41 * * * *` schedule (and any `mode=alerts`
+dispatch without `chain`, e.g. the Run workflow button) runs job
+`alerts-kick` in group `alerts-kick`: it exits in seconds if a loop is in
+progress or queued, else dispatches one; if it cannot dispatch it runs a
+single poll itself. **Stop the chain:** cancel the running "Alerts loop" run
+and set repo variable `ALERTS_LOOP=off` (then the backstop only runs single
+polls). **cron-job.org is now optional** belt-and-suspenders: dispatching
+`mode: alerts` every 10 min just runs the kick, which restarts a broken
+chain within 10 min (setup in `recruiting/DISCOVERY-PLAN.md`). Confirm the
+chain is alive: `https://api.github.com/repos/Alex-Epstein/internship-watcher/actions/runs?event=workflow_dispatch`
+shows an "Alerts loop" run `in_progress`.
+**State saves (`save_state.py`, 2026-12-12):** the loop commits every ~10 min
+while a sweep holds its checkout ~20 min, so every run (sweep, digest, loop
+poll) saves through a key-level three-way merge of `seen_jobs.json` (base =
+merge-base of HEAD and origin/main, ours = its file, theirs = origin/main): a
+key only one side changed takes that side, both changed takes ours, a change
+beats a deletion, `jd::` keeps the higher `_jd_rank`. For `alert::` /
+`alertbase::` / `alertpw::` keys the base is the snapshot
+`merge_remote_alert_state` imported (sha in `.git/alert-merge-base`), so a
+record the sweep only copied never reverts a newer one the loop pushed. An
+unreadable or invalid remote file, or a merge that would drop >10% of the
+keys, aborts the save (never a `{}` state). Renders
+(OPEN_ROLES.md, TOP_PICKS.md, opportunities.ics) are ours only if the run
+changed them. 5 push attempts, then the next run saves again. Tested
+(`test_merge_state_*`). A sweep and a loop poll deciding the same new item
+within the same ~2 minutes can still both push it (one duplicate, never a
+miss).
 Once per item via `alert::*` keys; first run per category is a silent
 baseline. **Per-board baseline (2026-12-07):** a board added later is ALSO
 silent on its first successful poll (`alertbase::boards::prog` /
@@ -541,6 +587,7 @@ every 2 days; anything it adds gets texted on the next hourly run.
 |---|---|
 | `.github/workflows/watch.yml` | Hourly cron + manual "Run workflow" button |
 | `watcher.py` | All logic. Fetchers → filters → dedup → email |
+| `save_state.py` | Commits + pushes run state with a key-level merge of `seen_jobs.json` (see "Alerts loop") |
 | `config.json` | Sources + filters. **Most changes belong here, not in code.** |
 | `seen_jobs.json` | State. Auto-committed each run. Never hand-edit. |
 | `OPEN_ROLES.md` | Auto-generated tables of gated roles (top firms + big tech, target cycle, US), then programs, then roles with no year, then watched pages that changed in the last 7 days. Rows in `alert_priority` order with an "Open since" column (see "What the user sees first"). Written by the hourly sweep AND the fast alert poll (only after a complete role check; only when the content changed). See gotcha #15. Never hand-edit. |
@@ -721,9 +768,11 @@ Read the Actions log to see which sources actually resolved.
    *hours* (Workday paginates 20 at a time). Keep `ThreadPoolExecutor`,
    `max_pages=3`, and `budget_seconds`. A sequential version hung a run for 20+ min.
 
-4. **`git push` must rebase first.** The `Save state` step does
-   `git pull --rebase` before pushing — otherwise editing files via the GitHub web
-   UI moves `main` and the run's state-commit fails with a non-fast-forward error.
+4. **State pushes must merge with a moved `main`.** Editing files via the GitHub
+   web UI (or another run's state commit) moves `main`, and a plain push fails
+   non-fast-forward. Since 2026-12-12 `save_state.py` fetches, merges
+   `seen_jobs.json` by key and retries; a text `git pull --rebase` of that 1 MB
+   JSON conflicts and left the old step mid-rebase.
 
 5. **Community trackers go stale.** `sharunkumar` is really a *2026* repo; its few
    "2027" tags produced dead links and closed roles. It's disabled. **Verify a

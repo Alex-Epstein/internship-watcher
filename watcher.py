@@ -4839,6 +4839,10 @@ JD_PREFIX = "jd::"
 JD_TTL_DAYS = 45          # re-read a live posting's JD this often
 JD_RETRY_DAYS = 3         # an unreadable JD is tried again after this
 JD_MAX_TRIES = 6          # failed runs (one try per run) before a role goes ahead unread
+# Failures count at most once per this many seconds (2026-12-12): the alerts
+# loop polls every ~10 min, so 6 counted runs would be one hour of an ATS blip;
+# spaced, going ahead unread still takes ~12 h, about what 6 runs took before.
+JD_FAIL_SPACING = 2 * 3600
 JD_VERSION = 2            # 2: the digest keeps start dates, drops grad-context years (2026-12-09)
 JD_BUDGET = {"seconds": 90.0, "fetches": 150}   # per process; set from config.alerts
 _JD_TRIED = set()         # jd:: keys fetched this process: one try per run
@@ -5084,7 +5088,13 @@ def _verify_with_jd(jobs, filters, limit=None, state=None, budget=None):
                 rec = dict(prev, d=today.isoformat(), deg=prev.get("deg", ""), v=JD_VERSION)
             else:
                 tries = int(prev.get("fail", 0) or 0) if "fail" in prev else 0
-                rec = {"d": today.isoformat(), "fail": JD_MAX_TRIES if res["status"] == "gone" else tries + 1}
+                now_s = int(time.time())
+                if res["status"] == "gone":
+                    rec = {"d": today.isoformat(), "fail": JD_MAX_TRIES, "ft": now_s}
+                elif "fail" in prev and now_s - int(prev.get("ft") or 0) < JD_FAIL_SPACING:
+                    rec = dict(prev)   # failed again within the spacing: not counted
+                else:
+                    rec = {"d": today.isoformat(), "fail": tries + 1, "ft": now_s}
                 n_fail += 1
             cache[k] = rec
             if _jd_settled(rec, today) is not None:
@@ -5638,9 +5648,16 @@ def merge_remote_alert_state(state, remote=None):
         import subprocess
         try:
             subprocess.run(["git", "fetch", "-q", "origin", "main"], check=True, timeout=60, capture_output=True)
-            out = subprocess.run(["git", "show", f"origin/main:{SEEN_FILE}"], check=True, timeout=60,
+            sha = subprocess.run(["git", "rev-parse", "origin/main"], check=True, timeout=60,
+                                 capture_output=True, text=True).stdout.strip()
+            out = subprocess.run(["git", "show", f"{sha}:{SEEN_FILE}"], check=True, timeout=60,
                                  capture_output=True).stdout
             remote = json.loads(out)
+            # save_state.py merges alert records against this snapshot, so a
+            # record we only copied here never overrides a newer one the alerts
+            # loop commits before our save (2026-12-12).
+            with open(os.path.join(".git", "alert-merge-base"), "w") as f:
+                f.write(sha)
         except Exception as e:  # noqa: BLE001
             print(f"  ! remote alert-state merge skipped: {str(e)[:100]}")
             return 0

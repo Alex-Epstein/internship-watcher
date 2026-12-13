@@ -907,6 +907,7 @@ def test_verify_with_jd_one_try_per_run_then_settles(monkeypatch):
             w._verify_with_jd([j], FILTERS, state=state)
             assert j.get("_jd_pending") and state["jd::greenhouse:9"]["fail"] == n
         assert len(calls) == n                                             # one fetch per run
+        state["jd::greenhouse:9"]["ft"] -= w.JD_FAIL_SPACING               # the next run is hours later
     w._JD_TRIED.clear()
     j = job()
     kept, _ = w._verify_with_jd([j], FILTERS, state=state)
@@ -1012,6 +1013,7 @@ def test_unread_jd_waits_then_held_role_is_redecided_once_readable(monkeypatch):
     w.run_alerts(cfg, FILTERS, state, roles=[role()])
     assert "alert::role::greenhouse:77" not in state and len(calls) == 1      # JD unread: nothing recorded yet
     for _ in range(w.JD_MAX_TRIES):
+        state["jd::greenhouse:77"]["ft"] -= w.JD_FAIL_SPACING                # the next run is hours later
         w._JD_TRIED.clear()
         w.run_alerts(cfg, FILTERS, state, roles=[role()])
     assert state["alert::role::greenhouse:77"]["held"] == "undated" and state["alert::role::greenhouse:77"]["jd"] == "unread"
@@ -1856,3 +1858,121 @@ def test_exclusion_does_not_hit_lookalikes_and_covers_campus_events(monkeypatch)
     state = {"alert::gtev::old": {"title": "x"}}
     w.run_alerts({"alerts": {}, "firms": []}, FILTERS, state, roles=[])
     assert [t for t, _ in pushed] == ["Near you: Jane Street tech talk"]
+
+
+# ---------------- save_state.py: key-level merge of concurrent state writes ----------------
+def test_merge_state_three_way():
+    import save_state as ss
+    base = {"a": 1, "b": 1, "c": 1, "gone": 1, "alert::email_pending": [1]}
+    # the alerts loop (theirs) committed meanwhile: new alert record, changed b, refilled pending
+    theirs = {"a": 1, "b": 2, "c": 1, "gone": 1, "alert::role::x": {"pushed": 1}, "alert::email_pending": [1, 2]}
+    # this run (ours): changed c, pruned "gone", added its own key, cleared the pending queue
+    ours = {"a": 1, "b": 1, "c": 3, "mine": 1}
+    m = ss.merge_state(base, ours, theirs, jd_rank=lambda r: 0)
+    assert m["a"] == 1 and m["b"] == 2 and m["c"] == 3 and m["mine"] == 1
+    assert "gone" not in m                       # our deletion of an untouched key holds
+    assert m["alert::role::x"] == {"pushed": 1}  # their new record survives
+    assert m["alert::email_pending"] == [1, 2]   # a change beats our deletion
+    assert list(m)[:2] == ["a", "b"]             # their key order kept (small diffs)
+
+
+def test_merge_state_conflicts():
+    import save_state as ss
+    rank = {"settled": 2, "raw": 0}
+    jr = lambda r: rank.get(r, 0)  # noqa: E731
+    base = {"k": 0, "jd::x": "raw", "jd::y": "raw", "del": 0}
+    ours = {"k": 1, "jd::x": "raw2", "jd::y": "settled"}
+    theirs = {"k": 2, "jd::x": "settled", "jd::y": "raw3", "del": 5}
+    m = ss.merge_state(base, ours, theirs, jd_rank=jr)
+    assert m["k"] == 1               # both changed: ours (finished later)
+    assert m["jd::x"] == "settled"   # jd:: keeps the more settled verdict
+    assert m["jd::y"] == "settled"
+    assert m["del"] == 5             # their change beats our deletion
+    assert ss.merge_state({}, {}, {}) == {}
+    same = {"z": {"n": 1}}
+    assert ss.merge_state(same, same, same) == same
+
+
+def test_merge_state_stale_import_loses_to_newer_loop_record():
+    # The sweep copied the loop's "held" record mid-run (merge_remote_alert_state);
+    # the loop then pushed it. The copy must not revert the newer record.
+    import save_state as ss
+    base = {}
+    imported = {"alert::role::r": {"held": "undated"}}
+    ours = {"alert::role::r": {"held": "undated"}, "mine": 1}
+    theirs = {"alert::role::r": {"pushed": 1, "emailed": "2026-12-12"}}
+    m = ss.merge_state(base, ours, theirs, jd_rank=lambda r: 0, alert_base=imported)
+    assert m["alert::role::r"] == {"pushed": 1, "emailed": "2026-12-12"} and m["mine"] == 1
+    # a record the sweep itself changed after the import still wins
+    ours2 = {"alert::role::r": {"pushed": 2}}
+    m2 = ss.merge_state(base, ours2, theirs, jd_rank=lambda r: 0, alert_base=imported)
+    assert m2["alert::role::r"] == {"pushed": 2}
+
+
+def _git(cwd, *args):
+    import subprocess
+    return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
+
+
+def _state_repos(tmp_path, initial):
+    origin = tmp_path / "origin.git"
+    _git(tmp_path, "init", "-q", "--bare", "-b", "main", str(origin))
+    a = tmp_path / "a"
+    _git(tmp_path, "clone", "-q", str(origin), str(a))
+    _git(a, "checkout", "-q", "-B", "main")
+    (a / "seen_jobs.json").write_text(json.dumps(initial))
+    _git(a, "add", ".")
+    _git(a, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "init")
+    _git(a, "push", "-q", "origin", "main")
+    b = tmp_path / "b"
+    _git(tmp_path, "clone", "-q", str(origin), str(b))
+    return a, b
+
+
+def test_save_state_merges_a_concurrent_push(tmp_path, monkeypatch):
+    import save_state as ss
+    monkeypatch.setattr(ss.time, "sleep", lambda s: None)
+    initial = {f"k{i}": i for i in range(200)}
+    a, b = _state_repos(tmp_path, initial)
+    (b / "seen_jobs.json").write_text(json.dumps(dict(initial, loop=1)))   # the loop, from the old base
+    (a / "seen_jobs.json").write_text(json.dumps(dict(initial, k1="sweep")))
+    monkeypatch.chdir(a)
+    assert ss.save() == 0
+    monkeypatch.chdir(b)
+    assert ss.save() == 0
+    _git(a, "pull", "-q", "origin", "main")
+    final = json.loads((a / "seen_jobs.json").read_text())
+    assert final["loop"] == 1 and final["k1"] == "sweep" and len(final) == 201
+
+
+def test_save_state_refuses_unreadable_remote(tmp_path, monkeypatch):
+    import save_state as ss
+    monkeypatch.setattr(ss.time, "sleep", lambda s: None)
+    initial = {f"k{i}": i for i in range(200)}
+    a, b = _state_repos(tmp_path, initial)
+    (a / "seen_jobs.json").write_text("{not json")   # a corrupt file lands on origin
+    _git(a, "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qam", "corrupt")
+    _git(a, "push", "-q", "origin", "main")
+    (b / "seen_jobs.json").write_text(json.dumps(dict(initial, loop=1)))
+    monkeypatch.chdir(b)
+    assert ss.save() == 1                          # refused, nothing pushed
+    assert json.loads((b / "seen_jobs.json").read_text())["loop"] == 1   # ours kept on disk
+    assert _git(a, "log", "-1", "--format=%s").strip() == "corrupt"
+
+
+def test_jd_failures_count_at_most_once_per_spacing(monkeypatch):
+    # The alerts loop polls every ~10 min: an hour of ATS errors must not use
+    # up JD_MAX_TRIES and push a role whose JD was never read (2026-12-12).
+    u = "https://job-boards.greenhouse.io/citadel/jobs/10"
+    _fake_jd(monkeypatch, {u: {"status": "retry", "text": "", "loc": ""}})
+    state = {}
+    for _ in range(12):                                   # 12 polls ~10 min apart
+        w._JD_TRIED.clear()
+        j = {"title": "SWE Intern", "company": "Citadel", "url": u, "content": ""}
+        kept, _ = w._verify_with_jd([j], FILTERS, state=state)
+        assert j.get("_jd_pending") and not j.get("_jd_unread")
+    assert state["jd::greenhouse:10"]["fail"] == 1
+    state["jd::greenhouse:10"]["ft"] -= w.JD_FAIL_SPACING
+    w._JD_TRIED.clear()
+    w._verify_with_jd([{"title": "SWE Intern", "company": "Citadel", "url": u, "content": ""}], FILTERS, state=state)
+    assert state["jd::greenhouse:10"]["fail"] == 2
