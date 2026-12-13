@@ -20321,9 +20321,10 @@
       "6eb83011": "2026-12-09",
       "abb84128": "2026-12-09",
       "ae0aa25f": "2026-12-07",
-      "7f877b81": "2026-12-09"
+      "7f877b81": "2026-12-09",
+      "fc954f23": "2026-12-13"
     },
-    "n": 332,
+    "n": 333,
     "at": "2026-12-13"
   },
   "seen7::greenhouse:lyft": {
@@ -21048,5 +21049,10 @@
     "new": {},
     "n": 75,
     "at": "2026-12-13"
+  },
+  "alert::opp::yai-singapore-youth-ai-hackathon-2027": {
+    "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
+    "url": "https://internshala.com/competitions/yai-singapore-youth-ai-hackathon/",
+    "emailed": "2026-12-13"
   }
 }
