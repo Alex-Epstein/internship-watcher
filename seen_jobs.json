@@ -19465,5 +19465,11 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
     "seen": "2026-12-13",
     "baseline": true
+  },
+  "alert::prog::https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676": {
+    "title": "Explore HRT",
+    "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676",
+    "seen": "2026-12-13",
+    "emailed": "2026-12-13"
   }
 }
