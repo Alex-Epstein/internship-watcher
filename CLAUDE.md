@@ -488,7 +488,7 @@ week (~6%, `recruiting/SOURCE-AUDIT-2026-12-10.md`), so the twice-hourly cron
 polled 2-4 times a day. The poll now runs as a self-chaining loop: job
 `alerts-loop` (a `workflow_dispatch` with `mode=alerts, chain=1`, run name
 "Alerts loop", concurrency group `alerts`, `timeout-minutes: 350`) runs one
-poll every ~10 min (`POLL_EVERY_SECONDS`) and starts none after
+poll every hour (`POLL_EVERY_SECONDS` 3600; was 600 until 2026-12-13, Alex: "hourly, as long as I know within a couple hrs") and starts none after
 `LAST_START_MINUTES` (320; a poll is at most 17 min, so it ends inside the
 step's 340). Each poll does `git fetch` + `git reset --hard origin/main`
 (fresh state and config; skipped when the previous save failed, so unsaved

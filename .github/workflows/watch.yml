@@ -312,7 +312,7 @@ jobs:
           # (timeout 720 + save timeout 300), so the last one ends by ~337 min,
           # inside the step's 340 and the job's 350 (dispatch step after).
           LAST_START_MINUTES: "320"
-          POLL_EVERY_SECONDS: "600"
+          POLL_EVERY_SECONDS: "3600"   # hourly (Alex 2026-12-13: "as long as I know within a couple hrs")
         # Inline on purpose: a loop script inside the repo would be rewritten
         # under the running shell by the per-poll `git reset`. Each poll starts
         # from the latest origin/main (state the sweep committed, config the
