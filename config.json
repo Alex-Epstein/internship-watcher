@@ -6730,6 +6730,111 @@
       ],
       "verified": true,
       "note": "2026-12-10 (hunt): the Understanding Challenge (SAIR x Susquehanna) was announced on LinkedIn and Terence Tao's blog only; competition.sair.foundation is a JS app (empty to a plain GET), so this watches the organizers' GitHub org, where each new competition gets a rules repo. Counts change when a repo is added."
+    },
+    {
+      "name": "Program: Global Challenges Project (Kairos AI safety workshops)",
+      "ats": "pagewatch",
+      "url": "https://www.globalchallengesproject.org/",
+      "digest": true,
+      "watch_keywords": [
+        "apply",
+        "application",
+        "2027",
+        "workshop",
+        "deadline"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Free 3-day in-person workshops, travel covered; 2027 dates TBA."
+    },
+    {
+      "name": "Program: Kairos Pathfinder (AI safety group organizers)",
+      "ats": "pagewatch",
+      "url": "https://pathfinder.kairos-project.org/",
+      "digest": true,
+      "watch_keywords": [
+        "apply",
+        "deadline",
+        "2027",
+        "round",
+        "fall"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Spring 2027 closed Nov 24; next round undated."
+    },
+    {
+      "name": "Program: Apart Research sprints (AI safety hackathons)",
+      "ats": "pagewatch",
+      "url": "https://apartresearch.com/sprints",
+      "digest": true,
+      "watch_counts": true,
+      "watch_keywords": [
+        "sprint",
+        "hackathon",
+        "apply",
+        "2027"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Weekend online sprints; top teams invited to Apart Studio/Fellowship."
+    },
+    {
+      "name": "Program: OpenAI Student Collective (campus)",
+      "ats": "pagewatch",
+      "url": "https://openai.com/student-collective/",
+      "digest": true,
+      "watch_keywords": [
+        "applications open",
+        "apply now",
+        "cohort",
+        "2027",
+        "deadline"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Campus program, stipend; US cohort closed as of 12/12."
+    },
+    {
+      "name": "Fellowship: BlueDot Impact courses (AI safety, rolling rounds)",
+      "ats": "pagewatch",
+      "url": "https://bluedot.org/courses",
+      "digest": true,
+      "watch_keywords": [
+        "apply",
+        "deadline",
+        "2027",
+        "round"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Rounds close every 1 to 2 weeks, so digest only (no pushes)."
+    },
+    {
+      "name": "Fellowship: Dorm Room Fund (student VC partners)",
+      "ats": "pagewatch",
+      "url": "https://www.dormroomfund.com/join",
+      "digest": true,
+      "watch_keywords": [
+        "apply",
+        "deadline",
+        "2027",
+        "applications"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Fall 2026 deadlines passed; next cycle ~fall 2027."
+    },
+    {
+      "name": "Fellowship: AISafety.com events and training (aggregator)",
+      "ats": "pagewatch",
+      "url": "https://www.aisafety.com/events-and-training",
+      "digest": true,
+      "watch_counts": true,
+      "watch_keywords": [
+        "fellowship",
+        "bootcamp",
+        "course",
+        "hackathon",
+        "program",
+        "workshop"
+      ],
+      "verified": true,
+      "note": "2026-12-12: AI safety / student-leader program gap (Gateway-like programs were not watched). Aggregator of AI safety fellowships, courses, hackathons and workshops worldwide."
     }
   ],
   "alerts": {

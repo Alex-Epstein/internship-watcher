@@ -2142,6 +2142,25 @@
       "pipeline": false,
       "always_show": false,
       "conflict": "Polo Club weekly lab meeting Fri 4/9 noon ET (recurring)"
+    },
+    {
+      "id": "public-ai-student-leaders-2027",
+      "name": "Public AI Student Leaders 2027 (found a campus Public AI chapter; Aspen Digital)",
+      "type": "fellowship",
+      "url": "https://form.jotform.com/263214581094153",
+      "apply_url": "https://form.jotform.com/263214581094153",
+      "event_date": "2027-02-15",
+      "deadline": "2026-12-23",
+      "location": "Virtual cohort; chapter at your university",
+      "format": "online",
+      "season": "spring",
+      "travel": "N/A",
+      "prizes": "",
+      "perks": "$300 honorarium; found and lead a Public AI Student Chapter, recruit members, run events, co-write a playbook; ~5 hrs/week for 14 weeks",
+      "eligibility": "\"open to students of all backgrounds and areas of study who are 18 years of age or older\", enrolled Feb to May 2027",
+      "notes": "Gateway-like backup found 2026-12-12. Organizer inferred from the form's Aspen Digital branding. Public-interest AI focus, not safety. The chapter is at your institution, so a co-lead on campus is needed during a semester abroad.",
+      "pipeline": false,
+      "always_show": false
     }
   ]
 }
