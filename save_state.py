@@ -13,15 +13,17 @@ mid-rebase), so this does a key-level three-way merge instead:
 
 A key only we changed takes ours, a key only they changed takes theirs, and a
 key both changed takes ours (this run finished later), except that a change
-beats a deletion (a pending queue another run refilled survives our clear)
-and a jd:: record keeps the more settled verdict (watcher._jd_rank). For
+beats a deletion (a pending queue another run refilled survives our clear),
+a jd:: record keeps the more settled verdict (watcher._jd_rank) and a seen7::
+board record (NEW_AT_TOP_FIRMS.md first-seen dates) is the union of both. For
 alert::/alertbase::/alertpw:: keys the base is the origin/main snapshot that
 watcher.merge_remote_alert_state imported mid-run (sha in .git/alert-merge-base),
 so a record the sweep only copied from the remote never overrides a newer one
 the loop wrote after that import. The base is the merge-base of HEAD and
 origin/main, so a loop poll whose previous save failed (its local commit or
 file kept) still counts those unpushed changes as ours. The
-other state files (OPEN_ROLES.md, TOP_PICKS.md, opportunities.ics) are whole
+other state files (OPEN_ROLES.md, TOP_PICKS.md, opportunities.ics,
+NEW_AT_TOP_FIRMS.md) are whole
 renders: ours if this run changed them, else theirs.
 
 Usage (Actions): python save_state.py   -> exit 0 pushed or nothing to push,
@@ -35,10 +37,11 @@ import sys
 import time
 
 SEEN = "seen_jobs.json"
-RENDERS = ("OPEN_ROLES.md", "TOP_PICKS.md", "opportunities.ics")
+RENDERS = ("OPEN_ROLES.md", "TOP_PICKS.md", "opportunities.ics", "NEW_AT_TOP_FIRMS.md")
 MISSING = object()
 ATTEMPTS = 5
 ALERT_PREFIXES = ("alert::", "alertbase::", "alertpw::")
+SEEN7_PREFIX = "seen7::"   # per-board first-seen records (NEW_AT_TOP_FIRMS.md): both changed -> union
 ALERT_BASE_FILE = os.path.join(".git", "alert-merge-base")
 MIN_KEEP = 0.9     # refuse a merge that would drop >10% of the committed keys
 
@@ -53,6 +56,21 @@ def _jd_rank(rec):
         return watcher._jd_rank(rec)
     except Exception:  # noqa: BLE001 -- a broken watcher.py must not block the save
         return 0
+
+
+def merge_seen7(a, b):
+    """Union of two runs' first-seen records for one board (pure): a posting
+    either run knew stays known, with the earlier first-seen date, so it is
+    never listed as new twice. (watcher.update_seen7 writes these.)"""
+    base = set((a.get("base") or "").split()) | set((b.get("base") or "").split())
+    new = {}
+    for rec in (a, b):
+        for h, d in (rec.get("new") or {}).items():
+            if h not in base and (h not in new or d < new[h]):
+                new[h] = d
+    return {"base": " ".join(sorted(base)), "new": new,
+            "n": max(int(a.get("n") or 0), int(b.get("n") or 0)),
+            "at": max(a.get("at") or "", b.get("at") or "")}
 
 
 def merge_state(base, ours, theirs, jd_rank=_jd_rank, alert_base=None):
@@ -73,6 +91,8 @@ def merge_state(base, ours, theirs, jd_rank=_jd_rank, alert_base=None):
             v = o
         elif k.startswith("jd::") and jd_rank(t) > jd_rank(o):
             v = t
+        elif k.startswith(SEEN7_PREFIX) and isinstance(o, dict) and isinstance(t, dict):
+            v = merge_seen7(o, t)
         else:
             v = o
         if v is not MISSING:

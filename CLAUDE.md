@@ -591,6 +591,7 @@ every 2 days; anything it adds gets texted on the next hourly run.
 | `config.json` | Sources + filters. **Most changes belong here, not in code.** |
 | `seen_jobs.json` | State. Auto-committed each run. Never hand-edit. |
 | `OPEN_ROLES.md` | Auto-generated tables of gated roles (top firms + big tech, target cycle, US), then programs, then roles with no year, then watched pages that changed in the last 7 days. Rows in `alert_priority` order with an "Open since" column (see "What the user sees first"). Written by the hourly sweep AND the fast alert poll (only after a complete role check; only when the content changed). See gotcha #15. Never hand-edit. |
+| `NEW_AT_TOP_FIRMS.md` | Auto-generated: every posting first seen in the last 7 days on a top-firm board, whatever the gates did, with the watcher's verdict. Read by the `new-postings-judge` scheduled task. See gotcha #18. Never hand-edit. |
 | `applications.md` | **Private, gitignored** (repo is public!). The user's application tracker: one section per role: company, status, resume used, notes. Claude edits this directly on request. Never commit it. |
 
 **Secrets (repo → Settings → Secrets → Actions):** `SMTP_USERNAME` (a Gmail
@@ -813,6 +814,42 @@ Read the Actions log to see which sources actually resolved.
    Space, "headlands" Headlands Research, "virtu" Virtus, "cruise" Windstar
    Cruises (alias dropped). `_NOT_TOP_COMPACT` excludes them; add to it when a
    tracker shows a new one.
+
+18. **Keyword gates miss oddly named programs (2026-12-13).** "Explore HRT"
+   (Greenhouse `wehrtyou` 8447676), a rolling, travel-paid sophomore program,
+   was polled every run for 2 days and dropped (`no-intern-word`): no
+   internship word and no `PROGRAM_TITLE_RE` word (explore / preview / sneak
+   peek / early engagement were added in 68fe299). No regex foresees every
+   name, so two layers now back the gates:
+   - **`NEW_AT_TOP_FIRMS.md`** (committed, public posting data only): every
+     posting first seen in the last 7 days on a top-firm board the watcher
+     polls (`_new_top_board`: firm boards in `ROLE_ATS`, not trackers or
+     OpenQuant), split into "Not pushed: judge these" and "Already pushed",
+     each with its verdict (`posting_action`: the `alert::prog::` /
+     `alert::role::` record, else a quiet replay of the role gates,
+     `_gate_verdict`, e.g. `dropped: no-intern-word`). Written after
+     run_alerts by the hourly sweep and every alerts-loop poll, only when the
+     content (not the stamp) changed; in `save_state.RENDERS`. Over 400 rows,
+     obvious senior / staff / manager titles with no student word are left
+     out (counted); over 800, the oldest. A board that failed this run keeps
+     its rows from the previous file. Preview: `DRY_RUN=1 ALERTS_ONLY=1
+     NEW_AT_TOP_PATH=<scratch file> python watcher.py`.
+     First-seen state: one `seen7::<board id>` record per board (8-hex hashes
+     of `_role_key` in `base`, `{hash: date}` in `new` for 8 days;
+     `update_seen7`). A board's first poll, and any poll where over half the
+     postings (and over 50) are unknown at once, are silent except postings
+     the board itself dates in the window (`posted`: Greenhouse
+     first_published, Ashby publishedAt, Lever createdAt). Only full-list
+     APIs are compacted; paged search boards (Workday, Amazon, SIG...) never
+     are, so a sliding window can't make old postings new. `save_state.py`
+     merges two runs' `seen7::` records by union (earlier date wins).
+   - **The judge**: scheduled Claude task `new-postings-judge` (local
+     scheduled-tasks, 3x a day) fetches the raw file from GitHub, reads every
+     not-pushed row with judgment (opening the posting when the title is
+     ambiguous), and for a real student opportunity adds an
+     `opportunities.json` entry (commit "Judge: <name>", which makes the
+     watcher push it) and sends a desktop push. Its log and state live in
+     `recruiting/` (private).
 
 ## Pending / next upgrades
 

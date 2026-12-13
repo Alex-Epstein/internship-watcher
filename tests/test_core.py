@@ -1979,3 +1979,201 @@ def test_jd_failures_count_at_most_once_per_spacing(monkeypatch):
     w._JD_TRIED.clear()
     w._verify_with_jd([{"title": "SWE Intern", "company": "Citadel", "url": u, "content": ""}], FILTERS, state=state)
     assert state["jd::greenhouse:10"]["fail"] == 2
+
+
+# ---------------- NEW_AT_TOP_FIRMS.md (gotcha #18: Explore HRT) ----------------
+_HRT = {"name": "Quant: Hudson River Trading", "ats": "greenhouse", "token": "wehrtyou"}
+
+
+def _gh(jid, title, posted="", loc="New York, NY", meta=""):
+    return {"id": str(jid), "title": title, "location": loc, "content": "", "metadata": meta,
+            "url": f"https://www.hudsonrivertrading.com/careers/job/?gh_jid={jid}", "posted": posted}
+
+
+def test_new_at_top_first_poll_is_silent_except_recently_posted():
+    today = dt.date(2026, 12, 13)
+    state = {}
+    polls = {w._board_id(_HRT): (_HRT, [_gh(1, "Accountant", "2026-11-01"), _gh(2, "Explore HRT", "2026-12-11"),
+                                        _gh(3, "Software Engineer")])}
+    firsts = w.update_seen7(state, polls, today)
+    assert list(firsts.values()) == ["2026-12-11"]          # only the board-dated recent one
+    rec = state["seen7::" + w._board_id(_HRT)]
+    assert len(rec["base"].split()) == 2 and rec["n"] == 3
+
+
+def test_new_at_top_never_new_twice_and_ages_out():
+    bid = w._board_id(_HRT)
+    state = {}
+    jobs = [_gh(1, "Accountant"), _gh(2, "Trader")]
+    w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 1))
+    jobs2 = jobs + [_gh(3, "Odd Name Summit")]
+    f = w.update_seen7(state, {bid: (_HRT, jobs2)}, dt.date(2026, 12, 2))
+    assert sorted(f.values()) == ["2026-12-02"]
+    snap = json.dumps(state, sort_keys=True)
+    f = w.update_seen7(state, {bid: (_HRT, jobs2)}, dt.date(2026, 12, 3))
+    assert list(f.values()) == ["2026-12-02"]               # same first-seen date, nothing rewritten
+    assert json.dumps(state, sort_keys=True) == snap
+    # a truncated poll (posting 3 missing), then it comes back: still not new again
+    w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 4))
+    f = w.update_seen7(state, {bid: (_HRT, jobs2)}, dt.date(2026, 12, 5))
+    assert list(f.values()) == ["2026-12-02"]
+    # 8+ days later it moves to base: no longer listed, and never new again
+    f = w.update_seen7(state, {bid: (_HRT, jobs2)}, dt.date(2026, 12, 11))
+    assert f == {}
+    assert len(state["seen7::" + bid]["base"].split()) == 3 and state["seen7::" + bid]["new"] == {}
+    # an empty poll changes nothing
+    assert w.update_seen7(state, {bid: (_HRT, [])}, dt.date(2026, 12, 12)) == {}
+    assert len(state["seen7::" + bid]["base"].split()) == 3
+
+
+def test_new_at_top_compacts_full_list_boards_and_prunes_stale_ones():
+    bid = w._board_id(_HRT)
+    jobs = [_gh(i, f"Role {i}") for i in range(100)]
+    live = " ".join(w._posting_hash(j) for j in jobs)
+    gone = " ".join(f"{i:08x}" for i in range(400))
+    state = {"seen7::" + bid: {"base": live + " " + gone, "new": {}, "n": 100, "at": "2026-12-01"},
+             "seen7::greenhouse:gone": {"base": "", "new": {}, "n": 1, "at": "2026-08-01"}}
+    assert w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 13)) == {}
+    rec = state["seen7::" + bid]
+    assert sorted(rec["base"].split()) == sorted(live.split()) and rec["new"] == {}   # long-gone hashes forgotten
+    assert "seen7::greenhouse:gone" not in state
+
+
+def test_new_at_top_never_compacts_a_paged_search_board():
+    # Workday / Amazon / SIG return a capped, sliding window: a posting that
+    # leaves it and comes back must still be known (review 2026-12-13: Snap, Uber)
+    wd = {"name": "Big Tech: Snap Inc", "ats": "workday", "host": "x", "tenant": "snap", "site": "s"}
+    bid = w._board_id(wd)
+    mk = lambda i: {"title": f"Role {i}", "location": "", "url": f"https://snap.wd1.myworkdayjobs.com/s/job/r_{i}"}  # noqa: E731
+    state = {}
+    w.update_seen7(state, {bid: (wd, [mk(i) for i in range(60)])}, dt.date(2026, 12, 1))
+    day = dt.date(2026, 12, 1)
+    for k in range(1, 40):   # slide the window forward 4 postings a poll
+        day += dt.timedelta(days=1)
+        w.update_seen7(state, {bid: (wd, [mk(i) for i in range(4 * k, 4 * k + 60)])}, day)
+    f = w.update_seen7(state, {bid: (wd, [mk(i) for i in range(60)])}, day + dt.timedelta(days=1))
+    assert f == {}   # the original 60 are still known
+
+
+def test_new_at_top_mass_unknown_is_silent_except_board_dated():
+    bid = w._board_id(_HRT)
+    state = {}
+    w.update_seen7(state, {bid: (_HRT, [_gh(i, f"R{i}") for i in range(100)])}, dt.date(2026, 12, 1))
+    # the next poll sees 400 more at once (truncated first poll / key change): silent
+    jobs = [_gh(i, f"R{i}") for i in range(500)] + [_gh(9999, "Explore HRT", "2026-12-11")]
+    f = w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 13))
+    assert list(f.values()) == ["2026-12-11"]
+    # a normal wave of new postings is not silenced
+    jobs2 = jobs + [_gh(20000 + i, f"Intern {i}") for i in range(30)]
+    f = w.update_seen7(state, {bid: (_HRT, jobs2)}, dt.date(2026, 12, 13))
+    assert len(f) == 31
+
+
+def test_new_at_top_window_is_seven_days():
+    bid = w._board_id(_HRT)
+    state = {}
+    w.update_seen7(state, {bid: (_HRT, [_gh(1, "A")])}, dt.date(2026, 12, 1))
+    jobs = [_gh(1, "A"), _gh(2, "B")]
+    w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 2))
+    assert w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 8)) != {}   # 7th day: listed
+    assert w.update_seen7(state, {bid: (_HRT, jobs)}, dt.date(2026, 12, 9)) == {}   # 8th day: gone
+
+
+def test_gate_verdict_is_quiet_and_names_the_reason():
+    before = dict(w.DROP_COUNTS)
+    j = _gh(9, "Citadel Odyssey")   # an oddly named program: no intern word, no program word
+    assert w._gate_verdict(j, _HRT["name"], FILTERS) == "no-intern-word"
+    assert w._gate_verdict(_gh(9, "Software Engineer Intern", loc="London, UK"), _HRT["name"], FILTERS) in ("non-US", "excluded-location")
+    assert w.DROP_COUNTS == before and "_cycle" not in j
+
+
+def test_posting_action_reads_alert_records():
+    j = _gh(8447676, "Explore HRT")
+    prog_key = "alert::prog::" + j["url"].lower()
+    assert w.posting_action(j, _HRT, FILTERS, {prog_key: {"seen": "x"}}) == (True, "PUSHED as program")
+    assert w.posting_action(j, _HRT, FILTERS, {prog_key: {"baseline": True}})[0] is False
+    r = _gh(5, "Software Engineer Intern")
+    rk = "alert::role::" + w._role_key(r)
+    assert w.posting_action(r, _HRT, FILTERS, {rk: {"title": "x"}}) == (True, "PUSHED as role")
+    assert "held" in w.posting_action(r, _HRT, FILTERS, {rk: {"held": "undated"}})[1]
+    assert "grad-window" in w.posting_action(r, _HRT, FILTERS, {rk: {"dropped": "grad-window"}})[1]
+    assert w.posting_action(j, _HRT, FILTERS, {}) == (False, "program title, not pushed yet")
+    assert w.posting_action(_gh(6, "Citadel Odyssey"), _HRT, FILTERS, {}) == (False, "dropped: no-intern-word")
+
+
+def test_new_at_top_render_marks_pushed_and_caps_senior(tmp_path):
+    bid = w._board_id(_HRT)
+    jobs = [_gh(1, "Explore HRT"), _gh(2, "Senior Software Engineer"), _gh(3, "Software Engineer Intern")]
+    state = {"seen7::" + bid: {"base": "", "new": {w._posting_hash(j): "2026-12-12" for j in jobs}, "n": 3, "at": "2026-12-12"},
+             "alert::role::" + w._role_key(jobs[2]): {"title": "t"}}
+    cfg = {"firms": [_HRT], "filters": FILTERS}
+    out = tmp_path / "NEW_AT_TOP_FIRMS.md"
+    assert w.write_new_at_top(state, FILTERS, cfg, path=str(out), polls={bid: (_HRT, jobs)}, today=dt.date(2026, 12, 13))
+    text = out.read_text()
+    todo, done = text.split("## Already pushed")
+    assert "Explore HRT" in todo and "Senior Software Engineer" in todo and "Software Engineer Intern" in done
+    assert "PUSHED as role" in done and "Boards not polled" not in text
+    # stamp-only change: not rewritten
+    assert not w.write_new_at_top(state, FILTERS, cfg, path=str(out), polls={bid: (_HRT, jobs)}, today=dt.date(2026, 12, 13))
+    # over the cap, obvious senior titles are left out (and counted); student words keep a row
+    rows = [{"date": "2026-12-12", "firm": "HRT", "title": t, "location": "", "url": "", "labels": "",
+             "pushed": False, "action": "dropped: no-intern-word"}
+            for t in ["Senior Trader", "Staff Engineer", "Senior Campus Program Lead", "Explore HRT"]]
+    body = w.render_new_at_top(rows, "now", cap=2)
+    assert "Senior Trader" not in body and "Staff Engineer" not in body
+    assert "Senior Campus Program Lead" in body and "Explore HRT" in body and "2 obvious senior" in body
+    # a board that was expected but not polled is named
+    cfg2 = {"firms": [_HRT, {"name": "Quant: Jane Street", "ats": "greenhouse", "token": "janestreet"}]}
+    out2 = tmp_path / "b.md"
+    w.write_new_at_top(dict(state), FILTERS, cfg2, path=str(out2), polls={bid: (_HRT, jobs)}, today=dt.date(2026, 12, 13))
+    assert "Boards not polled this run" in out2.read_text() and "Jane Street" in out2.read_text()
+    # a newline in a title stays on one table line
+    body = w.render_new_at_top([dict(rows[0], title="Explore\nHRT")], "now")
+    assert "| [Explore HRT]" in body or "| Explore HRT |" in body
+    # hard cap: oldest rows go, counted
+    many = [dict(rows[3], title=f"Thing {i}", date=f"2026-12-{10 + i % 3}") for i in range(10)]
+    body = w.render_new_at_top(many, "now", cap=100, hard_cap=6)
+    assert body.count("| 2026-12-1") == 6 and "4 oldest row(s) left out" in body and "| 2026-12-10 |" not in body
+
+
+def test_new_at_top_carries_rows_of_a_board_that_failed(tmp_path):
+    js = {"name": "Quant: Jane Street", "ats": "greenhouse", "token": "janestreet"}
+    bid, jbid = w._board_id(_HRT), w._board_id(js)
+    jobs = [_gh(1, "Explore HRT")]
+    jsjob = {"title": "Jane Street Odd Seminar", "location": "NYC", "content": "",
+             "url": "https://job-boards.greenhouse.io/janestreet/jobs/77"}
+    today = dt.date(2026, 12, 13)
+    state = {"seen7::" + bid: {"base": "", "new": {w._posting_hash(jobs[0]): "2026-12-12"}, "n": 1, "at": "x"},
+             "seen7::" + jbid: {"base": "", "new": {w._posting_hash(jsjob): "2026-12-11"}, "n": 1, "at": "x"}}
+    cfg = {"firms": [_HRT, js]}
+    out = tmp_path / "n.md"
+    w.write_new_at_top(state, FILTERS, cfg, path=str(out), polls={bid: (_HRT, jobs), jbid: (js, [jsjob])}, today=today)
+    full = out.read_text()
+    assert "Jane Street Odd Seminar" in full
+    # Jane Street fails next run: its row is carried over verbatim, nothing else changes
+    w.write_new_at_top(state, FILTERS, cfg, path=str(out), polls={bid: (_HRT, jobs)}, today=today)
+    text = out.read_text()
+    assert "Jane Street Odd Seminar" in text and "Boards not polled this run" in text and "Quant: Jane Street." in text
+    rows = lambda t: [ln for ln in t.splitlines() if ln.startswith("| 20")]  # noqa: E731
+    assert rows(text) == rows(full)
+    # outside the window it is not carried
+    later = today + dt.timedelta(days=6)
+    w.write_new_at_top(state, FILTERS, cfg, path=str(out), polls={bid: (_HRT, jobs)}, today=later)
+    assert "Jane Street Odd Seminar" not in out.read_text()
+
+
+def test_new_at_top_tracks_only_firm_boards():
+    assert w._new_top_board(_HRT)
+    assert not w._new_top_board({"name": "Simplify 2027", "ats": "github_json"})
+    assert not w._new_top_board({"name": "OpenQuant", "ats": "openquant"})
+    assert not w._new_top_board({"name": "Quant: Some Unknown Shop", "ats": "greenhouse", "token": "x"})
+
+
+def test_merge_state_unions_seen7_records():
+    import save_state as ss
+    base = {"seen7::b": {"base": "a", "new": {}, "n": 1, "at": "2026-12-01"}}
+    ours = {"seen7::b": {"base": "a", "new": {"x": "2026-12-03"}, "n": 2, "at": "2026-12-03"}}
+    theirs = {"seen7::b": {"base": "a", "new": {"x": "2026-12-02", "y": "2026-12-02"}, "n": 3, "at": "2026-12-02"}}
+    m = ss.merge_state(base, ours, theirs, jd_rank=lambda r: 0)["seen7::b"]
+    assert m["new"] == {"x": "2026-12-02", "y": "2026-12-02"} and m["n"] == 3 and m["at"] == "2026-12-03"
+    assert "NEW_AT_TOP_FIRMS.md" in ss.RENDERS

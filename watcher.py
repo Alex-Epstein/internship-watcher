@@ -76,8 +76,17 @@ def fetch_greenhouse(firm):
             "content": (j.get("content", "") or "").lower(),
             "metadata": " | ".join(str(x.get("value")) for x in (j.get("metadata") or []) if x.get("value")),
             "department": " | ".join(d.get("name","") for d in (j.get("departments") or [])),
+            "posted": (j.get("first_published") or "")[:10],   # seeds NEW_AT_TOP_FIRMS on a board's first poll
         })
     return out
+
+
+def _ms_date(ms):
+    """Epoch milliseconds (Lever createdAt) -> 'YYYY-MM-DD', '' if absent."""
+    try:
+        return time.strftime("%Y-%m-%d", time.gmtime(int(ms) / 1000)) if ms else ""
+    except (TypeError, ValueError, OverflowError, OSError):
+        return ""
 
 
 def fetch_lever(firm):
@@ -94,6 +103,7 @@ def fetch_lever(firm):
             "location": cats.get("location", "") or "",
             "url": j.get("hostedUrl", "") or "",
             "content": (j.get("descriptionPlain", "") or "").lower(),
+            "posted": _ms_date(j.get("createdAt")),
         })
     return out
 
@@ -797,6 +807,7 @@ def fetch_ashby(firm):
             "location": j.get("location", "") or "",
             "url": j.get("jobUrl") or j.get("applyUrl") or "",
             "content": (j.get("descriptionPlain", "") or "").lower(),
+            "posted": (j.get("publishedAt") or "")[:10],
         })
     return out
 
@@ -1573,7 +1584,13 @@ DROP_COUNTS = {}
 DROP_SAMPLES = {}
 
 
+_DROP_CAPTURE = []   # non-empty while _gate_verdict replays the gates: drops are captured, not counted
+
+
 def _drop(reason, title):
+    if _DROP_CAPTURE:
+        _DROP_CAPTURE[-1].append(reason)
+        return False
     DROP_COUNTS[reason] = DROP_COUNTS.get(reason, 0) + 1
     samples = DROP_SAMPLES.setdefault(reason, [])
     if len(samples) < 3:
@@ -2258,6 +2275,8 @@ NOTE_SAMPLES = {}
 
 
 def _note(reason, title):
+    if _DROP_CAPTURE:
+        return
     NOTE_COUNTS[reason] = NOTE_COUNTS.get(reason, 0) + 1
     s = NOTE_SAMPLES.setdefault(reason, [])
     if len(s) < 3:
@@ -3536,6 +3555,7 @@ def _poll_boards(boards, budget=120, workers=12, label="boards"):
                 j["_board"] = bid
                 if f.get("company"):
                     j.setdefault("company", f["company"])
+            _note_top_poll(f, items)
             return f, items, True
         except Exception as e:  # noqa: BLE001
             print(f"  x {label}: {f.get('name','?')} skipped: {e}")
@@ -5597,6 +5617,363 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     return checked
 
 
+# ---------------- NEW_AT_TOP_FIRMS.md: every new posting at a top firm ---------------- #
+# Gotcha #18 (2026-12-13): "Explore HRT" (Greenhouse wehrtyou 8447676), a
+# rolling, travel-paid sophomore program, sat on HRT's board for 2 days. Every
+# poll saw it and dropped it: no internship word, no PROGRAM_TITLE_RE word.
+# Keyword gates can't foresee every odd name, so this file lists EVERY posting
+# first seen in the last 7 days on a top-firm board, whatever the gates did, and
+# a scheduled Claude task (new-postings-judge, outside this repo) reads the
+# rows that were not pushed with real judgment.
+#
+# First-seen state is one compact record per board, `seen7::<board id>`:
+#   {"base": "<8-hex hashes, space separated>", "new": {hash: "YYYY-MM-DD"}, "n": max count}
+# `base` = postings known for 8+ days (or there when the board was first seen),
+# `new` = postings first seen in the last 8 days with that date. A posting is
+# never "new" twice: known hashes only leave `base` when the record of a
+# full-list board (Greenhouse, Lever, Ashby...: the API returns every posting)
+# is compacted after growing past twice its largest poll. Paged search boards
+# (Workday, Amazon, Eightfold, SIG...) show a capped window that slides, so
+# they are never compacted (review 2026-12-13: Snap and Uber sit exactly at
+# their page caps). A board's first poll is a silent baseline, and so is a poll
+# where more than half the postings (and over 50) are unknown at once (a
+# truncated first poll, a role-key or URL change), except postings whose own
+# board date (Greenhouse first_published, Ashby publishedAt, Lever createdAt)
+# is within the window. A board that fails a run keeps its rows from the
+# previous file, so the file does not flap with flaky boards.
+NEW_AT_TOP_FILE = "NEW_AT_TOP_FIRMS.md"
+NEW_AT_TOP_PREFIX = "seen7::"
+NEW_AT_TOP_DAYS = 7          # rows shown
+NEW_AT_TOP_KEEP_DAYS = 8     # a hash moves from `new` to `base` after this
+NEW_AT_TOP_STALE_DAYS = 90   # a board record untouched this long is dropped
+NEW_AT_TOP_SOFT_CAP = 400    # over this many rows, leave out obvious senior full-time titles
+NEW_AT_TOP_HARD_CAP = 800    # then the oldest rows go (counted in the file)
+NEW_AT_TOP_MASS_NEW = 50     # this many unknown postings at once (and over half the poll): silent
+# full-list board APIs (every live posting each poll): safe to compact
+_FULL_LIST_ATS = ("greenhouse", "lever", "ashby", "smartrecruiters", "workable", "deshaw", "pinpoint")
+NEW_AT_TOP_STAMP = "_Last changed: "
+# Boards that belong to a firm (not trackers or aggregators that list many firms).
+NEW_AT_TOP_ATS = tuple(a for a in ROLE_ATS if a not in ("github_json", "openquant"))
+_TOP_POLLS = {}   # board id -> (firm, jobs): every successful top-firm board poll this process
+_SENIOR_RE = re.compile(
+    r"\b(?:senior|sr\.?|staff|principal|director|manager|head of|vp|vice president|"
+    r"lead|leader|chief|distinguished|partner|executive)\b", re.I)
+_STUDENT_RE = re.compile(
+    r"\b(?:intern|interns|internship|student|students|university|campus|graduate|grad|new grad|"
+    r"early career|early talent|program|programme|summer|co-?op|apprentice|fellow|fellowship|"
+    r"scholar|scholarship|insight|discovery|explore|academy|freshman|sophomore|junior)\b", re.I)
+
+
+def _new_top_board(f):
+    """A firm board whose postings NEW_AT_TOP_FIRMS.md tracks (pure)."""
+    return (f.get("ats") in NEW_AT_TOP_ATS and not _is_digest_source(f)
+            and _is_top_firm(f.get("company") or f.get("name", "")))
+
+
+def _note_top_poll(f, jobs):
+    """Remember a successful poll of a top-firm board for NEW_AT_TOP_FIRMS.md."""
+    try:
+        if _new_top_board(f):
+            _TOP_POLLS[_board_id(f)] = (f, list(jobs))
+    except Exception:  # noqa: BLE001 -- bookkeeping must never break a poll
+        pass
+
+
+def _posting_hash(j):
+    import hashlib
+    return hashlib.sha1(_role_key(j).encode("utf-8")).hexdigest()[:8]
+
+
+def update_seen7(state, polls, today):
+    """Record first-seen dates for the postings of every polled top-firm board
+    in `state` (mutated). `polls` = {board id: (firm, jobs)}. Returns
+    {(board id, hash): first-seen ISO date} for postings first seen within
+    NEW_AT_TOP_KEEP_DAYS (pure apart from `state`)."""
+    import datetime as _dt
+    t = today.isoformat()
+    keep_from = (today - _dt.timedelta(days=NEW_AT_TOP_KEEP_DAYS)).isoformat()
+    show_from = (today - _dt.timedelta(days=NEW_AT_TOP_DAYS - 1)).isoformat()
+    firsts = {}
+    for bid, (f, jobs) in polls.items():
+        key = NEW_AT_TOP_PREFIX + bid
+        hashes = {}
+        for j in jobs:
+            if (j.get("url") or j.get("title")):
+                hashes.setdefault(_posting_hash(j), j)
+        if not hashes:
+            continue   # an empty poll says nothing (a broken board returns [])
+        def dated(hs):
+            """Of hashes `hs`, those the board itself dates inside the window."""
+            return {h: hashes[h]["posted"] for h in hs
+                    if re.fullmatch(r"\d{4}-\d\d-\d\d", str(hashes[h].get("posted") or ""))
+                    and show_from <= hashes[h]["posted"] <= t}
+        rec = state.get(key)
+        if not isinstance(rec, dict):
+            # first poll of this board: silent, except postings the board itself dates recently
+            new = dated(hashes)
+            state[key] = {"base": " ".join(sorted(set(hashes) - set(new))), "new": new,
+                          "n": len(hashes), "at": t}
+        else:
+            base = set((rec.get("base") or "").split())
+            new = dict(rec.get("new") or {})
+            n = int(rec.get("n") or 0)
+            changed = False
+            unknown = [h for h in hashes if h not in base and h not in new]
+            if len(unknown) > NEW_AT_TOP_MASS_NEW and len(unknown) > len(hashes) / 2:
+                # a mass of "new" postings is a truncated earlier poll or a key change,
+                # not a hiring wave: silent like a first poll (board dates still count)
+                d = dated(unknown)
+                print(f"  ! {NEW_AT_TOP_FILE}: {f.get('name', bid)}: {len(unknown)} of {len(hashes)} postings "
+                      f"unknown at once, recorded silently ({len(d)} board-dated in the window kept)")
+                base |= set(unknown) - set(d)
+                new.update(d)
+                unknown = []
+                changed = True
+            for h in unknown:
+                new[h] = t
+                changed = True
+            for h, d in list(new.items()):
+                if d < keep_from:
+                    base.add(h)
+                    del new[h]
+                    changed = True
+            if len(hashes) > n:
+                n, changed = len(hashes), True
+            if (f.get("ats") in _FULL_LIST_ATS and len(base) + len(new) > 2 * n + 100
+                    and len(hashes) >= 0.8 * n):
+                base &= set(hashes)   # compaction: forget postings long gone
+                new = {h: d for h, d in new.items() if h in hashes}
+                changed = True
+            if changed:
+                state[key] = {"base": " ".join(sorted(base)), "new": new, "n": n, "at": t}
+        for h, d in state[key]["new"].items():
+            if h in hashes and d >= show_from:
+                firsts[(bid, h)] = d
+    # boards gone from config (or failing for months): drop their records
+    stale = (today - _dt.timedelta(days=NEW_AT_TOP_STALE_DAYS)).isoformat()
+    for k in [k for k, v in state.items() if k.startswith(NEW_AT_TOP_PREFIX)
+              and isinstance(v, dict) and (v.get("at") or "") < stale]:
+        if k[len(NEW_AT_TOP_PREFIX):] not in polls:
+            del state[k]
+    return firsts
+
+
+def _gate_verdict(j, firm_name, filters):
+    """Why the role gates drop this posting, '' when it passes them all
+    (pure: drops are captured, not counted, and `j` is not modified)."""
+    jj = dict(j)
+    jj.setdefault("company", _display_company(jj, firm_name))
+    _DROP_CAPTURE.append([])
+    try:
+        if _excluded_job(jj, firm_name, filters) or not is_relevant(jj, filters):
+            return (_DROP_CAPTURE[-1] or ["not-relevant"])[0]
+        if not _is_us_location(jj.get("location")):
+            return "non-US"
+        if filters.get("target_cycle_only", True) and not _is_target_cycle(jj, filters):
+            return (_DROP_CAPTURE[-1] or ["not-target-cycle"])[0]
+        return ""
+    finally:
+        _DROP_CAPTURE.pop()
+
+
+def posting_action(j, f, filters, state):
+    """What the watcher did with a top-firm posting, for NEW_AT_TOP_FIRMS.md
+    (pure). Returns (pushed?, text)."""
+    url = (j.get("url") or "").strip()
+    labelled = bool(f.get("program_board") or j.get("program"))
+    prog = state.get(f"alert::prog::{url.lower()}") if url else None
+    if isinstance(prog, dict):
+        return (False, "program, recorded silently (board baseline)") if prog.get("baseline") else (True, "PUSHED as program")
+    role = state.get(f"alert::role::{_role_key(j)}")
+    if isinstance(role, dict):
+        if role.get("dropped"):
+            return False, f"dropped after JD check: {role['dropped']}"
+        if role.get("held"):
+            return False, f"held ({role['held']}), listed in OPEN_ROLES.md"
+        if role.get("baseline"):
+            return False, "role, recorded silently (baseline)"
+        return True, "PUSHED as role"
+    firm_name = f.get("name", "")
+    excl = _excluded_company(_display_company(j, firm_name), filters)
+    if excl:
+        return False, f"dropped: excluded-company:{excl}"
+    if _is_program_posting(j.get("title", ""), j.get("metadata", ""), labelled=labelled):
+        if f.get("ats") not in PROGRAM_ATS:
+            return False, "program-like title; the programs sweep does not poll this board"
+        return False, "program title, not pushed yet"
+    if f.get("program_board"):
+        return False, "dropped: program-board exclusion"
+    why = _gate_verdict(j, firm_name, filters)
+    if why:
+        return False, f"dropped: {why}"
+    return False, "passed the role gates, not pushed (JD check pending or undated)"
+
+
+def new_at_top_rows(polls, firsts, filters, state):
+    """Rows for NEW_AT_TOP_FIRMS.md (pure): one per posting first seen in the
+    window, deduped by role key across boards."""
+    rows, seen = [], set()
+    for bid, (f, jobs) in polls.items():
+        for j in jobs:
+            h = _posting_hash(j)
+            d = firsts.get((bid, h))
+            if not d:
+                continue
+            rk = _role_key(j)
+            if rk in seen:
+                continue
+            seen.add(rk)
+            pushed, action = posting_action(j, f, filters, state)
+            labels = " | ".join(x for x in (j.get("department"), j.get("metadata")) if x)
+            labels = re.sub(r"[\[\]']", "", labels)
+            rows.append({"date": d, "firm": _canonical_company(_display_company(j, f.get("name", ""))),
+                         "title": j.get("title", ""), "location": j.get("location", ""),
+                         "url": (j.get("url") or "").strip(), "labels": labels[:80],
+                         "pushed": pushed, "action": action})
+    # not pushed first, then newest first, then firm tier and name
+    rows.sort(key=lambda r: (firm_tier(r["firm"]), r["firm"].lower(), r["title"].lower()))
+    rows.sort(key=lambda r: r["date"], reverse=True)
+    rows.sort(key=lambda r: r["pushed"])
+    return rows
+
+
+def _obvious_senior(title):
+    return bool(_SENIOR_RE.search(title or "")) and not _STUDENT_RE.search(title or "")
+
+
+def _cell(s):
+    return " ".join(_md(s).split())   # one line: a newline in a title would break the table
+
+
+def render_new_at_top(rows, stamp, failed=(), today=None, cap=NEW_AT_TOP_SOFT_CAP, hard_cap=NEW_AT_TOP_HARD_CAP):
+    """NEW_AT_TOP_FIRMS.md body (pure). `rows` must be in display order
+    (not pushed first, newest first); a row with `_line` is carried over
+    verbatim from the previous file (its board was not polled this run)."""
+    n_senior = n_cut = 0
+    if len(rows) > cap:
+        kept = [r for r in rows if r["pushed"] or not _obvious_senior(r["title"])]
+        n_senior = len(rows) - len(kept)
+        rows = kept
+    if len(rows) > hard_cap:
+        # oldest go first, pushed before not pushed
+        order = sorted(range(len(rows)), key=lambda i: (not rows[i]["pushed"], rows[i]["date"]))
+        cut = set(order[:len(rows) - hard_cap])
+        n_cut = len(cut)
+        rows = [r for i, r in enumerate(rows) if i not in cut]
+    todo = [r for r in rows if not r["pushed"]]
+    done = [r for r in rows if r["pushed"]]
+
+    def table(rs):
+        out = ["| First seen | Firm | Title | Location | Board labels | Watcher |",
+               "|---|---|---|---|---|---|"]
+        for r in rs:
+            if r.get("_line"):
+                out.append(r["_line"])
+                continue
+            title = f"[{_cell(r['title'])}]({r['url']})" if r["url"] else _cell(r["title"])
+            out.append(f"| {r['date']} | {_cell(r['firm'])} | {title} | {_cell(r['location'][:60])} | "
+                       f"{_cell(r['labels'])} | {_cell(r['action'])} |")
+        return out
+
+    lines = ["# New postings at top firms (last 7 days)", "",
+             "Every posting first seen in the last 7 days on a top-firm job board the watcher polls "
+             "(quant + big tech), whatever the keyword gates decided. The watcher only pushes what its "
+             "gates recognize; odd names (\"Explore HRT\", gotcha #18) slip through them, so the rows that "
+             "were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.", "",
+             f"{NEW_AT_TOP_STAMP}{stamp}. {len(rows)} posting(s): {len(todo)} not pushed, {len(done)} pushed."
+             + (f" {n_senior} obvious senior / staff / manager full-time title(s) left out (over {cap} rows)."
+                if n_senior else "")
+             + (f" {n_cut} oldest row(s) left out (over {hard_cap})." if n_cut else ""), ""]
+    if failed:
+        lines += [f"Boards not polled this run (their rows are carried over from the previous run): "
+                  f"{', '.join(sorted(failed))}.", ""]
+    lines += [f"## Not pushed: judge these ({len(todo)})", ""] + (table(todo) if todo else ["None."]) + [""]
+    lines += [f"## Already pushed ({len(done)})", ""] + (table(done) if done else ["None."]) + [""]
+    return "\n".join(lines)
+
+
+_NEW_ROW_RE = re.compile(r"^\| (\d{4}-\d\d-\d\d) \| ([^|]*) \| (.*?)\((https?://[^)\s]*)\)")
+
+
+def carried_rows(prev_text, firms, have_urls, show_from):
+    """Rows of the previous NEW_AT_TOP_FIRMS.md for `firms` (display names of
+    boards not polled this run), still inside the window and not already
+    listed (pure). Kept verbatim so a flaky board doesn't flap the file."""
+    out, pushed = [], False
+    for ln in (prev_text or "").splitlines():
+        if ln.startswith("## "):
+            pushed = ln.startswith("## Already pushed")
+            continue
+        m = _NEW_ROW_RE.match(ln)
+        if not m:
+            continue
+        date, firm, url = m.group(1), m.group(2).strip(), m.group(4)
+        if firm in firms and date >= show_from and url not in have_urls:
+            out.append({"date": date, "firm": firm, "title": m.group(3).strip(" ["), "location": "", "url": url,
+                        "labels": "", "pushed": pushed, "action": "", "_line": ln})
+            have_urls.add(url)
+    return out
+
+
+def write_new_at_top(state, filters, config, path=None, polls=None, today=None):
+    """Update first-seen state and rewrite NEW_AT_TOP_FIRMS.md when its
+    content (not the stamp) changed. Returns True when written."""
+    import datetime as _dt
+    # a snapshot: a timed-out _poll_boards worker may still add a board later
+    polls = dict(_TOP_POLLS if polls is None else polls)
+    today = today or _dt.date.today()
+    firsts = update_seen7(state, polls, today)
+    if not path:
+        return False
+    rows = new_at_top_rows(polls, firsts, filters, state)
+    expected = {_board_id(f): f for f in config.get("firms", [])
+                if f.get("enabled", True) and _new_top_board(f)}
+    failed = [f.get("name", "") for bid, f in expected.items() if bid not in polls]
+    try:
+        with open(path, encoding="utf-8") as fh:
+            prev = fh.read()
+    except OSError:
+        prev = ""
+    if failed and prev:
+        firms = {_canonical_company(_display_company({}, f.get("company") or f.get("name", "")))
+                 for bid, f in expected.items() if bid not in polls}
+        show_from = (today - _dt.timedelta(days=NEW_AT_TOP_DAYS - 1)).isoformat()
+        extra = carried_rows(prev, firms, {r["url"] for r in rows}, show_from)
+        if extra:
+            rows = rows + extra
+            rows.sort(key=lambda r: (firm_tier(r["firm"]), r["firm"].lower(), r["title"].lower()))
+            rows.sort(key=lambda r: r["date"], reverse=True)
+            rows.sort(key=lambda r: r["pushed"])
+    stamp = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+    body = render_new_at_top(rows, stamp, failed, today)
+
+    def strip(text):
+        return "\n".join(ln for ln in text.splitlines() if not ln.startswith(NEW_AT_TOP_STAMP)).strip()
+    if prev and strip(prev) == strip(body):
+        print(f"{path} unchanged ({len(rows)} row(s)).")
+        return False
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(body.rstrip("\n") + "\n")
+    print(f"{path} written: {len(rows)} new posting(s) at top firms, {sum(not r['pushed'] for r in rows)} not pushed"
+          + (f"; {len(failed)} board(s) not polled" if failed else ""))
+    return True
+
+
+def _new_at_top_safe(state, filters, config):
+    """Both the hourly sweep and the alerts poll, after run_alerts (so this
+    run's push decisions are in state). Never fatal."""
+    try:
+        write_new_at_top(state, filters, config, path=_new_at_top_path())
+    except Exception as e:  # noqa: BLE001 -- a render bug must never lose the state save
+        print(f"  x {NEW_AT_TOP_FILE} update failed: {type(e).__name__}: {str(e)[:120]}")
+
+
+def _new_at_top_path():
+    """NEW_AT_TOP_FIRMS.md normally; in DRY_RUN only when NEW_AT_TOP_PATH names a scratch file."""
+    p = os.environ.get("NEW_AT_TOP_PATH")
+    return p or (None if DRY_RUN else NEW_AT_TOP_FILE)
+
+
 def alerts_only():
     """Fast path (~1-2 min) run every ~30 min: poll boards/pages/feeds, push,
     text and email Alex (run_alerts). No full internship sweep. State saved
@@ -5622,6 +5999,7 @@ def alerts_only():
                 print(f"  x {OPEN_ROLES_FILE} write failed: {e}")
         else:
             print(f"{OPEN_ROLES_FILE} not rewritten (role or program poll incomplete this run).")
+    _new_at_top_safe(state, filters, config)
     try:
         probe_greenhouse_boards(config, state)
     except Exception as e:  # noqa: BLE001 -- a probe bug must never lose the state save
@@ -5772,6 +6150,7 @@ def main():
             continue
         bid = _board_id(firm)
         _SWEEP_OK.add(bid)
+        _note_top_poll(firm, jobs)
         for j in jobs:
             j["_board"] = bid
             if firm.get("company"):
@@ -5907,6 +6286,7 @@ def main():
     except Exception as e:  # noqa: BLE001 -- an alert bug must never lose the state save
         print(f"  x alerts failed: {e}")
 
+    _new_at_top_safe(new_seen, filters, config)
     _print_drop_summary()
     if DRY_RUN:
         print(f"DRY RUN: state not saved ({len(new_seen)} key(s) would be).")
