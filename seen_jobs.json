@@ -14362,6 +14362,7 @@
       "ashby:voleon",
       "avature:https://careers.twosigma.com/careers/openroles",
       "deshaw:https://www.deshaw.com/careers",
+      "eightfold:apply.careers.microsoft.com",
       "eightfold:explore.jobs.netflix.net",
       "eightfold:mlp.eightfold.ai",
       "greenhouse:3redpartners",
@@ -14444,7 +14445,7 @@
       "workable:huggingface",
       "workable:trexquant"
     ],
-    "at": "2026-12-12"
+    "at": "2026-12-13"
   },
   "alertpw::https://prosperity.imc.com/": {
     "h": "a8d747931790dede",
@@ -14466,7 +14467,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-12"
+    "at": "2026-12-13"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -15863,6 +15864,7 @@
       "autodiscover:auto-discover (all boards found in trackers)",
       "avature:https://careers.twosigma.com/careers/openroles",
       "deshaw:https://www.deshaw.com/careers",
+      "eightfold:apply.careers.microsoft.com",
       "eightfold:explore.jobs.netflix.net",
       "eightfold:mlp.eightfold.ai",
       "github_json:https://raw.githubusercontent.com/simplifyjobs/summer2027-internships/dev/.github/scripts/listings.json",
@@ -16176,7 +16178,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-12"
+    "at": "2026-12-13"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -17578,7 +17580,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-12"
+    "at": "2026-12-13"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
@@ -19350,5 +19352,118 @@
     "loc": "Arlington, Virginia, USA",
     "deg": "",
     "v": 2
+  },
+  "alert::opp::public-ai-student-leaders-2027": {
+    "title": "Public AI Student Leaders 2027 (found a campus Public AI chapter; Aspen Digital)",
+    "url": "https://form.jotform.com/263214581094153",
+    "emailed": "2026-12-13"
+  },
+  "alertpw::https://www.globalchallengesproject.org/": {
+    "h": "b1d2a04c23e3fdf8",
+    "sent": "",
+    "title": "Program: Global Challenges Project (Kairos AI safety workshops)"
+  },
+  "alertpw::https://pathfinder.kairos-project.org/": {
+    "h": "9fa579d9ac7fe72d",
+    "sent": "",
+    "title": "Program: Kairos Pathfinder (AI safety group organizers)"
+  },
+  "alertpw::https://apartresearch.com/sprints": {
+    "h": "3aa5cb31737a90f5",
+    "sent": "",
+    "title": "Program: Apart Research sprints (AI safety hackathons)"
+  },
+  "alertpw::https://openai.com/student-collective/": {
+    "h": "91c7766f3f9370a5",
+    "sent": "",
+    "title": "Program: OpenAI Student Collective (campus)"
+  },
+  "alertpw::https://gatewaynetwork.us/ambassadors": {
+    "h": "a0b6d57fdfdf4804",
+    "sent": "",
+    "title": "Program: Gateway Network Founding Ambassadors (AI safety chapters)"
+  },
+  "alertpw::https://www.cbai.ai/cambria": {
+    "h": "98de2e8dc1de58aa",
+    "sent": "",
+    "title": "Program: CBAI CAMBRIA (AI safety bootcamp, Cambridge MA)"
+  },
+  "alertpw::https://www.aisafetybook.com/virtual-course": {
+    "h": "6c68f9882e63fa06",
+    "sent": "",
+    "title": "Program: CAIS AI Safety, Ethics and Society course"
+  },
+  "alertpw::https://www.aisafety.camp/": {
+    "h": "8e56dd710fddfeda",
+    "sent": "",
+    "title": "Program: AI Safety Camp (online, Jan-Apr)"
+  },
+  "alertpw::https://ml4good.org/find-a-bootcamp/": {
+    "h": "c838e37233a43d49",
+    "sent": "",
+    "title": "Program: ML4Good AI safety bootcamps (free, housing)"
+  },
+  "alertpw::https://www.arena.education/applications": {
+    "h": "b23d3fd8829f2461",
+    "sent": "",
+    "title": "Program: ARENA (London, AI safety engineering)"
+  },
+  "alertpw::https://humancompatible.ai/jobs/": {
+    "h": "2b7cdd213ce18815",
+    "sent": "",
+    "title": "Program: CHAI Internship (UC Berkeley)"
+  },
+  "alertpw::https://caish.org/mars": {
+    "h": "dadb0abf841ffd87",
+    "sent": "",
+    "title": "Program: CAISH MARS (AI safety research, Oxford kickoff)"
+  },
+  "alertpw::https://www.effectivealtruism.org/ea-global": {
+    "h": "52b307342180ad0d",
+    "sent": "",
+    "title": "Event: EA Global conferences (travel support)"
+  },
+  "alertpw::https://riss.ri.cmu.edu/apply/": {
+    "h": "531ecedc378f6874",
+    "sent": "",
+    "title": "Program: CMU Robotics Institute Summer Scholars (RISS)"
+  },
+  "alertpw::https://oge.mit.edu/msrp/application/": {
+    "h": "9e610fd94954a199",
+    "sent": "",
+    "title": "Program: MIT Summer Research Program (MSRP)"
+  },
+  "alertpw::https://sfp.caltech.edu/undergraduate-research/programs/wavefellows": {
+    "h": "25a33b498fda6f36",
+    "sent": "",
+    "title": "Program: Caltech WAVE Fellows (summer research)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/kleinerperkinsfellows": {
+    "h": "aaf22c37f5482304",
+    "sent": "",
+    "title": "Program: Kleiner Perkins Fellows (Ashby board)"
+  },
+  "alertpw::https://cohere.com/careers/internships": {
+    "h": "35e9a5c35e2fcb8c",
+    "sent": "",
+    "title": "Program: Cohere internships (summer 2027 opens January)"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557132582": {
+    "title": "Microsoft (US interns): Research Intern - Compiler and Runtime Optimization of LLM Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
+    "seen": "2026-12-13",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557136624": {
+    "title": "Microsoft (US interns): Research Intern - OneDrive and SharePoint",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+    "seen": "2026-12-13",
+    "baseline": true
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557132052": {
+    "title": "Microsoft (US interns): Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052",
+    "seen": "2026-12-13",
+    "baseline": true
   }
 }
