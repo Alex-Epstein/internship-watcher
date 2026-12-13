@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-13 19:31 UTC. 426 posting(s): 420 not pushed, 6 pushed. 548 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-13 21:31 UTC. 427 posting(s): 421 not pushed, 6 pushed. 549 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (420)
+## Not pushed: judge these (421)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-13 | Amazon | [Program Manager Intern (3 months) - FY27](https://www.amazon.jobs/en/jobs/10562382/program-manager-intern-3-months-fy27) | London, England, GBR |  | dropped: no-domain-match |
 | 2026-12-12 | Coinbase | [Senior Technical Program Manager, CDP & Coinbase for Agents](https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111) | Remote - USA | Customer Experience / Customer Experience / 202626 / Customer Experience | dropped: no-intern-word |
 | 2026-12-12 | Coinbase | [Senior Technical Program Manager, Onboarding, Growth & Yield](https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646) | Remote - USA | Customer Experience / Customer Experience / 202626 / Customer Experience | dropped: no-intern-word |
 | 2026-12-12 | Sierra | [Legal Analyst](https://jobs.ashbyhq.com/Sierra/424df603-a322-49c1-b9ed-baebe55a2be4) | London |  | dropped: no-intern-word |
