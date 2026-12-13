@@ -187,6 +187,7 @@ def save():
             print(f"Push attempt {attempt} rejected (remote moved); merging again.")
             # Our merged commit is the new "ours"; what we merged against is the base.
             base_ref, base, ours = theirs_ref, theirs, merged
+            alert_base = None   # the snapshot is stale now; base covers every key
         except StateError as e:
             # Never write a state built from an unreadable file; keep ours on disk.
             print(f"::warning::State not saved: {e}.")
