@@ -1985,6 +1985,7 @@
     },
     {
       "id": "sair-susquehanna-understanding-challenge-s1",
+      "status": "dismissed",
       "name": "Understanding Challenge, Season 1 (SAIR x Susquehanna online math competition)",
       "type": "competition",
       "url": "https://competition.sair.foundation/competitions/understanding-challenge-s1",
