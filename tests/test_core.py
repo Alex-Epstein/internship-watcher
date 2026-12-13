@@ -151,6 +151,9 @@ def test_program_posting_detector():
     assert w._is_program_posting("LINK 2027: Software Development Intensive Program")
     assert w._is_program_posting("FutureFocus: Quants 2027")
     assert w._is_program_posting("Something", "Employment Type: Intern | Early Engagement")
+    assert w._is_program_posting("Explore HRT")   # gh 8447676, live 12/11, missed until 12/13
+    assert w._is_program_posting("Jane Street Preview 2027")
+    assert w._is_program_posting("Akuna Sneak Peek: Trading")
     for junk in ["Summer Intern 2027 - Software Developer", "Junior Software Developer (C++)", "Programs Lead, ISV",
                  "Software Engineer, Insights", "Program Coordinator, Investment", "Chief Engineers, Advanced Aircraft Programs",
                  "Dean of Students, Academy of Math and Programming (AMP)", "Career Kickstarter: Women in Tech 2027"]:

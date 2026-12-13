@@ -3411,7 +3411,8 @@ PROGRAM_TITLE_RE = re.compile(
     r"\bLINK\b|intensive|program(?!mer)|invitational|summit|discovery|insight|futurefocus|kickstarter|"
     r"launchpad|challenge|competition|datathon|hackathon|workshop|bootcamp|"
     r"boot camp|fellowship|scholarship|academy|trek|externship|case study|"
-    r"experience day|open day|immersion|\bweek\b|\bday\b|symposium|trading game",
+    r"experience day|open day|immersion|\bweek\b|\bday\b|symposium|trading game|"
+    r"\bexplore\b|\bpreview\b|sneak peek|early (?:engagement|access|insight)",  # Explore HRT (gh 8447676) was missed 12/11
     re.I)
 # Staff-role words: a title with any of these is a job for an employee, not a
 # student program, even if it says "Program"/"Insights" ("Programs Lead",
