@@ -2165,6 +2165,25 @@
       "notes": "Gateway-like backup found 2026-12-12. Organizer inferred from the form's Aspen Digital branding. Public-interest AI focus, not safety. The chapter is at your institution, so a co-lead on campus is needed during a semester abroad.",
       "pipeline": false,
       "always_show": false
+    },
+    {
+      "id": "yai-singapore-youth-ai-hackathon-2027",
+      "name": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
+      "type": "hackathon",
+      "url": "https://internshala.com/competitions/yai-singapore-youth-ai-hackathon/",
+      "apply_url": "https://internshala.com/competitions/yai-singapore-youth-ai-hackathon/",
+      "event_date": "2027-01-31",
+      "deadline": "2027-01-02",
+      "location": "Online",
+      "format": "online",
+      "season": "winter",
+      "travel": "N/A",
+      "prizes": "S$35,550 pool; University Division: champion S$10,000, 1st runner-up S$5,000, 2nd runner-up S$2,500, community choice S$1,000; eight S$500 special awards",
+      "perks": "",
+      "eligibility": "University Division: ages 18-24, full-time at a university up to first-degree level, any country. S$68 registration fee per student.",
+      "notes": "Scout find 2026-12-13: web search, verified on the Internshala listing (organizer YCESS Singapore; no organizer site linked). Project due 2027-01-09, screening Jan 10-12, finalists Jan 13, online demo weekend and awards Jan 31. Might be weak: youth-education organizer, paid entry, listing is on a third-party site.",
+      "pipeline": false,
+      "always_show": false
     }
   ]
 }

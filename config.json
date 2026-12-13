@@ -7189,6 +7189,12 @@
       ],
       "verified": true,
       "note": "2026-12-12 scout: Cohere internships open January 2027; undergrads eligible."
+    },
+    {
+      "name": "Event: EnergyHack @ GT",
+      "ats": "pagewatch",
+      "url": "https://hack.energyclub.gatech.edu",
+      "digest": true
     }
   ],
   "alerts": {
