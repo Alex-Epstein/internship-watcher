@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 10:34 UTC. 370 posting(s): 364 not pushed, 6 pushed. 436 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 11:34 UTC. 371 posting(s): 365 not pushed, 6 pushed. 439 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA.
 
-## Not pushed: judge these (364)
+## Not pushed: judge these (365)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Flow Traders | [HR Team Assistant](https://job-boards.greenhouse.io/flowtraders/jobs/8476331) | Amsterdam | HR & Recruitment / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.euro | dropped: no-intern-word |
 | 2026-12-14 | Qube | [2027 - Internship, Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002) | Hong Kong | Internship - Technology / Intern / Technology / Quantitative Development / Stude | dropped: non-US |
 | 2026-12-14 | Amazon | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND |  | dropped: no-domain-match |
+| 2026-12-14 | Anthropic | [Applied AI Architect (Tokyo)](https://job-boards.greenhouse.io/anthropic/jobs/5509643008) | Tokyo, Japan | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509432008) | Tokyo, Japan | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509434008) | Seoul, South Korea | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [International Infrastructure Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5508534008) | Sydney, Australia | Finance / On-Site | dropped: no-intern-word |
@@ -132,8 +133,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Anthropic | [Copywriter, Web](https://job-boards.greenhouse.io/anthropic/jobs/5503175008) | San Francisco, CA | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | London, UK | Communications / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Enterprise Communications Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5482209008) | San Francisco, CA | Communications / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507180008) | Munich, Germany | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507184008) | London, UK | Applied AI / On-Site | dropped: no-intern-word |
+| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507180008) | Munich, Germany | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507172008) | Paris, France | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Biology](https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Chemistry](https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018) | San Francisco |  | dropped: no-intern-word |
