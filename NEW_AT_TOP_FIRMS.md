@@ -2,14 +2,16 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 03:32 UTC. 355 posting(s): 349 not pushed, 6 pushed. 423 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 04:32 UTC. 357 posting(s): 351 not pushed, 6 pushed. 426 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (349)
+## Not pushed: judge these (351)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
+| 2026-12-14 | Optiver | [Trading Operations Analyst](https://www.optiver.com/join-us/jobs/8984785002/?gh_jid=8984785002) | Sydney, Australia | Trading - Other / Experienced / Experienced / {name: Isabella McBean, email: isa | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [International Infrastructure Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5508534008) | Sydney, Australia | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-14 | OpenAI | [Applied AI Architect, Cyber / Korea](https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Wet Etch Process Engineer, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) | Bastrop, TX | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
@@ -54,8 +56,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-11 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA | Finance & Accounting / Institutional / 210393 / Finance & Accounting | dropped: no-intern-word |
 | 2026-12-11 | Coinbase | [Technology Controls Analyst](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) | Remote - USA | Security & Privacy / Security / 1371149 / Security & Privacy / 0.0 / 0.0 | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002) | Berlin, Germany; Munich, Germany | Delivery Solutions Architects / Databricks GmbH / Field Engineering | dropped: no-intern-word |
-| 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) | Bengaluru, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) | Mumbai, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
+| 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) | Bengaluru, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Lakebase Sales Specialist - Digital Natives](https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002) | California; San Francisco, California | HQ Management / Databricks, Inc. / Sales | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Lakebase Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8567989002) | Stockholm, Sweden | Field Engineering - Unassigned and Exec / Databricks Sweden AB / Field Engineeri | dropped: no-intern-word |
 | 2026-12-11 | DoorDash | [Supervisor, MXO Drive Support (Mid Shift)](https://job-boards.greenhouse.io/doordashusa/jobs/8476585) | Tempe, AZ | 118 Merchant Support Management / 2026-12-11 / 2026-12-11 / Drive / Corporate / | dropped: no-intern-word |
