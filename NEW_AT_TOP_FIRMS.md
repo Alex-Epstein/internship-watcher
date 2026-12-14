@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 22:35 UTC. 450 posting(s): 444 not pushed, 6 pushed. 507 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 23:35 UTC. 457 posting(s): 451 not pushed, 6 pushed. 511 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (444)
+## Not pushed: judge these (451)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -39,8 +39,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Amazon | [Mechanical Engineer Intern, RIVR](https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr) | Zurich, Zurich, CHE |  | dropped: non-cs-domain:mechanical |
 | 2026-12-14 | Amazon | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND |  | dropped: no-domain-match |
 | 2026-12-14 | Anthropic | [Applied AI Architect (Tokyo)](https://job-boards.greenhouse.io/anthropic/jobs/5509643008) | Tokyo, Japan | Applied AI / On-Site | dropped: no-intern-word |
-| 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509434008) | Seoul, South Korea | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509432008) | Tokyo, Japan | Sales / On-Site | dropped: no-intern-word |
+| 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509434008) | Seoul, South Korea | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [GTM Strategy & Ops, Frontier - Market Intelligence](https://job-boards.greenhouse.io/anthropic/jobs/5506708008) | San Francisco, CA / New York City, NY | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [International Infrastructure Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5508534008) | Sydney, Australia | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [Senior Program Lead, People Experience & Enablement](https://job-boards.greenhouse.io/anthropic/jobs/5462987008) | San Francisco, CA / New York City, NY | People / On-Site | dropped: no-intern-word |
@@ -60,7 +60,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI | 6453 MaaS F&S | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [People Operations Systems Administrator](https://stripe.com/jobs/search?gh_jid=8227572) | Mexico City | 6510 People Operations | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Program Manager, Security Business Enablement](https://stripe.com/jobs/search?gh_jid=8400818) | US - remote | 9021 OpenRouter - Marketing | dropped: no-intern-word |
+| 2026-12-14 | Stripe | [Program Manager, Solutions Architecture (Product Interlock)](https://stripe.com/jobs/search?gh_jid=8465119) | USA | 1155 SA Transformation | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Risk Operations Associate](https://stripe.com/jobs/search?gh_jid=5423044) | Bengaluru | 4129 SDC - User Policy Operations | dropped: no-intern-word |
+| 2026-12-14 | Stripe | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Dublin | 1520 Sales Operations (SS&O) | dropped: no-intern-word |
 | 2026-12-14 | Applied Intuition | [Information Security System Officer (ISSO)](https://jobs.ashbyhq.com/applied/66686272-4d9d-4ee9-933b-4be5cf73d0d2) | Irvine, CA |  | dropped: no-intern-word |
 | 2026-12-14 | Applied Intuition | [Software Engineer – Data Intelligence (Sunnyvale, CA)](https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04) | Sunnyvale |  | dropped: no-intern-word |
 | 2026-12-14 | Cohere | [Solutions Architect](https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd) | Japan |  | dropped: no-intern-word |
@@ -73,8 +75,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | DoorDash | [Manufacturing Test Engineer - Dot](https://job-boards.greenhouse.io/doordashusa/jobs/8485149) | Oakland, CA | 311 Autonomy / 2026-11-03 / 2026-11-03 / Marketplace / Corporate / DoorDash, Inc | dropped: no-intern-word |
 | 2026-12-14 | Figma | [AI Engineer](https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004) | San Francisco, CA • New York, NY • United States | Business Operations | dropped: no-intern-word |
 | 2026-12-14 | Figma | [Technical Support Engineer, Plugin & Apps (Bengaluru, India)](https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004) | Bengaluru, India | Customer Operations and Support | dropped: no-intern-word |
+| 2026-12-14 | Figure AI | [RF Systems Integration Engineer](https://job-boards.greenhouse.io/figureai/jobs/4736405006) | San Jose, CA | Systems Integration & Test | dropped: no-intern-word |
 | 2026-12-14 | Figure AI | [Systems Integration Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | San Jose, CA | Internships | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-14 | LinkedIn | [Intern, Sales Specialist (Estágio)](https://jobs.smartrecruiters.com/LinkedIn3/744000167019489) | Zona Oeste de Sao Paulo, SP, br |  | dropped: business:sales |
+| 2026-12-14 | LinkedIn | [Principal Staff Technical Program Manager, R&D Regulatory Compliance](https://jobs.smartrecruiters.com/LinkedIn3/744000167047239) | Mountain View, CA, us |  | dropped: no-intern-word |
 | 2026-12-14 | LinkedIn | [Software Engineer (Data)](https://jobs.smartrecruiters.com/LinkedIn3/744000166883889) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-14 | Lyft | [Software Engineer, Risk - Accident Reporting](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002) | Toronto, Canada | Risk Solutions / Software Engineering | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [AI Scientist - AI4Science (Quantum Physics)](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5) | Paris |  | dropped: no-intern-word |
@@ -85,6 +89,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Perplexity | [Program Manager, Onboarding & Learning](https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-14 | Pinterest | [CAO Transformation Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8444348) | Chicago, IL, US; Remote, US | Accounting / Regular / Individual Contributor / Finance | dropped: no-intern-word |
 | 2026-12-14 | Pinterest | [Sr. Lead Project & Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8454917) | San Francisco, CA, US; New York, NY, US; Remote, US | Marketing / Regular / Individual Contributor / Marketing, Communications, and Cr | dropped: no-intern-word |
+| 2026-12-14 | Snap | [Security Engineer, Level 4, Offensive Security](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Sunnyvale-California/Security-Engineer--Level-4--Offensive-Security_R0047780) | 3 Locations |  | dropped: no-intern-word |
 | 2026-12-14 | Snowflake | [Applied AI Intern - Warsaw 2027](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | PL-Warsaw-Lixa C |  | dropped: non-US |
 | 2026-12-14 | SpaceX | [Antenna Test Lab Specialist, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8977610002?gh_jid=8977610002) | Redmond, WA | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Automation & Controls Engineer, Launch Pad (Starship)](https://boards.greenhouse.io/spacex/jobs/8984318002?gh_jid=8984318002) | Starbase, TX | Regular / Engineering - Electrical / Starship | dropped: no-intern-word |
@@ -102,11 +107,14 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | SpaceX | [Millwright (Development Technician) (Starlink)](https://boards.greenhouse.io/spacex/jobs/8985378002?gh_jid=8985378002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Operations Engineer, Solar Ingot/Wafer & Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981448002?gh_jid=8981448002) | Bastrop, TX | Regular / Engineering - Industrial & Operations / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Porter](https://boards.greenhouse.io/spacex/jobs/8947942002?gh_jid=8947942002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
+| 2026-12-14 | SpaceX | [Porter Supervisor](https://boards.greenhouse.io/spacex/jobs/8984718002?gh_jid=8984718002) | Palo Alto, CA | Regular / Operations - Food Services / SpaceXSI | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Propulsion Technician (Falcon Valves)](https://boards.greenhouse.io/spacex/jobs/8978995002?gh_jid=8978995002) | Hawthorne, CA | Regular / Manufacturing - Entry Level Manufacturing / Falcon | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Quality Inspector (Starship) - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8985991002?gh_jid=8985991002) | Hawthorne, CA | Regular / Manufacturing - Quality / Starship | dropped: no-intern-word |
+| 2026-12-14 | SpaceX | [Quality Inspector, Data Center (Starlink)](https://boards.greenhouse.io/spacex/jobs/8872084002?gh_jid=8872084002) | Memphis, TN | Regular / Manufacturing - Quality / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8975156002?gh_jid=8975156002) | San Francisco, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
-| 2026-12-14 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8975097002?gh_jid=8975097002) | New York City, NY | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8975009002?gh_jid=8975009002) | Austin, TX | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
+| 2026-12-14 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8975097002?gh_jid=8975097002) | New York City, NY | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
+| 2026-12-14 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8986070002?gh_jid=8986070002) | Palo Alto, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Starlink Customer Success Specialist (Fixed-Site/Strategic Connectivity)](https://boards.greenhouse.io/spacex/jobs/8985188002?gh_jid=8985188002) | Hawthorne, CA | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Starlink Customer Success Specialist (LATAM Fixed-Site/Strategic Connectivity)](https://boards.greenhouse.io/spacex/jobs/8985180002?gh_jid=8985180002) | Hawthorne, CA | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Supervisor, High Power Electrical (Starship Pad Build)](https://boards.greenhouse.io/spacex/jobs/8984691002?gh_jid=8984691002) | Cape Canaveral, FL | Regular / Operations - Facilities / Starship | dropped: no-intern-word |
@@ -247,7 +255,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Roblox | [(2027) Data Scientist - PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | San Mateo, CA, United States | Early Career Full-Time / Data Scientist / Salaried Employee / Full Time / Early | dropped: no-intern-word |
 | 2026-12-10 | Sierra | [Commercial Counsel](https://jobs.ashbyhq.com/Sierra/b61f6eb8-2485-4ba8-b569-fa26eba5a6e8) | New York, NY |  | dropped: no-intern-word |
 | 2026-12-10 | Sierra | [Enterprise Sales Engineer, Nordics](https://jobs.ashbyhq.com/Sierra/c7bf735e-9dfa-4976-b062-e657a4ca7582) | Stockholm |  | dropped: no-intern-word |
-| 2026-12-10 | Snowflake | [Internal Audit Data Analyst](https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010) | US-CA-Menlo Park |  | dropped: no-intern-word |
 | 2026-12-10 | Snowflake | [RVP, Commercial Expansion Sales - East](https://jobs.ashbyhq.com/snowflake/28cd9b32-6996-44d0-93fa-89c5d63356f4) | US-GA-Atlanta |  | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Electromagnetic Effects Test Engineer (Space Environments)](https://boards.greenhouse.io/spacex/jobs/8967789002?gh_jid=8967789002) | Bastrop, TX | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Analyst II - Legal Operations](https://boards.greenhouse.io/spacex/jobs/8976500002?gh_jid=8976500002) | Austin, TX | Regular / Corporate - Legal / SpaceXSI | dropped: no-intern-word |
