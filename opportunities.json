@@ -496,9 +496,7 @@
       "prizes": "possible fast-tracked internship offer",
       "perks": "5 days of trading/research lectures, workshops, networking; meals",
       "eligibility": "graduating 2029 (matches); must be studying at a university in UK/Ireland/Europe. EU week May 10 (EU deadline Feb 1, 2027); UK/IE weeks Apr 5 and Apr 12 (deadline Dec 6, 2026). Eligibility for exchange students is UNCLEAR, worth emailing Optiver.",
-      "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads). REOPENED 2026-12-14: Alex asked the Optiver US recruiter on his FutureFocus Tech screen whether his UC3M exchange makes him eligible; she is checking. Apply before Feb 1 if yes (or if no answer by Jan 8, ask again).",
-      "status": "applied",
-      "applied_on": "2026-12-06"
+      "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads). REOPENED 2026-12-14: Alex asked the Optiver US recruiter on his FutureFocus Tech screen whether his UC3M exchange makes him eligible; she is checking. Apply before Feb 1 if yes (or if no answer by Jan 8, ask again)."
     },
     {
       "id": "gsa-insight-programme-2027",
@@ -839,7 +837,9 @@
       "prizes": "",
       "perks": "1 day, 8:30am-5pm ET: Research / Portfolio Implementation / Trading deep dives, applied analytics talk, networking with researchers and former interns, overview of AQR recruiting",
       "eligibility": "current undergraduate sophomores graduating Dec 2028 or Spring 2029 in a quantitative field",
-      "notes": "Posted 2026-12-11 (Greenhouse aqr 8477645), no deadline posted; selected students notified after Feb 4. Watcher pushed it 12-11 as a program; added here 12-13 from the LinkedIn scan. Feb 26 falls in the Madrid semester (a transatlantic trip, travel not stated as covered), so weigh before accepting; applying costs nothing."
+      "notes": "Posted 2026-12-11 (Greenhouse aqr 8477645), no deadline posted; selected students notified after Feb 4. Watcher pushed it 12-11 as a program; added here 12-13 from the LinkedIn scan. Feb 26 falls in the Madrid semester (a transatlantic trip, travel not stated as covered), so weigh before accepting; applying costs nothing.",
+      "status": "applied",
+      "applied_on": "2026-12-13"
     },
     {
       "id": "meet-millennium-2027",
@@ -1749,7 +1749,8 @@
       "eligibility": "Students planning to graduate winter 2028 or spring 2029 in CS, CompE, physics, math or stats. CV required. No residency rule stated on the page.",
       "notes": "Scout find 2026-12-07: careers.sig.com posting 14291 (Discovery Program 2027). European counterpart of the Bala Cynwyd TSE Discovery (US deadline was Nov 16).",
       "pipeline": true,
-      "always_show": false
+      "always_show": false,
+      "status": "dismissed"
     },
     {
       "id": "seven-research-spring-camp-2027",
@@ -2118,12 +2119,11 @@
       "prizes": "N/A",
       "perks": "2-day program (application form says March 18-19, 2027); accelerated process for a Summer 2028 Quant Trading Internship",
       "eligibility": "Students in their second year of study, graduating between September 2028 and July 2029; quantitative major (math, physics, CS, econ); US work eligibility. No finance knowledge needed.",
-      "notes": "Scout find 2026-12-11: IMC Greenhouse 5040483101. Quant Trading track of the same Launchpad as imc-launchpad-swe-2027; the page says to apply to the role you most want for Summer 2028, so pick one track. No deadline shown. He is in Madrid then, so it means a flight back (IMC pays travel).",
+      "notes": "Scout find 2026-12-11: IMC Greenhouse 5040483101. Quant Trading track of the same Launchpad as imc-launchpad-swe-2027; the page says to apply to the role you most want for Summer 2028, so pick one track. No deadline shown. He is in Madrid then, so it means a flight back (IMC pays travel). 2026-12-14: he applied to the SWE track (one track only); this one was wrongly synced as applied.",
       "pipeline": true,
       "always_show": true,
       "conflict": "Polo Club weekly lab meeting Fri 3/19 noon ET (recurring)",
-      "status": "applied",
-      "applied_on": "2026-12-04"
+      "status": "dismissed"
     },
     {
       "id": "raise-27-rutgers",
@@ -2238,9 +2238,7 @@
       "eligibility": "First- and second-year undergraduate students with a passion for the markets and quantitative trading",
       "notes": "Chrome check 2026-12-14: new page on citadelsecurities.com programs-and-events. Simulated quant trading scenario, winners get prizes. No dates, location or apply link posted yet; recheck the page for the application.",
       "pipeline": true,
-      "always_show": false,
-      "status": "applied",
-      "applied_on": "2026-12-04"
+      "always_show": false
     },
     {
       "type": "firm-program",

@@ -43,7 +43,12 @@ def say(*a):
 
 
 def norm(t):
-    t = re.split(r"\s+[—–]\s+|\s+-\s+|:|\(|,", (t or "").lower(), maxsplit=1)[0]
+    # Cut at a dash or "(" only. Cutting at ":" and "," too (before 2026-12-14)
+    # shortened "Optiver FutureFocus: Quants" to "optiverfuturefocus", which
+    # matched the "Optiver FutureFocus: Tech" header and marked a program he
+    # never applied to as applied (same for IMC Launchpad Quant vs SWE and
+    # Citadel Securities Trading Invitational vs Spark).
+    t = re.split(r"\s+[—–]\s+|\s+-\s+|\(", (t or "").lower(), maxsplit=1)[0]
     t = re.sub(r"\b(20\d\d|'?\d\d|v?\d+(\.\d+)?)\b", " ", t)
     t = re.sub(r"\b(the|a|an|of|at|and|program|programme|track|sophomore|discovery|2027)\b", " ", t)
     return re.sub(r"[^a-z0-9]+", "", t)
