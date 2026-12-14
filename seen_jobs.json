@@ -10120,7 +10120,7 @@
     "url": "https://www.hertzfoundation.org/the-fellowship/"
   },
   "pwflap::https://atcoder.jp/contests/": {
-    "n": 11,
+    "n": 12,
     "title": "Competition: AtCoder"
   },
   "pw::https://atcoder.jp/contests/::#c3c56789b66d6e80": {
@@ -11195,12 +11195,12 @@
     "err": "403 Client Error: Forbidden for url: https://www.mitre.org/careers/student-programs"
   },
   "health::https://neo.substack.com/archive": {
-    "n": 11,
+    "n": 12,
     "title": "Fellowship: Neo Scholars (via Substack archive)",
     "err": "403 Client Error: Forbidden for url: https://neo.substack.com/archive"
   },
   "health::https://nsa-codebreaker.org/": {
-    "n": 11,
+    "n": 12,
     "title": "NatSec: NSA Codebreaker (fall launch)",
     "err": "403 Client Error: Forbidden for url: https://nsa-codebreaker.org/"
   },
@@ -11220,17 +11220,17 @@
     "err": "406 Client Error: Not Acceptable for url: https://devpost.com/hackathons?open_to%5B%5D=public"
   },
   "health::https://www.citadel.com/careers/investing/citadel-associate-program/apply-for-2026-intercollegiate-stock-pitch-competition/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Citadel Intercollegiate Stock Pitch",
     "err": "403 Client Error: Forbidden for url: https://www.citadel.com/careers/investing/citadel-associate-program/apply-for-2026-intercollegiate-stoc"
   },
   "health::https://www.citadelsecurities.com/careers/programs-and-events/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Citadel Securities programs & events",
     "err": "403 Client Error: Forbidden for url: https://www.citadelsecurities.com/careers/programs-and-events/"
   },
   "health::https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Citadel Securities Trading Invitational",
     "err": "403 Client Error: Forbidden for url: https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/"
   },
@@ -11240,32 +11240,32 @@
     "err": "404 Client Error: Not Found for url: https://traders.studentorg.berkeley.edu/competition.html"
   },
   "health::https://datathon.rice.edu/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Rice Datathon",
     "err": "HTTPSConnectionPool(host='datathon.rice.edu', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(ho"
   },
   "health::https://www.georgetownquants.com/competition": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Georgetown Quants competition",
     "err": "HTTPSConnectionPool(host='www.georgetownquants.com', port=443): Max retries exceeded with url: /competition (Caused by SSLError(SSLCertVerif"
   },
   "health::https://www.citadel.com/careers/programs-and-events/datathons/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Citadel datathons",
     "err": "403 Client Error: Forbidden for url: https://www.citadel.com/careers/programs-and-events/datathons/"
   },
   "health::https://princetonfintechquant.org/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: Princeton Fintech & Quant Conference",
     "err": "HTTPSConnectionPool(host='princetonfintechquant.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConne"
   },
   "health::https://www.hudsonrivertrading.com/careers/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: HRT students",
     "err": "403 Client Error: Forbidden for url: https://www.hudsonrivertrading.com/careers/"
   },
   "health::https://tamids.tamu.edu/student-data-science-competition/": {
-    "n": 11,
+    "n": 12,
     "title": "Event: TAMIDS data science competitions",
     "err": "404 Client Error: Not Found for url: https://tamids.tamu.edu/student-data-science-competition/"
   },
@@ -11341,10 +11341,6 @@
   "rss::d9a455f7c0841f19": {
     "title": "C++ low-latency engineering in MFT vs HFT firms how different is the work?",
     "url": "https://www.reddit.com/r/quant/comments/1xkkewm/c_lowlatency_engineering_in_mft_vs_hft_firms_how/"
-  },
-  "pwflap::https://lablab.ai/event": {
-    "n": 10,
-    "title": "Hackathon: lablab.ai AI hackathons"
   },
   "pw::https://lablab.ai/event::#ed45c8bc041fd0b2": {
     "title": "Page changed - check Hackathon: lablab.ai AI hackathons (may mean applications opened)",
@@ -11938,21 +11934,6 @@
     "title": "YC Startup School (free online course + co-founder matching)",
     "url": "https://www.startupschool.org/"
   },
-  "health::https://atlanta.aitinkerers.org/": {
-    "n": 9,
-    "title": "Event: AI Tinkerers Atlanta",
-    "err": "406 Client Error: Not Acceptable for url: https://atlanta.aitinkerers.org/"
-  },
-  "health::https://www.gjopen.com/": {
-    "n": 9,
-    "title": "Competition: Good Judgment Open (forecasting)",
-    "err": "406 Client Error: Not Acceptable for url: https://www.gjopen.com/"
-  },
-  "health::https://www.startupschool.org/": {
-    "n": 9,
-    "title": "Program: YC Startup School",
-    "err": "404 Client Error: Not Found for url: https://www.startupschool.org/"
-  },
   "https://news.google.com/rss/articles/cbmi1wfbvv95cuxpu1jmu0v1zuvpyjh5y3izv29rz1fptjnrzzdruvzubk1xymn5zu1fsna1ykpbstbss2g5unrnvhpybexnwvfjdlzzogkzrnhfbglszxpabuwwn29vrudvae1dwln5nwlrwkvub2p3q01kntbzcli4bkdlm0zwqmfrmjm4n0jkslhlwjrtsdztwklpnku3zu0wru9um0hvmvfontbpouj4nzg2cguzznbtyi1muerfbgnwdkq5q3jomenfykppzdbraxrwdddtnzlfbzjcb2rooa?oc=5": {
     "title": "Baruch College Dominates Traders@MIT Fall Intercollegiate Trading Competition - Baruch News Center.",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU1JmU0V1ZUVpYjh5Y3IzV29rZ1FpTjNRZzdRUVZUbk1XYmN5ZU1FSnA1YkpBSTBSS2g5UnRNVHpYbExnWVFJdlZZOGkzRnhfbGlSZXpabUwwN29vRUdVaE1DWlN5NWlRWkVUb2p3Q01KNTBZclI4bkdlM0ZwQmFRMjM4N0JKSlhLWjRTSDZtWklPNkU3ZU0wRU9uM0hvMVFONTBPOUJ4Nzg2cGUzZnBtYi1MUERfbGNWdkQ5Q3JoMENFYkpPZDBRaXRWdDdtNzlFbzJCb2RoOA?oc=5"
@@ -12243,7 +12224,7 @@
     "err": "403 Client Error: Forbidden for url: https://ectf.mitre.org/"
   },
   "health::https://careers.point72.com/": {
-    "n": 8,
+    "n": 9,
     "title": "Event: Point72 (Sophomore Summit etc)",
     "err": "HTTPSConnectionPool(host='careers.point72.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "
   },
@@ -12376,7 +12357,7 @@
     "url": "https://hackcanada.org"
   },
   "health::https://hackprinceton.com/": {
-    "n": 7,
+    "n": 8,
     "title": "Hackathon: HackPrinceton",
     "err": "404 Client Error: Not Found for url: https://hackprinceton.com/"
   },
@@ -12637,7 +12618,7 @@
     "url": "https://atcoder.jp/contests/"
   },
   "pwflap::https://quantchallenges.com/": {
-    "n": 5,
+    "n": 6,
     "title": "Event: QuantChallenges.com (aggregator)"
   },
   "pw::https://quantchallenges.com/::#59c885bd634caa03": {
@@ -12849,7 +12830,7 @@
     "url": "https://connect.events.workday.com/aiaf"
   },
   "health::https://ethglobal.com/events": {
-    "n": 4,
+    "n": 5,
     "title": "Hackathon: ETHGlobal events",
     "err": "403 Client Error: Forbidden for url: https://ethglobal.com/events"
   },
@@ -18851,10 +18832,6 @@
     "title": "Page changed - check Competition: AtCoder (may mean applications opened)",
     "url": "https://atcoder.jp/contests/"
   },
-  "pwflap::https://www.usenix.org/conferences/student-grants": {
-    "n": 1,
-    "title": "Grant: USENIX student grants"
-  },
   "pw::https://www.usenix.org/conferences/student-grants::#f9bd60354195bf75": {
     "title": "Page changed - check Grant: USENIX student grants (may mean applications opened)",
     "url": "https://www.usenix.org/conferences/student-grants"
@@ -18866,10 +18843,6 @@
   "pw::https://quantchallenges.com/::#ad1f8f7b7d43c7b0": {
     "title": "Page changed - check Event: QuantChallenges.com (aggregator) (may mean applications opened)",
     "url": "https://quantchallenges.com/"
-  },
-  "pwflap::https://quantvault.org/quant-trading-competitions-2026.html": {
-    "n": 1,
-    "title": "Event: QuantVault competitions list"
   },
   "pw::https://quantvault.org/quant-trading-competitions-2026.html::#7ee3c219104b9377": {
     "title": "Page changed - check Event: QuantVault competitions list (may mean applications opened)",
@@ -18991,17 +18964,9 @@
     "title": "Founders & Funders NYC Holiday Party",
     "url": "https://lu.ma/oggjcok5"
   },
-  "pwflap::https://news.gatech.edu/daily-digest": {
-    "n": 1,
-    "title": "Event: GT Daily Digest"
-  },
   "pw::https://news.gatech.edu/daily-digest::#bf9455ebaa195b10": {
     "title": "Page changed - check Event: GT Daily Digest (may mean applications opened)",
     "url": "https://news.gatech.edu/daily-digest"
-  },
-  "pwflap::https://www.campus.co/madrid/": {
-    "n": 1,
-    "title": "Event: Google for Startups Campus Madrid"
   },
   "pw::https://www.campus.co/madrid/::#d66f0e035ae45ff6": {
     "title": "Page changed - check Event: Google for Startups Campus Madrid (may mean applications opened)",
@@ -19256,19 +19221,14 @@
     "url": "https://fsc.stevens.edu/hftc/"
   },
   "health::https://openquant.substack.com/feed": {
-    "n": 1,
+    "n": 2,
     "title": "RSS: OpenQuant newsletter",
     "err": "403 Client Error: Forbidden for url: https://openquant.substack.com/feed"
   },
-  "health::https://www.hertzfoundation.org/the-fellowship/": {
-    "n": 1,
-    "title": "Fellowship: Hertz (senior year)",
-    "err": "503 Server Error: Service Unavailable for url: https://www.hertzfoundation.org/the-fellowship/"
-  },
   "health::big tech: microsoft (us interns)": {
-    "n": 1,
+    "n": 2,
     "title": "Big Tech: Microsoft (US interns)",
-    "err": "429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&start=0&query=intern&l"
+    "err": "429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&start=40&query=intern&"
   },
   "alert::prog::https://job-boards.greenhouse.io/anthropic/jobs/5508116008": {
     "title": "Policy Development, Competition",
@@ -21088,5 +21048,387 @@
   "https://apply.careers.microsoft.com/careers/job/1970393557132052": {
     "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052"
+  },
+  "pwflap::https://programs.somacap.com/fellows": {
+    "n": 1,
+    "title": "Fellowship: Soma Fellows"
+  },
+  "pw::https://programs.somacap.com/fellows::#71900119fee6e0fa": {
+    "title": "Page changed - check Fellowship: Soma Fellows (may mean applications opened)",
+    "url": "https://programs.somacap.com/fellows"
+  },
+  "pwflap::https://www.hertzfoundation.org/the-fellowship/": {
+    "n": 1,
+    "title": "Fellowship: Hertz (senior year)"
+  },
+  "pw::https://www.hertzfoundation.org/the-fellowship/::#4cfda50406164ae0": {
+    "title": "Page changed - check Fellowship: Hertz (senior year) (may mean applications opened)",
+    "url": "https://www.hertzfoundation.org/the-fellowship/"
+  },
+  "pw::https://atcoder.jp/contests/::#4f848afe4b17c071": {
+    "title": "Page changed - check Competition: AtCoder (may mean applications opened)",
+    "url": "https://atcoder.jp/contests/"
+  },
+  "pw::https://traders.studentorg.berkeley.edu/::#259d4c27c18ff22e": {
+    "title": "Page changed - check Event: Traders at Berkeley competition (may mean applications opened)",
+    "url": "https://traders.studentorg.berkeley.edu/"
+  },
+  "pw::https://quantchallenges.com/::#b64b663ade5df4da": {
+    "title": "Page changed - check Event: QuantChallenges.com (aggregator) (may mean applications opened)",
+    "url": "https://quantchallenges.com/"
+  },
+  "pwflap::https://quantvault.org/quant-early-insight-programs-2027.html": {
+    "n": 1,
+    "title": "Program: QuantVault early insight programs 2027"
+  },
+  "pw::https://quantvault.org/quant-early-insight-programs-2027.html::#bc0f32a076fc2555": {
+    "title": "Page changed - check Program: QuantVault early insight programs 2027 (may mean applications opened)",
+    "url": "https://quantvault.org/quant-early-insight-programs-2027.html"
+  },
+  "pwflap::https://yhack.org/": {
+    "n": 1,
+    "title": "Hackathon: YHack (Yale)"
+  },
+  "pw::https://yhack.org/::#8934914b66b15c5d": {
+    "title": "Page changed - check Hackathon: YHack (Yale) (may mean applications opened)",
+    "url": "https://yhack.org/"
+  },
+  "pwflap::https://lu.ma/hackathons": {
+    "n": 1,
+    "title": "Hackathon: Luma hackathons"
+  },
+  "pw::https://lu.ma/hackathons::#1978bac7c9e4f6ec": {
+    "title": "Page changed - check Hackathon: Luma hackathons (may mean applications opened)",
+    "url": "https://lu.ma/hackathons"
+  },
+  "https://lu.ma/vzs3k3gz": {
+    "title": "The Holiday Office Party – Atlanta Tech, Finance & Sports Mixer",
+    "url": "https://lu.ma/vzs3k3gz"
+  },
+  "https://lu.ma/gmnxl9r3": {
+    "title": "Soft Space Studios ATL: Clay Workshop",
+    "url": "https://lu.ma/gmnxl9r3"
+  },
+  "https://lu.ma/grokbotmadrid3": {
+    "title": "Grok Bot Madrid Workshop #2",
+    "url": "https://lu.ma/grokbotmadrid3"
+  },
+  "https://lu.ma/awu29746": {
+    "title": "Codex Community Workshop: Madrid - AI Founders",
+    "url": "https://lu.ma/awu29746"
+  },
+  "https://lu.ma/pc0lcrrv": {
+    "title": "mad.builders café X AI Founders Week",
+    "url": "https://lu.ma/pc0lcrrv"
+  },
+  "https://lu.ma/aaf1xk08": {
+    "title": "Who Is Sam? - Color & Omar Tenany x Say No More",
+    "url": "https://lu.ma/aaf1xk08"
+  },
+  "https://lu.ma/phzhicd0": {
+    "title": "6k Social Run Xmas Edition🎅🏼",
+    "url": "https://lu.ma/phzhicd0"
+  },
+  "https://lu.ma/nmade-fnwg": {
+    "title": "Veintisiete - Baile de Mascaras by Goddass x Monopol & Say No More",
+    "url": "https://lu.ma/nmade-fnwg"
+  },
+  "https://lu.ma/0noy6xf1": {
+    "title": "Creative Builders x Design Engineering Assembly",
+    "url": "https://lu.ma/0noy6xf1"
+  },
+  "https://lu.ma/3bywflrl": {
+    "title": "Dream It, Prompt It, Pin It: 2027 AI Vision Board Workshop",
+    "url": "https://lu.ma/3bywflrl"
+  },
+  "https://lu.ma/reading-kt43": {
+    "title": "Reading Rhythms x Amazon Books: Best Books of 2026 Reading Party featuring Min Jin Lee",
+    "url": "https://lu.ma/reading-kt43"
+  },
+  "https://lu.ma/7kmim1nv": {
+    "title": "NYC Startup Happy Hour",
+    "url": "https://lu.ma/7kmim1nv"
+  },
+  "https://lu.ma/n8onl7bl": {
+    "title": "OpenAI x Lattice Partners | Using AI to Do More With Less for NYC Businesses & Nonprofits",
+    "url": "https://lu.ma/n8onl7bl"
+  },
+  "https://lu.ma/7797gsle": {
+    "title": "Designed to Grow: Integrating Farms Into NYC Buildings",
+    "url": "https://lu.ma/7797gsle"
+  },
+  "https://lu.ma/k5tiui2g": {
+    "title": "Field Notes: Corraling Your Agents",
+    "url": "https://lu.ma/k5tiui2g"
+  },
+  "https://lu.ma/fintech-3ofy": {
+    "title": "Fintech Run Club ft. Rain + Monk",
+    "url": "https://lu.ma/fintech-3ofy"
+  },
+  "https://lu.ma/chiefof-91p2": {
+    "title": "Chief of Staff NYC Holiday Cocktails, hosted by Marco",
+    "url": "https://lu.ma/chiefof-91p2"
+  },
+  "https://lu.ma/1kc75xpg": {
+    "title": "Back of House Ball: Concrete Pour Party",
+    "url": "https://lu.ma/1kc75xpg"
+  },
+  "https://lu.ma/wbt85i83": {
+    "title": "M31 Capital x Reign present: Heretical Science Speaker Series (Tim Gallaudet)",
+    "url": "https://lu.ma/wbt85i83"
+  },
+  "https://lu.ma/anyscale-zykf": {
+    "title": "RL Meetup- NYC",
+    "url": "https://lu.ma/anyscale-zykf"
+  },
+  "https://lu.ma/eic6lif8": {
+    "title": "Agents After Hours: A Healthtech Holiday Happy Hour",
+    "url": "https://lu.ma/eic6lif8"
+  },
+  "https://lu.ma/r2xjfw7p": {
+    "title": "DIRT-Y DANCING",
+    "url": "https://lu.ma/r2xjfw7p"
+  },
+  "https://lu.ma/sajy3oul": {
+    "title": "For The Firsts: Year Two Celebration & Holiday Mixer",
+    "url": "https://lu.ma/sajy3oul"
+  },
+  "https://lu.ma/ai-december": {
+    "title": "AI 2027 Predictions",
+    "url": "https://lu.ma/ai-december"
+  },
+  "https://lu.ma/h3t9h5wg": {
+    "title": "NYC Design Holiday Happy Hour",
+    "url": "https://lu.ma/h3t9h5wg"
+  },
+  "https://lu.ma/vf106hmu": {
+    "title": "Upscale Game Night by Joust & The Op Games!",
+    "url": "https://lu.ma/vf106hmu"
+  },
+  "https://lu.ma/0cal94ra": {
+    "title": "Welcome to Chinatown Runs (December)",
+    "url": "https://lu.ma/0cal94ra"
+  },
+  "https://lu.ma/lsboviu0": {
+    "title": "Open Book Club reading Ply",
+    "url": "https://lu.ma/lsboviu0"
+  },
+  "pw::https://atlanta.aitinkerers.org/::#72a32eb7b2bd78bd": {
+    "title": "Page changed - check Event: AI Tinkerers Atlanta (may mean applications opened)",
+    "url": "https://atlanta.aitinkerers.org/"
+  },
+  "pw::https://www.startupschool.org/::#97a5e41b45ddd2b2": {
+    "title": "Page changed - check Program: YC Startup School (may mean applications opened)",
+    "url": "https://www.startupschool.org/"
+  },
+  "pw::https://www.gjopen.com/::#d8e6b0e0c7c033e0": {
+    "title": "Page changed - check Competition: Good Judgment Open (forecasting) (may mean applications opened)",
+    "url": "https://www.gjopen.com/"
+  },
+  "pw::https://fullhousehackathon.com/::#e3b0c44298fc1c14": {
+    "title": "Page changed - check Program: FullHouse Hackathon (poker bots, London + Munich) (may mean applications opened)",
+    "url": "https://fullhousehackathon.com/"
+  },
+  "pw::https://www.globalchallengesproject.org/::#b1d2a04c23e3fdf8": {
+    "title": "Page changed - check Program: Global Challenges Project (Kairos AI safety workshops) (may mean applications opened)",
+    "url": "https://www.globalchallengesproject.org/"
+  },
+  "pw::https://pathfinder.kairos-project.org/::#9fa579d9ac7fe72d": {
+    "title": "Page changed - check Program: Kairos Pathfinder (AI safety group organizers) (may mean applications opened)",
+    "url": "https://pathfinder.kairos-project.org/"
+  },
+  "pw::https://apartresearch.com/sprints::#3aa5cb31737a90f5": {
+    "title": "Page changed - check Program: Apart Research sprints (AI safety hackathons) (may mean applications opened)",
+    "url": "https://apartresearch.com/sprints"
+  },
+  "pw::https://openai.com/student-collective/::#91c7766f3f9370a5": {
+    "title": "Page changed - check Program: OpenAI Student Collective (campus) (may mean applications opened)",
+    "url": "https://openai.com/student-collective/"
+  },
+  "pw::https://bluedot.org/courses::#7635b821c73d40a2": {
+    "title": "Page changed - check Fellowship: BlueDot Impact courses (AI safety, rolling rounds) (may mean applications opened)",
+    "url": "https://bluedot.org/courses"
+  },
+  "pw::https://www.dormroomfund.com/join::#55dc88a98b744aee": {
+    "title": "Page changed - check Fellowship: Dorm Room Fund (student VC partners) (may mean applications opened)",
+    "url": "https://www.dormroomfund.com/join"
+  },
+  "pw::https://www.aisafety.com/events-and-training::#68a8faf55b95e671": {
+    "title": "Page changed - check Fellowship: AISafety.com events and training (aggregator) (may mean applications opened)",
+    "url": "https://www.aisafety.com/events-and-training"
+  },
+  "pw::https://gatewaynetwork.us/ambassadors::#a0b6d57fdfdf4804": {
+    "title": "Page changed - check Program: Gateway Network Founding Ambassadors (AI safety chapters) (may mean applications opened)",
+    "url": "https://gatewaynetwork.us/ambassadors"
+  },
+  "pw::https://erafellowship.org/::#c091b40e9edcce9c": {
+    "title": "Page changed - check Fellowship: ERA:AI Fellowship (Cambridge UK, AI safety) (may mean applications opened)",
+    "url": "https://erafellowship.org/"
+  },
+  "pw::https://www.pivotal-research.org/fellowships/ai-safety-fellowship::#96d3063cd8938518": {
+    "title": "Page changed - check Fellowship: Pivotal AI Safety Fellowship (London) (may mean applications opened)",
+    "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship"
+  },
+  "pw::https://www.arcadiaimpact.org/lasr::#c6a909622046458e": {
+    "title": "Page changed - check Fellowship: LASR Labs (London AI safety research) (may mean applications opened)",
+    "url": "https://www.arcadiaimpact.org/lasr"
+  },
+  "pw::https://constellation.org/programs::#c88e1f55b586ca2c": {
+    "title": "Page changed - check Fellowship: Constellation programs (Berkeley, AI safety) (may mean applications opened)",
+    "url": "https://constellation.org/programs"
+  },
+  "pw::https://constellation.org/programs/astra::#d8f70104abe784a6": {
+    "title": "Page changed - check Fellowship: Constellation Astra Fellowship (Berkeley) (may mean applications opened)",
+    "url": "https://constellation.org/programs/astra"
+  },
+  "pw::https://www.cbai.ai/cambria::#98de2e8dc1de58aa": {
+    "title": "Page changed - check Program: CBAI CAMBRIA (AI safety bootcamp, Cambridge MA) (may mean applications opened)",
+    "url": "https://www.cbai.ai/cambria"
+  },
+  "pw::https://horizonpublicservice.org/programs/become-a-fellow/::#5f43db5c521df535": {
+    "title": "Page changed - check Fellowship: Horizon Fellowship (AI policy, DC) (may mean applications opened)",
+    "url": "https://horizonpublicservice.org/programs/become-a-fellow/"
+  },
+  "pw::https://www.governance.ai/opportunities::#6d899301271ed683": {
+    "title": "Page changed - check Fellowship: GovAI Summer / Winter / DC Fellowships (may mean applications opened)",
+    "url": "https://www.governance.ai/opportunities"
+  },
+  "pw::https://www.iaps.ai/fellowship::#8dea99452af7b51b": {
+    "title": "Page changed - check Fellowship: IAPS AI Policy Fellowship (may mean applications opened)",
+    "url": "https://www.iaps.ai/fellowship"
+  },
+  "pw::https://www.aisafetybook.com/virtual-course::#6c68f9882e63fa06": {
+    "title": "Page changed - check Program: CAIS AI Safety, Ethics and Society course (may mean applications opened)",
+    "url": "https://www.aisafetybook.com/virtual-course"
+  },
+  "pw::https://xrisk.uchicago.edu/fellowship.html::#e6ffa42c7624546d": {
+    "title": "Page changed - check Fellowship: UChicago XLab Summer Research Fellowship (may mean applications opened)",
+    "url": "https://xrisk.uchicago.edu/fellowship.html"
+  },
+  "pw::https://www.aisafety.camp/::#8e56dd710fddfeda": {
+    "title": "Page changed - check Program: AI Safety Camp (online, Jan-Apr) (may mean applications opened)",
+    "url": "https://www.aisafety.camp/"
+  },
+  "pw::https://ml4good.org/find-a-bootcamp/::#c838e37233a43d49": {
+    "title": "Page changed - check Program: ML4Good AI safety bootcamps (free, housing) (may mean applications opened)",
+    "url": "https://ml4good.org/find-a-bootcamp/"
+  },
+  "pw::https://www.arena.education/applications::#b23d3fd8829f2461": {
+    "title": "Page changed - check Program: ARENA (London, AI safety engineering) (may mean applications opened)",
+    "url": "https://www.arena.education/applications"
+  },
+  "pw::https://longtermrisk.org/programs/summer-research-fellowship/::#f0bb4ffb84c35117": {
+    "title": "Page changed - check Fellowship: CLR Summer Research Fellowship (may mean applications opened)",
+    "url": "https://longtermrisk.org/programs/summer-research-fellowship/"
+  },
+  "pw::https://futureimpact.group/::#2f41dc9c38f89fd9": {
+    "title": "Page changed - check Fellowship: Future Impact Group (FIG) Fellowship (may mean applications opened)",
+    "url": "https://futureimpact.group/"
+  },
+  "pw::https://humancompatible.ai/jobs/::#2b7cdd213ce18815": {
+    "title": "Page changed - check Program: CHAI Internship (UC Berkeley) (may mean applications opened)",
+    "url": "https://humancompatible.ai/jobs/"
+  },
+  "pw::https://caish.org/mars::#dadb0abf841ffd87": {
+    "title": "Page changed - check Program: CAISH MARS (AI safety research, Oxford kickoff) (may mean applications opened)",
+    "url": "https://caish.org/mars"
+  },
+  "pw::https://www.effectivealtruism.org/ea-global::#52b307342180ad0d": {
+    "title": "Page changed - check Event: EA Global conferences (travel support) (may mean applications opened)",
+    "url": "https://www.effectivealtruism.org/ea-global"
+  },
+  "pw::https://riss.ri.cmu.edu/apply/::#531ecedc378f6874": {
+    "title": "Page changed - check Program: CMU Robotics Institute Summer Scholars (RISS) (may mean applications opened)",
+    "url": "https://riss.ri.cmu.edu/apply/"
+  },
+  "pw::https://oge.mit.edu/msrp/application/::#9e610fd94954a199": {
+    "title": "Page changed - check Program: MIT Summer Research Program (MSRP) (may mean applications opened)",
+    "url": "https://oge.mit.edu/msrp/application/"
+  },
+  "pw::https://sfp.caltech.edu/undergraduate-research/programs/wavefellows::#25a33b498fda6f36": {
+    "title": "Page changed - check Program: Caltech WAVE Fellows (summer research) (may mean applications opened)",
+    "url": "https://sfp.caltech.edu/undergraduate-research/programs/wavefellows"
+  },
+  "pw::https://api.ashbyhq.com/posting-api/job-board/kleinerperkinsfellows::#aaf22c37f5482304": {
+    "title": "Page changed - check Program: Kleiner Perkins Fellows (Ashby board) (may mean applications opened)",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/kleinerperkinsfellows"
+  },
+  "pw::https://cohere.com/careers/internships::#35e9a5c35e2fcb8c": {
+    "title": "Page changed - check Program: Cohere internships (summer 2027 opens January) (may mean applications opened)",
+    "url": "https://cohere.com/careers/internships"
+  },
+  "pw::https://hack.energyclub.gatech.edu::#8377c6febef7e49d": {
+    "title": "Page changed - check Event: EnergyHack @ GT (may mean applications opened)",
+    "url": "https://hack.energyclub.gatech.edu"
+  },
+  "prog::https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676": {
+    "title": "Explore HRT",
+    "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676"
+  },
+  "prog::https://job-boards.greenhouse.io/anthropic/jobs/5508116008": {
+    "title": "Policy Development, Competition",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508116008"
+  },
+  "prog::https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645": {
+    "title": "AQR Discovery - Early Engagement Program",
+    "url": "https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645"
+  },
+  "dp::30119": {
+    "title": "CruzHacks 2027",
+    "url": "https://cruzhacks27.devpost.com/"
+  },
+  "opp::aqr-discovery-2027": {
+    "title": "AQR Discovery: Early Engagement Program 2027 (sophomores, Greenwich CT)",
+    "url": "https://careers.aqr.com/jobs?gh_jid=8477645"
+  },
+  "opp::sair-susquehanna-understanding-challenge-s1": {
+    "title": "Understanding Challenge, Season 1 (SAIR x Susquehanna online math competition)",
+    "url": "https://competition.sair.foundation/competitions/understanding-challenge-s1"
+  },
+  "opp::imc-eu-campus-programmes-2027": {
+    "title": "IMC Europe campus programmes 2027: Launchpad and Accelerate (Amsterdam, talent community form)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4940448101"
+  },
+  "opp::imc-eu-chess-academy-2027": {
+    "title": "IMC Chess Academy Europe 2027 (interest form, finals in Amsterdam)",
+    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4981180101"
+  },
+  "opp::retro-open-season-1-2027": {
+    "title": "The Retro Open, Season 1 (online algo trading competition; Susquehanna, Jane Street and Alpaca sponsors)",
+    "url": "https://retrotrading.app/open/"
+  },
+  "opp::fullhouse-hackathon-2027": {
+    "title": "FullHouse Hackathon 2027 (student poker-bot competition, London and Munich)",
+    "url": "https://fullhousehackathon.com/"
+  },
+  "opp::imc-launchpad-quant-trading-2027": {
+    "title": "IMC Launchpad 2027: Quant Trading (sophomore program, Chicago)",
+    "url": "https://job-boards.greenhouse.io/imc/jobs/5040483101"
+  },
+  "opp::raise-27-rutgers": {
+    "title": "RAISE-27 (Rutgers AI, informatics and data science student competition)",
+    "url": "https://sites.rutgers.edu/raise/raise-27/"
+  },
+  "opp::lemanic-life-sciences-hackathon-2027": {
+    "title": "Lemanic Life Sciences Hackathon 2027 (EPFL, AI for health and biology)",
+    "url": "https://www.epfl.ch/schools/sv/lemanic-life-sciences-hackathon-2027/"
+  },
+  "opp::public-ai-student-leaders-2027": {
+    "title": "Public AI Student Leaders 2027 (found a campus Public AI chapter; Aspen Digital)",
+    "url": "https://form.jotform.com/263214581094153"
+  },
+  "opp::yai-singapore-youth-ai-hackathon-2027": {
+    "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
+    "url": "https://internshala.com/competitions/yai-singapore-youth-ai-hackathon/"
+  },
+  "health::https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
+    "n": 1,
+    "title": "Program: NVIDIA Ignite (2-week Oct window!)",
+    "err": "404 Client Error: Not Found for url: https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/"
+  },
+  "health::https://github.com/saircompetition": {
+    "n": 1,
+    "title": "Program: SAIR competitions (Susquehanna co-organized challenges)",
+    "err": "410 Client Error: Gone for url: https://github.com/SAIRcompetition"
   }
 }
