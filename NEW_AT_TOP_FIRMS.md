@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 01:00 UTC. 351 posting(s): 345 not pushed, 6 pushed. 420 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 01:32 UTC. 351 posting(s): 345 not pushed, 6 pushed. 420 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: Peak6.
 
 ## Not pushed: judge these (345)
 
@@ -50,8 +50,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-11 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA | Finance & Accounting / Institutional / 210393 / Finance & Accounting | dropped: no-intern-word |
 | 2026-12-11 | Coinbase | [Technology Controls Analyst](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) | Remote - USA | Security & Privacy / Security / 1371149 / Security & Privacy / 0.0 / 0.0 | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Delivery Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8980913002) | Berlin, Germany; Munich, Germany | Delivery Solutions Architects / Databricks GmbH / Field Engineering | dropped: no-intern-word |
-| 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) | Mumbai, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) | Bengaluru, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
+| 2026-12-11 | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) | Mumbai, India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Lakebase Sales Specialist - Digital Natives](https://databricks.com/company/careers/open-positions/job?gh_jid=8569416002) | California; San Francisco, California | HQ Management / Databricks, Inc. / Sales | dropped: no-intern-word |
 | 2026-12-11 | Databricks | [Lakebase Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8567989002) | Stockholm, Sweden | Field Engineering - Unassigned and Exec / Databricks Sweden AB / Field Engineeri | dropped: no-intern-word |
 | 2026-12-11 | DoorDash | [Supervisor, MXO Drive Support (Mid Shift)](https://job-boards.greenhouse.io/doordashusa/jobs/8476585) | Tempe, AZ | 118 Merchant Support Management / 2026-12-11 / 2026-12-11 / Drive / Corporate / | dropped: no-intern-word |
@@ -112,8 +112,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Anthropic | [Copywriter, Web](https://job-boards.greenhouse.io/anthropic/jobs/5503175008) | San Francisco, CA | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | London, UK | Communications / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Enterprise Communications Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5482209008) | San Francisco, CA | Communications / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507184008) | London, UK | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507180008) | Munich, Germany | Applied AI / On-Site | dropped: no-intern-word |
+| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507184008) | London, UK | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507172008) | Paris, France | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Biology](https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Chemistry](https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018) | San Francisco |  | dropped: no-intern-word |
@@ -264,8 +264,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-09 | SpaceX | [Technical Recruiter, X Engineering](https://boards.greenhouse.io/spacex/jobs/8971838002?gh_jid=8971838002) | Palo Alto, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
 | 2026-12-09 | SpaceX | [Welding Foreman, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8979627002?gh_jid=8979627002) | Cape Canaveral, FL | Regular / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: not-target-cycle:title-term |
-| 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8471762) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472099) | PERM - N/A | General Services | dropped: no-intern-word |
+| 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8471762) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472128) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer 4](https://careers.withwaymo.com/jobs?gh_jid=8472166) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Systems Test Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472088) | PERM - N/A | General Services | dropped: no-intern-word |
