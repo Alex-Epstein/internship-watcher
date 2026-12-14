@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 05:33 UTC. 361 posting(s): 355 not pushed, 6 pushed. 426 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 06:33 UTC. 360 posting(s): 354 not pushed, 6 pushed. 427 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (355)
+## Not pushed: judge these (354)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -224,7 +224,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-09 | Databricks | [Business Development Representative (Italian-speaking)](https://databricks.com/company/careers/open-positions/job?gh_jid=8974809002) | Paris, France | Sales Development / Databricks SARL / Sales | dropped: no-intern-word |
 | 2026-12-09 | Databricks | [Business Development Representative (Spanish-speaking)](https://databricks.com/company/careers/open-positions/job?gh_jid=8974811002) | Paris, France | Sales Development / Databricks SARL / Sales | dropped: no-intern-word |
 | 2026-12-09 | DoorDash | [Sales Engineer, SMB Ads Sales](https://job-boards.greenhouse.io/doordashusa/jobs/8465402) | Portland, OR; Salt Lake City, UT; Phoenix, AZ; Dallas, TX; M | 513 Outside Account Development / 2026-12-09 / 2026-12-09 / Marketplace / Corpor | dropped: no-intern-word |
-| 2026-12-09 | Figma | [Customer Support Specialist (Bengaluru, India)](https://boards.greenhouse.io/figma/jobs/6280488004?gh_jid=6280488004) | Bengaluru, India | Customer Operations and Support | dropped: no-intern-word |
 | 2026-12-09 | Figma | [Solutions Consultant, Strategic](https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004) | San Francisco, CA • New York, NY • United States | Sales | dropped: no-intern-word |
 | 2026-12-09 | Instacart | [IP Counsel](https://instacart.careers/job/?gh_jid=8470855) | United States - Remote | Legal / Regular / Exempt / Full time | dropped: no-intern-word |
 | 2026-12-09 | Lyft | [Field Trainer, AV Field Operations](https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002) | Nashville, TN | Global Growth Tech / Service & Automotive | dropped: no-intern-word |
