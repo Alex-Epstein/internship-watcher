@@ -2202,6 +2202,24 @@
       "notes": "Scout find 2026-12-13: web search, verified on the Internshala listing (organizer YCESS Singapore; no organizer site linked). Project due 2027-01-09, screening Jan 10-12, finalists Jan 13, online demo weekend and awards Jan 31. Might be weak: youth-education organizer, paid entry, listing is on a third-party site.",
       "pipeline": false,
       "always_show": false
+    },
+    {
+      "id": "qube-security-engineer-internship-hk-2027",
+      "name": "Qube: 2027 Internship, Security Engineer (Hong Kong)",
+      "type": "internship",
+      "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002",
+      "apply_url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002",
+      "event_date": null,
+      "deadline": null,
+      "location": "Hong Kong",
+      "format": "in-person",
+      "season": "fall",
+      "travel": "check posting",
+      "prizes": "",
+      "perks": "3-6 month internship starting in 2027; may lead to a full-time graduate role",
+      "eligibility": "Penultimate or final-year students pursuing a Bachelor's or Master's in a STEM discipline (cyber security, informatics, computing or related)",
+      "notes": "Judge 2026-12-14: Qube Greenhouse 8749942002. Penultimate-year eligible, so a Fall 2027 start could fit; the posting only says 'starting in 2027' with no exact dates and no deadline, so confirm a Fall 2027 start is offered. Abroad and not a tier-1 firm, so low priority. Applications appear rolling.",
+      "pipeline": true
     }
   ]
 }
