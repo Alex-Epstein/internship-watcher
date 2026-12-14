@@ -19333,8 +19333,7 @@
   "alertpw::https://apartresearch.com/sprints": {
     "h": "6286728bb79d9a66",
     "sent": "2026-12-14",
-    "title": "Program: Apart Research sprints (AI safety hackathons)",
-    "emailed": "2026-12-14"
+    "title": "Program: Apart Research sprints (AI safety hackathons)"
   },
   "alertpw::https://openai.com/student-collective/": {
     "h": "91c7766f3f9370a5",
@@ -19600,9 +19599,10 @@
       "125f5f09": "2026-12-14",
       "a72adc21": "2026-12-14",
       "6c33dcfc": "2026-12-14",
-      "a063e164": "2026-12-14"
+      "a063e164": "2026-12-14",
+      "e2749821": "2026-12-14"
     },
-    "n": 904,
+    "n": 905,
     "at": "2026-12-14"
   },
   "seen7::greenhouse:chicagotrading": {
@@ -20040,10 +20040,11 @@
       "e1367667": "2026-12-07",
       "bd79ecc4": "2026-12-11",
       "749af227": "2026-12-08",
-      "59406011": "2026-12-08"
+      "59406011": "2026-12-08",
+      "64284d41": "2026-12-14"
     },
-    "n": 185,
-    "at": "2026-12-13"
+    "n": 186,
+    "at": "2026-12-14"
   },
   "seen7::greenhouse:headlandstechnologiesllc": {
     "base": "48f3191c 4eafa95d 527846d3 590fd7c4 5f6e9ec0 832b62b0 cc7cb00e e9b46aff",
@@ -20192,7 +20193,9 @@
       "f1773bf5": "2026-12-09",
       "4bb18aae": "2026-12-14",
       "95bfd1f9": "2026-12-14",
-      "3b1bf0c9": "2026-12-14"
+      "3b1bf0c9": "2026-12-14",
+      "2b40e50c": "2026-12-14",
+      "0dc7ccce": "2026-12-14"
     },
     "n": 732,
     "at": "2026-12-14"
@@ -20289,10 +20292,11 @@
       "471a8047": "2026-12-09",
       "1106d320": "2026-12-10",
       "1c58843f": "2026-12-11",
-      "e358b237": "2026-12-07"
+      "e358b237": "2026-12-07",
+      "2e07c84d": "2026-12-14"
     },
     "n": 179,
-    "at": "2026-12-13"
+    "at": "2026-12-14"
   },
   "seen7::greenhouse:waymo": {
     "base": "0132389c 0140a3e2 0306179e 030a5761 0447d374 058e1846 059156e6 05b80a92 05e3cc4b 068d68b1 0aa4fc9e 0bc0ca39 0beb285b 0c09bf34 0cf3be9d 0d92ab8c 0e331d29 0f56300c 10fac62c 11f2e72e 12fe6518 1373354a 13e6b11c 13fa6696 14341c74 1519d403 161a6df4 166ad464 18098669 1859ba65 189430b8 19e23a45 1aa45963 1aca3e8a 1b39b30c 1c623efa 1cdcccbf 23edfe65 26935f14 296fbb66 2a279087 2a394583 2acde9c9 2b05908e 2b3780e5 2c20eb69 2cb5d493 2d7ff436 2e5425a7 2ebfb47f 2f6fff11 316925ac 32f55ac1 34bec5aa 3529e073 359d5d25 373c6bfe 37dc262a 389a1bbe 38c322e9 3cdc8c3c 3d5d032a 3ed18dc1 40deb969 410358d0 410a0651 414bdee4 43157479 442176ac 44e16def 4553c173 457b65a3 466692d5 47fb847d 48ed1ea9 494289d7 49482e95 4af30171 4b62494e 4bbadddb 4be042f2 4d2a241a 4e4d6b18 4eebdc69 4f403dd1 4ff8b6a8 509d06d9 53382640 55f3fbed 57e1ea84 580cc8ab 58d406c8 59aae2ef 5c705617 5e42df4d 5e621e57 5fa4885e 610798a8 617efe6a 62c8a1d3 637edd90 64c55f3e 64c69f79 6508b594 656e2482 661dbfff 66fc0cda 67db7194 67dd5c5b 683f9836 68b82898 68d31931 69dfb6a5 6a5eefc0 6ad360f5 6b71e327 6ca372d8 6d24f9d0 6e067171 6ec2caac 6fc851a2 7059a36d 72029d26 72ade4d5 73f993e1 745532e8 74b75b0a 752c4b45 752ea5ee 7562ddca 7609a1fd 76cd4939 77015fab 7798d70e 7abd9b69 7c514b02 7d56bbc7 7e756c26 7fe3b97b 80b5b7eb 810cbb90 82570f71 83a865e5 874ba482 87a6dfd4 87cdbe12 8828f099 89433069 8a9c545a 8c3742a9 8c44c0a9 8d0c6cd5 8d479dae 8eb9d66c 8fa718b9 9103ff8d 9143c73f 914ca246 9319adc9 9496bf5c 95391c60 956ebfb8 976c0eea 98652244 98aa612e 98d7e6aa 9915b157 9a10749d 9a7c13a0 9bed5a03 9c5537df 9dcf9a2f 9e129d7b a1377c59 a19bed8d a269d374 a2756adc a298a973 a399e432 a3bc3616 a3e7ee7e a490f3d4 a4db18eb a56e3360 a72e0a73 a743321d a939e562 aa455c60 aab647a3 ab4a90f0 abebf774 ac249aa4 ac272397 ac8bc707 ad2aae5e ae482b2f ae5d7401 aeb05550 af719c5d af7924d7 b126f22d b132cc35 b16d2754 b1c8ba1b b202f6ff b20629ee b3dbc6e8 b3fac94f b4054960 b42c2ba0 b4d8fb67 b5587bfc b60900df b61309f7 b62a6d79 b62c761a b6811089 b69ce602 b7952897 b8ef0492 b924bc16 b9d00c6d bafeb338 bc68ccd7 bc844990 bd1aefda bd47945d be95e126 bee62a90 bf7f2566 c0017dc5 c12d3aaa c279840e c30ea8e9 c4327864 c488c0d2 c5fd3f5c c69b5572 c6afbd12 c7f7d5a5 c8fae131 ca72b3b7 ca98bf78 cb70351a cbcdd385 cd5ded8f cdb1e84c ce99e37d cedbbbfd d0dc7997 d3eebd7d d44ebe64 d47b8710 d61050d3 d659122b d7cc8ca2 d7fdb700 d81b8c87 d886212f d9dcb0a4 da2324d5 daf894cd db58c41c dd17f78d dda9e3dd e0d6eb84 e0ee63d4 e0f9467a e161c097 e4220479 e4699c53 e4fe335d e51e90de e52e90c6 e73590bc e781d6a7 e78d542d ea625a1b ea8e121f ebc4e23e ebf2e899 ec04890e ecfb5b89 ee1db22f eeeb4142 ef5698e6 efebc27b efefc44b f080b9ce f126fa72 f151fe94 f2c1290e f2e2e23f f4619120 f4a4d615 f4d2bd8b f4ea0ee4 f591366b f5ae97c1 f735b77f f791643d f7c52637 f880db4e f91553e5 fa6735f5 fb7f8ff2 fc05ff01 fc8e5692 fd0cb0ea fd23752f fe518a35 feac2e7a fee05459 ff4e1f1b ffb82d5b",
@@ -20864,9 +20868,10 @@
       "ab31f6a8": "2026-12-09",
       "403c1fd5": "2026-12-10",
       "65a69d27": "2026-12-10",
-      "c02242fb": "2026-12-14"
+      "c02242fb": "2026-12-14",
+      "7a440368": "2026-12-14"
     },
-    "n": 291,
+    "n": 292,
     "at": "2026-12-14"
   },
   "seen7::greenhouse:drwuniversityjobs": {
@@ -21022,9 +21027,11 @@
   },
   "seen7::avature:https://careers.twosigma.com/careers/openroles": {
     "base": "0174596a 0194f03d 04ccd39f 0606483b 0f7e8e91 131ab4bd 15adc5c9 18110462 192e6043 24173264 24424b78 24c0a43e 27cc050e 27d4430a 288483dc 2a602fcb 2f741e93 3064c16b 3182fb79 33009c31 3817162f 38620d31 3ace6aba 3b264d05 415f20f0 42f59a4c 464d94eb 4aa55eba 4ff1e768 5719cc22 5d198def 64d1152a 6a7b6b1c 6e155abc 7021b469 755cfcd2 75eb50e0 7a2a2ea6 7b728fa4 7dc44419 7e79b44d 7ebe1326 83eb80c7 85b54919 91f2db1e 923df3c9 9a68e152 9bb30561 9c0f1aee 9db0da81 a5c8f67b aa8f970a aaf2482c b24e845c b54e5f7e baf5b83d c1223fa8 c7281b89 cf00cc51 d1d596c4 d2dd6649 d525b2e8 d79921ac d7c2fe20 de573d71 e11a1f8d e34fbac0 e76d618a eee1dfd4 f0263998 f4276731 f433e5d3 f800ef94",
-    "new": {},
-    "n": 73,
-    "at": "2026-12-13"
+    "new": {
+      "ca645f37": "2026-12-14"
+    },
+    "n": 74,
+    "at": "2026-12-14"
   },
   "seen7::google_careers:big tech: google (careers search, us interns)": {
     "base": "06a590ab 09990e6e 20f5924b 22513061 376895d9 438030ce ab11aadf b756c83a ba281f96 bb73ca36 dc7a1c13",
@@ -21474,5 +21481,15 @@
     "n": 1,
     "title": "Program: SAIR competitions (Susquehanna co-organized challenges)",
     "err": "410 Client Error: Gone for url: https://github.com/SAIRcompetition"
+  },
+  "alert::opp::qube-security-engineer-internship-hk-2027": {
+    "title": "Qube: 2027 Internship, Security Engineer (Hong Kong)",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002",
+    "emailed": "2026-12-14"
+  },
+  "alert::opp::citadel-securities-trading-invitational": {
+    "title": "Citadel Securities: Trading Invitational",
+    "url": "https://www.citadelsecurities.com/careers/programs-and-events/the-trading-invitational/",
+    "emailed": "2026-12-14"
   }
 }
