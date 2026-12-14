@@ -19301,8 +19301,7 @@
   "alertpw::https://traders.studentorg.berkeley.edu/": {
     "h": "259d4c27c18ff22e",
     "sent": "2026-12-14",
-    "title": "Event: Traders at Berkeley competition",
-    "emailed": "2026-12-14"
+    "title": "Event: Traders at Berkeley competition"
   },
   "alertpw::https://atlanta.aitinkerers.org/": {
     "h": "72a32eb7b2bd78bd",
@@ -19632,10 +19631,12 @@
       "4807e4c5": "2026-12-09",
       "c217b6b0": "2026-12-10",
       "2c4f0b7e": "2026-12-11",
-      "ad56d1b0": "2026-12-10"
+      "ad56d1b0": "2026-12-10",
+      "125f5f09": "2026-12-14",
+      "a72adc21": "2026-12-14"
     },
     "n": 904,
-    "at": "2026-12-13"
+    "at": "2026-12-14"
   },
   "seen7::greenhouse:chicagotrading": {
     "base": "1a9f0928 28128382 2a4a9886 318ff18d 32403ae7 4dce0272 5bc09f6b 64454aed 6cfbf179 6e45af59 7c3555dd 8ade28f8 c4887856 cd5a6ca6 d638a893 eda001b5 f143b1d1",
@@ -19866,10 +19867,11 @@
       "df80b6d2": "2026-12-10",
       "aa807e87": "2026-12-11",
       "88e9adf1": "2026-12-08",
-      "54e3e8d6": "2026-12-08"
+      "54e3e8d6": "2026-12-08",
+      "90abf66d": "2026-12-14"
     },
-    "n": 718,
-    "at": "2026-12-13"
+    "n": 719,
+    "at": "2026-12-14"
   },
   "seen7::ashby:old-mission-capital": {
     "base": "00012739 0d6e4772 15b1f80d 2990042b 2aea378f 2d1f764c 2e950de2 3255414c 48150bd8 4db4a4f4 4f22aaf7 507b7e2d 575be9b8 58ce1731 6d08f0d8 7c26a764 7e0e9cf9 8aaab129 8b8d669f 91a53aee 97051a61 ad295520 c2f34ea4 c5c14081 c922b04d d1bb5ab0 d6976f7f d8622eec de59f9c0 defec7f1 e9431162 eaac517e f100a649 fa1230f4 fb38b93a fda67fb2",
@@ -20693,10 +20695,11 @@
       "c0db4ac3": "2026-12-10",
       "cfa66339": "2026-12-09",
       "b502a63f": "2026-12-13",
-      "8bf4f833": "2026-12-13"
+      "8bf4f833": "2026-12-13",
+      "6dc7dde9": "2026-12-14"
     },
-    "n": 3483,
-    "at": "2026-12-13"
+    "n": 3484,
+    "at": "2026-12-14"
   },
   "seen7::greenhouse:figureai": {
     "base": "02f5e182 032aebb3 037a9e75 04f1095f 066fb6fb 07dcf355 0a8fa0c1 0d1129ec 0d565d95 0d653b98 0e245f95 1c4ac980 20be6b22 20dfdc5a 2185ea87 226a3899 25f2a786 29df469f 2b2b049f 2c09bc2a 2e69b30e 33cfcb23 33d4267f 35dfe1b9 367aa3f7 3cc7927e 3d11c926 3d129aac 3d6d4da8 3e0e91b3 3e335884 3fab38c8 42ddff81 47d39e89 4a1db106 4ab447a3 4ca37532 500e9820 505d7d16 50f5af49 51e4663a 56b2f14d 5768b408 58092508 5af655c1 5b046c84 604c6151 60dd9b61 67f6e3d8 6a94c7da 704d47c9 7515745d 769f419f 76c2e174 76ca943c 8084c369 810fb27f 82e7f1a3 8319f4b6 86910be7 8dbdacbb 914967ad 96040b14 97c7a72c a04d8ae0 a5033e5f a5a488a2 a81ea431 ad64ff3d af101064 b01fe6c0 b27cbe31 b37e214e b9040ee2 bb4392f6 bd089136 bd78ec2d be8d9293 bf0e7937 c0dbe29d c0f56ced c16eeba1 c1a405da c811c73d cc22d1bb d1842a91 d4a9e32b d9c9e9d1 dc2e96aa dd20d735 e21b4e54 e9946507 ec3222b6 ecd1069b ef0dc136 ef645701 f1f136f9 f945b397 ff54aefc",
@@ -21009,7 +21012,8 @@
     "new": {
       "29745cab": "2026-12-13",
       "4782dbf4": "2026-12-14",
-      "334ceddc": "2026-12-14"
+      "334ceddc": "2026-12-14",
+      "b9cc98d8": "2026-12-14"
     },
     "n": 200,
     "at": "2026-12-14"
