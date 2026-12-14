@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-14 16:35 UTC. 150 role(s): 12 with a target term, 0 off-cycle with no year, 138 with no year posted. 57 program(s)._
+_Last changed: 2026-12-14 19:35 UTC. 151 role(s): 12 with a target term, 0 off-cycle with no year, 139 with no year posted. 57 program(s)._
 
 ## Roles with a target term (12)
 
@@ -86,13 +86,14 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 5d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (138)
+## No year posted (139)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
 | Firm | Role | Term | Location | Open since |
 |---|---|---|---|---|
 | Meta | [Research Scientist Intern - Machine Perception for Input and Interaction](https://www.metacareers.com/jobs/1129574636745960) | - | Burlingame, CA, Redmond, WA, Menlo Park, CA | 2026-12-12 **new** |
+| Figure AI | [Systems Integration Engineer Intern](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | - | San Jose, CA | 2026-12-14 **new** |
 | Hudson River Trading | [Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) | - | London, UK, NYC, Singapore | by 2026-12-08 (open 6d+) |
 | Jane Street | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) | - | NYC | by 2026-12-08 (open 6d+) |
 | Hudson River Trading | [FPGA Verification and Developer (Internships and Campus Full-time)](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/4576493) | - | New York, NY, United States | by 2026-12-08 (open 6d+) |
