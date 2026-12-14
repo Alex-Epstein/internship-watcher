@@ -2186,7 +2186,7 @@ def test_firm_program_never_hidden_by_whereabouts():
                           "label": "Madrid", "local": "madrid"}]}
     prog = {"type": "firm-program", "format": "in-person", "location": "Chicago, IL",
             "event_date": "2027-04-05", "deadline": "2027-01-22"}
-    assert not watcher._hidden_season(prog, f)
-    assert not watcher._hidden_season({**prog, "type": "fellowship", "pipeline": True}, f)
+    assert not w._hidden_season(prog, f)
+    assert not w._hidden_season({**prog, "type": "fellowship", "pipeline": True}, f)
     comp = {**prog, "type": "trading-competition"}
-    assert watcher._hidden_season(comp, f)
+    assert w._hidden_season(comp, f)
