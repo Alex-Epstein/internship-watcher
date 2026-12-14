@@ -2177,3 +2177,16 @@ def test_merge_state_unions_seen7_records():
     m = ss.merge_state(base, ours, theirs, jd_rank=lambda r: 0)["seen7::b"]
     assert m["new"] == {"x": "2026-12-02", "y": "2026-12-02"} and m["n"] == 3 and m["at"] == "2026-12-03"
     assert "NEW_AT_TOP_FIRMS.md" in ss.RENDERS
+
+
+def test_firm_program_never_hidden_by_whereabouts():
+    # 2026-12-14: DRW's Chicago Discover programs (Apr 2027, travel paid) were
+    # silently hidden because the whereabouts said Madrid for those dates.
+    f = {"whereabouts": [{"from": "2027-01-20", "to": "2027-05-20", "region": "europe",
+                          "label": "Madrid", "local": "madrid"}]}
+    prog = {"type": "firm-program", "format": "in-person", "location": "Chicago, IL",
+            "event_date": "2027-04-05", "deadline": "2027-01-22"}
+    assert not watcher._hidden_season(prog, f)
+    assert not watcher._hidden_season({**prog, "type": "fellowship", "pipeline": True}, f)
+    comp = {**prog, "type": "trading-competition"}
+    assert watcher._hidden_season(comp, f)

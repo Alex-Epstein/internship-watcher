@@ -3735,6 +3735,12 @@ def _hidden_season(o, filters):
     if fmt == "online" or o.get("always_show"):
         # always_show: worth the trip from anywhere (Summer 2028 pipelines)
         return False
+    # Firm programs and pipeline items are never hidden (2026-12-14): the firm
+    # pays the flight and they feed internships, so the user applies from
+    # anywhere. DRW's Chicago Discover programs were silently hidden because
+    # the whereabouts said Madrid for the event dates; London got through.
+    if o.get("type") == "firm-program" or o.get("pipeline"):
+        return False
     region = _loc_region(o.get("location", ""))
     ok, _ = _event_visible(filters or {}, region, o.get("event_date") or o.get("deadline") or "")
     return not ok
@@ -5339,9 +5345,15 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     first = baseline("alert::opp::")
     for o in opps:
         key = f"alert::opp::{o.get('id')}"
-        if key in state:
-            continue
-        state[key] = {"title": o.get("name", ""), "url": o.get("url", "")}
+        rec = state.get(key)
+        if rec is not None:
+            # A record hidden by the whereabouts filter is decided again each
+            # run, so a rule change (or a move) still pushes it once.
+            if not (isinstance(rec, dict) and rec.get("hidden")) or _hidden_season(o, filters):
+                continue
+            rec.pop("hidden", None)
+        else:
+            state[key] = {"title": o.get("name", ""), "url": o.get("url", "")}
         # quiet_add: bulk imports (e.g. a 36-item deep scout) land on the list
         # without 36 buzzes; deadline reminders still fire for them.
         if first or o.get("quiet_add") or (o.get("status") or "").lower() in ("applied", "prepared", "dismissed", "done"):
@@ -5350,7 +5362,11 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         if excl:
             _drop(f"excluded-company:{excl}", o.get("name", ""))
             continue
-        if _opp_state(o, today)[0] == "expired" or _hidden_season(o, filters):
+        if _opp_state(o, today)[0] == "expired":
+            continue
+        if _hidden_season(o, filters):
+            state[key]["hidden"] = today.isoformat()
+            _drop("hidden-whereabouts", o.get("name", ""))
             continue
         dl = f" Due {o['deadline']}." if o.get("deadline") else ""
         rank = 0 if o.get("pipeline") or o.get("type") in ("firm-program", "hackathon", "trading-competition") else 2
