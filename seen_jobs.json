@@ -17031,7 +17031,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-13"
+    "at": "2026-12-14"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18209,7 +18209,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-13"
+    "at": "2026-12-14"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -21067,5 +21067,17 @@
   "alert::opp::aqr-discovery-2027": {
     "title": "AQR Discovery: Early Engagement Program 2027 (sophomores, Greenwich CT)",
     "url": "https://careers.aqr.com/jobs?gh_jid=8477645"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557132582": {
+    "title": "Research Intern - Compiler and Runtime Optimization of LLM Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557136624": {
+    "title": "Research Intern - OneDrive and SharePoint",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557136624"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557132052": {
+    "title": "Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132052"
   }
 }

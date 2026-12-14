@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 145 of 225 open roles. Rebuilt every sweep: 2026-12-13 08:39 UTC._
+_Quant / SWE / ML roles in target cities. 145 of 226 open roles. Rebuilt every sweep: 2026-12-14 01:00 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -146,6 +146,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - AI Systems Architecture and Efficient LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557079428) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) — Redmond, WA
 - [Microsoft — Research Intern - Algorithms Group: Theory](https://apply.careers.microsoft.com/careers/job/1970393557045963) — United States, Washington, Redmond
+- [Microsoft — Research Intern - Compiler and Runtime Optimization of LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557132582) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490) — Redmond, WA
 - [Microsoft — Research Intern - Data Center and AI Networking](https://apply.careers.microsoft.com/careers/job/1970393557075457) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - Deep Learning Group](https://apply.careers.microsoft.com/careers/job/1970393557076095) — United States, Washington, Redmond
@@ -155,7 +156,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) — Cambridge, MA
 - [Microsoft — Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557097217) — Redmond, WA
 - [Microsoft — Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079) — Redmond, WA
-- [Microsoft — Research Intern - Research in Software Engineering, ML Systems, Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Self-Improving & Secure AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557075136) — Redmond, WA
 - [Microsoft — Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) — United States, Washington, Redmond
 - [Microsoft — Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983223) — United States, Virginia, Reston
