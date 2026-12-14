@@ -19331,9 +19331,10 @@
     "title": "Program: Kairos Pathfinder (AI safety group organizers)"
   },
   "alertpw::https://apartresearch.com/sprints": {
-    "h": "3aa5cb31737a90f5",
-    "sent": "",
-    "title": "Program: Apart Research sprints (AI safety hackathons)"
+    "h": "6286728bb79d9a66",
+    "sent": "2026-12-14",
+    "title": "Program: Apart Research sprints (AI safety hackathons)",
+    "emailed": "2026-12-14"
   },
   "alertpw::https://openai.com/student-collective/": {
     "h": "91c7766f3f9370a5",
@@ -19597,7 +19598,9 @@
       "2c4f0b7e": "2026-12-11",
       "ad56d1b0": "2026-12-10",
       "125f5f09": "2026-12-14",
-      "a72adc21": "2026-12-14"
+      "a72adc21": "2026-12-14",
+      "6c33dcfc": "2026-12-14",
+      "a063e164": "2026-12-14"
     },
     "n": 904,
     "at": "2026-12-14"
@@ -19904,10 +19907,11 @@
     "base": "082230c1 11151e6d 15e92cc4 1fd52045 224eba74 2306a1b8 23609e44 31f4225d 38fab07c 3be34254 41579871 4c8711f7 4ca903cf 4fe8166f 50be9d02 50cc0de6 5115f870 5d2a7c28 640141c0 6520939d 67885dc7 6af43ea1 6c9b4e93 7eb65eb3 7fbd1e3d 81885e8d 8ce077ee 99aba3fc 9afcc631 9b6fa39e a4178c12 ab4545a1 b0005df3 b2ef322d b38c7567 b658f924 b81525a6 bec37ce5 c01feb0f c982bca8 ced986b7 cee11695 d0cf0e56 d4be5587 d5515dff dafc9638 deb41e38 e16ae775 e51041a6 e55fee18 e57a5e94 eaa6daf1 eb575cb8 eb635980 ef0056a4 f46a1777 f5c0812d f5f8f51e f6c5defb f8050e69 f9ca608c fe284671",
     "new": {
       "d3b8a6fe": "2026-12-10",
-      "5b03cb59": "2026-12-10"
+      "5b03cb59": "2026-12-10",
+      "e1f946ca": "2026-12-14"
     },
-    "n": 64,
-    "at": "2026-12-13"
+    "n": 65,
+    "at": "2026-12-14"
   },
   "seen7::greenhouse:vaticlabs": {
     "base": "142689c4 303aad1e 8507e8af c19b3ac7",
