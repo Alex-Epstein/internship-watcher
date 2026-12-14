@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-14 14:34 UTC. 150 role(s): 12 with a target term, 0 off-cycle with no year, 138 with no year posted. 58 program(s)._
+_Last changed: 2026-12-14 15:34 UTC. 150 role(s): 12 with a target term, 0 off-cycle with no year, 138 with no year posted. 57 program(s)._
 
 ## Roles with a target term (12)
 
@@ -22,7 +22,7 @@ _Last changed: 2026-12-14 14:34 UTC. 150 role(s): 12 with a target term, 0 off-c
 | Amazon | [Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) | Fall 2027 | United States | by 2026-12-08 (open 6d+) |
 | Amazon | [System Development Engineer Intern/Co-op, ROBOTICS -  2027](https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027) | 2027 | North Reading, Massachusetts, USA | by 2026-12-08 (open 6d+) |
 
-## Programs and events on firm job boards (58)
+## Programs and events on firm job boards (57)
 
 _Not internships: insight days, discovery programs, invitationals. These fill in days._
 
@@ -36,7 +36,6 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Jane Street | [NY FTTP 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8683679002) | New York | - |
 | SIG | [Discovery Program: Capital Markets (On-site)](https://careers.sig.com/jobs/11259?lang=en-us) | New York, New York, United States | - |
 | SIG | [Machine Learning Discovery Summit (On-site)](https://careers.sig.com/jobs/11692?lang=en-us) | New York, New York, United States | - |
-| SIG | [Sell Side Research Rotational Program: August 2027 Start](https://careers.sig.com/jobs/11434?lang=en-us) | New York, New York, United States | - |
 | IMC | [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Chicago, United States | - |
 | Optiver | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) | Chicago, Illinois, United States | - |
 | Optiver | [QuantFocus: Performance Research (2027)](https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002) | Chicago, Illinois, United States | - |

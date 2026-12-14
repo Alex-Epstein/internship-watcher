@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 14:34 UTC. 378 posting(s): 372 not pushed, 6 pushed. 445 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 15:34 UTC. 379 posting(s): 373 not pushed, 6 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (372)
+## Not pushed: judge these (373)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -14,11 +14,15 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-14 | Optiver | [Trading Operations Analyst](https://www.optiver.com/join-us/jobs/8984785002/?gh_jid=8984785002) | Sydney, Australia | Trading - Other / Experienced / Experienced / {name: Isabella McBean, email: isa | dropped: no-intern-word |
 | 2026-12-14 | Two Sigma | [GPU Platform Engineer](https://careers.twosigma.com/careers/JobDetail/New-York-United-States-GPU-Platform-Engineer/14453) | United States - NY New York |  | dropped: no-intern-word |
+| 2026-12-14 | DRW | [Discover DRW Trading](https://job-boards.greenhouse.io/drweng/jobs/8474234) | Singapore | Campus / Intern / March 2027 / Campus | dropped: no-intern-word |
 | 2026-12-14 | DRW | [Software Engineer - Unified Platform - Business Experience](https://job-boards.greenhouse.io/drweng/jobs/8207357) | London | UP - Business Experience / Regular / Immediate / Technology | dropped: no-intern-word |
 | 2026-12-14 | Flow Traders | [HR Team Assistant](https://job-boards.greenhouse.io/flowtraders/jobs/8476331) | Amsterdam | HR & Recruitment / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.euro | dropped: no-intern-word |
 | 2026-12-14 | Point72 / Cubist | [Macro Data Analyst Internship](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | London, UK | Market Intelligence / Full Time | dropped: no-domain-match |
 | 2026-12-14 | Qube | [2027 - Internship, Security Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8749942002) | Hong Kong | Internship - Technology / Intern / Technology / Quantitative Development / Stude | dropped: non-US |
 | 2026-12-14 | Schonfeld | [Compliance Associate](https://job-boards.greenhouse.io/schonfeld/jobs/7982695) | London, England, United Kingdom | Compliance | dropped: no-intern-word |
+| 2026-12-14 | Amazon | [Electronics Engineer Intern, RIVR](https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr) | Zurich, Zurich, CHE |  | dropped: non-cs-domain:electronics |
+| 2026-12-14 | Amazon | [Mechanical Engineer Intern, RIVR](https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr) | Zurich, Zurich, CHE |  | dropped: non-cs-domain:mechanical |
+| 2026-12-14 | Amazon | [Mechanical Engineer Intern, RIVR](https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr) | Zurich, Zurich, CHE |  | dropped: non-cs-domain:mechanical |
 | 2026-12-14 | Amazon | [SDE I Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) | Bengaluru, Karnataka, IND |  | dropped: no-domain-match |
 | 2026-12-14 | Anthropic | [Applied AI Architect (Tokyo)](https://job-boards.greenhouse.io/anthropic/jobs/5509643008) | Tokyo, Japan | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509434008) | Seoul, South Korea | Sales / On-Site | dropped: no-intern-word |
@@ -34,8 +38,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Figma | [Technical Support Engineer, Plugin & Apps (Bengaluru, India)](https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004) | Bengaluru, India | Customer Operations and Support | dropped: no-intern-word |
 | 2026-12-14 | LinkedIn | [Software Engineer (Data)](https://jobs.smartrecruiters.com/LinkedIn3/744000166883889) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-14 | Lyft | [Software Engineer, Risk - Accident Reporting](https://app.careerpuck.com/job-board/lyft/job/8982346002?gh_jid=8982346002) | Toronto, Canada | Risk Solutions / Software Engineering | dropped: no-intern-word |
+| 2026-12-14 | Mistral | [AI Scientist - AI4Science (Quantum Physics)](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [Software Engineer, Backend](https://jobs.ashbyhq.com/mistral.ai/48d594e1-f953-44c5-a2ea-2ce20b9b04e4) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [Technical Program Manager, Human Data Annotation](https://jobs.ashbyhq.com/mistral.ai/96bb130b-996c-4ebf-8047-a90b31dc5de1) | Paris |  | dropped: no-intern-word |
+| 2026-12-14 | Snowflake | [Applied AI Intern - Warsaw 2027](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | PL-Warsaw-Lixa C |  | dropped: non-US |
 | 2026-12-14 | SpaceX | [Wet Etch Process Engineer, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) | Bastrop, TX | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
 | 2026-12-14 | Uber | [Account Representative - SMB](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305442) | Sydney, New South Wales, Australia |  | dropped: no-intern-word |
 | 2026-12-13 | Amazon | [Program Manager Intern (3 months) - FY27](https://www.amazon.jobs/en/jobs/10562382/program-manager-intern-3-months-fy27) | London, England, GBR |  | dropped: no-domain-match |
@@ -51,7 +57,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-11 | Tower Research | [Reliability Engineer](https://www.tower-research.com/open-positions/?gh_jid=8475962) | Hong Kong | Application Reliability Engineering | dropped: no-intern-word |
 | 2026-12-11 | CTC | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago, Illinois, United States | Technology / {name: Josh Schubkegel, email: josh.schubkegel@chicagotrading.com, | dropped: no-intern-word |
 | 2026-12-11 | Verition | [Trade Application Support Engineer](https://www.verition.com/open-positions?gh_jid=5302069007) | London, England, United Kingdom | Technology | dropped: no-intern-word |
-| 2026-12-11 | Voleon | [Software Engineer, Data Infrastructure](https://jobs.ashbyhq.com/voleon/7349c67c-ddff-48a3-8731-07c158ae331d) | Remote, United States |  | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Applied AI Architect, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507935008) | Bangalore, India | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507943008) | Singapore | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507949008) | Sydney, Australia | Applied AI / On-Site | dropped: no-intern-word |
@@ -73,7 +78,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-11 | Stripe | [Specialist Solutions Architect, Crypto & Stablecoin](https://stripe.com/jobs/search?gh_jid=8144172) | US-NY | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-11 | Cohere | [Counsel, Commercial Technology](https://jobs.ashbyhq.com/cohere/fcafe9b8-f83a-4412-8b37-f687d74461e5) | United Kingdom |  | dropped: no-intern-word |
 | 2026-12-11 | Cohere | [Forward Deployed Engineer, Agentic Platform](https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9) | San Francisco |  | dropped: no-intern-word |
-| 2026-12-11 | Cohere | [Revenue Operations Analyst, Reporting & Insights](https://jobs.ashbyhq.com/cohere/f483b800-eff5-4f3f-a4e2-3d344b972a29) | Toronto |  | dropped: no-intern-word |
 | 2026-12-11 | Coinbase | [Security Engineer, Infrastructure](https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961) | Remote - USA | Engineering - Security / Security / 203178 / Security & Privacy / 0.0 / 0.0 | dropped: no-intern-word |
 | 2026-12-11 | Coinbase | [Specialist, Custody Product Operations](https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722) | Remote - USA | Finance & Accounting / Institutional / 210393 / Finance & Accounting | dropped: no-intern-word |
 | 2026-12-11 | Coinbase | [Technology Controls Analyst](https://www.coinbase.com/careers/positions/8464288?gh_jid=8464288) | Remote - USA | Security & Privacy / Security / 1371149 / Security & Privacy / 0.0 / 0.0 | dropped: no-intern-word |
@@ -140,9 +144,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Anthropic | [Copywriter, Web](https://job-boards.greenhouse.io/anthropic/jobs/5503175008) | San Francisco, CA | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [EMEA Communications Associate](https://job-boards.greenhouse.io/anthropic/jobs/5506393008) | London, UK | Communications / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Enterprise Communications Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5482209008) | San Francisco, CA | Communications / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507184008) | London, UK | Applied AI / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507180008) | Munich, Germany | Applied AI / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Security Architect, Applied AI](https://job-boards.greenhouse.io/anthropic/jobs/5507172008) | Paris, France | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Biology](https://jobs.ashbyhq.com/openai/d2b97783-e212-4914-beda-5646c14581e1) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Computational Chemistry](https://jobs.ashbyhq.com/openai/92762061-bc95-4569-b55e-8e019ec09018) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-10 | OpenAI | [Applied Scientist, Life Sciences - Genomics](https://jobs.ashbyhq.com/openai/92427d56-1621-4662-b71e-c1166f51e5ed) | San Francisco |  | dropped: no-intern-word |
