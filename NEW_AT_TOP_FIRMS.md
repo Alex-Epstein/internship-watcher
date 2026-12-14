@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-14 06:33 UTC. 360 posting(s): 354 not pushed, 6 pushed. 427 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-14 07:33 UTC. 363 posting(s): 357 not pushed, 6 pushed. 428 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (354)
+## Not pushed: judge these (357)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-14 | D. E. Shaw | [Linux Engineer, Cloud Compute](https://www.deshaw.com/careers/linux-engineer-cloud-compute-5983) |  |  | dropped: no-intern-word |
 | 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-14 | Amazon | [Data Center Security Intern, Data Center Security](https://www.amazon.jobs/en/jobs/10627610/data-center-security-intern-data-center-security) | Mumbai, Maharashtra, IND |  | dropped: non-cs-domain:data center |
 | 2026-12-14 | Anthropic | [Cybersecurity Sales Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5509432008) | Tokyo, Japan | Sales / On-Site | dropped: no-intern-word |
@@ -18,6 +19,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | OpenAI | [Applied AI Architect, Cyber / Korea](https://jobs.ashbyhq.com/openai/f9c0b8a4-d62f-417d-9650-9cb36dd18ed2) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Risk Operations Associate](https://stripe.com/jobs/search?gh_jid=5423044) | Bengaluru | 4129 SDC - User Policy Operations | dropped: no-intern-word |
 | 2026-12-14 | Cohere | [Solutions Architect](https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd) | Japan |  | dropped: no-intern-word |
+| 2026-12-14 | Figma | [Technical Support Engineer, Plugin & Apps (Bengaluru, India)](https://boards.greenhouse.io/figma/jobs/6281612004?gh_jid=6281612004) | Bengaluru, India | Customer Operations and Support | dropped: no-intern-word |
+| 2026-12-14 | LinkedIn | [Software Engineer (Data)](https://jobs.smartrecruiters.com/LinkedIn3/744000166883889) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Wet Etch Process Engineer, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) | Bastrop, TX | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
 | 2026-12-14 | Uber | [Account Representative - SMB](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305442) | Sydney, New South Wales, Australia |  | dropped: no-intern-word |
 | 2026-12-13 | Amazon | [Program Manager Intern (3 months) - FY27](https://www.amazon.jobs/en/jobs/10562382/program-manager-intern-3-months-fy27) | London, England, GBR |  | dropped: no-domain-match |
