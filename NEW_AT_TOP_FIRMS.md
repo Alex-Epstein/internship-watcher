@@ -2,20 +2,22 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 06:37 UTC. 389 posting(s): 385 not pushed, 4 pushed. 452 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 07:37 UTC. 391 posting(s): 387 not pushed, 4 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (385)
+## Not pushed: judge these (387)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-15 | Tower Research | [Hardware Engineer III](https://www.tower-research.com/open-positions/?gh_jid=8486702) | Gurgaon | Market Access | dropped: no-intern-word |
+| 2026-12-15 | Amazon | [2027 Account Rep Intern, Amazon Payments](https://www.amazon.jobs/en/jobs/10629179/2027-account-rep-intern-amazon-payments) | Riyadh, SAU |  | dropped: no-domain-match |
 | 2026-12-15 | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY | People / On-Site | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Data Engineer, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Software Engineer, API SDK](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | Airbnb | [Senior Lead Program Manager, In House](https://careers.airbnb.com/positions/8486645?gh_jid=8486645) | San Francisco, United States | Public Policy & Communications / Hybrid | dropped: no-intern-word |
 | 2026-12-15 | Databricks | [GTM Recruiter (Contract)](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | Singapore | Recruiting / Databricks Australia PTY LTD / Recruiting | dropped: no-intern-word |
+| 2026-12-15 | Sierra | [IT Support Specialist](https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5) | Singapore |  | dropped: no-intern-word |
 | 2026-12-15 | Snowflake | [Activation Solution Engineer](https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016) | TH-Thailand-Remote |  | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Data Center Technician (TS/SCI)](https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002) | Hawthorne, CA | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Facilities Technician (Austin)](https://boards.greenhouse.io/spacex/jobs/8985624002?gh_jid=8985624002) | Austin, TX | Regular / Operations - Facilities / Corporate | dropped: no-intern-word |
