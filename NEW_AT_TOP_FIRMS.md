@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 08:37 UTC. 397 posting(s): 393 not pushed, 4 pushed. 458 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 09:37 UTC. 401 posting(s): 397 not pushed, 4 pushed. 459 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (393)
+## Not pushed: judge these (397)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -18,10 +18,12 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | OpenAI | [Data Engineer, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Software Engineer, API SDK](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | Stripe | [Commercial Counsel](https://stripe.com/jobs/search?gh_jid=8466019) | Singapore , Dublin , Australia , Tokyo | 6320 Commercial Legal | dropped: no-intern-word |
+| 2026-12-15 | Stripe | [Sales Development Representative](https://stripe.com/jobs/search?gh_jid=8048266) | Dublin | 1133 EMEA Sales Development Reps | dropped: no-intern-word |
 | 2026-12-15 | Airbnb | [Senior Lead Program Manager, In House](https://careers.airbnb.com/positions/8486645?gh_jid=8486645) | San Francisco, United States | Public Policy & Communications / Hybrid | dropped: no-intern-word |
 | 2026-12-15 | Cohere | [Solutions Architect, Benelux](https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816) | Netherlands |  | dropped: no-intern-word |
 | 2026-12-15 | Cohere | [Solutions Architect, Spain](https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903) | Spain |  | dropped: no-intern-word |
 | 2026-12-15 | Cohere | [Solutions Architect, UK](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | United Kingdom |  | dropped: no-intern-word |
+| 2026-12-15 | Databricks | [Deployment Strategist](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) | London, United Kingdom | Professional Services Operations / Databricks U.K. Limited / Forward Deployed En | dropped: no-intern-word |
 | 2026-12-15 | Databricks | [GTM Recruiter (Contract)](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | Singapore | Recruiting / Databricks Australia PTY LTD / Recruiting | dropped: no-intern-word |
 | 2026-12-15 | Sierra | [IT Support Specialist](https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5) | Singapore |  | dropped: no-intern-word |
 | 2026-12-15 | Snowflake | [Activation Solution Engineer](https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016) | TH-Thailand-Remote |  | dropped: no-intern-word |
@@ -36,8 +38,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Propulsion Engineer (Raptor Flight)](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5](https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Test Engineer, Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
+| 2026-12-15 | Uber | [Oracle Functional Consultant - Finance](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306273) | Hyderabad, Telangana, India |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Safety Investigations Specialist II](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302840) | Hyderabad, Telangana, India |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Security Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304806) | Bengaluru, Karnataka, India |  | dropped: no-intern-word |
+| 2026-12-15 | Uber | [Software Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306242) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | dropped: no-intern-word |
 | 2026-12-14 | D. E. Shaw | [Linux Engineer, Cloud Compute](https://www.deshaw.com/careers/linux-engineer-cloud-compute-5983) |  |  | dropped: no-intern-word |
 | 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-14 | Optiver | [Trading Operations Analyst](https://www.optiver.com/join-us/jobs/8984785002/?gh_jid=8984785002) | Sydney, Australia | Trading - Other / Experienced / Experienced / {name: Isabella McBean, email: isa | dropped: no-intern-word |
