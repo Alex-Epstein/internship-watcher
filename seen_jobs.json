@@ -19750,7 +19750,8 @@
       "7e7ac9ac": "2026-12-14",
       "951fe58b": "2026-12-15",
       "cd201581": "2026-12-15",
-      "9e86a147": "2026-12-15"
+      "9e86a147": "2026-12-15",
+      "c25399c2": "2026-12-15"
     },
     "n": 803,
     "at": "2026-12-15"
@@ -19885,7 +19886,9 @@
       "7b9b2469": "2026-12-15",
       "0726541b": "2026-12-15",
       "48aadd7d": "2026-12-15",
-      "14c10335": "2026-12-15"
+      "14c10335": "2026-12-15",
+      "e6b531b7": "2026-12-15",
+      "d68980a1": "2026-12-15"
     },
     "n": 723,
     "at": "2026-12-15"
@@ -19996,10 +19999,11 @@
   "seen7::greenhouse:xtxmarketstechnologies": {
     "base": "3f94743e 8368afd3 84c4cf86 94e71baf c29f3662 dbafe066 fc9c3395",
     "new": {
-      "77f44064": "2026-12-07"
+      "77f44064": "2026-12-07",
+      "65bd1956": "2026-12-15"
     },
-    "n": 8,
-    "at": "2026-12-13"
+    "n": 9,
+    "at": "2026-12-15"
   },
   "seen7::greenhouse:hrttalentcommunity": {
     "base": "35110164 6f366c1e c9bc5a48",
@@ -20016,7 +20020,8 @@
       "9a86aca5": "2026-12-08",
       "f3c4a426": "2026-12-14",
       "3c45ec51": "2026-12-14",
-      "4cbd03f9": "2026-12-15"
+      "4cbd03f9": "2026-12-15",
+      "c5ac1bd3": "2026-12-15"
     },
     "n": 211,
     "at": "2026-12-15"
@@ -20291,7 +20296,8 @@
       "62f21108": "2026-12-15",
       "97bbedc5": "2026-12-15",
       "0b6ac640": "2026-12-15",
-      "aa34c589": "2026-12-15"
+      "aa34c589": "2026-12-15",
+      "03788ccc": "2026-12-15"
     },
     "n": 737,
     "at": "2026-12-15"
@@ -20383,9 +20389,10 @@
       "6c5b859a": "2026-12-15",
       "c0d092cc": "2026-12-15",
       "fbd514d2": "2026-12-15",
-      "d3e0053b": "2026-12-15"
+      "d3e0053b": "2026-12-15",
+      "86675c0a": "2026-12-15"
     },
-    "n": 153,
+    "n": 154,
     "at": "2026-12-15"
   },
   "seen7::greenhouse:airbnb": {
@@ -20871,7 +20878,8 @@
       "361b05a2": "2026-12-15",
       "b287a804": "2026-12-15",
       "6fefb061": "2026-12-15",
-      "fa0bc276": "2026-12-15"
+      "fa0bc276": "2026-12-15",
+      "1154b34c": "2026-12-15"
     },
     "n": 3500,
     "at": "2026-12-15"
@@ -20937,10 +20945,11 @@
       "7a714139": "2026-12-09",
       "38500b8c": "2026-12-11",
       "d40b3ace": "2026-12-14",
-      "e71c1d93": "2026-12-14"
+      "e71c1d93": "2026-12-14",
+      "f9c25997": "2026-12-15"
     },
     "n": 246,
-    "at": "2026-12-14"
+    "at": "2026-12-15"
   },
   "seen7::greenhouse:veritiongroupllcinternships": {
     "base": "05363ce3 11ad5b78 140f2c89 3b001de0 4b7f1adf 53c1c5ff 5b630f6d b42c9488",
@@ -21014,7 +21023,8 @@
       "18f088d0": "2026-12-15",
       "dce3749f": "2026-12-15",
       "c4e31696": "2026-12-15",
-      "2a021275": "2026-12-15"
+      "2a021275": "2026-12-15",
+      "2380f6a6": "2026-12-15"
     },
     "n": 411,
     "at": "2026-12-15"
@@ -21073,7 +21083,8 @@
       "ba3f285c": "2026-12-14",
       "5f961f17": "2026-12-14",
       "ba68bd49": "2026-12-15",
-      "baf8c38d": "2026-12-15"
+      "baf8c38d": "2026-12-15",
+      "c10141fa": "2026-12-15"
     },
     "n": 296,
     "at": "2026-12-15"
@@ -21120,7 +21131,8 @@
       "1fdada58": "2026-12-14",
       "de9e9f99": "2026-12-15",
       "54eaff6c": "2026-12-15",
-      "1d26dc56": "2026-12-15"
+      "1d26dc56": "2026-12-15",
+      "4752712e": "2026-12-15"
     },
     "n": 407,
     "at": "2026-12-15"
@@ -21200,7 +21212,11 @@
       "8de950d9": "2026-12-15",
       "568262a4": "2026-12-15",
       "eab22ef3": "2026-12-15",
-      "8ceb27b9": "2026-12-15"
+      "8ceb27b9": "2026-12-15",
+      "f07eb06b": "2026-12-15",
+      "64386036": "2026-12-15",
+      "435a688b": "2026-12-15",
+      "efb5e38a": "2026-12-15"
     },
     "n": 228,
     "at": "2026-12-15"
@@ -21265,7 +21281,8 @@
       "5da1e32b": "2026-12-15",
       "654cdca4": "2026-12-15",
       "bebb6d17": "2026-12-15",
-      "3a81e082": "2026-12-15"
+      "3a81e082": "2026-12-15",
+      "015615dc": "2026-12-15"
     },
     "n": 200,
     "at": "2026-12-15"
@@ -21317,7 +21334,9 @@
       "8da0c4dc": "2026-12-14",
       "34ce9127": "2026-12-15",
       "c92707f3": "2026-12-15",
-      "e7521c41": "2026-12-15"
+      "e7521c41": "2026-12-15",
+      "8f33bd6e": "2026-12-15",
+      "0fb87055": "2026-12-15"
     },
     "n": 503,
     "at": "2026-12-15"
@@ -21783,5 +21802,69 @@
     "title": "Mock Career Fair",
     "url": "https://gatech.campuslabs.com/engage/event/13032223",
     "emailed": "2026-12-15"
+  },
+  "alert::opp::hackbridge-nexus-ai-hackathon-2027": {
+    "title": "Hackbridge x neXus AI Hackathon 2027 (Cambridge, UK)",
+    "url": "https://luma.com/nywthv75",
+    "emailed": "2026-12-15"
+  },
+  "alert::opp::beyondcode-hackathon-urjc-2027": {
+    "title": "BeyondCode Hackathon 2027 (URJC Fuenlabrada, Madrid + online)",
+    "url": "https://beyondcode.eif.urjc.es/",
+    "emailed": "2026-12-15"
+  },
+  "alert::opp::london-aerospace-hackathon-2027": {
+    "title": "London Aerospace Hackathon 2027 (AI for aviation and space)",
+    "url": "https://luma.com/tqnpm7ih",
+    "emailed": "2026-12-15"
+  },
+  "alert::opp::ai-hackathon-greece-2027": {
+    "title": "AI Hackathon Greece 2027 (Athens area, 3 days)",
+    "url": "https://hackathongreece.ai/",
+    "emailed": "2026-12-15"
+  },
+  "alert::opp::hacklab-ai-robotics-berlin-2027": {
+    "title": "HackLab #3: AI x Robotics Hackathon (Berlin)",
+    "url": "https://luma.com/raz2cujk",
+    "emailed": "2026-12-15"
+  },
+  "alert::opp::hacklab-geia-physical-ai-munich-2027": {
+    "title": "HackLab x GEIA Physical AI Hackathon (Munich)",
+    "url": "https://luma.com/n1lwraai"
+  },
+  "alert::opp::utrecht-longevity-ai-hackathon-2027": {
+    "title": "Longevity AI Hackathon (Utrecht + online)",
+    "url": "https://luma.com/34511of9"
+  },
+  "alert::opp::draki-pink-hackathon-milan-2027": {
+    "title": "Draki Pink Hackathon (Milan, one-day mobile app build)",
+    "url": "https://luma.com/4pbizisk"
+  },
+  "alert::opp::music-tech-hackathon-paris-2027": {
+    "title": "Music Technology Hackathon (Maison de la Radio, Paris)",
+    "url": "https://musichackspace.org/events/hackathon-paris-march-2027"
+  },
+  "alert::opp::ai4life-drug-discovery-hackathon-2027": {
+    "title": "AI4Life Hackathon Season One (online, AI drug discovery)",
+    "url": "https://ai4life.net/hackathon"
+  },
+  "alert::opp::hackeurope-2027": {
+    "title": "HackEurope, next edition (Europe's largest student hackathon)",
+    "url": "https://hackeurope.com/"
+  },
+  "alertpw::https://hackeurope.com/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: HackEurope"
+  },
+  "alertpw::https://www.cassini.eu/hackathons/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: CASSINI Hackathons (EU space)"
+  },
+  "alertpw::https://www.cispa.de/en/cispa-hackathon-championship": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: CISPA Cybersecurity & AI Hackathon Championship"
   }
 }
