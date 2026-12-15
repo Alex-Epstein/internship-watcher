@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 05:36 UTC. 388 posting(s): 384 not pushed, 4 pushed. 450 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 06:36 UTC. 389 posting(s): 385 not pushed, 4 pushed. 452 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA.
 
-## Not pushed: judge these (384)
+## Not pushed: judge these (385)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Propulsion Engineer (Raptor Flight)](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5](https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Test Engineer, Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
+| 2026-12-15 | Uber | [Security Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304806) | Bengaluru, Karnataka, India |  | dropped: no-intern-word |
 | 2026-12-14 | D. E. Shaw | [Linux Engineer, Cloud Compute](https://www.deshaw.com/careers/linux-engineer-cloud-compute-5983) |  |  | dropped: no-intern-word |
 | 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-14 | Optiver | [Trading Operations Analyst](https://www.optiver.com/join-us/jobs/8984785002/?gh_jid=8984785002) | Sydney, Australia | Trading - Other / Experienced / Experienced / {name: Isabella McBean, email: isa | dropped: no-intern-word |
@@ -156,8 +157,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-11 | CTC | [Windows Server Engineer - Infrastructure](https://job-boards.greenhouse.io/chicagotrading/jobs/4763058005) | Chicago, Illinois, United States | Technology / {name: Josh Schubkegel, email: josh.schubkegel@chicagotrading.com, | dropped: no-intern-word |
 | 2026-12-11 | Verition | [Trade Application Support Engineer](https://www.verition.com/open-positions?gh_jid=5302069007) | London, England, United Kingdom | Technology | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Applied AI Architect, Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507935008) | Bangalore, India | Applied AI / On-Site | dropped: no-intern-word |
-| 2026-12-11 | Anthropic | [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507949008) | Sydney, Australia | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507943008) | Singapore | Applied AI / On-Site | dropped: no-intern-word |
+| 2026-12-11 | Anthropic | [Applied AI Architect,Cybersecurity](https://job-boards.greenhouse.io/anthropic/jobs/5507949008) | Sydney, Australia | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Data Center Electrical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5508491008) | Remote-Friendly (Travel Required), United States | Compute / Remote | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Data Center Mechanical Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5508496008) | Remote-Friendly (Travel Required), United States | Compute / Remote | dropped: no-intern-word |
 | 2026-12-11 | Anthropic | [Discovery Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5507727008) | New York City, NY; San Francisco, CA; Washington, DC | Legal / On-Site | dropped: no-intern-word |
