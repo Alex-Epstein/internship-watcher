@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 10:37 UTC. 401 posting(s): 397 not pushed, 4 pushed. 463 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 11:37 UTC. 402 posting(s): 398 not pushed, 4 pushed. 462 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (397)
+## Not pushed: judge these (398)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -40,6 +40,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Propulsion Engineer (Raptor Flight)](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5](https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Test Engineer, Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
+| 2026-12-15 | Uber | [Account Representative, Uber Eats, UK - South Asian Restaurant Specialist (Bengali Speaker)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302068) | London, United Kingdom |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Oracle Functional Consultant - Finance](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306273) | Hyderabad, Telangana, India |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Safety Investigations Specialist II](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302840) | Hyderabad, Telangana, India |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Software Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306242) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | dropped: no-intern-word |
