@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 16:38 UTC. 423 posting(s): 419 not pushed, 4 pushed. 486 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 17:39 UTC. 424 posting(s): 420 not pushed, 4 pushed. 153 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Akuna Capital, Anthropic, Arrowstreet Capital, Big Tech: Airbnb, Big Tech: Coinbase, Big Tech: DoorDash, Big Tech: Figma, Big Tech: Figure AI, Big Tech: Instacart, Big Tech: Lyft, Big Tech: Microsoft (US interns), Big Tech: Pinterest, Big Tech: Roblox, Big Tech: SpaceX, Big Tech: Stripe, Big Tech: Waymo, Da Vinci Derivatives (Amsterdam quant), Databricks, Flow Traders, Hudson River Trading, IMC Trading, NVIDIA, Optiver (Campus), Optiver (US), Quant/Tech: Scale AI, Quant: 3Red Partners, Quant: AQR, Quant: Akuna Capital (events board), Quant: Akuna Capital (on-campus board), Quant: Bridgewater, Quant: Bridgewater (alt postings board), Quant: Bridgewater (campus recruiting board), Quant: CTC (campus board, external), Quant: Chicago Trading (CTC campus board), Quant: Chicago Trading (CTC), Quant: DRW, Quant: DRW (university board), Quant: DV Trading, Quant: ExodusPoint, Quant: Five Rings, Quant: Five Rings (events board), Quant: Geneva Trading, Quant: HRT (campus board), Quant: HRT (talent community), Quant: Headlands Technologies, Quant: Jane Street, Quant: Jane Street (hidden events board), Quant: Jump Trading, Quant: Man Group, Quant: Maven Securities, Quant: Maven Securities (emerging talent), Quant: Maven Securities (events board), Quant: Optiver (US campus events board), Quant: PDT Partners, Quant: Point72 / Cubist, Quant: Qube RT, Quant: Radix Trading, Quant: Schonfeld, Quant: Squarepoint, Quant: Tower Research, Quant: Vatic Labs, Quant: Verition (internships board), Quant: Verition Group, Quant: Virtu, Quant: Virtu (hidden recruiting board), Quant: Walleye, Quant: WorldQuant, Quant: XTX Markets, Quant: XTX Markets (private board), TransMarket Group, Walleye (Quantic).
 
-## Not pushed: judge these (419)
+## Not pushed: judge these (420)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | Anthropic | [Transaction Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5510789008) | San Francisco, CA / New York City, NY | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-15 | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY | People / On-Site | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Data Engineer, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) | San Francisco |  | dropped: no-intern-word |
+| 2026-12-15 | OpenAI | [GTM Strategy & Operations, Technical Success (AAA)](https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Software Engineer, API SDK](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | Stripe | [Commercial Counsel](https://stripe.com/jobs/search?gh_jid=8466019) | Singapore , Dublin , Australia , Tokyo | 6320 Commercial Legal | dropped: no-intern-word |
 | 2026-12-15 | Stripe | [Payments Fraud Investigator](https://stripe.com/jobs/search?gh_jid=8486948) | Dublin, Ireland | 4896 Fraud Operations | dropped: no-intern-word |
@@ -114,8 +115,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | OpenAI | [GTM Strategy & Operations, Technical Success](https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da) | London, UK |  | dropped: no-intern-word |
 | 2026-12-14 | OpenAI | [Support Systems Architect](https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-14 | Ramp | [Software Engineer, Backend, Billing](https://jobs.ashbyhq.com/ramp/8fda0ec7-e19f-4407-94b8-e1d2cfabdff1) | New York, NY (HQ) |  | dropped: no-intern-word |
-| 2026-12-14 | Stripe | [IT Support Engineer](https://stripe.com/jobs/search?gh_jid=8265151) | New York | 7312 CorpTech Customer Success | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI | 6453 MaaS F&S | dropped: no-intern-word |
+| 2026-12-14 | Stripe | [IT Support Engineer](https://stripe.com/jobs/search?gh_jid=8265151) | New York | 7312 CorpTech Customer Success | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [People Operations Systems Administrator](https://stripe.com/jobs/search?gh_jid=8227572) | Mexico City | 6510 People Operations | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Program Manager, Solutions Architecture (Product Interlock)](https://stripe.com/jobs/search?gh_jid=8465119) | USA | 1155 SA Transformation | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Risk Operations Associate](https://stripe.com/jobs/search?gh_jid=5423044) | Bengaluru | 4129 SDC - User Policy Operations | dropped: no-intern-word |
@@ -124,9 +125,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Applied Intuition | [Software Engineer – Data Intelligence (Sunnyvale, CA)](https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04) | Sunnyvale |  | dropped: no-intern-word |
 | 2026-12-14 | Cohere | [Solutions Architect](https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd) | Japan |  | dropped: no-intern-word |
 | 2026-12-14 | Databricks | [AI Engineer – Forward Deployed Engineering (AI FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8410762002) | United States | Professional Services Operations / Databricks Canada ULC / Forward Deployed Engi | dropped: no-intern-word |
-| 2026-12-14 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) | London, United Kingdom | Professional Services Operations / Databricks U.K. Limited / Forward Deployed En | dropped: no-intern-word |
 | 2026-12-14 | Databricks | [Forward Deployed Engineer- Montreal, CA](https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002) | Montréal, Canada | Professional Services Operations / Databricks, Inc. / Professional Services | dropped: no-intern-word |
 | 2026-12-14 | Databricks | [Forward Deployed Engineer- Toronto, CA](https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002) | Toronto, Canada | Professional Services Operations / Databricks, Inc. / Professional Services | dropped: no-intern-word |
+| 2026-12-14 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8969769002) | London, United Kingdom | Professional Services Operations / Databricks U.K. Limited / Forward Deployed En | dropped: no-intern-word |
 | 2026-12-14 | Databricks | [Solutions Architect UAE](https://databricks.com/company/careers/open-positions/job?gh_jid=8976028002) | Dubai, United Arab Emirates | Field Engineering - Other / Databricks Arabia Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-14 | DoorDash | [Manufacturing Test Engineer - Dot](https://job-boards.greenhouse.io/doordashusa/jobs/8485149) | Oakland, CA | 311 Autonomy / 2026-11-03 / 2026-11-03 / Marketplace / Corporate / DoorDash, Inc | dropped: no-intern-word |
 | 2026-12-14 | DoorDash | [Representative, Voice Ordering Accessibility - Tempe, AZ](https://job-boards.greenhouse.io/doordashusa/jobs/8484388) | Tempe, AZ | 111 Support / 2026-12-14 / 2026-12-14 / Marketplace / Corporate / DoorDash, Inc. | dropped: no-intern-word |
@@ -161,8 +162,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | SpaceX | [Microelectronics Technician - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8985508002?gh_jid=8985508002) | Redmond, WA | Regular / Manufacturing - Leadership / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Millwright (Development Technician) (Starlink)](https://boards.greenhouse.io/spacex/jobs/8985378002?gh_jid=8985378002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Operations Engineer, Solar Ingot/Wafer & Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981448002?gh_jid=8981448002) | Bastrop, TX | Regular / Engineering - Industrial & Operations / Starlink | dropped: no-intern-word |
-| 2026-12-14 | SpaceX | [Porter](https://boards.greenhouse.io/spacex/jobs/8947942002?gh_jid=8947942002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Porter Supervisor](https://boards.greenhouse.io/spacex/jobs/8984718002?gh_jid=8984718002) | Palo Alto, CA | Regular / Operations - Food Services / SpaceXSI | dropped: no-intern-word |
+| 2026-12-14 | SpaceX | [Porter](https://boards.greenhouse.io/spacex/jobs/8947942002?gh_jid=8947942002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Propulsion Technician (Falcon Valves)](https://boards.greenhouse.io/spacex/jobs/8978995002?gh_jid=8978995002) | Hawthorne, CA | Regular / Manufacturing - Entry Level Manufacturing / Falcon | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Quality Inspector (Starship) - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8985991002?gh_jid=8985991002) | Hawthorne, CA | Regular / Manufacturing - Quality / Starship | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Quality Inspector, Data Center (Starlink)](https://boards.greenhouse.io/spacex/jobs/8872084002?gh_jid=8872084002) | Memphis, TN | Regular / Manufacturing - Quality / Starlink | dropped: no-intern-word |
@@ -309,15 +310,15 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Sierra | [Commercial Counsel](https://jobs.ashbyhq.com/Sierra/b61f6eb8-2485-4ba8-b569-fa26eba5a6e8) | New York, NY |  | dropped: no-intern-word |
 | 2026-12-10 | Sierra | [Enterprise Sales Engineer, Nordics](https://jobs.ashbyhq.com/Sierra/c7bf735e-9dfa-4976-b062-e657a4ca7582) | Stockholm |  | dropped: no-intern-word |
 | 2026-12-10 | Snowflake | [RVP, Commercial Expansion Sales - East](https://jobs.ashbyhq.com/snowflake/28cd9b32-6996-44d0-93fa-89c5d63356f4) | US-GA-Atlanta |  | dropped: no-intern-word |
-| 2026-12-10 | SpaceX | [Electromagnetic Effects Test Engineer (Space Environments)](https://boards.greenhouse.io/spacex/jobs/8967789002?gh_jid=8967789002) | Bastrop, TX | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Analyst II - Legal Operations](https://boards.greenhouse.io/spacex/jobs/8976500002?gh_jid=8976500002) | Austin, TX | Regular / Corporate - Legal / SpaceXSI | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Automation & Controls Specialist, Data Center Facilities](https://boards.greenhouse.io/spacex/jobs/8981335002?gh_jid=8981335002) | Memphis, TN | Regular / Engineering - Automation & Controls / SpaceXSI | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Avionics Wire Harness Technician (Starship)](https://boards.greenhouse.io/spacex/jobs/8977346002?gh_jid=8977346002) | Starbase, TX | Regular / Manufacturing - Electronics / Starship | dropped: no-intern-word |
-| 2026-12-10 | SpaceX | [Build Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Build Engineer (Starship) - Nights](https://boards.greenhouse.io/spacex/jobs/8970094002?gh_jid=8970094002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
+| 2026-12-10 | SpaceX | [Build Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8970088002?gh_jid=8970088002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Build Engineer (Super Heavy Booster)](https://boards.greenhouse.io/spacex/jobs/8970095002?gh_jid=8970095002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Construction Technician, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8981714002?gh_jid=8981714002) | Starbase, TX | Regular / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Electrical On-orbit Hardware Reliability Engineer, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8977631002?gh_jid=8977631002) | Redmond, WA | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
+| 2026-12-10 | SpaceX | [Electromagnetic Effects Test Engineer (Space Environments)](https://boards.greenhouse.io/spacex/jobs/8967789002?gh_jid=8967789002) | Bastrop, TX | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Integration & Test Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8970096002?gh_jid=8970096002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Integration Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8970100002?gh_jid=8970100002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-10 | SpaceX | [Integration Technician (Starship) - Assembly](https://boards.greenhouse.io/spacex/jobs/8981354002?gh_jid=8981354002) | Starbase, TX | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
@@ -424,10 +425,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-09 | SpaceX | [Technical Recruiter, X Engineering](https://boards.greenhouse.io/spacex/jobs/8971838002?gh_jid=8971838002) | Palo Alto, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
 | 2026-12-09 | SpaceX | [Welding Foreman, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8979627002?gh_jid=8979627002) | Cape Canaveral, FL | Regular / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: not-target-cycle:title-term |
+| 2026-12-09 | Waymo | [Software Engineer 4](https://careers.withwaymo.com/jobs?gh_jid=8472166) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8471762) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472099) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472128) | PERM - N/A | General Services | dropped: no-intern-word |
-| 2026-12-09 | Waymo | [Software Engineer 4](https://careers.withwaymo.com/jobs?gh_jid=8472166) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Systems Test Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472088) | PERM - N/A | General Services | dropped: no-intern-word |
 
 ## Already pushed (4)
