@@ -7221,6 +7221,43 @@
       "ats": "pagewatch",
       "url": "https://hack.energyclub.gatech.edu",
       "digest": true
+    },
+    {
+      "name": "Event: HackEurope",
+      "ats": "pagewatch",
+      "url": "https://hackeurope.com/",
+      "digest": true,
+      "watch_keywords": [
+        "2027",
+        "applications are open",
+        "apply now",
+        "register",
+        "march",
+        "april",
+        "may"
+      ]
+    },
+    {
+      "name": "Event: CASSINI Hackathons (EU space)",
+      "ats": "pagewatch",
+      "url": "https://www.cassini.eu/hackathons/",
+      "digest": true,
+      "watch_keywords": [
+        "13th",
+        "2027",
+        "spain"
+      ]
+    },
+    {
+      "name": "Event: CISPA Cybersecurity & AI Hackathon Championship",
+      "ats": "pagewatch",
+      "url": "https://www.cispa.de/en/cispa-hackathon-championship",
+      "digest": true,
+      "watch_keywords": [
+        "2027",
+        "second edition",
+        "madrid"
+      ]
     }
   ],
   "alerts": {
