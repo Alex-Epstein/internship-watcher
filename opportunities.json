@@ -1850,7 +1850,8 @@
       "notes": "Program hunt 2026-12-09: bluedot.org. Part-time cohort Jan 18 to Feb 28, 2027 (5h a week), apply by Jan 10. Intensive cohort Jan 4 to 9 (5h a day), apply by Dec 27, 2026. Free.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "prepared"
     },
     {
       "id": "mlh-fellowship-spring-2027",
@@ -1890,7 +1891,8 @@
       "notes": "Program hunt 2026-12-09: pear.vc. Deadline January 4, 2027.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "prepared"
     },
     {
       "id": "cursor-campus-leads-2027",
@@ -2182,7 +2184,8 @@
       "eligibility": "\"open to students of all backgrounds and areas of study who are 18 years of age or older\", enrolled Feb to May 2027",
       "notes": "Gateway-like backup found 2026-12-12. Organizer inferred from the form's Aspen Digital branding. Public-interest AI focus, not safety. The chapter is at your institution, so a co-lead on campus is needed during a semester abroad.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "status": "prepared"
     },
     {
       "id": "yai-singapore-youth-ai-hackathon-2027",
