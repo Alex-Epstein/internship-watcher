@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-15 17:39 UTC. 139 role(s): 12 with a target term, 0 off-cycle with no year, 127 with no year posted. 15 program(s)._
+_Last changed: 2026-12-15 18:39 UTC. 150 role(s): 12 with a target term, 0 off-cycle with no year, 138 with no year posted. 57 program(s)._
 
 ## Roles with a target term (12)
 
@@ -22,29 +22,71 @@ _Last changed: 2026-12-15 17:39 UTC. 139 role(s): 12 with a target term, 0 off-c
 | Amazon | [Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) | Fall 2027 | United States | by 2026-12-08 (open 7d+) |
 | Amazon | [System Development Engineer Intern/Co-op, ROBOTICS -  2027](https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027) | 2027 | North Reading, Massachusetts, USA | by 2026-12-08 (open 7d+) |
 
-## Programs and events on firm job boards (15)
+## Programs and events on firm job boards (57)
 
 _Not internships: insight days, discovery programs, invitationals. These fill in days._
 
 | Firm | Program | Location | Open since |
 |---|---|---|---|
+| Hudson River Trading | [Explore HRT](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676) | London, United Kingdom; New York, NY, United States; Singapore | 2026-12-13 **new** |
+| Five Rings | [LINK 2027: Software Development Intensive Program](https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008) | New York | - |
+| Five Rings | [QT Connect 2027 - US](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) | New York | - |
+| Jane Street | [Graduate Research Fellowship (GRF) 2026](https://job-boards.greenhouse.io/jshiddenevents/jobs/8782559002) | New York | - |
+| Jane Street | [NCWIT Visit Day](https://job-boards.greenhouse.io/jshiddenevents/jobs/6885936002) | New York, NY | - |
+| Jane Street | [NY FTTP 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8683679002) | New York | - |
 | SIG | [Discovery Program: Capital Markets (On-site)](https://careers.sig.com/jobs/11259?lang=en-us) | New York, New York, United States | - |
 | SIG | [Machine Learning Discovery Summit (On-site)](https://careers.sig.com/jobs/11692?lang=en-us) | New York, New York, United States | - |
+| IMC | [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Chicago, United States | - |
+| Optiver | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) | Chicago, Illinois, United States | - |
+| Optiver | [QuantFocus: Performance Research (2027)](https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002) | Chicago, Illinois, United States | - |
+| IMC | [2027 US Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/4974924101) | Chicago, United States | - |
+| Optiver | [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002) | Chicago, Illinois, United States | - |
 | D. E. Shaw | [Rotational Associates Program](https://www.deshaw.com/careers/rotational-associates-program-6020) | - | - |
 | SIG | [Discovery Event:  High School + First Year College Students (Virtual)](https://careers.sig.com/jobs/11571?lang=en-us) | Bala Cynwyd (Greater Philadelphia), Pennsylvania, United States | - |
 | SIG | [Discovery Program: Operations (On-site)](https://careers.sig.com/jobs/11264?lang=en-us) | Bala Cynwyd (Greater Philadelphia), Pennsylvania, United States | - |
+| Point72 / Cubist | [Data Research Fellowship](https://boards.greenhouse.io/point72/jobs/8883820002?gh_jid=8883820002) | New York, NY | - |
+| Akuna | [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610) | Chicago | - |
+| Akuna | [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) | Chicago | - |
+| Akuna | [Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686) | Chicago | - |
+| AQR | [AQR Discovery - Early Engagement Program](https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645) | Greenwich, CT | 2026-12-11 (open 4d) |
+| Anthropic | [Policy Development, Competition](https://job-boards.greenhouse.io/anthropic/jobs/5508116008) | New York City, NY; San Francisco, CA; Washington, DC | 2026-12-11 (open 4d) |
+| Anthropic | [Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
+| Anthropic | [Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
+| Anthropic | [Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)](https://job-boards.greenhouse.io/anthropic/jobs/5183053008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
+| Figma | [Product Builder, AI Insights](https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004) | San Francisco, CA • New York, NY • United States | - |
+| DoorDash | [AI Research Fellowship, (Summer and Fall 2026)](https://job-boards.greenhouse.io/doordashusa/jobs/7848317) | San Francisco, CA | - |
 | Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco | - |
+| Five Rings | [QT Connect 2027 - EU/UK](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008) | New York | - |
+| Jane Street | [LDN INSIGHT 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685371002) | London | - |
+| Jane Street | [LDN SEE 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684585002) | London | - |
+| Jane Street | [LDN BRIDGE 2027 - Sales](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684691002) | London | - |
+| Jane Street | [LDN BRIDGE 2027 - Strategy & Product](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685065002) | London | - |
+| Jane Street | [LDN FTTP 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684310002) | London | - |
+| Jane Street | [LDN INSIGHT 2027 - Strategy & Product](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685399002) | London | - |
+| Jane Street | [LDN INSIGHT 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685366002) | London | - |
+| Jane Street | [LDN SEE 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684548002) | London | - |
 | SIG | [Discovery Programme : Macro Analyst (On-Site Dublin or London)](https://careers.sig.com/jobs/13862?lang=en-us) | London, United Kingdom | - |
+| Jane Street | [Portal Sydney 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8968129002) | Sydney, Australia | - |
+| Optiver | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/8745619002/?gh_jid=8745619002) | Amsterdam, North Holland, Netherlands | - |
 | SIG | [Discovery Programme: Quantitative Trading & Quantitative Strategy Development (On-site - Dublin or London)](https://careers.sig.com/jobs/11203?lang=en-us) | Dublin, Ireland | - |
 | SIG | [Discovery Programme: Trading System Engineer (On-site)](https://careers.sig.com/jobs/14291?lang=en-us) | Dublin, Ireland | - |
 | SIG | [Hong Kong Quantitative Trading and Quantitative Strategy Development Discovery Program: April 2027](https://careers.sig.com/jobs/11193?lang=en-us) | Hong Kong, Hong Kong | - |
 | SIG | [Hong Kong Trading Systems Engineer Discovery Program: April 2027](https://careers.sig.com/jobs/11554?lang=en-us) | Hong Kong, Hong Kong | - |
+| IMC | [2027 ANZ Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/5036428101) | Sydney,  Australia | - |
+| IMC | [2027 EU Campus Programme Talent Community](https://job-boards.eu.greenhouse.io/imc/jobs/4940448101) | Europe | - |
+| IMC | [2027 EU Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/4981180101) | Europe | - |
+| Jane Street | [HKG FTTP March 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8927940002) | Hong Kong | - |
+| Jane Street | [Portal Sydney 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8968126002) | Sydney, Australia | - |
+| Optiver | [Career Kickstarter - Tech](https://www.optiver.com/join-us/jobs/8852093002/?gh_jid=8852093002) | Amsterdam, North Holland, Netherlands | - |
 | SIG | [Discovery Event: Women at Susquehanna (Virtual)](https://careers.sig.com/jobs/14555?lang=en-us) | Dublin, Ireland | - |
 | SIG | [Discovery Programme : Equity Research (On-Site Dublin or London)](https://careers.sig.com/jobs/11573?lang=en-us) | Dublin, Ireland | - |
 | SIG | [Hong Kong Equity Research Discovery Program: April 2027](https://careers.sig.com/jobs/13202?lang=en-us) | Hong Kong, Hong Kong | - |
 | SIG | [Hong Kong Trading Operations Discovery Program: April 2027](https://careers.sig.com/jobs/13235?lang=en-us) | Hong Kong, Hong Kong | - |
+| Maven Securities | [Summer Work Experience Programme - Register Your Interest](https://job-boards.greenhouse.io/mavensecuritiesevents/jobs/7686243) | London | - |
+| Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 6d) |
+| Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (127)
+## No year posted (138)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -52,15 +94,26 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 |---|---|---|---|---|
 | Hudson River Trading | [Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) | - | London, UK, NYC, Singapore | by 2026-12-08 (open 7d+) |
 | Jane Street | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) | - | NYC | by 2026-12-08 (open 7d+) |
+| Hudson River Trading | [FPGA Verification and Developer (Internships and Campus Full-time)](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/4576493) | - | New York, NY, United States | by 2026-12-08 (open 7d+) |
 | Jane Street | [Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) | - | NYC | by 2026-12-08 (open 7d+) |
 | Jane Street | [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002) | - | NYC | by 2026-12-08 (open 7d+) |
+| Jump Trading | [Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) | - | Chicago | by 2026-12-08 (open 7d+) |
+| Jump Trading | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) | - | Chicago | by 2026-12-08 (open 7d+) |
 | SIG | [Machine Learning Research Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) | - | Bala Cynwyd, PA | by 2026-12-07 (open 8d+) |
+| Point72 / Cubist | [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | - | New York | by 2026-12-08 (open 7d+) |
+| Point72 / Cubist | [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) | - | New York | by 2026-12-08 (open 7d+) |
+| Squarepoint | [Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) | - | London, Paris, New York, Singapore, Hong Kong | by 2026-12-08 (open 7d+) |
+| Virtu | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | - | New York | by 2026-12-08 (open 7d+) |
+| Geneva Trading | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | - | Chicago Office | by 2026-12-08 (open 7d+) |
+| Geneva Trading | [Systems Support Analyst Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242246007) | - | Chicago Office | by 2026-12-08 (open 7d+) |
+| Transmarket | [DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) | - | Chicago, Illinois, United States | by 2026-12-08 (open 7d+) |
 | Meta | [Research Scientist Intern - AI Research - Speech & Audio](https://www.metacareers.com/jobs/1567168005156007) | - | Menlo Park, CA, NYC | by 2026-12-07 (open 8d+) |
 | Meta | [Software Engineer Intern](https://www.metacareers.com/jobs/1952991802037374) | - | Seattle, WA, Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 8d+) |
 | Ramp | [Software Engineering Intern, Android](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) | - | New York, NY (HQ) | by 2026-12-07 (open 8d+) |
 | Ramp | [Software Engineering Intern, Backend](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) | - | New York, NY (HQ) | by 2026-12-07 (open 8d+) |
 | Ramp | [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | - | New York, NY (HQ) | by 2026-12-07 (open 8d+) |
 | Ramp | [Software Engineering Intern, iOS](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) | - | New York, NY (HQ) | by 2026-12-07 (open 8d+) |
+| Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | - | San Francisco, Seattle, New York City | by 2026-12-08 (open 7d+) |
 | Meta | [Research Scientist Intern - AI Alignment](https://www.metacareers.com/jobs/2356892281747003) | - | Boston, MA, Seattle, WA, SF, Menlo Park, CA, NYC | by 2026-12-07 (open 8d+) |
 | Meta | [Research Scientist Intern - AI Core Machine Learning](https://www.metacareers.com/jobs/2725531314532977) | - | NYC · Seattle, WA, Bellevue, WA, Sunnyvale, CA · Menlo Park, CA, Sunnyvale, CA | by 2026-12-07 (open 8d+) |
 | Meta | [Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces](https://www.metacareers.com/jobs/1436615821934863) | - | Burlingame, CA, Menlo Park, CA, NYC | by 2026-12-07 (open 8d+) |
