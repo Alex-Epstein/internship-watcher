@@ -13660,7 +13660,7 @@
     "title": "Event: ML@GT events"
   },
   "alertpw::https://math.gatech.edu/seminars-colloquia": {
-    "h": "998747dff0bfe97d",
+    "h": "27228f52e14e0a16",
     "sent": "2026-12-14",
     "title": "Event: GT Math seminars & colloquia"
   },
@@ -19503,10 +19503,11 @@
     "new": {
       "ee594342": "2026-12-11",
       "41ce5bd2": "2026-12-10",
-      "ace15dc1": "2026-12-10"
+      "ace15dc1": "2026-12-10",
+      "078837cc": "2026-12-15"
     },
     "n": 84,
-    "at": "2026-12-13"
+    "at": "2026-12-15"
   },
   "seen7::greenhouse:3redpartners": {
     "base": "9ce0d454 9f9cc65f ebc758f6 f0b2f06d fc2d2e9e",
@@ -20014,10 +20015,11 @@
       "d127f3ed": "2026-12-09",
       "9a86aca5": "2026-12-08",
       "f3c4a426": "2026-12-14",
-      "3c45ec51": "2026-12-14"
+      "3c45ec51": "2026-12-14",
+      "4cbd03f9": "2026-12-15"
     },
     "n": 211,
-    "at": "2026-12-14"
+    "at": "2026-12-15"
   },
   "seen7::ashby:cohere": {
     "base": "011ac228 0267c31f 057c37a2 081aed27 08aebb5d 0db316b0 0f5aaa06 1002ba73 10852808 138b1800 14c6dc36 1748e912 18a04661 1d7b0ac9 1f794365 23967e19 292eef17 2b886411 2c07efbc 2e08b7a9 2ec0f19b 30ea616c 35d8d85c 38950fc2 38ee4d9a 3d70c7e3 3eb60c9b 3ed046e1 42aad75a 4368be7c 4497140f 4f2f9440 5059b134 50ebf2f8 5174454a 521d7c15 53ed94ac 5709a8a1 59d46ad5 60105b7f 607e21d8 61bedd07 65b32925 674282f2 689b0575 6f3bbfd4 6fe8708f 7078cffe 727bc82b 78018068 79a875f3 7cbb2815 7eff8bcf 83534ee9 865663d4 87dbe6f4 8c6f873f 935b31b7 945cbafb 951024f9 9a3b73c7 9b216d81 9f6dc157 a1fcff8c a3bd9a03 a4a53962 a4c2f707 a99e215f a9bc3b51 aa78beb8 ad28fa35 af1b3f71 b09b7078 b3e0496d b5e638b3 b74eb183 b7f58717 b8c79709 b91f9f94 bac7a501 bd379e9f c3c0a568 c744556f cb41c5db cbe04d0f cff327b8 d14b5573 d519181e d8767f03 dd4dcae1 e1f3cfbb e248aec8 e8253a4e e9d83b49 eb42cfdc f0c1dd05 f45a32da f486307d f7370abc f8cd66e0 fe7877ca",
@@ -20043,9 +20045,11 @@
       "28679707": "2026-12-15",
       "5144e068": "2026-12-15",
       "b5933e3c": "2026-12-15",
-      "6c3e29be": "2026-12-15"
+      "6c3e29be": "2026-12-15",
+      "af68e4a2": "2026-12-15",
+      "de55efb3": "2026-12-15"
     },
-    "n": 118,
+    "n": 119,
     "at": "2026-12-15"
   },
   "seen7::greenhouse:worldquant": {
@@ -20378,9 +20382,10 @@
       "aa0d9d3d": "2026-12-14",
       "6c5b859a": "2026-12-15",
       "c0d092cc": "2026-12-15",
-      "fbd514d2": "2026-12-15"
+      "fbd514d2": "2026-12-15",
+      "d3e0053b": "2026-12-15"
     },
-    "n": 152,
+    "n": 153,
     "at": "2026-12-15"
   },
   "seen7::greenhouse:airbnb": {
@@ -21773,5 +21778,10 @@
     "loc": "San Francisco; Palo Alto; New York",
     "deg": "phd",
     "v": 2
+  },
+  "alert::gtev::engage-13032223": {
+    "title": "Mock Career Fair",
+    "url": "https://gatech.campuslabs.com/engage/event/13032223",
+    "emailed": "2026-12-15"
   }
 }
