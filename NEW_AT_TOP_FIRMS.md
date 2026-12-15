@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 12:45 UTC. 404 posting(s): 400 not pushed, 4 pushed. 463 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 13:38 UTC. 406 posting(s): 402 not pushed, 4 pushed. 468 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA.
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (400)
+## Not pushed: judge these (402)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-15 | SIG | [Production Engineer - Mid (Multiple Openings)](https://careers.sig.com/jobs/15842?lang=en-us) | Bala Cynwyd (Greater Philadelphia), Pennsylvania, United Sta | Technology / Technology / Experienced Professionals / Immediate Start | dropped: no-intern-word |
 | 2026-12-15 | Tower Research | [Hardware Engineer III](https://www.tower-research.com/open-positions/?gh_jid=8486702) | Gurgaon | Market Access | dropped: no-intern-word |
+| 2026-12-15 | Point72 / Cubist | [Database Support Engineer](https://boards.greenhouse.io/point72/jobs/8985349002?gh_jid=8985349002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-15 | Point72 / Cubist | [Software Engineer, Trading And Compliance Technology](https://boards.greenhouse.io/point72/jobs/8415878002?gh_jid=8415878002) | Warsaw | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-15 | Verition | [Administrative Assistant](https://www.verition.com/open-positions?gh_jid=5327000007) | Hong Kong | Equity Long/Short | dropped: no-intern-word |
 | 2026-12-15 | Amazon | [2027 Software Dev Engineer Intern - Amman, Jordan](https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan) | Amman, JOR |  | dropped: not-target-cycle:title-year |
@@ -20,7 +21,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | OpenAI | [Data Engineer, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Software Engineer, API SDK](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | Stripe | [Commercial Counsel](https://stripe.com/jobs/search?gh_jid=8466019) | Singapore , Dublin , Australia , Tokyo | 6320 Commercial Legal | dropped: no-intern-word |
-| 2026-12-15 | Stripe | [Sales Development Representative](https://stripe.com/jobs/search?gh_jid=8048266) | Dublin | 1133 EMEA Sales Development Reps | dropped: no-intern-word |
+| 2026-12-15 | Stripe | [Payments Fraud Investigator](https://stripe.com/jobs/search?gh_jid=8486948) | Dublin, Ireland | 4896 Fraud Operations | dropped: no-intern-word |
 | 2026-12-15 | Stripe | [Security GRC, Staff Program Manager](https://stripe.com/jobs/search?gh_jid=8486684) | US - Premium | 8614 Office of the CISO & Partnership | dropped: no-intern-word |
 | 2026-12-15 | Airbnb | [Senior Lead Program Manager, In House](https://careers.airbnb.com/positions/8486645?gh_jid=8486645) | San Francisco, United States | Public Policy & Communications / Hybrid | dropped: no-intern-word |
 | 2026-12-15 | Cohere | [Solutions Architect, Benelux](https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816) | Netherlands |  | dropped: no-intern-word |
@@ -28,7 +29,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | Cohere | [Solutions Architect, UK](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | United Kingdom |  | dropped: no-intern-word |
 | 2026-12-15 | Databricks | [Deployment Strategist](https://databricks.com/company/careers/open-positions/job?gh_jid=8969713002) | London, United Kingdom | Professional Services Operations / Databricks U.K. Limited / Forward Deployed En | dropped: no-intern-word |
 | 2026-12-15 | Databricks | [GTM Recruiter (Contract)](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | Singapore | Recruiting / Databricks Australia PTY LTD / Recruiting | dropped: no-intern-word |
+| 2026-12-15 | Mistral | [AI Scientist - AI4Science (Domain experts)](https://jobs.ashbyhq.com/mistral.ai/94fa2529-f84f-4261-a209-95d92e35cc79) | Paris |  | dropped: no-intern-word |
 | 2026-12-15 | Sierra | [IT Support Specialist](https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5) | Singapore |  | dropped: no-intern-word |
+| 2026-12-15 | Sierra | [Sales Engineer (France)](https://jobs.ashbyhq.com/Sierra/c6d2a0ee-2401-4751-bafb-e1468876e568) | Paris |  | dropped: no-intern-word |
 | 2026-12-15 | Snowflake | [Activation Solution Engineer](https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016) | TH-Thailand-Remote |  | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Data Center Technician (TS/SCI)](https://boards.greenhouse.io/spacex/jobs/8986187002?gh_jid=8986187002) | Hawthorne, CA | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Facilities Technician (Austin)](https://boards.greenhouse.io/spacex/jobs/8985624002?gh_jid=8985624002) | Austin, TX | Regular / Operations - Facilities / Corporate | dropped: no-intern-word |
@@ -95,7 +98,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Stripe | [IT Support Engineer](https://stripe.com/jobs/search?gh_jid=8265151) | New York | 7312 CorpTech Customer Success | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Finance & Strategy Analyst, Crypto](https://stripe.com/jobs/search?gh_jid=8477964) | SF, SEA, NYC, CHI | 6453 MaaS F&S | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [People Operations Systems Administrator](https://stripe.com/jobs/search?gh_jid=8227572) | Mexico City | 6510 People Operations | dropped: no-intern-word |
-| 2026-12-14 | Stripe | [Program Manager, Security Business Enablement](https://stripe.com/jobs/search?gh_jid=8400818) | US - remote | 9021 OpenRouter - Marketing | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Program Manager, Solutions Architecture (Product Interlock)](https://stripe.com/jobs/search?gh_jid=8465119) | USA | 1155 SA Transformation | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Risk Operations Associate](https://stripe.com/jobs/search?gh_jid=5423044) | Bengaluru | 4129 SDC - User Policy Operations | dropped: no-intern-word |
 | 2026-12-14 | Stripe | [Sales Strategy & Operations, Sales Strategy & Operations Analyst](https://stripe.com/jobs/search?gh_jid=8484847) | Dublin | 1520 Sales Operations (SS&O) | dropped: no-intern-word |
@@ -359,7 +361,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-09 | Figma | [Solutions Consultant, Strategic](https://boards.greenhouse.io/figma/jobs/6284146004?gh_jid=6284146004) | San Francisco, CA • New York, NY • United States | Sales | dropped: no-intern-word |
 | 2026-12-09 | Instacart | [IP Counsel](https://instacart.careers/job/?gh_jid=8470855) | United States - Remote | Legal / Regular / Exempt / Full time | dropped: no-intern-word |
 | 2026-12-09 | Lyft | [Field Trainer, AV Field Operations](https://app.careerpuck.com/job-board/lyft/job/8977479002?gh_jid=8977479002) | Nashville, TN | Global Growth Tech / Service & Automotive | dropped: no-intern-word |
-| 2026-12-09 | Mistral | [AI Scientist, Safety - Paris/London](https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24) | Paris |  | dropped: no-intern-word |
+| 2026-12-09 | Mistral | [AI Scientist, Safety](https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24) | Paris |  | dropped: no-intern-word |
 | 2026-12-09 | Notion | [Business Development Representative](https://jobs.ashbyhq.com/notion/c64a2cda-4c84-45bd-823d-f9141c316733) | Tokyo, Japan |  | dropped: no-intern-word |
 | 2026-12-09 | Notion | [Data Scientist, Growth Marketing](https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4) | San Francisco, California |  | dropped: no-intern-word |
 | 2026-12-09 | Notion | [Research Engineer, Notion Labs](https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da) | San Francisco, California |  | dropped: no-intern-word |
@@ -405,9 +407,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-09 | SpaceX | [Technical Recruiter, X Engineering](https://boards.greenhouse.io/spacex/jobs/8971838002?gh_jid=8971838002) | Palo Alto, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
 | 2026-12-09 | SpaceX | [Welding Foreman, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8979627002?gh_jid=8979627002) | Cape Canaveral, FL | Regular / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation](https://careers.withwaymo.com/jobs?gh_jid=8465430) | Mountain View, California, United States | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: not-target-cycle:title-term |
-| 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472128) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8471762) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472099) | PERM - N/A | General Services | dropped: no-intern-word |
+| 2026-12-09 | Waymo | [Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472128) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Software Engineer 4](https://careers.withwaymo.com/jobs?gh_jid=8472166) | PERM - N/A | General Services | dropped: no-intern-word |
 | 2026-12-09 | Waymo | [Systems Test Engineer](https://careers.withwaymo.com/jobs?gh_jid=8472088) | PERM - N/A | General Services | dropped: no-intern-word |
 
