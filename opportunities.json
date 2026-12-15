@@ -2260,7 +2260,8 @@
       "perks": "3-day software engineering program; top performers fast-tracked for the 2028 Software Developer Internship interviews",
       "eligibility": "Pursuing CS, CompE, ML, math, statistics, physics or related; expected graduation Dec 2028 to Jun 2029; enrolled at a U.S. university; C++, Python or Java",
       "notes": "Judge 2026-12-14: oddly named sophomore program (no intern word), caught on DRW's board. Apr 5-7 2027 in Chicago, apply by Jan 22 2027. Selective small cohort; fast track to 2028 SWE internship. Check the event dates against spring plans.",
-      "status": "prepared"
+      "status": "applied",
+      "applied_on": "2026-12-14"
     },
     {
       "type": "firm-program",
