@@ -2,20 +2,26 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-15 07:37 UTC. 391 posting(s): 387 not pushed, 4 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-15 08:37 UTC. 397 posting(s): 393 not pushed, 4 pushed. 458 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (387)
+## Not pushed: judge these (393)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-15 | SIG | [Production Engineer - Mid (Multiple Openings)](https://careers.sig.com/jobs/15842?lang=en-us) | Bala Cynwyd (Greater Philadelphia), Pennsylvania, United Sta | Technology / Technology / Experienced Professionals / Immediate Start | dropped: no-intern-word |
 | 2026-12-15 | Tower Research | [Hardware Engineer III](https://www.tower-research.com/open-positions/?gh_jid=8486702) | Gurgaon | Market Access | dropped: no-intern-word |
-| 2026-12-15 | Amazon | [2027 Account Rep Intern, Amazon Payments](https://www.amazon.jobs/en/jobs/10629179/2027-account-rep-intern-amazon-payments) | Riyadh, SAU |  | dropped: no-domain-match |
+| 2026-12-15 | Verition | [Administrative Assistant](https://www.verition.com/open-positions?gh_jid=5327000007) | Hong Kong | Equity Long/Short | dropped: no-intern-word |
+| 2026-12-15 | Amazon | [Operations Engineering Intern - start date Q3 2027](https://www.amazon.jobs/en/jobs/10537442/operations-engineering-intern-start-date-q3-2027) | Barcelona, Catalonia, ESP |  | dropped: no-domain-match |
 | 2026-12-15 | Anthropic | [Workday Business Systems Analyst, PATT](https://job-boards.greenhouse.io/anthropic/jobs/5509366008) | San Francisco, CA / New York City, NY | People / On-Site | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Data Engineer, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-15 | OpenAI | [Software Engineer, API SDK](https://jobs.ashbyhq.com/openai/b3b0d1b8-80f3-41af-89f5-f5dbac039411) | San Francisco |  | dropped: no-intern-word |
+| 2026-12-15 | Stripe | [Commercial Counsel](https://stripe.com/jobs/search?gh_jid=8466019) | Singapore , Dublin , Australia , Tokyo | 6320 Commercial Legal | dropped: no-intern-word |
 | 2026-12-15 | Airbnb | [Senior Lead Program Manager, In House](https://careers.airbnb.com/positions/8486645?gh_jid=8486645) | San Francisco, United States | Public Policy & Communications / Hybrid | dropped: no-intern-word |
+| 2026-12-15 | Cohere | [Solutions Architect, Benelux](https://jobs.ashbyhq.com/cohere/dfbbab9a-cf3e-4907-b566-f8c200fac816) | Netherlands |  | dropped: no-intern-word |
+| 2026-12-15 | Cohere | [Solutions Architect, Spain](https://jobs.ashbyhq.com/cohere/1fbaaa8d-8479-4829-95d0-1b94de89a903) | Spain |  | dropped: no-intern-word |
+| 2026-12-15 | Cohere | [Solutions Architect, UK](https://jobs.ashbyhq.com/cohere/a9420178-61fd-465c-adc2-3d66371af177) | United Kingdom |  | dropped: no-intern-word |
 | 2026-12-15 | Databricks | [GTM Recruiter (Contract)](https://databricks.com/company/careers/open-positions/job?gh_jid=8729618002) | Singapore | Recruiting / Databricks Australia PTY LTD / Recruiting | dropped: no-intern-word |
 | 2026-12-15 | Sierra | [IT Support Specialist](https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5) | Singapore |  | dropped: no-intern-word |
 | 2026-12-15 | Snowflake | [Activation Solution Engineer](https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016) | TH-Thailand-Remote |  | dropped: no-intern-word |
@@ -30,6 +36,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Propulsion Engineer (Raptor Flight)](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5](https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Test Engineer, Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
+| 2026-12-15 | Uber | [Safety Investigations Specialist II](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302840) | Hyderabad, Telangana, India |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Security Engineer II - Engineer](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304806) | Bengaluru, Karnataka, India |  | dropped: no-intern-word |
 | 2026-12-14 | D. E. Shaw | [Linux Engineer, Cloud Compute](https://www.deshaw.com/careers/linux-engineer-cloud-compute-5983) |  |  | dropped: no-intern-word |
 | 2026-12-14 | IMC | [PhD Sourcing Specialist](https://job-boards.eu.greenhouse.io/imc/jobs/5054548101) | Hong Kong, Hong Kong | Human Resources (Group) / Experienced / Business Operations | dropped: no-intern-word |
@@ -227,7 +234,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Bridgewater | [Production Specialist](https://job-boards.greenhouse.io/bridgewater89/jobs/8976360002) | New York City | Client Service / 80-130k | dropped: no-intern-word |
 | 2026-12-10 | CTC | [Equity Options Volatility Trader](https://job-boards.greenhouse.io/chicagotrading/jobs/4745441005) | Chicago, Illinois, United States | Trading & Quant / {name: Brett Estell, email: brett.estell@chicagotrading.com, u | dropped: no-intern-word |
 | 2026-12-10 | DRW | [Technical Program Manager](https://job-boards.greenhouse.io/drweng/jobs/8458666) | Montreal | NX Low Latency Network Research / Regular / Immediate / Technology | dropped: no-intern-word |
-| 2026-12-10 | Man Group | [Analyst, Market Data](https://job-boards.eu.greenhouse.io/mangroup/jobs/5073513101) | London | Finance / Regular / GB London Riverbank House | dropped: no-intern-word |
 | 2026-12-10 | Maven Securities | [Campus Recruitment Lead, London](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8441872) | London | People / Networker (3 days) | dropped: no-intern-word |
 | 2026-12-10 | Point72 / Cubist | [Assistant General Counsel, Litigation](https://boards.greenhouse.io/point72/jobs/8941370002?gh_jid=8941370002) | Stamford, CT & New York, NY | Legal / Full Time | dropped: no-intern-word |
 | 2026-12-10 | Schonfeld | [Asset Servicing Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8462993) | Hong Kong, Hong Kong | Asset Servicing | dropped: no-intern-word |
