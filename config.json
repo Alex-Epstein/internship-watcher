@@ -5373,6 +5373,32 @@
       "note": "59-entry list of quant insight programs / spring weeks with deadlines checked on firm pages. Every keyword is already on the page, so watch_counts hashes keyword COUNTS: a new entry or an open/closed flip changes it, an 'Updated <date>' edit alone does not."
     },
     {
+      "name": "List: Paperclip freshman and sophomore programs",
+      "ats": "pagewatch",
+      "url": "https://www.meetpaperclip.com/guides/freshman-sophomore-finance-programs",
+      "digest": true,
+      "watch_keywords": [
+        "citadel",
+        "optiver",
+        "jane street",
+        "imc",
+        "five rings",
+        "susquehanna",
+        "hudson river",
+        "d. e. shaw",
+        "jump trading",
+        "two sigma",
+        "drw",
+        "akuna",
+        "point72",
+        "bridgewater",
+        "millennium"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-15: live list of 43 open programs, 18 of them hedge fund / trading, rows checked on firm pages (newest check 2026-12-14). Links Citadel program pages our scripts can't read. Counts quant firm names only, so bank rows and date edits don't fire. 'List:' prefix keeps it in the digest and off the phone."
+    },
+    {
       "name": "RSS: Google News – trading competition (students)",
       "ats": "rss",
       "url": "https://news.google.com/rss/search?q=%22trading+competition%22+(undergraduate+OR+students)&hl=en-US&gl=US&ceid=US:en",
