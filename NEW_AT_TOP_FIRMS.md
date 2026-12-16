@@ -2,7 +2,7 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-16 03:41 UTC. 407 posting(s): 404 not pushed, 3 pushed. 446 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-16 04:41 UTC. 407 posting(s): 404 not pushed, 3 pushed. 446 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
@@ -335,8 +335,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-10 | Virtu | [2027 Internship- Hardware Engineer (FPGA)](https://job-boards.greenhouse.io/virturecruitinghidden/jobs/8869070002) | Austin | Internships | dropped: non-cs-domain:fpga |
 | 2026-12-10 | Voleon | [Software Engineer, FinOps Automation Engineering](https://jobs.ashbyhq.com/voleon/b1fbc357-5aa5-4e82-a967-1c1ed778ba58) | Remote, Canada |  | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Administrative Business Partner, People & Program Manager](https://job-boards.greenhouse.io/anthropic/jobs/5497773008) | San Francisco, CA | People / On-Site | dropped: no-intern-word |
-| 2026-12-10 | Anthropic | [Applied AI Architect, Cyber](https://job-boards.greenhouse.io/anthropic/jobs/5507449008) | Seoul, South Korea | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Applied AI Architect, Cyber](https://job-boards.greenhouse.io/anthropic/jobs/5507447008) | Tokyo, Japan | Applied AI / On-Site | dropped: no-intern-word |
+| 2026-12-10 | Anthropic | [Applied AI Architect, Cyber](https://job-boards.greenhouse.io/anthropic/jobs/5507449008) | Seoul, South Korea | Applied AI / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Compute & Infrastructure Counsel, Regulatory Compliance](https://job-boards.greenhouse.io/anthropic/jobs/5504676008) | New York City, NY; San Francisco, CA; Seattle, WA; Washingto | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Copywriter, Enterprise](https://job-boards.greenhouse.io/anthropic/jobs/5503183008) | San Francisco, CA | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-10 | Anthropic | [Copywriter, Policy](https://job-boards.greenhouse.io/anthropic/jobs/5503180008) | San Francisco, CA | Marketing & Brand / On-Site | dropped: no-intern-word |
