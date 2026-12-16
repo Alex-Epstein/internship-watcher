@@ -7258,6 +7258,49 @@
         "second edition",
         "madrid"
       ]
+    },
+    {
+      "name": "Quant: Jain Global",
+      "ats": "workday",
+      "host": "jainglobal.wd5.myworkdayjobs.com",
+      "tenant": "jainglobal",
+      "site": "ExternalSite",
+      "locale": "en-US",
+      "company": "Jain Global",
+      "verified": true,
+      "note": "2026-12-16 (scout): 23 postings, incl. Quant Research Intern Systematic Trading, QR Intern Equity Arbitrage, Quant Modelling Intern, Data Engineer Intern (all New York). Site was watched by homepage only. The LinkedInCareerSite board is nearly a subset."
+    },
+    {
+      "name": "Quant: Acadian Asset Management",
+      "ats": "greenhouse",
+      "token": "acadianassetmanagementllc",
+      "company": "Acadian Asset Management",
+      "verified": true,
+      "note": "2026-12-16 (scout): 9 postings, incl. Quantitative Investment Internship Program - Summer 2027 (Boston). Linked from its careers page."
+    },
+    {
+      "name": "Quant: SESCO Enterprises",
+      "ats": "greenhouse",
+      "token": "sesco",
+      "company": "SESCO Enterprises",
+      "verified": true,
+      "note": "2026-12-16 (scout): 5 postings, incl. Quantitative Research and Trading Intern (Pittsburgh). Linked from its careers page."
+    },
+    {
+      "name": "Quant: Stevens Capital Management (internship board)",
+      "ats": "greenhouse",
+      "token": "scminternships",
+      "company": "Stevens Capital Management",
+      "verified": true,
+      "note": "2026-12-16 (scout): 2 postings: Developer Internship, Quantitative Research Analyst Internship (Radnor, PA), open to undergraduates. Found in a tracker link."
+    },
+    {
+      "name": "Quant: Stevens Capital Management",
+      "ats": "greenhouse",
+      "token": "scm",
+      "company": "Stevens Capital Management",
+      "verified": true,
+      "note": "2026-12-16 (scout): 12+ postings, the main board; carries its own copies of the two internships (refreshed 2026-12-04)."
     }
   ],
   "alerts": {
