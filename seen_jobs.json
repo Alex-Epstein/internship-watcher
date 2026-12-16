@@ -21444,9 +21444,14 @@
   },
   "seen7::eightfold:apply.careers.microsoft.com": {
     "base": "0023a127 01f02e99 04e0fa88 0849bfa3 0d61fe5d 0f929c82 17cb472f 1851b02e 1fe9bd60 21b2603b 265e0a1f 27d76e36 2caed970 2e6ff263 33e38a70 35aa09f4 3ba617f7 3f4094b0 42e333c0 46b616cd 4a23f981 4b9330ea 568fcaf9 66d20acf 67d73473 6c19feb6 7057dd11 73dfe8c0 757a7901 779cec00 7812b50c 7aede546 7ba0804a 859a588d 8645d7e7 8c724747 8cb00885 8edb7370 90e969b8 91ca12bb 947354e8 95773e5c 972d2296 9c53a29e a04f8f51 a58f97d2 aa99cb9a af523056 b004012c b42a9d95 b60eeb49 b91d59a8 bc2ec6a2 bc9654ae bd29089a bd54d437 c169dca5 c8abf85b cadc4de8 cf454344 d16959ca da6826c0 dbac7af3 e11847a5 e89fa1dc e8c01f2d eb175d94 eb2d61ad eb5da7fa edcb2d5c f0a20c72 f271c82b f330cba3 f4c3f264 f4ea5061",
-    "new": {},
+    "new": {
+      "ca3ddd7f": "2026-12-16",
+      "ba3426c3": "2026-12-16",
+      "42d2194c": "2026-12-16",
+      "bfd3690b": "2026-12-16"
+    },
     "n": 75,
-    "at": "2026-12-13"
+    "at": "2026-12-16"
   },
   "alert::opp::yai-singapore-youth-ai-hackathon-2027": {
     "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
@@ -22007,5 +22012,17 @@
     "title": "ImpactHack Bristol",
     "url": "https://impact-hack.com",
     "emailed": "2026-12-16"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557138196": {
+    "title": "Microsoft (US interns): Research Intern - Data Accelerator Pathfinding",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138196",
+    "seen": "2026-12-16",
+    "held": "undated"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557139312": {
+    "title": "Microsoft (US interns): Research Intern - Efficient AI",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557139312",
+    "seen": "2026-12-16",
+    "held": "undated"
   }
 }

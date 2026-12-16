@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-16 17:42 UTC. 454 posting(s): 451 not pushed, 3 pushed. 493 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-16 17:43 UTC. 458 posting(s): 455 not pushed, 3 pushed. 493 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (451)
+## Not pushed: judge these (455)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -29,6 +29,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Anthropic | [Business Value Advisor](https://job-boards.greenhouse.io/anthropic/jobs/5503592008) | San Francisco, CA / New York City, NY | Sales / On-Site | dropped: no-intern-word |
 | 2026-12-16 | Anthropic | [Corporate Finance & Strategy, Equity FP&A](https://job-boards.greenhouse.io/anthropic/jobs/5512232008) | New York City, NY; San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-16 | Anthropic | [SOX and Internal Audit, Order-to-Cash](https://job-boards.greenhouse.io/anthropic/jobs/5512234008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
+| 2026-12-16 | Microsoft | [Quantum Electrical Engineer](https://apply.careers.microsoft.com/careers/job/1970393557114250) | United States, Washington, Redmond |  | dropped: no-intern-word |
+| 2026-12-16 | Microsoft | [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-16 | Microsoft | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | United States, Oregon, Hillsboro; United States, California, |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-16 | Microsoft | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-16 | OpenAI | [Data Scientist, Capacity Analysis & Tooling](https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-16 | OpenAI | [Software Engineer, Integrity Foundations - London](https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945) | London, UK |  | dropped: no-intern-word |
 | 2026-12-16 | OpenAI | [Technical Program Manager, Hardware NPI Lab Operations & Support](https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0) | San Francisco |  | dropped: no-intern-word |
