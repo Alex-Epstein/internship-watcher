@@ -15864,6 +15864,7 @@
       "github_md:https://raw.githubusercontent.com/zapplyjobs/underclassmen-internships/main/readme.md",
       "google_careers:big tech: google (careers search, us interns)",
       "greenhouse:3redpartners",
+      "greenhouse:acadianassetmanagementllc",
       "greenhouse:airbnb",
       "greenhouse:akunacapital",
       "greenhouse:akunacapitalevents",
@@ -15957,6 +15958,9 @@
       "greenhouse:roblox",
       "greenhouse:scaleai",
       "greenhouse:schonfeld",
+      "greenhouse:scm",
+      "greenhouse:scminternships",
+      "greenhouse:sesco",
       "greenhouse:sevenresearch",
       "greenhouse:simplextrading",
       "greenhouse:spacex",
@@ -16160,7 +16164,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-13"
+    "at": "2026-12-16"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -19923,7 +19927,9 @@
       "1ca5e252": "2026-12-16",
       "73ac871a": "2026-12-16",
       "40c53f5f": "2026-12-16",
-      "a9c15fc0": "2026-12-16"
+      "a9c15fc0": "2026-12-16",
+      "fa8bba93": "2026-12-16",
+      "3fc617be": "2026-12-16"
     },
     "n": 723,
     "at": "2026-12-16"
@@ -20352,7 +20358,8 @@
       "919b5977": "2026-12-16",
       "44877ff5": "2026-12-16",
       "9aac3645": "2026-12-16",
-      "0fa2beef": "2026-12-16"
+      "0fa2beef": "2026-12-16",
+      "e8e3a4ca": "2026-12-16"
     },
     "n": 739,
     "at": "2026-12-16"
@@ -20903,7 +20910,16 @@
       "a0535430": "2026-12-16",
       "edb87e20": "2026-12-16",
       "359dbe05": "2026-12-16",
-      "9bc74222": "2026-12-16"
+      "9bc74222": "2026-12-16",
+      "ab408d90": "2026-12-16",
+      "b8e66a3c": "2026-12-16",
+      "4d80355e": "2026-12-16",
+      "9dbf88bb": "2026-12-16",
+      "4be77ef4": "2026-12-16",
+      "54909d3f": "2026-12-16",
+      "d3243dd6": "2026-12-16",
+      "5e967b83": "2026-12-16",
+      "bf884edb": "2026-12-16"
     },
     "n": 3527,
     "at": "2026-12-16"
@@ -21177,7 +21193,8 @@
       "db9000a8": "2026-12-16",
       "c527d8f2": "2026-12-16",
       "22ee7bf8": "2026-12-16",
-      "61a43b3a": "2026-12-16"
+      "61a43b3a": "2026-12-16",
+      "0fac821a": "2026-12-16"
     },
     "n": 407,
     "at": "2026-12-16"
