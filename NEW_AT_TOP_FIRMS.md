@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-16 11:41 UTC. 418 posting(s): 415 not pushed, 3 pushed. 460 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-16 12:42 UTC. 422 posting(s): 419 not pushed, 3 pushed. 461 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (415)
+## Not pushed: judge these (419)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -15,10 +15,14 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Optiver | [Software Engineer - Build Platform](https://www.optiver.com/join-us/jobs/8693151002/?gh_jid=8693151002) | London, England, United Kingdom | Software / Experienced / Experienced / {name: Patrick Cooney, email: patrickcoon | dropped: no-intern-word |
 | 2026-12-16 | Akuna | [Quantitative Trader](https://www.akunacapital.com/careers/job/6527972/?gh_jid=6527972) | Singapore | Trading / Full-time / Experienced, Student - Full Time / Experienced / Trading | dropped: no-intern-word |
 | 2026-12-16 | Flow Traders | [Infrastructure Platform Engineer](https://job-boards.greenhouse.io/flowtraders/jobs/8195974) | Amsterdam | IT / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.europe@flowtraders | dropped: no-intern-word |
+| 2026-12-16 | Squarepoint | [Commercial Operator](https://www.squarepoint-capital.com/open-opportunities?id=6291883&gh_jid=6291883) | Singapore | Operations / Corporate / Employee-Regular / Experienced Professional | dropped: no-intern-word |
 | 2026-12-16 | Amazon | [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) | Seattle, Washington, USA |  | dropped: excluded:business development |
 | 2026-12-16 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) | San Francisco, California, USA |  | dropped: not-target-cycle:grad-window |
+| 2026-12-16 | OpenAI | [Technical Program Manager, Hardware NPI Lab Operations & Support](https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0) | US - Remote |  | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Monetization and Contract Success (MACS) Specialist](https://stripe.com/jobs/search?gh_jid=8486680) | SEA | 6426 Monetization Operations | dropped: no-intern-word |
+| 2026-12-16 | Stripe | [People Operations Specialist, Offboarding](https://stripe.com/jobs/search?gh_jid=8438352) | Remote California, USA | 6510 People Operations | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Product Support Operations Associate, Weekend Shift](https://stripe.com/jobs/search?gh_jid=7975698) | Bengaluru | 4128 SDC - Product Support | dropped: no-intern-word |
+| 2026-12-16 | Stripe | [Software Engineer, ProServ Operations](https://stripe.com/jobs/search?gh_jid=8468513) | Dublin | 1550 ProServ StratOps | dropped: no-intern-word |
 | 2026-12-16 | Airbnb | [Supervisor - Trust and Safety Operations](https://careers.airbnb.com/positions/8327049?gh_jid=8327049) | Bangalore, India | Trust Ops / Onsite / True | dropped: no-intern-word |
 | 2026-12-16 | Airbnb | [Support Specialist, Safety](https://careers.airbnb.com/positions/8491842?gh_jid=8491842) | Gurugram, India | CS / Onsite / True | dropped: no-intern-word |
 | 2026-12-16 | Applied Intuition | [IT Operations Engineer EMEA](https://jobs.ashbyhq.com/applied/8dedc4bd-b64c-4ede-a9f0-0b54824a86a1) | Stuttgart |  | dropped: no-intern-word |
@@ -27,6 +31,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Cohere | [Security Researcher](https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0) | Prague |  | dropped: no-intern-word |
 | 2026-12-16 | Coinbase | [Software Engineer (Prime Spot)](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) | Remote - USA | Engineering - Backend / Institutional / 203302 / Engineering / 0.0 / 0.0 | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Bosto | Engineering - Pipeline / Databricks, Inc. / Engineering | dropped: no-intern-word |
+| 2026-12-16 | DoorDash | [Sales Development Representative](https://job-boards.greenhouse.io/doordashusa/jobs/8493625) | Tempe, AZ | 533 Outside Sales / 2026-12-16 / 2026-12-16 / Marketplace / Corporate / DoorDash | dropped: no-intern-word |
 | 2026-12-16 | LinkedIn | [Data Center Asset Management & Logistics Engineer (Hillsboro, OR)](https://jobs.smartrecruiters.com/LinkedIn3/744000167321087) | Hillsboro, OR, us |  | dropped: no-intern-word |
 | 2026-12-16 | LinkedIn | [Sales Operations Associate, LinkedIn Sales Solutions (Global Accounts)](https://jobs.smartrecruiters.com/LinkedIn3/744000167391989) | London, gb |  | dropped: no-intern-word |
 | 2026-12-16 | LinkedIn | [Software Engineer- Full stack (MSFT)](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | Bengaluru, KA, in |  | dropped: no-intern-word |
@@ -106,7 +111,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | Roblox | [(2027) Security Software Engineer, Early Career](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | San Mateo, CA, United States | Early Career FT - Engineering / Software Engineer / Salaried Employee / Full Tim | dropped: no-intern-word |
 | 2026-12-15 | Roblox | [(2027) Software Engineer, Rendering - Early Career](https://careers.roblox.com/jobs/8435829?gh_jid=8435829) | Vancouver, British Columbia, Canada | Early Career FT - Engineering / Software Engineer / Salaried Employee / Full Tim | dropped: no-intern-word |
 | 2026-12-15 | Sierra | [IT Support Specialist](https://jobs.ashbyhq.com/Sierra/805d8657-8763-48fe-8201-c6d9787355d5) | Singapore |  | dropped: no-intern-word |
-| 2026-12-15 | Sierra | [Sales Engineer (France)](https://jobs.ashbyhq.com/Sierra/c6d2a0ee-2401-4751-bafb-e1468876e568) | Paris |  | dropped: no-intern-word |
 | 2026-12-15 | Snowflake | [Activation Solution Engineer](https://jobs.ashbyhq.com/snowflake/cecbcff7-3436-4553-a322-3964abe71016) | TH-Thailand-Remote |  | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Acoustic Engineer](https://boards.greenhouse.io/spacex/jobs/8986038002?gh_jid=8986038002) | Memphis, TN | Regular / Engineering - Aerospace & Mechanical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Boilermaker, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987259002?gh_jid=8987259002) | Starbase, TX | Regular / Manufacturing - Other Manufacturing / Starship | dropped: no-intern-word |
