@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 145 of 226 open roles. Rebuilt every sweep: 2026-12-15 12:44 UTC._
+_Quant / SWE / ML roles in target cities. 147 of 229 open roles. Rebuilt every sweep: 2026-12-16 06:37 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -84,6 +84,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Optical Engineering AI and Data Analytics Intern](https://www.metacareers.com/jobs/1851348099357899) — Sunnyvale, CA
 - [Meta — Production Systems Engineer Intern](https://www.metacareers.com/jobs/4536253699919879) — Menlo Park, CA
 - [Meta — Production Systems Engineering Intern](https://www.metacareers.com/jobs/4536253699919879/) — Menlo Park, CA
+- [Meta — Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) — Redmond, WA
 - [Meta — Research Scientist Intern](https://www.metacareers.com/jobs/1510576574212840) — Menlo Park, CA
 - [Meta — Research Scientist Intern - 3D World Modeling - Robotics and Generative AI](https://www.metacareers.com/jobs/1839680137188723) — Burlingame, CA, Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - AI & Compute Foundation](https://www.metacareers.com/jobs/1866761794487684) — Menlo Park, CA
@@ -106,7 +107,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Feed Recommendations](https://www.metacareers.com/jobs/29044546168568671) — Bellevue, WA
 - [Meta — Research Scientist Intern - Foundation Model Optimization](https://www.metacareers.com/jobs/997597222780035) — Burlingame, CA, Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - GenAI Safety](https://www.metacareers.com/jobs/993713283787464) — SF, Menlo Park, CA
-- [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2862704290847533) — Redmond, WA
 - [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2572072169967580) — Cambridge, MA, Burlingame, CA, Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
@@ -122,6 +122,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - On-Device AI Model Optimization](https://www.metacareers.com/jobs/4455569504707135) — Burlingame, CA, Menlo Park, CA
 - [Meta — Research Scientist Intern - Perception - Displays and Graphics](https://www.metacareers.com/jobs/1500136678656794) — Sunnyvale, CA
 - [Meta — Research Scientist Intern - Photorealistic Telepresence](https://www.metacareers.com/jobs/1358944629494375) — Redmond, WA, Pittsburgh, PA
+- [Meta — Research Scientist Intern - Physical Foundational Model](https://www.metacareers.com/jobs/2220426085498247) — Redmond, WA
 - [Meta — Research Scientist Intern - Physics-Grounded Multimodal Robot Learning](https://www.metacareers.com/jobs/994911809842621) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotic Control Policy](https://www.metacareers.com/jobs/1872420890835857) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/2586686598441521) — Redmond, WA
@@ -139,6 +140,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) — Redmond, WA, Mountain View, CA
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) — Redmond, WA
+- [Microsoft — Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) — Redmond, WA
 - [Microsoft — Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142) — United States, Washington, Redmond; United States, California, Mountain View
 - [Microsoft — Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) — Redmond, WA
 - [Microsoft — Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) — Redmond, WA, Hillsboro, OR

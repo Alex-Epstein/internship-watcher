@@ -17012,7 +17012,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-15"
+    "at": "2026-12-16"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18190,7 +18190,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-15"
+    "at": "2026-12-16"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -19614,7 +19614,11 @@
       "8fe64280": "2026-12-15",
       "92c59511": "2026-12-15",
       "d7931ace": "2026-12-15",
-      "ce434266": "2026-12-15"
+      "ce434266": "2026-12-15",
+      "3cc6b1c1": "2026-12-16",
+      "eb045856": "2026-12-16",
+      "5c970bdf": "2026-12-16",
+      "66baf658": "2026-12-16"
     },
     "n": 907,
     "at": "2026-12-16"
@@ -21315,9 +21319,10 @@
       "0fb87055": "2026-12-15",
       "c9ce3075": "2026-12-15",
       "f27399e8": "2026-12-16",
-      "12430cfb": "2026-12-16"
+      "12430cfb": "2026-12-16",
+      "a7ef0487": "2026-12-16"
     },
-    "n": 505,
+    "n": 506,
     "at": "2026-12-16"
   },
   "seen7::workday:arrowstreetcapital.wd5.myworkdayjobs.com": {
@@ -21869,5 +21874,28 @@
     "url": "https://www.metacareers.com/jobs/2621256928341063",
     "seen": "2026-12-16",
     "held": "undated"
+  },
+  "jd::amazon:10622146": {
+    "d": "2026-12-16",
+    "t": "winter 2027 graduation dates. graduation year: winter 2027 or spring/summer 2028",
+    "loc": "San Francisco, California, USA",
+    "deg": "",
+    "v": 2
+  },
+  "https://www.metacareers.com/jobs/1209043004893414": {
+    "title": "Research Science Intern - Optimization and ML",
+    "url": "https://www.metacareers.com/jobs/1209043004893414"
+  },
+  "https://www.metacareers.com/jobs/2220426085498247": {
+    "title": "Research Scientist Intern - Physical Foundational Model",
+    "url": "https://www.metacareers.com/jobs/2220426085498247"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557138831": {
+    "title": "Research Intern - AI GPU Optimization for Inference",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557138831"
+  },
+  "https://www.metacareers.com/jobs/2621256928341063": {
+    "title": "Research Intern - Machine Perception for Input and Interaction",
+    "url": "https://www.metacareers.com/jobs/2621256928341063"
   }
 }
