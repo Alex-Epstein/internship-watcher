@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-16 10:41 UTC. 416 posting(s): 413 not pushed, 3 pushed. 458 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-16 11:41 UTC. 418 posting(s): 415 not pushed, 3 pushed. 460 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (413)
+## Not pushed: judge these (415)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-16 | D. E. Shaw | [Security Engineer, Detection and Response](https://www.deshaw.com/careers/security-engineer-detection-and-response-8276) |  |  | dropped: no-intern-word |
 | 2026-12-16 | Optiver | [Payroll Officer](https://www.optiver.com/join-us/jobs/8986224002/?gh_jid=8986224002) | Sydney, Australia | Finance / Experienced / Experienced / {name: John Rogan, email: john.rogan@optiv | dropped: no-intern-word |
+| 2026-12-16 | Optiver | [Software Engineer - Build Platform](https://www.optiver.com/join-us/jobs/8693151002/?gh_jid=8693151002) | London, England, United Kingdom | Software / Experienced / Experienced / {name: Patrick Cooney, email: patrickcoon | dropped: no-intern-word |
 | 2026-12-16 | Akuna | [Quantitative Trader](https://www.akunacapital.com/careers/job/6527972/?gh_jid=6527972) | Singapore | Trading / Full-time / Experienced, Student - Full Time / Experienced / Trading | dropped: no-intern-word |
 | 2026-12-16 | Flow Traders | [Infrastructure Platform Engineer](https://job-boards.greenhouse.io/flowtraders/jobs/8195974) | Amsterdam | IT / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.europe@flowtraders | dropped: no-intern-word |
 | 2026-12-16 | Amazon | [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) | Seattle, Washington, USA |  | dropped: excluded:business development |
@@ -23,6 +24,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Applied Intuition | [IT Operations Engineer EMEA](https://jobs.ashbyhq.com/applied/8dedc4bd-b64c-4ede-a9f0-0b54824a86a1) | Stuttgart |  | dropped: no-intern-word |
 | 2026-12-16 | Applied Intuition | [System Engineer](https://jobs.ashbyhq.com/applied/20ca8365-8984-4816-afdf-c5a7dde1a7f7) | Tokyo |  | dropped: no-intern-word |
 | 2026-12-16 | Cohere | [Forward Deployed Engineer - Product Infra - Performance](https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91) | Canada |  | dropped: no-intern-word |
+| 2026-12-16 | Cohere | [Security Researcher](https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0) | Prague |  | dropped: no-intern-word |
 | 2026-12-16 | Coinbase | [Software Engineer (Prime Spot)](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) | Remote - USA | Engineering - Backend / Institutional / 203302 / Engineering / 0.0 / 0.0 | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Bosto | Engineering - Pipeline / Databricks, Inc. / Engineering | dropped: no-intern-word |
 | 2026-12-16 | LinkedIn | [Data Center Asset Management & Logistics Engineer (Hillsboro, OR)](https://jobs.smartrecruiters.com/LinkedIn3/744000167321087) | Hillsboro, OR, us |  | dropped: no-intern-word |
