@@ -2,21 +2,24 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-16 07:41 UTC. 411 posting(s): 408 not pushed, 3 pushed. 452 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-16 08:41 UTC. 413 posting(s): 410 not pushed, 3 pushed. 450 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (408)
+## Not pushed: judge these (410)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-16 | D. E. Shaw | [Security Engineer, Detection and Response](https://www.deshaw.com/careers/security-engineer-detection-and-response-8276) |  |  | dropped: no-intern-word |
 | 2026-12-16 | Optiver | [Payroll Officer](https://www.optiver.com/join-us/jobs/8986224002/?gh_jid=8986224002) | Sydney, Australia | Finance / Experienced / Experienced / {name: John Rogan, email: john.rogan@optiv | dropped: no-intern-word |
 | 2026-12-16 | Akuna | [Quantitative Trader](https://www.akunacapital.com/careers/job/6527972/?gh_jid=6527972) | Singapore | Trading / Full-time / Experienced, Student - Full Time / Experienced / Trading | dropped: no-intern-word |
+| 2026-12-16 | Flow Traders | [Infrastructure Platform Engineer](https://job-boards.greenhouse.io/flowtraders/jobs/8195974) | Amsterdam | IT / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.europe@flowtraders | dropped: no-intern-word |
 | 2026-12-16 | Amazon | [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) | Seattle, Washington, USA |  | dropped: excluded:business development |
 | 2026-12-16 | Amazon | [Business Developer Intern - 2027 - 6 months](https://www.amazon.jobs/en/jobs/10630604/business-developer-intern-2027-6-months) | Munich, Bavaria, DEU |  | dropped: non-US |
 | 2026-12-16 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern) | San Francisco, California, USA |  | dropped: not-target-cycle:grad-window |
 | 2026-12-16 | Stripe | [Monetization and Contract Success (MACS) Specialist](https://stripe.com/jobs/search?gh_jid=8486680) | SEA | 6426 Monetization Operations | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Product Support Operations Associate, Weekend Shift](https://stripe.com/jobs/search?gh_jid=7975698) | Bengaluru | 4128 SDC - Product Support | dropped: no-intern-word |
+| 2026-12-16 | Airbnb | [Supervisor - Trust and Safety Operations](https://careers.airbnb.com/positions/8327049?gh_jid=8327049) | Bangalore, India | Trust Ops / Onsite / True | dropped: no-intern-word |
 | 2026-12-16 | Applied Intuition | [System Engineer](https://jobs.ashbyhq.com/applied/20ca8365-8984-4816-afdf-c5a7dde1a7f7) | Tokyo |  | dropped: no-intern-word |
 | 2026-12-16 | Cohere | [Forward Deployed Engineer - Product Infra - Performance](https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91) | Canada |  | dropped: no-intern-word |
 | 2026-12-16 | Coinbase | [Software Engineer (Prime Spot)](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) | Remote - USA | Engineering - Backend / Institutional / 203302 / Engineering / 0.0 / 0.0 | dropped: no-intern-word |
@@ -43,7 +46,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | Verition | [Administrative Assistant](https://www.verition.com/open-positions?gh_jid=5327000007) | Hong Kong | Equity Long/Short | dropped: no-intern-word |
 | 2026-12-15 | Virtu | [Business Development Analyst](https://job-boards.greenhouse.io/virtu/jobs/8920557002) | Austin, TX | Sales | dropped: no-intern-word |
 | 2026-12-15 | Wolverine | [Entry-Level Floor Trader](https://careers.wolve.com/en/postings/31a7d5ae-564a-47de-98ee-11858b627e4d) | Chicago, IL |  | dropped: no-intern-word |
-| 2026-12-15 | Amazon | [2027 Software Dev Engineer Intern - Amman, Jordan](https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan) | Amman, JOR |  | dropped: not-target-cycle:title-year |
 | 2026-12-15 | Amazon | [Amazon Intern Program 2027 / AWS Tech](https://www.amazon.jobs/en/jobs/10629360/amazon-intern-program-2027-aws-tech) | Sao Paulo, Sao Paulo, BRA |  | dropped: no-domain-match |
 | 2026-12-15 | Amazon | [Data Center Engineering Operations Technician - 2027 Internship, DCEO](https://www.amazon.jobs/en/jobs/10629362/data-center-engineering-operations-technician-2027-internship-dceo) | Tel Aviv-Yafo, Tel Aviv, ISR |  | dropped: non-cs-domain:data center |
 | 2026-12-15 | Amazon | [Operations Engineering Intern - start date Q3 2027](https://www.amazon.jobs/en/jobs/10537442/operations-engineering-intern-start-date-q3-2027) | Barcelona, Catalonia, ESP |  | dropped: no-domain-match |

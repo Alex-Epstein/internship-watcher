@@ -19451,7 +19451,8 @@
     "new": {
       "98e34a52": "2026-12-11",
       "174fb298": "2026-12-11",
-      "f98bfedc": "2026-12-14"
+      "f98bfedc": "2026-12-14",
+      "385a0363": "2026-12-16"
     },
     "n": 43,
     "at": "2026-12-16"
@@ -19618,7 +19619,8 @@
       "3cc6b1c1": "2026-12-16",
       "eb045856": "2026-12-16",
       "5c970bdf": "2026-12-16",
-      "66baf658": "2026-12-16"
+      "66baf658": "2026-12-16",
+      "a044d156": "2026-12-16"
     },
     "n": 907,
     "at": "2026-12-16"
@@ -20433,7 +20435,8 @@
       "ad7f0086": "2026-12-14",
       "3b93c534": "2026-12-15",
       "37946a59": "2026-12-15",
-      "6a7dd0db": "2026-12-15"
+      "6a7dd0db": "2026-12-15",
+      "ec908119": "2026-12-16"
     },
     "n": 184,
     "at": "2026-12-16"
@@ -21182,7 +21185,8 @@
       "3b5bbe5f": "2026-12-15",
       "8b22142f": "2026-12-15",
       "f4b30bf7": "2026-12-16",
-      "6c0eb61a": "2026-12-16"
+      "6c0eb61a": "2026-12-16",
+      "61d05776": "2026-12-16"
     },
     "n": 228,
     "at": "2026-12-16"
@@ -21190,10 +21194,11 @@
   "seen7::deshaw:https://www.deshaw.com/careers": {
     "base": "00f59208 02948581 064c86f5 0afd934b 0b9c167c 0deca3a5 10cf4b0a 1420ba57 15c6799b 175a35a2 186a3701 1abed76d 22651e03 28ba9928 2ade1241 3054402c 339a6396 35564c66 3571c25d 3bf6dc33 3d8e91be 3f1b25f8 405edbda 41c5adaf 49618a1d 4a9190e7 4b57fe15 4d0e0b47 4d201500 4f6c61ef 50dfbff6 51f1c1b2 530d8109 5e17c3cd 609fee9e 61345e20 62917ffe 63f08fad 7183ca94 71847fcd 71cac196 72cc8a6b 75ac9144 78c1e8de 795d84b5 7f97e04f 8083610a 880ddd79 881c0230 88360bc6 8ac325bd 8ae1d856 8cdb5f0b 8ce24ab2 905a5c88 9410742c 949b02b2 98de7e9f 9b567643 9ce0754d 9ce14cb3 9d317d0d 9d7e81a6 a0800e26 a22e09e4 a300ac7d a64f34aa a657c433 a84b9c50 a96e2e8b aa8d08b5 aad6bfd9 ad46e741 ad6fc5a6 af8e42d6 b7b42a54 b8447576 babc8ce9 c145871e cb314e0f d12aad4a d1d72a26 d533ee34 d99e9fcc da75ee93 dc4ef86f dc6acb6e df6dae87 e11ef6f6 e27c7f6e e2e64c00 eb2fc14d ec461b74 f17a07e0 f2a8831a f7280779 f8ad0bfa",
     "new": {
-      "21204bee": "2026-12-14"
+      "21204bee": "2026-12-14",
+      "d4d015df": "2026-12-16"
     },
     "n": 97,
-    "at": "2026-12-14"
+    "at": "2026-12-16"
   },
   "seen7::icims:careers-gtsx.icims.com": {
     "base": "009c7f84 08e7adda 0f5d02c2 247f5f4c 31360f92 360adb83 4caaaef5 6f22ace2 7596036b 9597d7e3 97f9e19a a85b3b2a b7cc2b81 c3737ed7 f2359d95 f5bf9079",
@@ -21848,9 +21853,10 @@
     "title": "Event: HackEurope"
   },
   "alertpw::https://www.cassini.eu/hackathons/": {
-    "h": "e3b0c44298fc1c14",
-    "sent": "",
-    "title": "Event: CASSINI Hackathons (EU space)"
+    "h": "65963d74fb3c5a4d",
+    "sent": "2026-12-16",
+    "title": "Event: CASSINI Hackathons (EU space)",
+    "emailed": "2026-12-16"
   },
   "alertpw::https://www.cispa.de/en/cispa-hackathon-championship": {
     "h": "e3b0c44298fc1c14",
