@@ -4,7 +4,7 @@ Every posting first seen in the last 7 days on a top-firm job board the watcher 
 
 _Last changed: 2026-12-16 07:41 UTC. 411 posting(s): 408 not pushed, 3 pushed. 452 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
 ## Not pushed: judge these (408)
 
