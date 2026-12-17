@@ -2533,6 +2533,24 @@
       "eligibility": "Open to first and second year college students and high school students of any grad year (posting title says 'High School + First Year' but the body includes second-years).",
       "notes": "Scout find 2026-12-17: QuantVault early insight tracker, confirmed on SIG's careers API (req 11571, posted 2026-12-07). Sessions run December 2026 and May 2027; the December one is effectively past, so this is for the May 2027 session. No exact date or deadline posted. Low effort, online, possibly weak value since it is aimed at very early students.",
       "pipeline": true
+    },
+    {
+      "id": "balyasny-data-scientist-systematic-summer-intern",
+      "name": "Balyasny: Data Scientist - Systematic (Summer Internship)",
+      "type": "internship",
+      "url": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883",
+      "apply_url": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883",
+      "event_date": null,
+      "deadline": null,
+      "location": "New York, NY",
+      "format": "in-person",
+      "season": "summer",
+      "travel": "",
+      "prizes": "",
+      "perks": "",
+      "eligibility": "Currently pursuing a degree in CS, Math, Physics, Statistics, Financial Engineering or a related quantitative field; Master's preferred, not required. Python + SQL.",
+      "notes": "Chrome check 2026-12-17: REQ8883 posted 2026-12-16 on Balyasny's careers site (not polled by the watcher). Title and JD name no year; likely Summer 2027, worth applying anyway. Data science for systematic PMs (dataset evaluation, signal research). $20k/month.",
+      "pipeline": true
     }
   ]
 }
