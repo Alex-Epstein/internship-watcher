@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 08:46 UTC. 531 posting(s): 529 not pushed, 2 pushed. 454 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 09:46 UTC. 535 posting(s): 533 not pushed, 2 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (529)
+## Not pushed: judge these (533)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -14,8 +14,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | IMC | [Index Options Volatility Trader](https://job-boards.eu.greenhouse.io/imc/jobs/4868794101) | Sydney, Australia | Screen & Quant Trading (Group) / Experienced / Trading / au | dropped: no-intern-word |
 | 2026-12-17 | IMC | [Private Event 2027 - Application by Invite Only](https://job-boards.eu.greenhouse.io/imc/jobs/5042007101) | Australia | Recruiting | dropped: no-intern-word |
 | 2026-12-17 | Jump Trading | [C++ Software Engineer / Core Development](https://www.jumptrading.com/hr/job?gh_jid=8497519) | Singapore, Hong Kong | Core Development / Full-time - Experienced | dropped: no-intern-word |
+| 2026-12-17 | SIG | [Data Reliability Engineer](https://careers.sig.com/jobs/9922?lang=en-us) | Dublin, Ireland | Technology / Technology / Experienced Professionals / Immediate Start | dropped: no-intern-word |
 | 2026-12-17 | Point72 / Cubist | [Engineer II](https://boards.greenhouse.io/point72/jobs/8985352002?gh_jid=8985352002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-17 | Point72 / Cubist | [User Access Certification Analyst](https://boards.greenhouse.io/point72/jobs/8985354002?gh_jid=8985354002) | India | Technology / Full Time | dropped: no-intern-word |
+| 2026-12-17 | Amazon | [2027 Software Dev Engineer Intern - Cairo, Egypt](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) | Cairo, EGY |  | dropped: non-US |
 | 2026-12-17 | Anthropic | [Geopolitics Analyst, Policy](https://job-boards.greenhouse.io/anthropic/jobs/5477723008) | Washington, DC | Public Policy / On-Site | dropped: no-intern-word |
 | 2026-12-17 | Anthropic | [SOX and Internal Audit, Corporate Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5513054008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Manufacturing & Quality Engineer, PCBA](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) | San Francisco |  | dropped: no-intern-word |
@@ -25,6 +27,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | DoorDash | [Representative, Marketplace Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8497491) | Tempe, AZ | 111 Support / 2026-12-17 / 2026-12-17 / Marketplace / Corporate / DoorDash, Inc. | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Manager, Technical Program Management](https://jobs.smartrecruiters.com/LinkedIn3/744000167540289) | Mountain View, CA, us |  | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167538399) | Shanghai, SH, cn |  | dropped: no-intern-word |
+| 2026-12-17 | LinkedIn | [Senior Program Manager – Vendor Enablement & Operations](https://jobs.smartrecruiters.com/LinkedIn3/744000167627579) | Dublin, D, ie |  | dropped: no-intern-word |
+| 2026-12-17 | Mistral | [AI Scientist, RSI](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Forward Deployed Engineer](https://jobs.ashbyhq.com/mistral.ai/d428e0a4-6d59-480c-b217-3d7f65b041e1) | Abu Dhabi |  | dropped: no-intern-word |
 | 2026-12-17 | Snap | [Graduate- Account Management Associate](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Riyadh-Saudi-Arabia/Graduate---Account-Management-Associate_R0047624-2) | Riyadh, Saudi Arabia |  | dropped: no-intern-word |
