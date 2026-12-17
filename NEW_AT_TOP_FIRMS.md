@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 12:46 UTC. 544 posting(s): 542 not pushed, 2 pushed. 465 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 13:14 UTC. 545 posting(s): 543 not pushed, 2 pushed. 466 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (542)
+## Not pushed: judge these (543)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -25,6 +25,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | Anthropic | [SOX and Internal Audit, Corporate Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5513054008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Manufacturing & Quality Engineer, PCBA](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-17 | Stripe | [Implementation Specialist, GTM Accelerate (French Speaking)](https://stripe.com/jobs/search?gh_jid=8477960) | Dublin | 4712 SDC - Accelerate | dropped: no-intern-word |
+| 2026-12-17 | Stripe | [Staff Program Manager, Security Business Enablement](https://stripe.com/jobs/search?gh_jid=8488861) | US - National | 8614 Office of the CISO & Partnership | dropped: no-intern-word |
 | 2026-12-17 | Cohere | [Forward Deployed Engineer - Product Infra](https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8) | Canada |  | dropped: no-intern-word |
 | 2026-12-17 | Coinbase | [Staff Technical Program Manager](https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265) | Remote - USA | Customer Experience / Customer Experience / 202626 / Customer Experience | dropped: no-intern-word |
 | 2026-12-17 | Da Vinci | [Graduate Trading Investigations Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5082864101) | Amsterdam, North Holland, Netherlands | Legal and Compliance | dropped: no-intern-word |
