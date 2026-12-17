@@ -2497,6 +2497,24 @@
       "eligibility": "Students; next edition not open yet",
       "notes": "Scout find 2026-12-15: organizer site. Next edition is being built, dates and cities not announced. The 2026 edition ran Feb 21-22. Page is now watched, so a change will alert.",
       "quiet_add": true
+    },
+    {
+      "id": "microsoft-security-research-internship-spear",
+      "name": "Microsoft: Security Research Internship, SPEAR Team",
+      "type": "internship",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557114594",
+      "event_date": null,
+      "deadline": null,
+      "location": "Redmond, WA",
+      "format": "in-person",
+      "season": "rolling",
+      "travel": "check posting",
+      "prizes": "",
+      "perks": "$5,690-$11,210 per month",
+      "eligibility": "Currently pursuing a Bachelor's in Statistics, Mathematics, Computer Science or related field, with at least one quarter/semester of school left after the internship. Master's preferred. Background check and citizenship / export-control verification.",
+      "notes": "Judge 2026-12-16: TERM NOT STATED in the posting, and it is most likely Summer 2027 (posted December 2026; applications and offers run September-April). Confirm the term before applying; it only fits if a Fall 2027 or later start is offered. Bachelor's students are eligible. Rolling: open at least 5 days from 2026-12-16, then until filled. Work covers malware analysis, threat intelligence and detection code.",
+      "pipeline": true
     }
   ]
 }
