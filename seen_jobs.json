@@ -19252,8 +19252,7 @@
   "alertpw::https://atlanta.aitinkerers.org/": {
     "h": "ca677f5a29e5998c",
     "sent": "2026-12-17",
-    "title": "Event: AI Tinkerers Atlanta",
-    "emailed": "2026-12-17"
+    "title": "Event: AI Tinkerers Atlanta"
   },
   "alertpw::https://www.startupschool.org/": {
     "h": "97a5e41b45ddd2b2",
@@ -20404,7 +20403,7 @@
       "fd8487c1": "2026-12-16",
       "48b1a5e5": "2026-12-16"
     },
-    "n": 154,
+    "n": 155,
     "at": "2026-12-17"
   },
   "seen7::greenhouse:airbnb": {
@@ -21439,7 +21438,8 @@
       "6c4919b9": "2026-12-15",
       "1ede8242": "2026-12-15",
       "0bcf7c35": "2026-12-16",
-      "fa941e37": "2026-12-17"
+      "fa941e37": "2026-12-17",
+      "029a0706": "2026-12-17"
     },
     "n": 100,
     "at": "2026-12-17"

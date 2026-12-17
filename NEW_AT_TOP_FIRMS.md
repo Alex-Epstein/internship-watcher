@@ -2,15 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 06:45 UTC. 529 posting(s): 527 not pushed, 2 pushed. 454 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 07:45 UTC. 530 posting(s): 528 not pushed, 2 pushed. 453 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (527)
+## Not pushed: judge these (528)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
-| 2026-12-17 | D. E. Shaw | [Administrative Assistant (12-Month Assignment)(London)](https://www.deshaw.com/careers/administrative-assistant-12-month-assignment-london-9266) | 12-Month Assignment |  | dropped: no-intern-word |
+| 2026-12-17 | D. E. Shaw | [Administrative Assistant (12-Month Assignment) (London)](https://www.deshaw.com/careers/administrative-assistant-12-month-assignment-london-9266) | 12-Month Assignment |  | dropped: no-intern-word |
 | 2026-12-17 | IMC | [Index Options Volatility Trader](https://job-boards.eu.greenhouse.io/imc/jobs/4868794101) | Sydney, Australia | Screen & Quant Trading (Group) / Experienced / Trading / au | dropped: no-intern-word |
 | 2026-12-17 | IMC | [Private Event 2027 - Application by Invite Only](https://job-boards.eu.greenhouse.io/imc/jobs/5042007101) | Australia | Recruiting | dropped: no-intern-word |
 | 2026-12-17 | Jump Trading | [C++ Software Engineer / Core Development](https://www.jumptrading.com/hr/job?gh_jid=8497519) | Singapore, Hong Kong | Core Development / Full-time - Experienced | dropped: no-intern-word |
@@ -24,8 +24,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | DoorDash | [Representative, Marketplace Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8497491) | Tempe, AZ | 111 Support / 2026-12-17 / 2026-12-17 / Marketplace / Corporate / DoorDash, Inc. | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Manager, Technical Program Management](https://jobs.smartrecruiters.com/LinkedIn3/744000167540289) | Mountain View, CA, us |  | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167538399) | Shanghai, SH, cn |  | dropped: no-intern-word |
-| 2026-12-17 | Mistral | [Applied AI Engineer](https://jobs.ashbyhq.com/mistral.ai/d428e0a4-6d59-480c-b217-3d7f65b041e1) | Abu Dhabi |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) | Paris |  | dropped: no-intern-word |
+| 2026-12-17 | Mistral | [Forward Deployed Engineer](https://jobs.ashbyhq.com/mistral.ai/d428e0a4-6d59-480c-b217-3d7f65b041e1) | Abu Dhabi |  | dropped: no-intern-word |
+| 2026-12-17 | Snap | [Graduate- Account Management Associate](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Riyadh-Saudi-Arabia/Graduate---Account-Management-Associate_R0047624-2) | Riyadh, Saudi Arabia |  | dropped: no-intern-word |
 | 2026-12-17 | Snowflake | [Sales Development Representative](https://jobs.ashbyhq.com/snowflake/335e1aa1-9171-480e-8c25-190b1b36fa42) | JP-Tokyo |  | dropped: no-intern-word |
 | 2026-12-17 | Snowflake | [Sales Development Representative](https://jobs.ashbyhq.com/snowflake/dde19231-6834-4955-aef0-ec780ac04de5) | JP-Tokyo |  | dropped: no-intern-word |
 | 2026-12-17 | SpaceX | [Accountant](https://boards.greenhouse.io/spacex/jobs/8989900002?gh_jid=8989900002) | Hawthorne, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
@@ -178,8 +179,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Da Vinci | [Bus Dev Associate](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4294525101) | Amsterdam, North Holland, Netherlands | Business Development | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Bosto | Engineering - Pipeline / Databricks, Inc. / Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8979921002) | Paris, France | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
-| 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988327002) | Berlin, Germany; Munich, Germany | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988323002) | London, United Kingdom | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
+| 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988327002) | Berlin, Germany; Munich, Germany | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988324002) | Amsterdam, Netherlands | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Technical Insider Risk Investigator](https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002) | San Francisco, California | Administration / Databricks, Inc. / Operations | dropped: no-intern-word |
 | 2026-12-16 | DoorDash | [Associate, Retail Partnerships](https://job-boards.greenhouse.io/doordashusa/jobs/8494600) | New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, I | 531 Enterprise Outside Sales / 2026-12-16 / 2026-12-16 / Marketplace / Corporate | dropped: no-intern-word |
