@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 09:46 UTC. 535 posting(s): 533 not pushed, 2 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 10:46 UTC. 538 posting(s): 536 not pushed, 2 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (533)
+## Not pushed: judge these (536)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -31,6 +31,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | Mistral | [AI Scientist, RSI](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Forward Deployed Engineer](https://jobs.ashbyhq.com/mistral.ai/d428e0a4-6d59-480c-b217-3d7f65b041e1) | Abu Dhabi |  | dropped: no-intern-word |
+| 2026-12-17 | Mistral | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/9a1fded9-d9a0-46dc-962c-5296da5d82d7) | Paris |  | dropped: no-intern-word |
+| 2026-12-17 | Mistral | [Site Reliability Engineer, Fleet Health & Delivery](https://jobs.ashbyhq.com/mistral.ai/f078ad53-b68e-49df-b682-39c6eb966fe8) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Snap | [Graduate- Account Management Associate](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Riyadh-Saudi-Arabia/Graduate---Account-Management-Associate_R0047624-2) | Riyadh, Saudi Arabia |  | dropped: no-intern-word |
 | 2026-12-17 | Snowflake | [Sales Development Representative](https://jobs.ashbyhq.com/snowflake/335e1aa1-9171-480e-8c25-190b1b36fa42) | JP-Tokyo |  | dropped: no-intern-word |
 | 2026-12-17 | Snowflake | [Sales Development Representative](https://jobs.ashbyhq.com/snowflake/dde19231-6834-4955-aef0-ec780ac04de5) | JP-Tokyo |  | dropped: no-intern-word |
@@ -121,6 +123,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | SpaceX | [Supervisor, Field Sales (Starlink) - West](https://boards.greenhouse.io/spacex/jobs/8989820002?gh_jid=8989820002) | Portland, OR | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
 | 2026-12-17 | SpaceX | [Thermal Hardware Specialist (Starship)](https://boards.greenhouse.io/spacex/jobs/8989989002?gh_jid=8989989002) | Starbase, TX | Regular / Manufacturing - Other Manufacturing / Starship | dropped: no-intern-word |
 | 2026-12-17 | Uber | [Autonomous Vehicle Rider Support Specialist](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306481) | Phoenix, AZ, United States |  | dropped: no-intern-word |
+| 2026-12-17 | Uber | [Operations Intern, London](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305589) | London, United Kingdom |  | dropped: no-domain-match |
 | 2026-12-16 | D. E. Shaw | [Security Engineer, Detection and Response](https://www.deshaw.com/careers/security-engineer-detection-and-response-8276) |  |  | dropped: no-intern-word |
 | 2026-12-16 | Five Rings | [Experienced - Operations Associate](https://job-boards.greenhouse.io/fiveringsllc/jobs/5513092008) | New York | Operations / Full-time / Experienced/Lateral | dropped: no-intern-word |
 | 2026-12-16 | Jane Street | [Data Center Engineer](https://www.janestreet.com/join-jane-street/apply/8972214002?gh_jid=8972214002) | Oklahoma | Network Engineering / Full-Time: Experienced / Permanent / Data Center Engineer | dropped: no-intern-word |
