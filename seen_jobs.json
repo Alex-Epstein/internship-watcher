@@ -19250,9 +19250,10 @@
     "title": "Event: Traders at Berkeley competition"
   },
   "alertpw::https://atlanta.aitinkerers.org/": {
-    "h": "72a32eb7b2bd78bd",
-    "sent": "",
-    "title": "Event: AI Tinkerers Atlanta"
+    "h": "ca677f5a29e5998c",
+    "sent": "2026-12-17",
+    "title": "Event: AI Tinkerers Atlanta",
+    "emailed": "2026-12-17"
   },
   "alertpw::https://www.startupschool.org/": {
     "h": "97a5e41b45ddd2b2",
@@ -19903,10 +19904,11 @@
     "base": "012e3f99 043f2c4e 04f3285d 0f755b1d 0fc1f63d 121fd5c7 1634a8e3 18dcd7cf 1aaa6ec0 1f119504 243671fe 25e5a3b1 3067be9b 33e172de 360ca3dc 39f7ef87 3cc32def 3de934eb 40f7d785 41779a98 45751d9a 45d25e8d 59da1bc4 5d211a73 5fe112c6 6408caf7 6681fd2d 68f0e7f3 69ab7ae9 69b3d533 70e454c4 710e7544 7c0dc365 847afd4e 87cdb001 8cbccefb 905462fa 906aed6b 909f9b28 91a3bcd3 942142cd 966e8c83 99a2cd94 9f005959 a0ac7a65 a4706fc1 a51b0483 b2f135ff ba3694c7 be31b80a c446bf41 c80e3a34 ca099a72 cb2f5de5 cbcd8970 cc0ae7ea d98f403f da7b50d9 ddf32dc5 e4f3d568 e821c00a ed1b3da1 f4bb0995 f68f8354 fae8e7cd fbb910b0 feec39e2 ff1bc6e3 ff2605d9",
     "new": {
       "3ffb43de": "2026-12-09",
-      "edc3aee5": "2026-12-10"
+      "edc3aee5": "2026-12-10",
+      "2e7a8078": "2026-12-17"
     },
     "n": 71,
-    "at": "2026-12-13"
+    "at": "2026-12-17"
   },
   "seen7::greenhouse:bridgewater89": {
     "base": "021e10b0 08cc5dff 1c62b9b4 2e26d5ed 35fa7dd1 45839212 6630b5c3 6c9be2f0 8328e23e 87aa58ff a3a26c8f abc29dc1 ba26f309 d86de782 e1df25f9 e93d8556",
@@ -20308,7 +20310,8 @@
       "e1da4c50": "2026-12-16",
       "08158b31": "2026-12-16",
       "fb27d5d4": "2026-12-16",
-      "b67812af": "2026-12-17"
+      "b67812af": "2026-12-17",
+      "8de713c5": "2026-12-17"
     },
     "n": 739,
     "at": "2026-12-17"
@@ -20905,9 +20908,23 @@
       "83a95dfd": "2026-12-17",
       "e37866f7": "2026-12-17",
       "dc1a77f2": "2026-12-17",
-      "ecfce4fa": "2026-12-17"
+      "ecfce4fa": "2026-12-17",
+      "4b2bcd15": "2026-12-17",
+      "7792a6b8": "2026-12-17",
+      "3db0f033": "2026-12-17",
+      "1150e71d": "2026-12-17",
+      "75a0e2cb": "2026-12-17",
+      "949eddb3": "2026-12-17",
+      "b841e3a4": "2026-12-17",
+      "57c6abcf": "2026-12-17",
+      "fad34934": "2026-12-17",
+      "6f93a3f3": "2026-12-17",
+      "2f23e7a6": "2026-12-17",
+      "856ddae6": "2026-12-17",
+      "470bbb58": "2026-12-17",
+      "ec522d75": "2026-12-17"
     },
-    "n": 3548,
+    "n": 3562,
     "at": "2026-12-17"
   },
   "seen7::greenhouse:figureai": {
@@ -21049,7 +21066,10 @@
       "5ca234de": "2026-12-16",
       "f801b301": "2026-12-16",
       "69859f76": "2026-12-17",
-      "6dba1b66": "2026-12-17"
+      "6dba1b66": "2026-12-17",
+      "b3ecf43b": "2026-12-17",
+      "b7995e2e": "2026-12-17",
+      "b22c9b59": "2026-12-17"
     },
     "n": 411,
     "at": "2026-12-17"
@@ -21288,10 +21308,12 @@
     "base": "00f59208 02948581 064c86f5 0afd934b 0b9c167c 0deca3a5 10cf4b0a 1420ba57 15c6799b 175a35a2 186a3701 1abed76d 22651e03 28ba9928 2ade1241 3054402c 339a6396 35564c66 3571c25d 3bf6dc33 3d8e91be 3f1b25f8 405edbda 41c5adaf 49618a1d 4a9190e7 4b57fe15 4d0e0b47 4d201500 4f6c61ef 50dfbff6 51f1c1b2 530d8109 5e17c3cd 609fee9e 61345e20 62917ffe 63f08fad 7183ca94 71847fcd 71cac196 72cc8a6b 75ac9144 78c1e8de 795d84b5 7f97e04f 8083610a 880ddd79 881c0230 88360bc6 8ac325bd 8ae1d856 8cdb5f0b 8ce24ab2 905a5c88 9410742c 949b02b2 98de7e9f 9b567643 9ce0754d 9ce14cb3 9d317d0d 9d7e81a6 a0800e26 a22e09e4 a300ac7d a64f34aa a657c433 a84b9c50 a96e2e8b aa8d08b5 aad6bfd9 ad46e741 ad6fc5a6 af8e42d6 b7b42a54 b8447576 babc8ce9 c145871e cb314e0f d12aad4a d1d72a26 d533ee34 d99e9fcc da75ee93 dc4ef86f dc6acb6e df6dae87 e11ef6f6 e27c7f6e e2e64c00 eb2fc14d ec461b74 f17a07e0 f2a8831a f7280779 f8ad0bfa",
     "new": {
       "21204bee": "2026-12-14",
-      "d4d015df": "2026-12-16"
+      "d4d015df": "2026-12-16",
+      "3942add4": "2026-12-17",
+      "8d4bd18b": "2026-12-17"
     },
-    "n": 97,
-    "at": "2026-12-16"
+    "n": 99,
+    "at": "2026-12-17"
   },
   "seen7::icims:careers-gtsx.icims.com": {
     "base": "009c7f84 08e7adda 0f5d02c2 247f5f4c 31360f92 360adb83 4caaaef5 6f22ace2 7596036b 9597d7e3 97f9e19a a85b3b2a b7cc2b81 c3737ed7 f2359d95 f5bf9079",
