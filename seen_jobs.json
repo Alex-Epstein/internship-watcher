@@ -19453,9 +19453,10 @@
       "56fa6192": "2026-12-09",
       "f8b3b3ff": "2026-12-16",
       "b7bcb663": "2026-12-16",
-      "1569aa62": "2026-12-17"
+      "1569aa62": "2026-12-17",
+      "a0aafc81": "2026-12-17"
     },
-    "n": 19,
+    "n": 20,
     "at": "2026-12-17"
   },
   "seen7::greenhouse:akunacapital": {
@@ -21219,7 +21220,9 @@
       "17d7df93": "2026-12-17",
       "1f20d039": "2026-12-17",
       "24156b32": "2026-12-17",
-      "e648ea92": "2026-12-17"
+      "e648ea92": "2026-12-17",
+      "3a893a48": "2026-12-17",
+      "b71a2a55": "2026-12-17"
     },
     "n": 407,
     "at": "2026-12-17"
@@ -22517,6 +22520,11 @@
   "alert::opp::sig-discovery-virtual-first-second-year-may-2027": {
     "title": "SIG Discovery Event: First + Second Year College Students (Virtual, May 2027)",
     "url": "https://careers.sig.com/jobs/11571?lang=en-us",
+    "emailed": "2026-12-17"
+  },
+  "alert::opp::balyasny-data-scientist-systematic-summer-intern": {
+    "title": "Balyasny: Data Scientist - Systematic (Summer Internship)",
+    "url": "https://bambusdev.my.site.com/s/details?jobReq=Data-Scientist---Systematic--Summer-Internship-_REQ8883",
     "emailed": "2026-12-17"
   }
 }
