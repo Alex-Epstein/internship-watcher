@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 07:45 UTC. 530 posting(s): 528 not pushed, 2 pushed. 453 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 08:45 UTC. 531 posting(s): 529 not pushed, 2 pushed. 454 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: Peak6.
 
-## Not pushed: judge these (528)
+## Not pushed: judge these (529)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -21,6 +21,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | OpenAI | [Manufacturing & Quality Engineer, PCBA](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-17 | Cohere | [Forward Deployed Engineer - Product Infra](https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8) | Canada |  | dropped: no-intern-word |
 | 2026-12-17 | Coinbase | [Staff Technical Program Manager](https://www.coinbase.com/careers/positions/8497265?gh_jid=8497265) | Remote - USA | Customer Experience / Customer Experience / 202626 / Customer Experience | dropped: no-intern-word |
+| 2026-12-17 | DoorDash | [DashMart Variable Schedule Team Member](https://job-boards.greenhouse.io/doordashusa/jobs/8497573) | Tempe, AZ | 112 Order Fulfillment / 2025-12-01 / 2025-12-01 / Marketplace / Corporate / Door | dropped: no-intern-word |
 | 2026-12-17 | DoorDash | [Representative, Marketplace Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8497491) | Tempe, AZ | 111 Support / 2026-12-17 / 2026-12-17 / Marketplace / Corporate / DoorDash, Inc. | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Manager, Technical Program Management](https://jobs.smartrecruiters.com/LinkedIn3/744000167540289) | Mountain View, CA, us |  | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167538399) | Shanghai, SH, cn |  | dropped: no-intern-word |
