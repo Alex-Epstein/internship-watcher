@@ -7301,6 +7301,22 @@
       "company": "Stevens Capital Management",
       "verified": true,
       "note": "2026-12-16 (scout): 12+ postings, the main board; carries its own copies of the two internships (refreshed 2026-12-04)."
+    },
+    {
+      "name": "Big Tech: Anthropic (Ode with Anthropic)",
+      "ats": "ashby",
+      "token": "odewithanthropic",
+      "company": "Ode with Anthropic",
+      "verified": true,
+      "note": "2026-12-17 scout: Anthropic's services venture, own Ashby board. 18 postings (Member of Technical Staff NY/SF, AI Transformation), no interns yet. Found in groundtruthtools/ats-jobs-mcp directory."
+    },
+    {
+      "name": "Big Tech: OpenAI (Deployment Company)",
+      "ats": "ashby",
+      "token": "openai-deployment-company",
+      "company": "OpenAI Deployment Company",
+      "verified": true,
+      "note": "2026-12-17 scout: OpenAI's deployment arm (DeployCo), own Ashby board. 35 postings (Forward Deployed Engineer US / NYC, Technical Deployment Lead), no interns yet. Found in groundtruthtools/ats-jobs-mcp directory."
     }
   ],
   "alerts": {
