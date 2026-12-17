@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 148 of 230 open roles. Rebuilt every sweep: 2026-12-17 00:10 UTC._
+_Quant / SWE / ML roles in target cities. 149 of 232 open roles. Rebuilt every sweep: 2026-12-17 05:59 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -66,6 +66,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 
 - [Amazon — Data Engineer Intern](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) — Seattle, WA
 - [Amazon — Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) — Seattle, WA
+- [Amazon — Data Scientist Intern](https://amazon.jobs/en/jobs/10631567/data-scientist) — Seattle, WA
 - [Amazon — Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, San Jose, CRI
 - [Amazon — Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, CA, San José Province, San José, Costa Rica
 - [Amazon — Software Development Engineer Intern - Robotics](https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027) — Seattle, WA, Nashville, TN, Austin, TX, North Reading, MA, Arlington County, Arlington, VA, Bellevue, WA, Westborough, MA

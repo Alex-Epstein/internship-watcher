@@ -16147,6 +16147,7 @@
       "workable:trexquant",
       "workable:universa",
       "workday:arrowstreetcapital.wd5.myworkdayjobs.com",
+      "workday:jainglobal.wd5.myworkdayjobs.com",
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
@@ -19328,8 +19329,7 @@
   "alertpw::https://gatewaynetwork.us/ambassadors": {
     "h": "4de28d549561d3ff",
     "sent": "2026-12-17",
-    "title": "Program: Gateway Network Founding Ambassadors (AI safety chapters)",
-    "emailed": "2026-12-17"
+    "title": "Program: Gateway Network Founding Ambassadors (AI safety chapters)"
   },
   "alertpw::https://www.cbai.ai/cambria": {
     "h": "98de2e8dc1de58aa",
@@ -20901,9 +20901,13 @@
       "b6d27c10": "2026-12-17",
       "1b3d05e1": "2026-12-17",
       "a42d7c5e": "2026-12-17",
-      "d2c6fc87": "2026-12-17"
+      "d2c6fc87": "2026-12-17",
+      "83a95dfd": "2026-12-17",
+      "e37866f7": "2026-12-17",
+      "dc1a77f2": "2026-12-17",
+      "ecfce4fa": "2026-12-17"
     },
-    "n": 3546,
+    "n": 3548,
     "at": "2026-12-17"
   },
   "seen7::greenhouse:figureai": {
@@ -22437,5 +22441,9 @@
     "url": "https://amazon.jobs/en/jobs/10631567/data-scientist",
     "seen": "2026-12-17",
     "held": "undated"
+  },
+  "https://amazon.jobs/en/jobs/10631567/data-scientist": {
+    "title": "Data Scientist Intern",
+    "url": "https://amazon.jobs/en/jobs/10631567/data-scientist"
   }
 }
