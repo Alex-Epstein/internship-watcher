@@ -2515,6 +2515,24 @@
       "eligibility": "Currently pursuing a Bachelor's in Statistics, Mathematics, Computer Science or related field, with at least one quarter/semester of school left after the internship. Master's preferred. Background check and citizenship / export-control verification.",
       "notes": "Judge 2026-12-16: TERM NOT STATED in the posting, and it is most likely Summer 2027 (posted December 2026; applications and offers run September-April). Confirm the term before applying; it only fits if a Fall 2027 or later start is offered. Bachelor's students are eligible. Rolling: open at least 5 days from 2026-12-16, then until filled. Work covers malware analysis, threat intelligence and detection code.",
       "pipeline": true
+    },
+    {
+      "id": "sig-discovery-virtual-first-second-year-may-2027",
+      "name": "SIG Discovery Event: First + Second Year College Students (Virtual, May 2027)",
+      "type": "firm-program",
+      "url": "https://careers.sig.com/jobs/11571?lang=en-us",
+      "apply_url": "https://careers.sig.com/jobs/11571?lang=en-us",
+      "event_date": null,
+      "deadline": null,
+      "location": "Online",
+      "format": "online",
+      "season": "spring",
+      "travel": "none (virtual)",
+      "prizes": "",
+      "perks": "Intro to quantitative trading at Susquehanna; a way to get on SIG's radar before internship applications",
+      "eligibility": "Open to first and second year college students and high school students of any grad year (posting title says 'High School + First Year' but the body includes second-years).",
+      "notes": "Scout find 2026-12-17: QuantVault early insight tracker, confirmed on SIG's careers API (req 11571, posted 2026-12-07). Sessions run December 2026 and May 2027; the December one is effectively past, so this is for the May 2027 session. No exact date or deadline posted. Low effort, online, possibly weak value since it is aimed at very early students.",
+      "pipeline": true
     }
   ]
 }
