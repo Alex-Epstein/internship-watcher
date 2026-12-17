@@ -14318,8 +14318,10 @@
       "ashby:cohere",
       "ashby:mistral.ai",
       "ashby:notion",
+      "ashby:odewithanthropic",
       "ashby:old-mission-capital",
       "ashby:openai",
+      "ashby:openai-deployment-company",
       "ashby:perplexity",
       "ashby:plaid",
       "ashby:ramp",
@@ -14411,7 +14413,7 @@
       "workable:huggingface",
       "workable:trexquant"
     ],
-    "at": "2026-12-13"
+    "at": "2026-12-17"
   },
   "alertpw::https://prosperity.imc.com/": {
     "h": "a8d747931790dede",
@@ -15811,9 +15813,11 @@
       "ashby:mistral.ai",
       "ashby:modal",
       "ashby:notion",
+      "ashby:odewithanthropic",
       "ashby:old-mission-capital",
       "ashby:onechronos",
       "ashby:openai",
+      "ashby:openai-deployment-company",
       "ashby:perplexity",
       "ashby:plaid",
       "ashby:polymarket",
@@ -19486,10 +19490,11 @@
       "8c8b1646": "2026-12-16",
       "77a2ab5e": "2026-12-16",
       "e8dbef0f": "2026-12-16",
-      "fda56c0f": "2026-12-16"
+      "fda56c0f": "2026-12-16",
+      "cd3cab6b": "2026-12-17"
     },
     "n": 139,
-    "at": "2026-12-16"
+    "at": "2026-12-17"
   },
   "seen7::greenhouse:wehrtyou": {
     "base": "007dc8c1 039bee01 0a946ed6 0ee0ca98 14156b96 143c42d9 16915d21 197e54a9 1c852b7a 1ce0617a 1deb7ffa 1e67357e 231310bc 23c93d12 2526cce2 2547b9fc 26262ab1 27fc4c9c 29f95f5f 305f41b8 3692b197 36c054c2 4239f91f 474f4e58 4896db69 497f3398 4d48055b 508af7e0 5202e21d 52af5a76 54098ef1 55f12701 61953348 6236ecb0 629f636c 66b4a4a5 6dcad4c8 70fffd70 76d066c7 7d653976 837c9eb5 83d6287e 8edfdd55 8f7656a0 9580c1af 9f2b0e9a 9fecdfc7 a1862b24 a1c879f4 a36c36ea a5708ee9 a69df4da a7fa7174 aa0c0591 ada2822d b697bd9c ba78fab6 bdc9ebf6 c1b39a9c c4d209e6 c75b1503 c995fc66 ce9c7700 d2bb018e d3888127 d767eed6 d8ffe7fd dae44090 dcaf8b1d dee7cefd e5de5e9f e659a000 eb2be77b ed32914f f331407f f47b0b31 f5c6e730 f97f86eb fa95e2ab fb55d68e fd6684f1",
@@ -21203,7 +21208,8 @@
       "81bb6281": "2026-12-16",
       "d19d4b55": "2026-12-17",
       "17d7df93": "2026-12-17",
-      "1f20d039": "2026-12-17"
+      "1f20d039": "2026-12-17",
+      "24156b32": "2026-12-17"
     },
     "n": 407,
     "at": "2026-12-17"
@@ -21306,7 +21312,8 @@
       "eaa5c464": "2026-12-17",
       "f8a4dcfb": "2026-12-17",
       "71926cdd": "2026-12-17",
-      "c01022d2": "2026-12-17"
+      "c01022d2": "2026-12-17",
+      "5ad66a4a": "2026-12-17"
     },
     "n": 228,
     "at": "2026-12-17"
@@ -21478,9 +21485,10 @@
       "b369986f": "2026-12-16",
       "3525f02c": "2026-12-16",
       "1b26bc0a": "2026-12-16",
-      "a29a9808": "2026-12-17"
+      "a29a9808": "2026-12-17",
+      "7963222a": "2026-12-17"
     },
-    "n": 509,
+    "n": 510,
     "at": "2026-12-17"
   },
   "seen7::workday:arrowstreetcapital.wd5.myworkdayjobs.com": {
@@ -22477,5 +22485,19 @@
   "https://amazon.jobs/en/jobs/10631567/data-scientist": {
     "title": "Data Scientist Intern",
     "url": "https://amazon.jobs/en/jobs/10631567/data-scientist"
+  },
+  "seen7::ashby:openai-deployment-company": {
+    "base": "1550c670 1b89043f 1da19f99 35d3a57c 441ce0a2 4b6ba169 4f83adb2 5724c87e 6fbd22e2 7579e6dc 76910ed7 7b0cab2b 7d78fcd6 8eba30d1 98578cfa 986c85b9 9990e8ab a93f07d2 a96dfa6c ac562d21 b2cde95d bb92df36 c991fcd6 cc9e50a2 d98384ff d9bce444 e830f96b e90a249f eb5e8e92 ec53363d ecdfa54f ef025de9 f246b590 f2b0eef6",
+    "new": {
+      "6558ecf4": "2026-12-16"
+    },
+    "n": 35,
+    "at": "2026-12-17"
+  },
+  "seen7::ashby:odewithanthropic": {
+    "base": "03f14445 09a3f8bb 0b24dfc1 1d7e1ff9 304eea6c 4b7d0c5a 5cc7da9f 7b82e4e5 82b0ee51 885223b2 90e07391 95f25a58 99d5ff96 9c1fa2b4 bd6f57e4 dcc2f876 e40b5d1c ff1b68a2",
+    "new": {},
+    "n": 18,
+    "at": "2026-12-17"
   }
 }

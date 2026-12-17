@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-17 10:46 UTC. 538 posting(s): 536 not pushed, 2 pushed. 455 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-17 11:46 UTC. 540 posting(s): 538 not pushed, 2 pushed. 456 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Peak6.
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Belvedere Trading, Quant: Peak6.
 
-## Not pushed: judge these (536)
+## Not pushed: judge these (538)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -14,10 +14,12 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | IMC | [Index Options Volatility Trader](https://job-boards.eu.greenhouse.io/imc/jobs/4868794101) | Sydney, Australia | Screen & Quant Trading (Group) / Experienced / Trading / au | dropped: no-intern-word |
 | 2026-12-17 | IMC | [Private Event 2027 - Application by Invite Only](https://job-boards.eu.greenhouse.io/imc/jobs/5042007101) | Australia | Recruiting | dropped: no-intern-word |
 | 2026-12-17 | Jump Trading | [C++ Software Engineer / Core Development](https://www.jumptrading.com/hr/job?gh_jid=8497519) | Singapore, Hong Kong | Core Development / Full-time - Experienced | dropped: no-intern-word |
+| 2026-12-17 | Optiver | [Software Engineer - Agentic SDLC](https://www.optiver.com/join-us/jobs/8875482002/?gh_jid=8875482002) | New York, New York | Software / Experienced / Experienced / {name: Patrick Cooney, email: patrickcoon | dropped: no-intern-word |
 | 2026-12-17 | SIG | [Data Reliability Engineer](https://careers.sig.com/jobs/9922?lang=en-us) | Dublin, Ireland | Technology / Technology / Experienced Professionals / Immediate Start | dropped: no-intern-word |
 | 2026-12-17 | Point72 / Cubist | [Engineer II](https://boards.greenhouse.io/point72/jobs/8985352002?gh_jid=8985352002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-17 | Point72 / Cubist | [User Access Certification Analyst](https://boards.greenhouse.io/point72/jobs/8985354002?gh_jid=8985354002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-17 | Amazon | [2027 Software Dev Engineer Intern - Cairo, Egypt](https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt) | Cairo, EGY |  | dropped: non-US |
+| 2026-12-17 | Amazon | [Operations & Logistics Internship FCO2-Colleferro](https://www.amazon.jobs/en/jobs/10589682/operations-logistics-internship-fco2-colleferro) | Colleferro, Latium, ITA |  | dropped: no-domain-match |
 | 2026-12-17 | Anthropic | [Geopolitics Analyst, Policy](https://job-boards.greenhouse.io/anthropic/jobs/5477723008) | Washington, DC | Public Policy / On-Site | dropped: no-intern-word |
 | 2026-12-17 | Anthropic | [SOX and Internal Audit, Corporate Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5513054008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Manufacturing & Quality Engineer, PCBA](https://jobs.ashbyhq.com/openai/508164ae-7c60-4aec-bcc8-fca4db95c840) | San Francisco |  | dropped: no-intern-word |
@@ -27,6 +29,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | DoorDash | [Representative, Marketplace Quality](https://job-boards.greenhouse.io/doordashusa/jobs/8497491) | Tempe, AZ | 111 Support / 2026-12-17 / 2026-12-17 / Marketplace / Corporate / DoorDash, Inc. | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Manager, Technical Program Management](https://jobs.smartrecruiters.com/LinkedIn3/744000167540289) | Mountain View, CA, us |  | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167538399) | Shanghai, SH, cn |  | dropped: no-intern-word |
+| 2026-12-17 | LinkedIn | [Sales Operations Associate, LinkedIn Sales Solutions (Global Accounts)](https://jobs.smartrecruiters.com/LinkedIn3/744000167644069) | London, gb |  | dropped: no-intern-word |
 | 2026-12-17 | LinkedIn | [Senior Program Manager – Vendor Enablement & Operations](https://jobs.smartrecruiters.com/LinkedIn3/744000167627579) | Dublin, D, ie |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [AI Scientist, RSI](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d) | Paris |  | dropped: no-intern-word |
 | 2026-12-17 | Mistral | [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/cf419ddf-d782-4d1b-94a4-d38c51ff7aa0) | Paris |  | dropped: no-intern-word |
@@ -202,7 +205,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Figure AI | [Test Automation Intern (Summer 2027)](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | San Jose, CA | Platform Software | dropped: no-domain-match |
 | 2026-12-16 | Instacart | [Data Science PhD Intern](https://instacart.careers/job/?gh_jid=8488275) | United States - Remote | Data Science / Intern / Non-Exempt / Full time | dropped: excluded:phd |
 | 2026-12-16 | LinkedIn | [Data Center Asset Management & Logistics Engineer (Hillsboro, OR)](https://jobs.smartrecruiters.com/LinkedIn3/744000167321087) | Hillsboro, OR, us |  | dropped: no-intern-word |
-| 2026-12-16 | LinkedIn | [Sales Operations Associate, LinkedIn Sales Solutions (Global Accounts)](https://jobs.smartrecruiters.com/LinkedIn3/744000167391989) | London, gb |  | dropped: no-intern-word |
 | 2026-12-16 | LinkedIn | [Software Engineer- Full stack (MSFT)](https://jobs.smartrecruiters.com/LinkedIn3/744000167366988) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-16 | Lyft | [Data Scientist, Algorithms - Integrity & Identity](https://app.careerpuck.com/job-board/lyft/job/8986952002?gh_jid=8986952002) | San Francisco, CA | PII Data / Data Science | dropped: no-intern-word |
 | 2026-12-16 | Roblox | [Software Engineer, Subscriptions](https://careers.roblox.com/jobs/8431246?gh_jid=8431246) | San Mateo, CA, United States | Software Engineering / Software Engineer / Salaried Employee / Full Time / Econo | dropped: no-intern-word |
