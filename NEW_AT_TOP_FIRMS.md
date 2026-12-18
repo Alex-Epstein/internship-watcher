@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 12:57 UTC. 589 posting(s): 589 not pushed, 0 pushed. 502 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 13:57 UTC. 595 posting(s): 595 not pushed, 0 pushed. 504 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: Belvedere Trading, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (589)
+## Not pushed: judge these (595)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -17,15 +17,21 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Qube | [Python Developer - AI](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992438002) | Wroclaw | Technology-Core / Professional / Technology / Experienced Candidates / Wrocław | dropped: no-intern-word |
 | 2026-12-18 | Virtu | [Recruiter - APAC](https://job-boards.greenhouse.io/virtu/jobs/8990267002) | Singapore | Human Resources | dropped: no-intern-word |
 | 2026-12-18 | Amazon | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) | Zurich, Zurich, CHE |  | dropped: non-US |
+| 2026-12-18 | Amazon | [Hardware Development Intern - Testing, RIVR](https://www.amazon.jobs/en/jobs/10633251/hardware-development-intern-testing-rivr) | Zurich, Zurich, CHE |  | dropped: non-cs-domain:hardware |
 | 2026-12-18 | Amazon | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | Taipei City, TWN |  | dropped: non-US |
 | 2026-12-18 | Anthropic | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Remote-Friendly (Travel Required), United States | Security / Remote | dropped: no-intern-word |
 | 2026-12-18 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
+| 2026-12-18 | OpenAI | [Analog Design Engineer, AI for Chip Design](https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-18 | OpenAI | [Business Recruiter](https://jobs.ashbyhq.com/openai/5ba77799-2f8d-40d5-b873-ee97f2d48311) | Seoul, South Korea |  | dropped: no-intern-word |
+| 2026-12-18 | OpenAI | [Technical Program Manager, AI for Chip Design](https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec) | San Francisco |  | dropped: no-intern-word |
+| 2026-12-18 | OpenAI | [Technical Program Manager, AI Infrastructure & Software Optimization](https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-18 | OpenAI | [Value Engineer, APAC](https://jobs.ashbyhq.com/openai/54d62cf0-405f-4436-9400-dccf783a8673) | Singapore |  | dropped: no-intern-word |
 | 2026-12-18 | OpenAI | [Workday Integrations Engineer](https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
+| 2026-12-18 | Da Vinci | [Equity Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5084382101) | Miami, Florida, United States | Trading | dropped: no-intern-word |
+| 2026-12-18 | Da Vinci | [Equity Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4079543101) | Amsterdam, North Holland, Netherlands | Trading | dropped: no-intern-word |
 | 2026-12-18 | Databricks | [Forward Deployed Program Lead](https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002) | New York City, New York; San Francisco, California | Field Engineering - Other / Databricks, Inc. / Operations | dropped: no-intern-word |
 | 2026-12-18 | LinkedIn | [Project/Program Manager GTM Vendor Solutions](https://jobs.smartrecruiters.com/LinkedIn3/744000167804959) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-18 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167804919) | Bengaluru, KA, in |  | dropped: no-intern-word |
@@ -309,7 +315,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Cohere | [Software Engineer, Product Infrastructure — Performance and Scalability](https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91) | Canada |  | dropped: no-intern-word |
 | 2026-12-16 | Coinbase | [Derivative Sales Associate](https://www.coinbase.com/careers/positions/7676009?gh_jid=7676009) | Remote - USA | Institutional Sales, Trading, and Prime Services / Institutional / 207146 / Inst | dropped: no-intern-word |
 | 2026-12-16 | Coinbase | [Software Engineer (Prime Spot)](https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028) | Remote - USA | Engineering - Backend / Institutional / 203302 / Engineering / 0.0 / 0.0 | dropped: no-intern-word |
-| 2026-12-16 | Da Vinci | [Bus Dev Associate](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4294525101) | Amsterdam, North Holland, Netherlands | Business Development | dropped: no-intern-word |
+| 2026-12-16 | Da Vinci | [Business Development Associate](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4294525101) | Amsterdam, North Holland, Netherlands | Business Development | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Forward Deployed Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002) | Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Bosto | Engineering - Pipeline / Databricks, Inc. / Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988324002) | Amsterdam, Netherlands | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
 | 2026-12-16 | Databricks | [Solutions Architect, CustomerLake](https://databricks.com/company/careers/open-positions/job?gh_jid=8988327002) | Berlin, Germany; Munich, Germany | Field Engineering - Unassigned and Exec / Databricks SARL / Field Engineering | dropped: no-intern-word |
