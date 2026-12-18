@@ -7317,6 +7317,22 @@
       "company": "OpenAI Deployment Company",
       "verified": true,
       "note": "2026-12-17 scout: OpenAI's deployment arm (DeployCo), own Ashby board. 35 postings (Forward Deployed Engineer US / NYC, Technical Deployment Lead), no interns yet. Found in groundtruthtools/ats-jobs-mcp directory."
+    },
+    {
+      "name": "Big Tech: Mercor",
+      "ats": "ashby",
+      "token": "mercor",
+      "company": "Mercor",
+      "verified": true,
+      "note": "2026-12-18 scout: 95 postings incl. Software Engineer Intern, Data Science Intern, Research Engineer Intern (two). SWE Tier List rank 54 (A, AI, SF). Not on BIG_TECH, so it lists nothing until promoted."
+    },
+    {
+      "name": "Big Tech: Datadog",
+      "ats": "greenhouse",
+      "token": "datadog",
+      "company": "Datadog",
+      "verified": true,
+      "note": "2026-12-18 scout: 401 postings, incl. Applied Science Intern; big NYC SWE intern program (2027 SWE intern posting not live today). SWE Tier List rank 57 (A, NYC). Not on BIG_TECH, so it lists nothing until promoted."
     }
   ],
   "alerts": {
