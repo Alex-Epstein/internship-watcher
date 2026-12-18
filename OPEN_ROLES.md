@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-18 18:59 UTC. 153 role(s): 12 with a target term, 0 off-cycle with no year, 141 with no year posted. 44 program(s)._
+_Last changed: 2026-12-18 19:59 UTC. 150 role(s): 12 with a target term, 0 off-cycle with no year, 138 with no year posted. 44 program(s)._
 
 ## Roles with a target term (12)
 
@@ -73,7 +73,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 9d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (141)
+## No year posted (138)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -123,13 +123,11 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Amazon | [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | - | San Jose, San Jose, CRI | by 2026-12-08 (open 10d+) |
 | Meta | [ASIC EDA Infrastructure Engineer Intern](https://www.metacareers.com/jobs/1883872846321140) | - | Sunnyvale, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Optical Engineering AI and Data Analytics Intern](https://www.metacareers.com/jobs/1851348099357899) | - | Sunnyvale, CA | by 2026-12-07 (open 11d+) |
-| Meta | [Production Systems Engineer Intern](https://www.metacareers.com/jobs/4536253699919879) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Intern - Neural Network Training and Hardware-Software Co-Design](https://www.metacareers.com/jobs/1560905132724186) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) | - | Redmond, WA | 2026-12-15 (open 3d) |
 | Meta | [Research Scientist Intern](https://www.metacareers.com/jobs/1510576574212840) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - 3D World Modeling - Robotics and Generative AI](https://www.metacareers.com/jobs/1839680137188723) | - | Burlingame, CA, Redmond, WA, Sunnyvale, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Ads Recommendations](https://www.metacareers.com/jobs/1691709792593561) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
-| Meta | [Research Scientist Intern - Agentic Robot Policy](https://www.metacareers.com/jobs/2145755106044175) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - AI & Compute Foundation](https://www.metacareers.com/jobs/1866761794487684) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - AI & System Co-Design](https://www.metacareers.com/jobs/1062032900196411) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - AI Agents and Machine Learning](https://www.metacareers.com/jobs/1826604892017856) | - | Menlo Park, CA, Sunnyvale, CA | by 2026-12-07 (open 11d+) |
@@ -154,7 +152,6 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - Meta Recommendation Systems - Core ML](https://www.metacareers.com/jobs/1023154190171838) | - | Seattle, WA, Menlo Park, CA, Bellevue, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Monetization Ranking & AI Foundations](https://www.metacareers.com/jobs/1920724172670221) | - | Menlo Park, CA, Sunnyvale, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Multimodal Behavioral AI](https://www.metacareers.com/jobs/1428978125312655) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
-| Meta | [Research Scientist Intern - Multimodal Behavioral Modeling - Hearing Science](https://www.metacareers.com/jobs/1141752241867684) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Multimodal Generative AI and Robotics](https://www.metacareers.com/jobs/1139865145249047) | - | Redmond, WA, Sunnyvale, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Neural Representations Compression](https://www.metacareers.com/jobs/2368433610564528) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - On-Device AI Model Optimization](https://www.metacareers.com/jobs/4455569504707135) | - | Burlingame, CA, Menlo Park, CA | by 2026-12-07 (open 11d+) |
