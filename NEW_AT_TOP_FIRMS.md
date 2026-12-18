@@ -2,7 +2,7 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 07:55 UTC. 579 posting(s): 579 not pushed, 0 pushed. 486 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 08:54 UTC. 579 posting(s): 579 not pushed, 0 pushed. 491 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
@@ -15,7 +15,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
 | 2026-12-18 | OpenAI | [Business Recruiter](https://jobs.ashbyhq.com/openai/5ba77799-2f8d-40d5-b873-ee97f2d48311) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-18 | OpenAI | [Workday Integrations Engineer](https://jobs.ashbyhq.com/openai/e7562d50-063b-498e-a834-a8ff067e3b3e) | San Francisco |  | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Marketing Program Manager Lead, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | LinkedIn | [Project/Program Manager GTM Vendor Solutions](https://jobs.smartrecruiters.com/LinkedIn3/744000167804959) | Bengaluru, KA, in |  | dropped: no-intern-word |
