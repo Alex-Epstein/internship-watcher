@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 15:59 UTC. 608 posting(s): 608 not pushed, 0 pushed. 517 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 16:21 UTC. 609 posting(s): 609 not pushed, 0 pushed. 517 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (608)
+## Not pushed: judge these (609)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -51,6 +51,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Plaid | [Data Engineer](https://jobs.ashbyhq.com/plaid/fe58a130-5893-48fe-9557-663e0753f6a7) | San Francisco HQ |  | dropped: no-intern-word |
 | 2026-12-18 | Roblox | [(2027) Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States | Early Career Internships / Summer 2027 Analytics Data Product Intern / Intern / | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-18 | Roblox | [Quality Analyst](https://careers.roblox.com/jobs/8443993?gh_jid=8443993) | Gurugram, Haryana, India | Safety Operations (Non-Tech) / Quality Analyst / Salaried Employee / Full Time / | dropped: no-intern-word |
+| 2026-12-18 | Snap | [](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Head-of-Public-Policy--Nordics_R0047212) |  |  | dropped: no-intern-word |
 | 2026-12-18 | Snap | [Principal Technical Program Manager](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/San-Diego-California/Principal-Technical-Program-Manager_R0047819-1) | 4 Locations |  | dropped: no-intern-word |
 | 2026-12-18 | SpaceX | [AI Tutor, Icelandic - Temporary](https://boards.greenhouse.io/spacex/jobs/8968040002?gh_jid=8968040002) | Remote, United States | Temporary / Human Data - Tutors / SpaceXSI | dropped: no-intern-word |
 | 2026-12-18 | SpaceX | [AI Tutor, Irish - Temporary](https://boards.greenhouse.io/spacex/jobs/8946177002?gh_jid=8946177002) | Remote, United States | Temporary / Human Data - Tutors / SpaceXSI | dropped: no-intern-word |

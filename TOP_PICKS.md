@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 148 of 234 open roles. Rebuilt every sweep: 2026-12-18 09:44 UTC._
+_Quant / SWE / ML roles in target cities. 144 of 231 open roles. Rebuilt every sweep: 2026-12-18 16:20 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -10,7 +10,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Virtu — Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) 🇺🇸 — New York
 - [Pinterest — UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) — Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US
 - [Squarepoint — Intern Quant Researcher](https://job-boards.greenhouse.io/squarepointcapital/jobs/243853) — New York, NY
-- [Squarepoint — Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) — London, Paris, New York, Singapore, Hong Kong
 - [Citadel — Trading Fundamental Analyst – Intern (US)](https://www.citadelsecurities.com/careers/details/trading-fundamental-analyst-intern-us/) ⚡elite — New York, NY
 - [Hudson River Trading — Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) ⚡elite — London, UK, NYC, Singapore
 - [Jane Street — Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) ⚡elite — NYC
@@ -66,7 +65,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 
 - [Amazon — Data Engineer Intern](https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us) — Seattle, WA
 - [Amazon — Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) — Seattle, WA
-- [Amazon — Data Scientist Intern](https://amazon.jobs/en/jobs/10631567/data-scientist) — Seattle, WA
 - [Amazon — Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, San Jose, CRI
 - [Amazon — Software Developer Engineer Intern](https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) — San Jose, CA, San José Province, San José, Costa Rica
 - [Amazon — Software Development Engineer Intern - Robotics](https://amazon.jobs/en/jobs/10529525/software-development-engineer-intern-robotics-2027) — Seattle, WA, Nashville, TN, Austin, TX, North Reading, MA, Arlington County, Arlington, VA, Bellevue, WA, Westborough, MA
@@ -83,7 +81,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Battery Algorithms Engineering Intern](https://www.metacareers.com/jobs/1161973130109332/) — Sunnyvale, CA; Redmond, WA
 - [Meta — Optical Engineering AI and Data Analytics Intern](https://www.metacareers.com/jobs/1851348099357899) — Sunnyvale, CA
 - [Meta — Production Systems Engineer Intern](https://www.metacareers.com/jobs/4536253699919879) — Menlo Park, CA
-- [Meta — Production Systems Engineering Intern](https://www.metacareers.com/jobs/4536253699919879/) — Menlo Park, CA
 - [Meta — Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414) — Redmond, WA
 - [Meta — Research Scientist Intern](https://www.metacareers.com/jobs/1510576574212840) — Menlo Park, CA
 - [Meta — Research Scientist Intern - 3D World Modeling - Robotics and Generative AI](https://www.metacareers.com/jobs/1839680137188723) — Burlingame, CA, Redmond, WA, Sunnyvale, CA
@@ -105,7 +102,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1126899676481179) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Egocentric Vision-Language Models](https://www.metacareers.com/jobs/2067000203934229) — Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Feed Recommendations](https://www.metacareers.com/jobs/29044546168568671) — Bellevue, WA
-- [Meta — Research Scientist Intern - Foundation Model Optimization](https://www.metacareers.com/jobs/997597222780035) — Burlingame, CA, Menlo Park, CA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - GenAI Safety](https://www.metacareers.com/jobs/993713283787464) — SF, Menlo Park, CA
 - [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2572072169967580) — Cambridge, MA, Burlingame, CA, Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA

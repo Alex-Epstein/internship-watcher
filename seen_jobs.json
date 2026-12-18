@@ -15810,6 +15810,7 @@
       "ashby:keyrock",
       "ashby:kleinerperkinsfellows",
       "ashby:kraken.com",
+      "ashby:mercor",
       "ashby:mistral.ai",
       "ashby:modal",
       "ashby:notion",
@@ -15883,6 +15884,7 @@
       "greenhouse:ctccampusboard",
       "greenhouse:databento",
       "greenhouse:databricks",
+      "greenhouse:datadog",
       "greenhouse:davinciderivatives",
       "greenhouse:doordashusa",
       "greenhouse:drivewealth",
@@ -16155,7 +16157,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-17"
+    "at": "2026-12-18"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -21529,7 +21531,8 @@
       "029a0706": "2026-12-17",
       "8a1d7d99": "2026-12-17",
       "22a4e6c1": "2026-12-18",
-      "93db8b4f": "2026-12-18"
+      "93db8b4f": "2026-12-18",
+      "60fbfa9f": "2026-12-18"
     },
     "n": 100,
     "at": "2026-12-18"
@@ -22626,5 +22629,9 @@
     "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux",
     "seen": "2026-12-18",
     "held": "undated"
+  },
+  "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux": {
+    "title": "Software Dev Engineer Internship, Amazon Linux",
+    "url": "https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux"
   }
 }
