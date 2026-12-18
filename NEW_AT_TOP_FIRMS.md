@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 10:57 UTC. 585 posting(s): 585 not pushed, 0 pushed. 496 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 11:57 UTC. 587 posting(s): 587 not pushed, 0 pushed. 498 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (585)
+## Not pushed: judge these (587)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -14,7 +14,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Optiver | [Graduate ASIC Physical Design Engineer](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) | Amsterdam, North Holland, Netherlands; London, England, Unit | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
 | 2026-12-18 | Optiver | [Physical Design Engineer](https://www.optiver.com/join-us/jobs/8732435002/?gh_jid=8732435002) | Amsterdam, North Holland, Netherlands; London, England, Unit | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
 | 2026-12-18 | Flow Traders | [Deputy Corporate Secretary](https://job-boards.greenhouse.io/flowtraders/jobs/8497998) | Amsterdam | Legal / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.europe@flowtrad | dropped: no-intern-word |
+| 2026-12-18 | Qube | [Python Developer - AI](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992438002) | Wroclaw | Technology-Core / Professional / Technology / Experienced Candidates / Wrocław | dropped: no-intern-word |
 | 2026-12-18 | Virtu | [Recruiter - APAC](https://job-boards.greenhouse.io/virtu/jobs/8990267002) | Singapore | Human Resources | dropped: no-intern-word |
+| 2026-12-18 | Amazon | [2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10633146/2027-applied-scientist-internship-frontier-ai-robotics-amazon-university-talent-acquisition) | Zurich, Zurich, CHE |  | dropped: non-US |
 | 2026-12-18 | Amazon | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | Taipei City, TWN |  | dropped: non-US |
 | 2026-12-18 | Anthropic | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Remote-Friendly (Travel Required), United States | Security / Remote | dropped: no-intern-word |
 | 2026-12-18 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
