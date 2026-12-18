@@ -13642,8 +13642,7 @@
   "alertpw::https://ml.gatech.edu/events": {
     "h": "41afb90f6b172221",
     "sent": "2026-12-18",
-    "title": "Event: ML@GT events",
-    "emailed": "2026-12-18"
+    "title": "Event: ML@GT events"
   },
   "alertpw::https://math.gatech.edu/seminars-colloquia": {
     "h": "27228f52e14e0a16",
