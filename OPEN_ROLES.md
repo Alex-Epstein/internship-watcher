@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-18 02:52 UTC. 157 role(s): 12 with a target term, 0 off-cycle with no year, 145 with no year posted. 44 program(s)._
+_Last changed: 2026-12-18 07:54 UTC. 156 role(s): 12 with a target term, 0 off-cycle with no year, 144 with no year posted. 44 program(s)._
 
 ## Roles with a target term (12)
 
@@ -73,7 +73,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 9d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (145)
+## No year posted (144)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -166,7 +166,6 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - Physical Foundational Model](https://www.metacareers.com/jobs/2220426085498247) | - | Redmond, WA | 2026-12-15 (open 3d) |
 | Meta | [Research Scientist Intern - Physics-Grounded Multimodal Robot Learning](https://www.metacareers.com/jobs/994911809842621) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Robotic Control Policy](https://www.metacareers.com/jobs/1872420890835857) | - | Redmond, WA | by 2026-12-07 (open 11d+) |
-| Meta | [Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/2586686598441521) | - | Redmond, WA · Burlingame, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Robotics Foundation Models - Agentic RL](https://www.metacareers.com/jobs/1414987577372371) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Search](https://www.metacareers.com/jobs/2171476533578976) | - | Menlo Park, CA | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Smart Glasses in Wearables AI](https://www.metacareers.com/jobs/1584033410435097) | - | Burlingame, CA, Menlo Park, CA | by 2026-12-07 (open 11d+) |
@@ -212,6 +211,7 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Apple | [Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships) | - | United States | by 2026-12-07 (open 11d+) |
 | Apple | [Software Undergrad Engineering Internships](https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships) | - | United States | by 2026-12-07 (open 11d+) |
 | Meta | [Research Scientist Intern - Generative AI & 3D Generation](https://www.metacareers.com/jobs/1406087328180524) | - | Burlingame, CA | by 2026-12-07 (open 11d+) |
+| Meta | [Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/1471718241508516) | - | Burlingame, CA | by 2026-12-07 (open 11d+) |
 | Uber | [Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922) | - | Seattle, WA, SF, Sunnyvale, CA | by 2026-12-07 (open 11d+) |
 | Databricks | [Data Science Intern](https://boards.greenhouse.io/embed/job_app?token=6866538002) | - | SF, Mountain View, CA | by 2026-12-08 (open 10d+) |
 | Scale AI | [Safety Research Scholar Intern](https://job-boards.greenhouse.io/scaleai/jobs/4744402005) | - | Remote in USA | by 2026-12-08 (open 10d+) |
