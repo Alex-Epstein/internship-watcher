@@ -2,7 +2,7 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 09:57 UTC. 585 posting(s): 585 not pushed, 0 pushed. 493 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 10:57 UTC. 585 posting(s): 585 not pushed, 0 pushed. 496 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
@@ -14,6 +14,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Optiver | [Graduate ASIC Physical Design Engineer](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) | Amsterdam, North Holland, Netherlands; London, England, Unit | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
 | 2026-12-18 | Optiver | [Physical Design Engineer](https://www.optiver.com/join-us/jobs/8732435002/?gh_jid=8732435002) | Amsterdam, North Holland, Netherlands; London, England, Unit | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
 | 2026-12-18 | Flow Traders | [Deputy Corporate Secretary](https://job-boards.greenhouse.io/flowtraders/jobs/8497998) | Amsterdam | Legal / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.europe@flowtrad | dropped: no-intern-word |
+| 2026-12-18 | Virtu | [Recruiter - APAC](https://job-boards.greenhouse.io/virtu/jobs/8990267002) | Singapore | Human Resources | dropped: no-intern-word |
 | 2026-12-18 | Amazon | [Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) | Taipei City, TWN |  | dropped: non-US |
 | 2026-12-18 | Anthropic | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Remote-Friendly (Travel Required), United States | Security / Remote | dropped: no-intern-word |
 | 2026-12-18 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
@@ -552,7 +553,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Mistral | [AI Scientist - AI4Science (Quantum Physics)](https://jobs.ashbyhq.com/mistral.ai/e9d8c642-2348-43e3-885e-1d2a765574d5) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [AI Scientist, Robotics](https://jobs.ashbyhq.com/mistral.ai/56d369cc-5576-4d6c-8c4c-24e5b4756430) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [Applied Scientist (Internship)](https://jobs.ashbyhq.com/mistral.ai/5aad1970-d552-4de6-a677-4ecee946508e) | San Francisco |  | passed the role gates, not pushed (JD check pending or undated) |
-| 2026-12-14 | Mistral | [Software Engineer, Backend](https://jobs.ashbyhq.com/mistral.ai/48d594e1-f953-44c5-a2ea-2ce20b9b04e4) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Mistral | [Technical Program Manager, Human Data Annotation](https://jobs.ashbyhq.com/mistral.ai/96bb130b-996c-4ebf-8047-a90b31dc5de1) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Perplexity | [Program Manager, Onboarding & Learning](https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-14 | Pinterest | [CAO Transformation Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8444348) | Chicago, IL, US; Remote, US | Accounting / Regular / Individual Contributor / Finance | dropped: no-intern-word |
