@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-18 19:59 UTC. 632 posting(s): 632 not pushed, 0 pushed. 552 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-18 20:01 UTC. 632 posting(s): 632 not pushed, 0 pushed. 483 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, Big Tech: SpaceX, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (632)
 
@@ -41,8 +41,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Stripe | [Specialist Solutions Architect, Payments (OCS)](https://stripe.com/jobs/search?gh_jid=8465988) | USA | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | Da Vinci | [Equity Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5084382101) | Miami, Florida, United States | Trading | dropped: no-intern-word |
@@ -519,8 +519,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Propulsion Engineer (Raptor Flight)](https://boards.greenhouse.io/spacex/jobs/8986245002?gh_jid=8986245002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Propulsion Technician (Raptor Printer Automation & Controls) - Level 4/5](https://boards.greenhouse.io/spacex/jobs/8986091002?gh_jid=8986091002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Recruiter, Go-To-Market (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8987452002?gh_jid=8987452002) | Hawthorne, CA | Regular / Corporate - Human Resources / SpaceXSI | dropped: no-intern-word |
-| 2026-12-15 | SpaceX | [Shipping Specialist](https://boards.greenhouse.io/spacex/jobs/8805433002?gh_jid=8805433002) | Cape Canaveral, FL | Regular / Supply Chain & Logistics - Materials Management & Warehouse / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Shipping Specialist - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8871597002?gh_jid=8871597002) | Cape Canaveral, FL | Regular / Supply Chain & Logistics - Materials Management & Warehouse / Starship | dropped: no-intern-word |
+| 2026-12-15 | SpaceX | [Shipping Specialist](https://boards.greenhouse.io/spacex/jobs/8805433002?gh_jid=8805433002) | Cape Canaveral, FL | Regular / Supply Chain & Logistics - Materials Management & Warehouse / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Software Engineer, Ground Network Systems (Starlink)](https://boards.greenhouse.io/spacex/jobs/8985662002?gh_jid=8985662002) | Redmond, WA | Regular / Engineering - Software & Analytics / Starlink | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Superintendent, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987175002?gh_jid=8987175002) | Starbase, TX | Regular / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Supervisor, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987242002?gh_jid=8987242002) | Starbase, TX | Regular / Operations - Construction / Starship | dropped: no-intern-word |
@@ -539,8 +539,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Two Sigma | [GPU Platform Engineer](https://careers.twosigma.com/careers/JobDetail/New-York-United-States-GPU-Platform-Engineer/14453) | United States - NY New York |  | dropped: no-intern-word |
 | 2026-12-14 | DRW | [Discover DRW - London](https://job-boards.greenhouse.io/drweng/jobs/8485009) | London | Campus / Temporary (Fixed Term) / April 2027 / Campus | dropped: no-intern-word |
 | 2026-12-14 | DRW | [Discover DRW Technology](https://job-boards.greenhouse.io/drweng/jobs/8470759) | Chicago | Campus / Intern / April 2027 / Campus | dropped: no-intern-word |
-| 2026-12-14 | DRW | [Discover DRW Trading](https://job-boards.greenhouse.io/drweng/jobs/8474234) | Singapore | Campus / Intern / March 2027 / Campus | dropped: no-intern-word |
 | 2026-12-14 | DRW | [Discover DRW Trading](https://job-boards.greenhouse.io/drweng/jobs/8470757) | Chicago | Campus / Intern / March 2027 / Campus | dropped: no-intern-word |
+| 2026-12-14 | DRW | [Discover DRW Trading](https://job-boards.greenhouse.io/drweng/jobs/8474234) | Singapore | Campus / Intern / March 2027 / Campus | dropped: no-intern-word |
 | 2026-12-14 | DRW | [Software Engineer - Unified Platform - Business Experience](https://job-boards.greenhouse.io/drweng/jobs/8207357) | London | UP - Business Experience / Regular / Immediate / Technology | dropped: no-intern-word |
 | 2026-12-14 | Flow Traders | [HR Team Assistant](https://job-boards.greenhouse.io/flowtraders/jobs/8476331) | Amsterdam | HR & Recruitment / Flow Traders Recruitment Team +31 (0)20 799 6799 careers.euro | dropped: no-intern-word |
 | 2026-12-14 | Maven Securities | [Campus Recruitment Lead, Chicago](https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8442270) | Chicago | People / Networker (3 days) | dropped: no-intern-word |
