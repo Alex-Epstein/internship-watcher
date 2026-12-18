@@ -17007,7 +17007,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-17"
+    "at": "2026-12-18"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18185,7 +18185,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-17"
+    "at": "2026-12-18"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -19633,7 +19633,9 @@
       "ff18e621": "2026-12-18",
       "37e4389c": "2026-12-18",
       "73e383b8": "2026-12-18",
-      "84b39c26": "2026-12-18"
+      "84b39c26": "2026-12-18",
+      "3b620bb5": "2026-12-18",
+      "1e6857d6": "2026-12-18"
     },
     "n": 909,
     "at": "2026-12-18"
@@ -20457,7 +20459,8 @@
       "8ce140c9": "2026-12-17",
       "41739f65": "2026-12-17",
       "db65aa65": "2026-12-17",
-      "28cf7c9c": "2026-12-17"
+      "28cf7c9c": "2026-12-17",
+      "ed73fbfb": "2026-12-18"
     },
     "n": 184,
     "at": "2026-12-18"
@@ -20893,7 +20896,9 @@
       "23c676b5": "2026-12-18",
       "3add95e4": "2026-12-18",
       "5f0ee35c": "2026-12-18",
-      "3e73536b": "2026-12-18"
+      "3e73536b": "2026-12-18",
+      "bc91450e": "2026-12-18",
+      "3a2671c3": "2026-12-18"
     },
     "n": 3578,
     "at": "2026-12-18"
@@ -22508,5 +22513,9 @@
     "url": "https://www.metacareers.com/jobs/1559676779328422",
     "seen": "2026-12-17",
     "held": "undated"
+  },
+  "https://www.metacareers.com/jobs/1559676779328422": {
+    "title": "Research Scientist Intern - Multimodal Sensor Foundation Models",
+    "url": "https://www.metacareers.com/jobs/1559676779328422"
   }
 }
