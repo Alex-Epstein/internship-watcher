@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 149 of 234 open roles. Rebuilt every sweep: 2026-12-18 02:26 UTC._
+_Quant / SWE / ML roles in target cities. 148 of 234 open roles. Rebuilt every sweep: 2026-12-18 09:44 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -9,8 +9,8 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 
 - [Virtu — Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) 🇺🇸 — New York
 - [Pinterest — UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) — Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US
-- [Squarepoint — Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) — London, Paris, New York, Singapore, Hong Kong
 - [Squarepoint — Intern Quant Researcher](https://job-boards.greenhouse.io/squarepointcapital/jobs/243853) — New York, NY
+- [Squarepoint — Intern Quant Researcher](https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853) — London, Paris, New York, Singapore, Hong Kong
 - [Citadel — Trading Fundamental Analyst – Intern (US)](https://www.citadelsecurities.com/careers/details/trading-fundamental-analyst-intern-us/) ⚡elite — New York, NY
 - [Hudson River Trading — Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) ⚡elite — London, UK, NYC, Singapore
 - [Jane Street — Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) ⚡elite — NYC
@@ -125,7 +125,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Physical Foundational Model](https://www.metacareers.com/jobs/2220426085498247) — Redmond, WA
 - [Meta — Research Scientist Intern - Physics-Grounded Multimodal Robot Learning](https://www.metacareers.com/jobs/994911809842621) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotic Control Policy](https://www.metacareers.com/jobs/1872420890835857) — Redmond, WA
-- [Meta — Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/2586686598441521) — Redmond, WA
 - [Meta — Research Scientist Intern - Robotics Foundation Models - Agentic RL](https://www.metacareers.com/jobs/1414987577372371) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Search](https://www.metacareers.com/jobs/2171476533578976) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Smart Glasses in Wearables AI](https://www.metacareers.com/jobs/1584033410435097) — Burlingame, CA, Menlo Park, CA
