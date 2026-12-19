@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 140 of 227 open roles. Rebuilt every sweep: 2026-12-19 17:43 UTC._
+_Quant / SWE / ML roles in target cities. 139 of 226 open roles. Rebuilt every sweep: 2026-12-19 21:26 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -10,7 +10,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Virtu — Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) 🇺🇸 — New York
 - [Virtu — Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) — New York
 - [Pinterest — UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) — Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US
-- [Squarepoint — Intern Quant Researcher](https://job-boards.greenhouse.io/squarepointcapital/jobs/243853) — New York, NY
 - [Citadel — Trading Fundamental Analyst – Intern (US)](https://www.citadelsecurities.com/careers/details/trading-fundamental-analyst-intern-us/) ⚡elite — New York, NY
 - [Hudson River Trading — Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) ⚡elite — London, UK, NYC, Singapore
 - [Jane Street — Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) ⚡elite — NYC
