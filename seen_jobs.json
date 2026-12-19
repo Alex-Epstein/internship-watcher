@@ -19898,7 +19898,8 @@
       "d8486135": "2026-12-18",
       "d7d3d874": "2026-12-19",
       "78e98dbb": "2026-12-19",
-      "28c7454c": "2026-12-19"
+      "28c7454c": "2026-12-19",
+      "ebed9d81": "2026-12-19"
     },
     "n": 728,
     "at": "2026-12-19"
@@ -22608,6 +22609,12 @@
     "title": "virtu: Internship – Site Reliability Engineer",
     "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
     "seen": "2026-12-18",
+    "held": "undated"
+  },
+  "alert::role::iaziqy.fa.ocs.oraclecloud.com/hcmui/candidateexperience/en/sites/cx_1/job/306243": {
+    "title": "Uber: Software Engineer Intern",
+    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
+    "seen": "2026-12-19",
     "held": "undated"
   }
 }

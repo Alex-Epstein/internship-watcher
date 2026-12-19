@@ -2,7 +2,7 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-19 03:09 UTC. 676 posting(s): 676 not pushed, 0 pushed. 579 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-19 04:09 UTC. 676 posting(s): 676 not pushed, 0 pushed. 579 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
@@ -11,6 +11,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-19 | Anthropic | [Financial Controls & Governance, Corporate Controllership](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
+| 2026-12-19 | Anthropic | [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) | San Francisco, CA | AI Research & Engineering / On-Site | dropped: no-intern-word |
 | 2026-12-19 | OpenAI | [Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10](https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e) | Singapore |  | dropped: no-intern-word |
 | 2026-12-19 | OpenAI | [Sustaining Test Engineer](https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-19 | Snowflake | [Workplace Coordinator](https://jobs.ashbyhq.com/snowflake/dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d) | US-NY-New York |  | dropped: no-intern-word |
@@ -21,7 +22,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994225002?gh_jid=8994225002) | Bastrop, TX | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
 | 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994232002?gh_jid=8994232002) | Memphis, TN | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
 | 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994254002?gh_jid=8994254002) | Starbase, TX | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
-| 2026-12-19 | Uber | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | San Francisco, CA, United States; Seattle, WA, United States |  | dropped: excluded:phd |
+| 2026-12-19 | Uber | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | San Francisco, CA, United States; Seattle, WA, United States |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-19 | Uber | [Tax Counsel, International Tax](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306234) | Washington, DC, United States |  | dropped: no-intern-word |
 | 2026-12-18 | Optiver | [Graduate ASIC Front-End Design Engineer](https://www.optiver.com/join-us/jobs/8972196002/?gh_jid=8972196002) | Amsterdam, North Holland, Netherlands | Hardware / Campus / Graduate / {name: Nicolle Chapman, email: nicollechapman@opt | dropped: no-intern-word |
 | 2026-12-18 | Optiver | [Graduate ASIC Physical Design Engineer](https://www.optiver.com/join-us/jobs/8985364002/?gh_jid=8985364002) | Amsterdam, North Holland, Netherlands; London, England, Unit | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
@@ -53,7 +54,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Anthropic | [Infrastructure Supply Chain Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5510700008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-18 | Anthropic | [OT Security Engineer, Physical Security and Building Systems](https://job-boards.greenhouse.io/anthropic/jobs/5513121008) | Remote-Friendly (Travel Required), United States | Security / Remote | dropped: no-intern-word |
 | 2026-12-18 | Anthropic | [Recruiter, Public Sector](https://job-boards.greenhouse.io/anthropic/jobs/5512147008) | Washington, DC | People / Remote | dropped: no-intern-word |
-| 2026-12-18 | Anthropic | [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514565008) | San Francisco, CA | AI Research & Engineering / On-Site | dropped: no-intern-word |
 | 2026-12-18 | Anthropic | [Senior Compliance Program Manager, Political Law](https://job-boards.greenhouse.io/anthropic/jobs/5433952008) | San Francisco, CA / New York City, NY / Washington, DC | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-18 | Netflix | [Internet Measurement Research Intern - OpenConnect Edge & Traffic Control, Summer 2027](https://explore.jobs.netflix.net/careers/job/790320171999) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
 | 2026-12-18 | OpenAI | [AI Support Engineer, Ads - Dublin](https://jobs.ashbyhq.com/openai/942a1e32-4026-43eb-a802-f4a807a424b5) | Dublin, Ireland |  | dropped: no-intern-word |
