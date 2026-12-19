@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-19 07:11 UTC. 676 posting(s): 676 not pushed, 0 pushed. 577 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-19 08:11 UTC. 677 posting(s): 677 not pushed, 0 pushed. 578 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, Big Tech: Snap Inc, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Snap Inc, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (676)
+## Not pushed: judge these (677)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-19 | Qube | [Machine Learning Research Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002) | London | Event / Professional / Research & Trading / Students and New Grads / Hong Kong, | dropped: no-intern-word |
 | 2026-12-19 | Anthropic | [Financial Controls & Governance, Corporate Controllership](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-19 | Anthropic | [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) | San Francisco, CA | AI Research & Engineering / On-Site | dropped: no-intern-word |
 | 2026-12-19 | OpenAI | [Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10](https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e) | Singapore |  | dropped: no-intern-word |
