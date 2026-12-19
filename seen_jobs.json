@@ -21569,10 +21569,12 @@
       "bfd3690b": "2026-12-16",
       "edd7e30a": "2026-12-16",
       "4fa7991e": "2026-12-17",
-      "69785976": "2026-12-17"
+      "69785976": "2026-12-17",
+      "d663c015": "2026-12-19",
+      "f19a7438": "2026-12-19"
     },
     "n": 77,
-    "at": "2026-12-17"
+    "at": "2026-12-19"
   },
   "alert::opp::yai-singapore-youth-ai-hackathon-2027": {
     "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
@@ -22633,5 +22635,11 @@
     "title": "Hack Apertus Davos (Agentic Mountain Camp)",
     "url": "https://hackapertus.ch/regions/davos",
     "emailed": "2026-12-19"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557140508": {
+    "title": "Microsoft (US interns): Research Intern - AI Systems Architecture & Codesign",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+    "seen": "2026-12-19",
+    "held": "undated"
   }
 }
