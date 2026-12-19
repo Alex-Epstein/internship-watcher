@@ -7333,6 +7333,12 @@
       "company": "Datadog",
       "verified": true,
       "note": "2026-12-18 scout: 401 postings, incl. Applied Science Intern; big NYC SWE intern program (2027 SWE intern posting not live today). SWE Tier List rank 57 (A, NYC). Not on BIG_TECH, so it lists nothing until promoted."
+    },
+    {
+      "name": "Event: {Tech: Europe} hackathons (Luma)",
+      "ats": "pagewatch",
+      "url": "https://luma.com/tech-europe",
+      "digest": true
     }
   ],
   "alerts": {

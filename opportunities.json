@@ -2551,6 +2551,40 @@
       "eligibility": "Currently pursuing a degree in CS, Math, Physics, Statistics, Financial Engineering or a related quantitative field; Master's preferred, not required. Python + SQL.",
       "notes": "Chrome check 2026-12-17: REQ8883 posted 2026-12-16 on Balyasny's careers site (not polled by the watcher). Title and JD name no year; likely Summer 2027, worth applying anyway. Data science for systematic PMs (dataset evaluation, signal research). $20k/month.",
       "pipeline": true
+    },
+    {
+      "id": "impacthack-2027",
+      "name": "ImpactHack 2027 (Bristol)",
+      "type": "hackathon",
+      "url": "https://impact-hack.com/",
+      "apply_url": "https://impact-hack.com/",
+      "event_date": "2027-02-13",
+      "deadline": null,
+      "location": "Wills Memorial Building, Bristol, UK (second hub in Mumbai)",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "No travel reimbursement (organizer FAQ).",
+      "prizes": "",
+      "perks": "Free; all meals provided; 24h venue with sleeping space; mentors; sponsors.",
+      "eligibility": "Students and recent graduates from any country, 18+. Solo sign-up OK, teams up to 4.",
+      "notes": "Scout find 2026-12-19: hackathonhub.eu. 24h, Feb 13-14 2027, ~500 students across Bristol and Mumbai, run by Bristol Data Science & AI Society. Pre-register now; tickets go live 2027-01-11. Prize pool not stated. Cheap flight from Madrid."
+    },
+    {
+      "id": "hack-apertus-davos-2027",
+      "name": "Hack Apertus Davos (Agentic Mountain Camp)",
+      "type": "hackathon",
+      "url": "https://hackapertus.ch/regions/davos",
+      "apply_url": "https://luma.com/y6go8wnk",
+      "event_date": "2027-03-02",
+      "deadline": null,
+      "location": "Davos Congress Centre, Davos, Switzerland",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "Travel reimbursed up to CHF 100 per person (if living >100 km away), against receipts; accommodation not covered, but sleeping areas on site from Mar 1.",
+      "prizes": "CHF 3,500 / 2,500 / 1,000; winner qualifies for the Hack Apertus Grand Finals (St. Gallen, 2027-05-14); ElevenLabs + Hugging Face credits.",
+      "perks": "Free; food, drinks and mattresses provided.",
+      "eligibility": "Open to all (technical students explicitly welcome). Teams of 2-5, no solo entries. 80 hackers.",
+      "notes": "Scout find 2026-12-19: hackathonhub.eu. 2 days building on Apertus (Swiss open LLM), 3 partner challenges. Apply via Luma. Flight Madrid to Zurich then train."
     }
   ]
 }
