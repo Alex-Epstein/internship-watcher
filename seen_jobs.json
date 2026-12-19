@@ -22623,5 +22623,15 @@
     "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
     "seen": "2026-12-19",
     "held": "undated"
+  },
+  "alert::opp::impacthack-2027": {
+    "title": "ImpactHack 2027 (Bristol)",
+    "url": "https://impact-hack.com/",
+    "hidden": "2026-12-19"
+  },
+  "alert::opp::hack-apertus-davos-2027": {
+    "title": "Hack Apertus Davos (Agentic Mountain Camp)",
+    "url": "https://hackapertus.ch/regions/davos",
+    "emailed": "2026-12-19"
   }
 }
