@@ -4,14 +4,12 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-19 00:36 UTC. 198 role(s): 16 with a target term, 0 off-cycle with no year, 182 with no year posted. 44 program(s)._
+_Last changed: 2026-12-19 01:01 UTC. 141 role(s): 12 with a target term, 0 off-cycle with no year, 129 with no year posted. 2 program(s)._
 
-## Roles with a target term (16)
+## Roles with a target term (12)
 
 | Firm | Role | Term | Location | Open since |
 |---|---|---|---|---|
-| SIG | [Risk and Controls Co-op with Drexel University](https://careers-sig.icims.com/jobs/11663/job) | 2027 | Lower Merion Township, PA · Bala Cynwyd | by 2026-12-08 (open 11d+) |
-| SIG | [Trading Operations Co-op with Drexel University](https://careers-sig.icims.com/jobs/11666/job) | 2027 | Lower Merion Township, PA · Bala Cynwyd | by 2026-12-08 (open 11d+) |
 | Amazon | [Software Engineer Intern - Machine Learning/Automated Reasoning](https://amazon.jobs/en/jobs/10593521/software-development-engineer-intern-machine-learning-automated-reasoning-summer-2027) | Fall 2027 | Boston, MA, Seattle, WA, Austin, TX, Irvine, CA, Arlington County, Arlington, VA, NYC, Bellevue, WA, Sunnyvale, CA, San Diego, CA | by 2026-12-08 (open 11d+) |
 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | - | New York, NY (HQ) | by 2026-12-07 (open 12d+) |
 | Meta | [Visiting Researcher Intern - AI Mentorship Program](https://www.metacareers.com/jobs/4529244430625751) | Fall 2027 | Seattle, WA, SF, Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 12d+) |
@@ -24,95 +22,35 @@ _Last changed: 2026-12-19 00:36 UTC. 198 role(s): 16 with a target term, 0 off-c
 | Amazon | [Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) | Fall 2027 | United States | by 2026-12-08 (open 11d+) |
 | Amazon | [System Development Engineer Intern/Co-op, ROBOTICS -  2027](https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027) | 2027 | North Reading, Massachusetts, USA | by 2026-12-08 (open 11d+) |
 
-## Programs and events on firm job boards (44)
+## Programs and events on firm job boards (2)
 
 _Not internships: insight days, discovery programs, invitationals. These fill in days._
 
 | Firm | Program | Location | Open since |
 |---|---|---|---|
-| Five Rings | [LINK 2027: Software Development Intensive Program](https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008) | New York | - |
-| Five Rings | [QT Connect 2027 - US](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) | New York | - |
-| Hudson River Trading | [Explore HRT](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676) | London, United Kingdom; New York, NY, United States; Singapore | 2026-12-13 (open 6d) |
-| Jane Street | [Graduate Research Fellowship (GRF) 2026](https://job-boards.greenhouse.io/jshiddenevents/jobs/8782559002) | New York | - |
-| Jane Street | [NCWIT Visit Day](https://job-boards.greenhouse.io/jshiddenevents/jobs/6885936002) | New York, NY | - |
-| Jane Street | [NY FTTP 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8683679002) | New York | - |
-| IMC | [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Chicago, United States | - |
-| Optiver | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/8843445002/?gh_jid=8843445002) | Chicago, Illinois, United States | - |
-| Optiver | [QuantFocus: Performance Research (2027)](https://www.optiver.com/join-us/jobs/8948242002/?gh_jid=8948242002) | Chicago, Illinois, United States | - |
-| IMC | [2027 US Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/4974924101) | Chicago, United States | - |
-| Optiver | [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/8843460002/?gh_jid=8843460002) | Chicago, Illinois, United States | - |
 | D. E. Shaw | [Rotational Associates Program](https://www.deshaw.com/careers/rotational-associates-program-6020) | - | - |
-| Point72 / Cubist | [Data Research Fellowship](https://boards.greenhouse.io/point72/jobs/8883820002?gh_jid=8883820002) | New York, NY | - |
-| Akuna | [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610/?gh_jid=8011610) | Chicago | - |
-| Akuna | [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500/?gh_jid=8011500) | Chicago | - |
-| Akuna | [Trading Sneak Peek Program: May 2027 (Reaching Women+)](https://www.akunacapital.com/careers/job/8011686/?gh_jid=8011686) | Chicago | - |
-| AQR | [AQR Discovery - Early Engagement Program](https://careers.aqr.com/jobs?gh_jid=8477645&gh_jid=8477645) | Greenwich, CT | 2026-12-11 (open 8d) |
-| Anthropic | [Policy Development, Competition](https://job-boards.greenhouse.io/anthropic/jobs/5508116008) | New York City, NY; San Francisco, CA; Washington, DC | 2026-12-11 (open 8d) |
-| Anthropic | [Anthropic Fellows Program, AI Safety & Security](https://job-boards.greenhouse.io/anthropic/jobs/5183044008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
-| Anthropic | [Anthropic Fellows Program, ML Systems & Reinforcement Learning](https://job-boards.greenhouse.io/anthropic/jobs/5183051008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
-| Anthropic | [Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)](https://job-boards.greenhouse.io/anthropic/jobs/5183053008) | London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA | - |
-| Figma | [Product Builder, AI Insights](https://boards.greenhouse.io/figma/jobs/6227402004?gh_jid=6227402004) | San Francisco, CA • New York, NY • United States | - |
-| DoorDash | [AI Research Fellowship, (Summer and Fall 2026)](https://job-boards.greenhouse.io/doordashusa/jobs/7848317) | San Francisco, CA | - |
 | Perplexity | [Perplexity Research Fellowship](https://jobs.ashbyhq.com/Perplexity/ab076e26-adf1-414f-a006-7b1bdc9247c8) | San Francisco | - |
-| Five Rings | [QT Connect 2027 - EU/UK](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473153008) | New York | - |
-| Jane Street | [LDN INSIGHT 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685371002) | London | - |
-| Jane Street | [LDN SEE 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684585002) | London | - |
-| Jane Street | [LDN BRIDGE 2027 - Sales](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684691002) | London | - |
-| Jane Street | [LDN BRIDGE 2027 - Strategy & Product](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685065002) | London | - |
-| Jane Street | [LDN FTTP 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684310002) | London | - |
-| Jane Street | [LDN INSIGHT 2027 - Strategy & Product](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685399002) | London | - |
-| Jane Street | [LDN INSIGHT 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8685366002) | London | - |
-| Jane Street | [LDN SEE 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8684548002) | London | - |
-| Jane Street | [Portal Sydney 2027 - Software Engineering](https://job-boards.greenhouse.io/jshiddenevents/jobs/8968129002) | Sydney, Australia | - |
-| Optiver | [FutureFocus: Quants 2027](https://www.optiver.com/join-us/jobs/8745619002/?gh_jid=8745619002) | Amsterdam, North Holland, Netherlands | - |
-| IMC | [2027 ANZ Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/5036428101) | Sydney,  Australia | - |
-| IMC | [2027 EU Campus Programme Talent Community](https://job-boards.eu.greenhouse.io/imc/jobs/4940448101) | Europe | - |
-| IMC | [2027 EU Chess Academy Interest Form](https://job-boards.eu.greenhouse.io/imc/jobs/4981180101) | Europe | - |
-| Jane Street | [HKG FTTP March 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8927940002) | Hong Kong | - |
-| Jane Street | [Portal Sydney 2027 - Trading & Research](https://job-boards.greenhouse.io/jshiddenevents/jobs/8968126002) | Sydney, Australia | - |
-| Optiver | [Career Kickstarter - Tech](https://www.optiver.com/join-us/jobs/8852093002/?gh_jid=8852093002) | Amsterdam, North Holland, Netherlands | - |
-| Maven Securities | [Summer Work Experience Programme - Register Your Interest](https://job-boards.greenhouse.io/mavensecuritiesevents/jobs/7686243) | London | - |
-| Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 10d) |
-| Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (182)
+## No year posted (129)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
 | Firm | Role | Term | Location | Open since |
 |---|---|---|---|---|
-| Virtu | [Internship – Site Reliability Engineer](https://job-boards.greenhouse.io/virtu/jobs/6440066002) | - | New York | 2026-12-18 **new** |
 | Amazon | [Software Dev Engineer Internship, Amazon Linux](https://www.amazon.jobs/en/jobs/10631868/software-dev-engineer-internship-amazon-linux) | - | Dresden, Saxony, DEU | 2026-12-18 **new** |
 | Meta | [Research Scientist Intern - Multimodal Sensor Foundation Models](https://www.metacareers.com/jobs/1559676779328422) | - | Burlingame, CA | 2026-12-17 **new** |
 | Roblox | [Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | - | San Mateo, CA | 2026-12-18 **new** |
 | Hudson River Trading | [Algorithm Developer Intern - Quant Research & Trading](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8059845) | - | London, UK, NYC, Singapore | by 2026-12-08 (open 11d+) |
-| Jane Street | [Machine Learning Researcher (Summer Internship)](https://job-boards.greenhouse.io/janestreet/jobs/8384490002) | - | New York, NY | by 2026-12-08 (open 11d+) |
 | Jane Street | [Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) | - | NYC | by 2026-12-08 (open 11d+) |
-| Jane Street | [Quantitative Trader Intern](https://www.janestreet.com/join-jane-street/apply/8617344002) | - | New York, NY | by 2026-12-08 (open 11d+) |
-| Citadel | [Trading Fundamental Analyst – Intern (US)](https://www.citadelsecurities.com/careers/details/trading-fundamental-analyst-intern-us/) | - | New York, NY | by 2026-12-08 (open 11d+) |
-| Hudson River Trading | [FPGA Verification and Developer (Internships and Campus Full-time)](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/4576493) | - | New York, NY, United States | by 2026-12-08 (open 11d+) |
 | Jane Street | [Data Engineering Intern](https://job-boards.greenhouse.io/janestreet/jobs/8631973002) | - | NYC | by 2026-12-08 (open 11d+) |
 | Jane Street | [Formal Methods Research and Development Intern](https://www.janestreet.com/join-jane-street/apply/8927083002?gh_jid=8927083002) | - | NYC | by 2026-12-08 (open 11d+) |
-| Jane Street | [Fundamental Research Analyst Intern](https://www.janestreet.com/join-jane-street/apply/8347286002) | - | New York, NY | by 2026-12-08 (open 11d+) |
-| Jump Trading | [Campus Data Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8002998) | - | Chicago | by 2026-12-08 (open 11d+) |
-| Jump Trading | [Campus Systems Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8007788) | - | Chicago | by 2026-12-08 (open 11d+) |
-| Citadel | [Quantitative Trader: Equity Quantitative Research – Intern (US)](https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/) | - | Multiple | by 2026-12-08 (open 11d+) |
-| Jump Trading | [Campus Quantitative Trader (Intern)](https://www.jumptrading.com/hr/job?gh_jid=7848371) | - | Multiple | by 2026-12-08 (open 11d+) |
 | SIG | [Machine Learning Research Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) | - | Bala Cynwyd, PA | by 2026-12-07 (open 12d+) |
-| Citadel | [Fixed Income & Macro Rotational Trader – Intern (US)](https://www.citadel.com/careers/details/trader-fixed-income-macro-rotational-trader-intern-us/) | - | Multiple | by 2026-12-08 (open 11d+) |
-| Point72 / Cubist | [Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) | - | New York | by 2026-12-08 (open 11d+) |
-| Point72 / Cubist | [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) | - | New York | by 2026-12-08 (open 11d+) |
-| Squarepoint | [Intern Quant Researcher](https://job-boards.greenhouse.io/squarepointcapital/jobs/243853) | - | New York, NY | by 2026-12-08 (open 11d+) |
-| Virtu | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | - | New York | by 2026-12-08 (open 11d+) |
-| Geneva Trading | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | - | Chicago Office | by 2026-12-08 (open 11d+) |
-| Geneva Trading | [Systems Support Analyst Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242246007) | - | Chicago Office | by 2026-12-08 (open 11d+) |
-| Transmarket | [DevOps/SRE Intern](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) | - | Chicago, Illinois, United States | by 2026-12-08 (open 11d+) |
+| Geneva Trading | [Python Developer Intern](https://job-boards.greenhouse.io/genevatrading/jobs/5242196007) | - | Chicago, US | by 2026-12-08 (open 11d+) |
 | Meta | [Research Scientist Intern - AI Research - Speech & Audio](https://www.metacareers.com/jobs/1567168005156007) | - | Menlo Park, CA, NYC | by 2026-12-07 (open 12d+) |
 | Meta | [Software Engineer Intern](https://www.metacareers.com/jobs/1952991802037374) | - | Seattle, WA, Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 12d+) |
 | Ramp | [Software Engineering Intern, Android](https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8) | - | New York, NY (HQ) | by 2026-12-07 (open 12d+) |
 | Ramp | [Software Engineering Intern, Backend](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) | - | New York, NY (HQ) | by 2026-12-07 (open 12d+) |
 | Ramp | [Software Engineering Intern, Frontend](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) | - | New York, NY (HQ) | by 2026-12-07 (open 12d+) |
-| Stripe | [Software Engineer, Intern (Summer)](https://stripe.com/jobs/search?gh_jid=8128745) | - | San Francisco, Seattle, New York City | by 2026-12-08 (open 11d+) |
 | Meta | [Research Scientist Intern - AI Alignment](https://www.metacareers.com/jobs/2356892281747003) | - | Boston, MA, Seattle, WA, SF, Menlo Park, CA, NYC | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - AI Core Machine Learning](https://www.metacareers.com/jobs/2725531314532977) | - | NYC · Seattle, WA, Bellevue, WA, Sunnyvale, CA · Menlo Park, CA, Sunnyvale, CA | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - Artificial Intelligence-Driven Neural Interfaces](https://www.metacareers.com/jobs/1436615821934863) | - | Burlingame, CA, Menlo Park, CA, NYC | by 2026-12-07 (open 12d+) |
@@ -123,22 +61,13 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - PAR Safety Evals and Red Teaming](https://www.metacareers.com/jobs/1903232531024141) | - | Menlo Park, CA, NYC | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - Physical Engineering AI](https://www.metacareers.com/jobs/1081255008061721) | - | Seattle, WA, NYC | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - Ranking & Recommendations](https://www.metacareers.com/jobs/1625515955324134) | - | Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - AI & Human Systems](https://apply.careers.microsoft.com/careers/job/1970393557056017) | - | United States, New York, New York; United States, Massachusetts, Cambridge | by 2026-12-08 (open 11d+) |
-| Microsoft | [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074) | - | United States, Washington, Redmond; United States, California, Mountain View; United States, California, San Francisco; United States, California, Sunnyvale; United States, Maryland, Baltimore; United States, New York, New York; United States, Massachusetts, Boston | by 2026-12-08 (open 11d+) |
-| Microsoft | [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145) | - | United States, New York, New York; United States, Massachusetts, Cambridge | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156) | - | Redmond, WA, NYC | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Office of Applied Research](https://apply.careers.microsoft.com/careers/job/1970393557051409) | - | Redmond, WA, NYC | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Quantum Algorithms](https://apply.careers.microsoft.com/careers/job/1970393557021663) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
-| Microsoft | [Research Intern - Quantum Applications](https://apply.careers.microsoft.com/careers/job/1970393557076525) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - Quantum Error Correction](https://apply.careers.microsoft.com/careers/job/1970393557132215) | - | Redmond, WA | 2026-12-10 (open 9d) |
-| Microsoft | [Research Intern - Research in Software Engineering, ML Systems, Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
-| Microsoft | [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) | - | United States, Washington, Redmond | 2026-12-08 (open 11d) |
-| Microsoft | [Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983221) | - | United States, Washington, Redmond · United States, Virginia, Reston | by 2026-12-08 (open 11d+) |
 | Amazon | [Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) | - | Seattle, WA | by 2026-12-08 (open 11d+) |
 | Amazon | [Frontier AI & Robotics Intern - Undergraduate](https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics) | - | SF | by 2026-12-08 (open 11d+) |
 | Amazon | [Software Dev Engineer Intern](https://www.amazon.jobs/en/jobs/10617199/software-dev-engineer-intern) | - | San Jose, San Jose, CRI | by 2026-12-08 (open 11d+) |
 | Meta | [ASIC EDA Infrastructure Engineer Intern](https://www.metacareers.com/jobs/1883872846321140) | - | Sunnyvale, CA | by 2026-12-07 (open 12d+) |
-| Meta | [Battery Algorithms Engineering Intern](https://www.metacareers.com/jobs/1161973130109332/) | - | Sunnyvale, CA; Redmond, WA | by 2026-12-08 (open 11d+) |
 | Meta | [Optical Engineering AI and Data Analytics Intern](https://www.metacareers.com/jobs/1851348099357899) | - | Sunnyvale, CA | by 2026-12-07 (open 12d+) |
 | Meta | [Research Intern - Machine Perception for Input and Interaction](https://www.metacareers.com/jobs/2621256928341063) | - | Sunnyvale, CA | 2026-12-16 (open 3d) |
 | Meta | [Research Intern - Neural Network Training and Hardware-Software Co-Design](https://www.metacareers.com/jobs/1560905132724186) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
@@ -193,27 +122,17 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern](https://apply.careers.microsoft.com/careers/job/1970393557045445) | - | Redmond, WA, Mountain View, CA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Agentic Data Memory](https://apply.careers.microsoft.com/careers/job/1970393557040344) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Agentic Graph Learning](https://apply.careers.microsoft.com/careers/job/1970393557039243) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) | - | Redmond, WA, Mountain View, CA · United States, California, Mountain View; United States, Washington, Redmond | by 2026-12-07 (open 12d+) |
+| Microsoft | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) | - | Redmond, WA, Mountain View, CA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - AI for Digital Fabrication: Models, Materials and Machines](https://apply.careers.microsoft.com/careers/job/1970393557114605) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) | - | Redmond, WA | 2026-12-15 (open 4d) |
-| Microsoft | [Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142) | - | United States, Washington, Redmond; United States, California, Mountain View | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | - | Redmond, WA, Hillsboro, OR · United States, Oregon, Hillsboro | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - AI Systems Architecture and Efficient LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557079428) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
+| Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | - | Redmond, WA, Hillsboro, OR | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - AI-Assisted Hardware Design and Security](https://apply.careers.microsoft.com/careers/job/1970393557113289) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Algorithms Group: Theory](https://apply.careers.microsoft.com/careers/job/1970393557045963) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
-| Microsoft | [Research Intern - Brain-Computer Interfaces](https://apply.careers.microsoft.com/careers/job/1970393557027378) | - | United States, Washington, Redmond | 2026-12-08 (open 11d) |
 | Microsoft | [Research Intern - Coding Agents & Post-Training Optimization](https://apply.careers.microsoft.com/careers/job/1970393557053024) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Compiler and Runtime Optimization of LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557132582) | - | United States, California, Mountain View; United States, Washington, Redmond | by 2026-12-13 (open 6d+) |
 | Microsoft | [Research Intern - Computer Vision and Deep Learning](https://apply.careers.microsoft.com/careers/job/1970393557075490) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Cryptography](https://apply.careers.microsoft.com/careers/job/1970393557114581) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - CXL Memory](https://apply.careers.microsoft.com/careers/job/1970393557079445) | - | Mountain View, CA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Data Accelerator Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557138196) | - | United States, Oregon, Hillsboro; United States, California, Mountain View | 2026-12-16 (open 3d) |
-| Microsoft | [Research Intern - Data Center and AI Networking](https://apply.careers.microsoft.com/careers/job/1970393557075457) | - | United States, California, Mountain View; United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - Data Systems](https://apply.careers.microsoft.com/careers/job/1970393557008574) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Deep Learning Group](https://apply.careers.microsoft.com/careers/job/1970393557076095) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - Document Intelligence and Content Understanding](https://apply.careers.microsoft.com/careers/job/1970393557037649) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Efficient AI](https://apply.careers.microsoft.com/careers/job/1970393557139312) | - | Redmond, WA | 2026-12-16 (open 3d) |
 | Microsoft | [Research Intern - Efficient AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557041731) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
@@ -224,32 +143,18 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern - Machine Learning and Optimization](https://apply.careers.microsoft.com/careers/job/1970393557049981) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502) | - | Cambridge, MA, Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) | - | Cambridge, MA · Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Memory Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557079448) | - | United States, California, Mountain View | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - Microsoft Research Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) | - | United States, Washington, Redmond; United States, Massachusetts, Cambridge | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - MSR Systems Research Group](https://apply.careers.microsoft.com/careers/job/1970393557050039) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Next-Generation AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557070079) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Research Intern - OneDrive and SharePoint](https://apply.careers.microsoft.com/careers/job/1970393557136624) | - | United States, Washington, Redmond | by 2026-12-13 (open 6d+) |
-| Microsoft | [Research Intern - Pathfinding Engineer for Thermo-Mechanical Solutions in Future Server Platforms](https://apply.careers.microsoft.com/careers/job/1970393557132052) | - | United States, Washington, Redmond | by 2026-12-13 (open 6d+) |
-| Microsoft | [Research Intern - Security Research Group, Microsoft Research Redmond](https://apply.careers.microsoft.com/careers/job/1970393557022480) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | Microsoft | [Research Intern - Self-Improving & Secure AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557075136) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
 | Microsoft | [Research Intern - Speech Processing](https://apply.careers.microsoft.com/careers/job/1970393557053016) | - | Redmond, WA | by 2026-12-07 (open 12d+) |
-| Microsoft | [Researcher Intern, CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557027387) | - | United States, Washington, Redmond; United States, California, Mountain View | by 2026-12-08 (open 11d+) |
-| Microsoft | [Security Research: Internship Opportunities, SPEAR Team](https://apply.careers.microsoft.com/careers/job/1970393557114594) | - | United States, Washington, Redmond | 2026-12-16 (open 3d) |
-| Microsoft | [UX Research: Intern Opportunities for University Students](https://apply.careers.microsoft.com/careers/job/1970393557078227) | - | United States, Washington, Redmond | by 2026-12-08 (open 11d+) |
 | NVIDIA | [Research Intern - Efficient Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478) | - | Remote in USA, Santa Clara, CA | by 2026-12-07 (open 12d+) |
 | Amazon | [Software Development Engineer Intern, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition) | - | Zapopan, Jalisco, MEX | by 2026-12-08 (open 11d+) |
 | Amazon | [Security & Loss Prevention Intern](https://www.amazon.jobs/en/jobs/10615252/security-loss-prevention-intern) | - | Winsen (Luhe), Lower-Saxony, DEU · Achim, Lower-Saxony, DEU | by 2026-12-08 (open 11d+) |
-| Apple | [Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships) | - | United States · Various Locations within United States | by 2026-12-07 (open 12d+) |
-| Apple | [Software Undergrad Engineering Internships](https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships) | - | United States · Various Locations within United States | by 2026-12-07 (open 12d+) |
+| Apple | [Machine Learning and Artificial Intelligence Undergrad Internships](https://jobs.apple.com/en-us/details/200664780/machine-learning-and-artificial-intelligence-undergrad-internships) | - | United States | by 2026-12-07 (open 12d+) |
+| Apple | [Software Undergrad Engineering Internships](https://jobs.apple.com/en-us/details/200664785/software-undergrad-engineering-internships) | - | United States | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - Generative AI & 3D Generation](https://www.metacareers.com/jobs/1406087328180524) | - | Burlingame, CA | by 2026-12-07 (open 12d+) |
 | Meta | [Research Scientist Intern - Robotics](https://www.metacareers.com/jobs/1471718241508516) | - | Burlingame, CA | by 2026-12-07 (open 12d+) |
-| Pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | - | Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US | by 2026-12-08 (open 11d+) |
-| Coinbase | [Analytics Engineer Intern](https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471) | - | Hybrid - New York, NY | by 2026-12-08 (open 11d+) |
-| Coinbase | [People Analytics Intern](https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517) | - | Hybrid - New York, NY | by 2026-12-08 (open 11d+) |
-| Coinbase | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | - | Hybrid - New York, NY | by 2026-12-08 (open 11d+) |
-| Coinbase | [Machine Learning Engineer Intern](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) | - | Hybrid - San Francisco, CA | by 2026-12-08 (open 11d+) |
-| Pinterest | [Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | - | San Francisco, CA, US; Seattle, WA, US | by 2026-12-08 (open 11d+) |
 | Uber | [Software Engineer Intern](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922) | - | Seattle, WA, SF, Sunnyvale, CA | by 2026-12-07 (open 12d+) |
 | Databricks | [Data Science Intern](https://boards.greenhouse.io/embed/job_app?token=6866538002) | - | SF, Mountain View, CA | by 2026-12-08 (open 11d+) |
 | Scale AI | [Safety Research Scholar Intern](https://job-boards.greenhouse.io/scaleai/jobs/4744402005) | - | Remote in USA | by 2026-12-08 (open 11d+) |
