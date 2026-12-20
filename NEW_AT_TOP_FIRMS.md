@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-20 18:31 UTC. 677 posting(s): 677 not pushed, 0 pushed. 580 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-20 19:26 UTC. 676 posting(s): 676 not pushed, 0 pushed. 581 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (677)
+## Not pushed: judge these (676)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -394,7 +394,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-16 | Stripe | [Deal Strategist](https://stripe.com/jobs/search?gh_jid=8387814) | US Remote | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Fraud Strategist](https://stripe.com/jobs/search?gh_jid=8477968) | London | 3134 Fraud Risk Strategy | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Monetization and Contract Success (MACS) Specialist](https://stripe.com/jobs/search?gh_jid=8486680) | SEA | 6426 Monetization Operations | dropped: no-intern-word |
-| 2026-12-16 | Stripe | [People Operations Specialist, Offboarding](https://stripe.com/jobs/search?gh_jid=8438352) | Remote California, USA | 6510 People Operations | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Product Support Operations Associate, Weekend Shift](https://stripe.com/jobs/search?gh_jid=7975698) | Bengaluru | 4128 SDC - Product Support | dropped: no-intern-word |
 | 2026-12-16 | Stripe | [Services Consultant - Professional Services](https://stripe.com/jobs/search?gh_jid=8447253) | Paris | 1135 Accelerate | dropped: no-intern-word |
 | 2026-12-16 | Airbnb | [Market Associate](https://careers.airbnb.com/positions/8496231?gh_jid=8496231) | California, United States, Oregon, United States, Washington | Geos / Remote | dropped: no-intern-word |
