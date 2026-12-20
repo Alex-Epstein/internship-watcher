@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-20 21:26 UTC. 676 posting(s): 676 not pushed, 0 pushed. 580 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-20 22:26 UTC. 675 posting(s): 675 not pushed, 0 pushed. 580 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (676)
+## Not pushed: judge these (675)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -653,7 +653,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | Mistral | [Technical Program Manager, Human Data Annotation](https://jobs.ashbyhq.com/mistral.ai/96bb130b-996c-4ebf-8047-a90b31dc5de1) | Paris |  | dropped: no-intern-word |
 | 2026-12-14 | Perplexity | [Program Manager, Onboarding & Learning](https://jobs.ashbyhq.com/Perplexity/c7d42b93-1bf9-42bb-a659-1bfdcb4e749c) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-14 | Pinterest | [CAO Transformation Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8444348) | Chicago, IL, US; Remote, US | Accounting / Regular / Individual Contributor / Finance | dropped: no-intern-word |
-| 2026-12-14 | Pinterest | [Sr. Lead Project & Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8454917) | San Francisco, CA, US; New York, NY, US; Remote, US | Marketing / Regular / Individual Contributor / Marketing, Communications, and Cr | dropped: no-intern-word |
 | 2026-12-14 | Snap | [Security Engineer, Level 4, Offensive Security](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Sunnyvale-California/Security-Engineer--Level-4--Offensive-Security_R0047780) | 3 Locations |  | dropped: no-intern-word |
 | 2026-12-14 | Snowflake | [Applied AI Intern - Warsaw 2027](https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9) | PL-Warsaw-Lixa C |  | dropped: non-US |
 | 2026-12-14 | SpaceX | [Antenna Test Lab Specialist, Satellites (Starlink)](https://boards.greenhouse.io/spacex/jobs/8977610002?gh_jid=8977610002) | Redmond, WA | Regular / Engineering - Electrical / Starlink | dropped: no-intern-word |
