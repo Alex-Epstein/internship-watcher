@@ -15807,6 +15807,8 @@
       "ashby:applied",
       "ashby:cohere",
       "ashby:drivewealth",
+      "ashby:etched",
+      "ashby:kalshi",
       "ashby:keyrock",
       "ashby:kleinerperkinsfellows",
       "ashby:kraken.com",
@@ -16157,7 +16159,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-18"
+    "at": "2026-12-20"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
