@@ -7339,6 +7339,22 @@
       "ats": "pagewatch",
       "url": "https://luma.com/tech-europe",
       "digest": true
+    },
+    {
+      "name": "Big Tech: Etched",
+      "ats": "ashby",
+      "token": "etched",
+      "company": "Etched",
+      "verified": true,
+      "note": "2026-12-20 scout: 129 postings incl. Inference Intern, Performance Tools Intern, Chip Simulation Software Intern, Core Engineering Intern (rest of the interns are hardware). SWE Tier List A tier. Not on BIG_TECH, so it lists nothing until promoted."
+    },
+    {
+      "name": "Big Tech: Kalshi",
+      "ats": "ashby",
+      "token": "kalshi",
+      "company": "Kalshi",
+      "verified": true,
+      "note": "2026-12-20 scout: 43 postings (newest 2026-12-11) incl. Quant Researcher, Software Engineer Trading Platform, all NYC; no interns yet. Its Greenhouse board `kalshi` (28, last update 2026-11-06) looks older. SWE Tier List A tier. Not on BIG_TECH."
     }
   ],
   "alerts": {
