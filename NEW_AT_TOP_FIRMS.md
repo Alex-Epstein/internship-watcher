@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-19 22:17 UTC. 680 posting(s): 680 not pushed, 0 pushed. 583 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-20 00:17 UTC. 677 posting(s): 677 not pushed, 0 pushed. 580 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (680)
+## Not pushed: judge these (677)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -149,7 +149,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Uber | [Business Development Specialist I](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305076) | Cairo, Egypt |  | dropped: no-intern-word |
 | 2026-12-18 | Uber | [Merchant Expert](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306858) | Istanbul, Türkiye |  | dropped: no-intern-word |
 | 2026-12-18 | Uber | [Software Engineer II, iOS- Maps Mobile Platform](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303601) | San Francisco, CA, United States |  | dropped: no-intern-word |
-| 2026-12-18 | Uber | [Sr Technical Program Manager](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304798) | Bengaluru, Karnataka, India |  | dropped: no-intern-word |
 | 2026-12-17 | D. E. Shaw | [Administrative Assistant (12-Month Assignment) (London)](https://www.deshaw.com/careers/administrative-assistant-12-month-assignment-london-9266) | 12-Month Assignment |  | dropped: no-intern-word |
 | 2026-12-17 | Hudson River Trading | [Systems Engineer - Enterprise Technology](https://www.hudsonrivertrading.com/careers/job/?gh_jid=7012185) | New York, NY, United States | Productivity / Full-Time / Full-Time: Experienced / Systems and Networking | dropped: no-intern-word |
 | 2026-12-17 | IMC | [Index Options Volatility Trader](https://job-boards.eu.greenhouse.io/imc/jobs/4868794101) | Sydney, Australia | Screen & Quant Trading (Group) / Experienced / Trading / au | dropped: no-intern-word |
@@ -688,8 +687,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-14 | SpaceX | [Tooling Machinist (Starship)](https://boards.greenhouse.io/spacex/jobs/8984296002?gh_jid=8984296002) | Hawthorne, CA | Regular / Manufacturing - Automation & Controls and Maintenance / Starship | dropped: no-intern-word |
 | 2026-12-14 | SpaceX | [Wet Etch Process Engineer, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8981618002?gh_jid=8981618002) | Bastrop, TX | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
 | 2026-12-14 | Uber | [Account Representative - SMB](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305442) | Sydney, New South Wales, Australia |  | dropped: no-intern-word |
-| 2026-12-13 | Amazon | [Program Manager Intern (3 months) - FY27](https://www.amazon.jobs/en/jobs/10562382/program-manager-intern-3-months-fy27) | London, England, GBR |  | dropped: no-domain-match |
-| 2026-12-13 | SpaceX | [Civil Engineer](https://boards.greenhouse.io/spacex/jobs/8984557002?gh_jid=8984557002) | Memphis, TN | Regular / Engineering - Civil / SpaceXSI | dropped: no-intern-word |
 
 ## Already pushed (0)
 
