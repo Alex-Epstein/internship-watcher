@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 139 of 225 open roles. Rebuilt every sweep: 2026-12-20 01:04 UTC._
+_Quant / SWE / ML roles in target cities. 137 of 221 open roles. Rebuilt every sweep: 2026-12-20 06:28 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -135,7 +135,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) — Redmond, WA
 - [Microsoft — Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) — Redmond, WA, Hillsboro, OR
 - [Microsoft — Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557077583) — United States, Oregon, Hillsboro
-- [Microsoft — Research Intern - AI Systems Architecture and Efficient LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557079428) — United States, Washington, Redmond
+- [Microsoft — Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) — Redmond, WA
 - [Microsoft — Research Intern - Algorithms Group: Theory](https://apply.careers.microsoft.com/careers/job/1970393557045963) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Compiler and Runtime Optimization of LLM Inference](https://apply.careers.microsoft.com/careers/job/1970393557132582) — United States, California, Mountain View; United States, Washington, Redmond
@@ -152,8 +152,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - Research in Software Engineering, ML Systems, Agents](https://apply.careers.microsoft.com/careers/job/1970393557054069) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Self-Improving & Secure AI Agents](https://apply.careers.microsoft.com/careers/job/1970393557075136) — Redmond, WA
 - [Microsoft — Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913) — United States, Washington, Redmond
-- [Microsoft — Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983223) — United States, Virginia, Reston
-- [Microsoft — Software Engineering Intern - CTJ - TS](https://apply.careers.microsoft.com/careers/job/1970393556983221) — United States, Washington, Redmond
 - [NVIDIA — Research Intern - Efficient Deep Learning](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--Efficient-Deep-Learning---2027_JR2025478) — Remote in USA, Santa Clara, CA
 - [Pinterest — Software Engineer Intern, AI Enablement (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) — San Francisco, CA, US; Seattle, WA, US
 - [SIG — Machine Learning Research Intern](https://careers-sig.icims.com/jobs/10785/job?mobile=true&needsRedirect=false) — Bala Cynwyd, PA
