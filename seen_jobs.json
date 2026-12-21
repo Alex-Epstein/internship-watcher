@@ -13485,9 +13485,10 @@
     "title": "Program: Microsoft Research careers"
   },
   "alertpw::https://www.amazon.jobs/en/teams/internships-for-students": {
-    "h": "cf519777c02e1c53",
-    "sent": "",
-    "title": "Program: Amazon student programs"
+    "h": "5833e8409d166b36",
+    "sent": "2026-12-21",
+    "title": "Program: Amazon student programs",
+    "emailed": "2026-12-21"
   },
   "alertpw::https://openai.com/residency/": {
     "h": "cf519777c02e1c53",
@@ -19862,7 +19863,8 @@
       "bce80e88": "2026-12-19",
       "4f9612ec": "2026-12-21",
       "0ba2f4f7": "2026-12-21",
-      "cc262562": "2026-12-21"
+      "cc262562": "2026-12-21",
+      "7f427668": "2026-12-21"
     },
     "n": 728,
     "at": "2026-12-21"
@@ -20187,7 +20189,8 @@
       "0d9867ed": "2026-12-17",
       "e66bfc75": "2026-12-18",
       "a7873cdc": "2026-12-18",
-      "70249750": "2026-12-21"
+      "70249750": "2026-12-21",
+      "968f1875": "2026-12-21"
     },
     "n": 139,
     "at": "2026-12-21"
@@ -20420,9 +20423,10 @@
       "f4c0456d": "2026-12-21",
       "e5afb8bf": "2026-12-21",
       "5ca348ee": "2026-12-21",
-      "1473087a": "2026-12-21"
+      "1473087a": "2026-12-21",
+      "fa103974": "2026-12-21"
     },
-    "n": 192,
+    "n": 193,
     "at": "2026-12-21"
   },
   "seen7::greenhouse:waymo": {
@@ -20813,9 +20817,15 @@
       "6b6bc1ad": "2026-12-21",
       "408b73b5": "2026-12-21",
       "0f7e0bdc": "2026-12-21",
-      "dd7306f4": "2026-12-21"
+      "dd7306f4": "2026-12-21",
+      "40f7dc45": "2026-12-21",
+      "f2afe4c3": "2026-12-21",
+      "adf9a156": "2026-12-21",
+      "5baa80b9": "2026-12-21",
+      "41ec73b2": "2026-12-21",
+      "a6e3c085": "2026-12-21"
     },
-    "n": 3592,
+    "n": 3596,
     "at": "2026-12-21"
   },
   "seen7::greenhouse:figureai": {
@@ -20927,10 +20937,11 @@
   "seen7::greenhouse:veritiongroupllc": {
     "base": "4c40493e 57120b1c 5f8f6fcb 76cb5554 799e50ee 7be0244d 833c65ff a5920645 a5a85b74 ae504734 b99ed870 feca4c3b",
     "new": {
-      "2dffc798": "2026-12-15"
+      "2dffc798": "2026-12-15",
+      "fe7618e3": "2026-12-21"
     },
-    "n": 13,
-    "at": "2026-12-20"
+    "n": 14,
+    "at": "2026-12-21"
   },
   "seen7::ashby:perplexity": {
     "base": "00f855c5 02e06009 048caf76 0512cdeb 05e87876 0653ce9c 077be549 0b1709f8 0d7ae06a 0dd254c5 0df01d43 10d6ebb2 1510604b 171ed35e 17e92196 18b8a07d 1bdca86a 1c1c6559 2155def1 27f1029c 28777bb0 2bbf7e91 2f6ac5dd 30b8e5e3 31b5b298 32e2a1b1 34cc0859 361c41e9 3902560a 39c6b7b5 3ab5e0a6 3b773155 3c56926e 3cadabe6 3cdc5a62 3e0c75e0 40568d9f 40fed1b7 43eff007 44e690ba 46982660 49171557 4ec586d8 50a8a65a 58d31353 59a1f698 59b0edf5 5b52670e 5c698bea 60ab0ec7 60eaaf16 617f636b 62755ae8 642cfdba 64b78e39 66397118 68c6a1f0 6a95c853 6db5442a 6fd0e3b4 719aa143 76beed1e 7a12289f 7c107677 7ecb9b2a 802bd326 80e39aca 81626853 8457726d 84d2bea7 867788ee 8724ce3d 88877382 8a0f7981 8a3cd568 8ad0a332 8afbdfe9 8c0bdad1 8c78ed70 8caaefdc 8e374a55 9038d165 912619e4 93b8c55b 96646a44 99ac8f0e 9c02117b 9d314b1c 9e33d8b5 9f902d10 a3df1543 a54ea560 a5744419 a575eab9 a78a2d3b a836a449 a8e9c4d1 ae329f03 b1c8fab0 b3596106 b4f026d0 b6213fce b674044a b6fb4c15 b8b77057 b91ea541 b96a0fde ba08c937 bb1def65 bbd92524 bcddb201 bd565a56 be286e6a beb33f22 bf15c017 bfd62f2a c1a69031 c3596f83 c366249c c5573453 c74f7f04 c8895fd4 cae0ace8 cb867a6c cba3ccf3 cbebd5c1 cc02eb17 cd6f541d d7f03beb d8b88078 dc0b9ffd de11ff54 de78212b deeaa005 df515b45 e2bd2cd9 e314d3f6 e3a20462 e44354b8 e5d35e8a ed2dd8ba f1adb213 f3c397da f487d956 fa819d8d fef060c5",
@@ -22837,5 +22848,15 @@
     "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8981126002",
     "seen": "2026-12-21",
     "emailed": "2026-12-21"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557141678": {
+    "title": "Research Intern - Algorithms for Inference Acceleration",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557141678": {
+    "title": "Microsoft: Research Intern - Algorithms for Inference Acceleration",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+    "seen": "2026-12-21",
+    "held": "undated"
   }
 }
