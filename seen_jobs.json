@@ -17011,7 +17011,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-20"
+    "at": "2026-12-21"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18189,7 +18189,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-20"
+    "at": "2026-12-21"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -20232,10 +20232,11 @@
       "198291da": "2026-12-18",
       "5620d98f": "2026-12-18",
       "e8c87a6e": "2026-12-18",
-      "2335ac97": "2026-12-20"
+      "2335ac97": "2026-12-20",
+      "b3f984ee": "2026-12-21"
     },
     "n": 745,
-    "at": "2026-12-20"
+    "at": "2026-12-21"
   },
   "seen7::greenhouse:instacart": {
     "base": "00d3bb76 026a60a9 04976a2c 0bab31f9 0d3dd506 1303a4fa 13e8db48 1ce8bcb3 1de13bee 1ec6ba52 1f393b6b 29326b7f 29e66fcf 2ad4277e 2cba5c3e 2cbbd30d 2e1b9854 3188c45f 326cbdee 33e23b48 367c3fc4 3908b92a 39860b6d 444d3633 44d57e19 450e099b 461bfd6d 4c543efa 4e20a32f 4f97ae80 51cb3b02 535ce388 592f66c3 5d203d50 5ec6d65a 5ed97e0c 5f624167 66757e21 693e41f4 6c65068d 710035b7 7325a50d 73f7a8f2 77233d75 78f73668 7ee093e1 7f27b8df 849fa5a7 87470855 8750f0c4 87ea4fa2 8953eeee 896930d6 8c81c1fb 8e782715 90977416 9756555c 984a2de7 99b29ad0 9c5d8d47 9f1e0888 9fef4fc0 9ff87d96 a081b4f8 a5834369 a5bcf515 a757e682 a7d34180 a9ef52aa aa2a4b96 b10e95d7 b2b9598d b5f550c2 b68d0603 b6d7c895 bb3812b7 bd7536af bd8f11a8 befae66c bfec635f c1ab4d9a c3b573ff c7ca87da c98d432b cb296fe8 d1a5b3f9 d1ce1a32 d450b8cc d66df1d1 d7a3c6bf d979430b d97e28b7 db3b7ae7 ddcd3f50 de7dff65 e05c21ac e10f8cad e159b8e3 e2ee9e56 e757124f e75ac0f4 ebeedd85 ec8404e8 edc503a7 f1db37f0 f614df56 f7843da0 f80ef791 fc99b023",
