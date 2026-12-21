@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-21 09:32 UTC. 152 role(s): 12 with a target term, 0 off-cycle with no year, 140 with no year posted. 44 program(s)._
+_Last changed: 2026-12-21 16:34 UTC. 152 role(s): 12 with a target term, 0 off-cycle with no year, 140 with no year posted. 45 program(s)._
 
 ## Roles with a target term (12)
 
@@ -22,12 +22,13 @@ _Last changed: 2026-12-21 09:32 UTC. 152 role(s): 12 with a target term, 0 off-c
 | Amazon | [Software Engineer Intern - AWS Database](https://amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us) | Fall 2027 | United States | by 2026-12-08 (open 13d+) |
 | Amazon | [System Development Engineer Intern/Co-op, ROBOTICS -  2027](https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027) | 2027 | North Reading, Massachusetts, USA | by 2026-12-08 (open 13d+) |
 
-## Programs and events on firm job boards (44)
+## Programs and events on firm job boards (45)
 
 _Not internships: insight days, discovery programs, invitationals. These fill in days._
 
 | Firm | Program | Location | Open since |
 |---|---|---|---|
+| Jane Street | [NYC Spring Bridge 2027](https://job-boards.greenhouse.io/jshiddenevents/jobs/8981126002) | NYC | 2026-12-21 **new** |
 | Five Rings | [LINK 2027: Software Development Intensive Program](https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008) | New York | - |
 | Five Rings | [QT Connect 2027 - US](https://job-boards.greenhouse.io/fiveringsllc/jobs/5473043008) | New York | - |
 | Hudson River Trading | [Explore HRT](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676) | London, United Kingdom; New York, NY, United States; Singapore | 2026-12-13 (open 8d) |
