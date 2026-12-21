@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-21 18:34 UTC. 607 posting(s): 606 not pushed, 1 pushed. 530 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-21 18:37 UTC. 608 posting(s): 607 not pushed, 1 pushed. 530 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (606)
+## Not pushed: judge these (607)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | Cohere | [Forward Deployed Engineer, Agentic Platform Japan](https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d) | Japan |  | dropped: no-intern-word |
 | 2026-12-21 | Databricks | [Lakebase Sales Specialist, Benelux](https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002) | Amsterdam, Netherlands | HQ Management / Databricks B.V. / Sales | dropped: no-intern-word |
 | 2026-12-21 | Databricks | [Technical Program Manager](https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002) | Brisbane, Australia; Melbourne, Australia; Sydney, Australia | Professional Services Operations / Databricks New Zealand Limited / Forward Depl | dropped: no-intern-word |
+| 2026-12-21 | Instacart | [Sales Compensation Analyst](https://instacart.careers/job/?gh_jid=8506888) | United States - Remote | People / Regular / Non-Exempt / Full time | dropped: no-intern-word |
 | 2026-12-21 | LinkedIn | [Sales Development Representative, Talent Solutions](https://jobs.smartrecruiters.com/LinkedIn3/744000168183529) | Shanghai, SH, cn |  | dropped: no-intern-word |
 | 2026-12-21 | Mistral | [AI4ENG Data Quality Analyst](https://jobs.ashbyhq.com/mistral.ai/2e6ccffb-73f8-4852-874b-73bd0cc94f3e) | Paris |  | dropped: no-intern-word |
 | 2026-12-21 | Notion | [Enterprise Business Development Representative](https://jobs.ashbyhq.com/notion/9c657032-41df-4799-99e6-28c8da06d5cb) | New York, New York |  | dropped: no-intern-word |
