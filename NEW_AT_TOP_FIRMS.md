@@ -2,29 +2,35 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-21 13:34 UTC. 582 posting(s): 582 not pushed, 0 pushed. 505 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-21 14:34 UTC. 587 posting(s): 587 not pushed, 0 pushed. 506 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (582)
+## Not pushed: judge these (587)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-21 | Jane Street | [Network Engineer, Security](https://www.janestreet.com/join-jane-street/apply/8961679002?gh_jid=8961679002) | Hong Kong, Hong Kong | Network Engineering / Full-Time: Experienced / Permanent / Network Engineer | dropped: no-intern-word |
 | 2026-12-21 | Optiver | [SoC Architect](https://www.optiver.com/join-us/jobs/8732657002/?gh_jid=8732657002) | Amsterdam, North Holland, Netherlands | Hardware / Experienced / Experienced / {name: Alex Itkin, email: alexitkin@optiv | dropped: no-intern-word |
+| 2026-12-21 | Akuna | [Quantitative Researcher - Strategy Research, Options Trading](https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866) | Chicago, IL | Quant Research / Full-time / Experienced / Experienced / Quantitative | dropped: no-intern-word |
+| 2026-12-21 | Man Group | [Wealth Client Relations Associate](https://job-boards.eu.greenhouse.io/mangroup/jobs/5085926101) | Boston | Sales | dropped: no-intern-word |
 | 2026-12-21 | Qube | [Content & Brand Officer - External Communications](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964687002) | London | Communications and Philanthropy / Full-time / Professional / Central Functions / | dropped: no-intern-word |
+| 2026-12-21 | Schonfeld | [Trading Assistant](https://job-boards.greenhouse.io/schonfeld/jobs/8203953) | London, England, United Kingdom | DMFI COO Office | dropped: no-intern-word |
 | 2026-12-21 | Amazon | [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10634118/operations-human-resources-partner-intern-6-months-2027) | Kobern-Gondorf, Rhineland-Palatinate, DEU |  | dropped: no-domain-match |
 | 2026-12-21 | Amazon | [Operations Human Resources Partner Intern (6 Months) - 2027](https://www.amazon.jobs/en/jobs/10634116/operations-human-resources-partner-intern-6-months-2027) | Graben, Bavaria, DEU |  | dropped: no-domain-match |
 | 2026-12-21 | Anthropic | [International Revenue Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5511175008) | Dublin, IE | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-21 | OpenAI | [Technical Threat Investigator (Violent Activities)](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) | New York City |  | dropped: no-intern-word |
-| 2026-12-21 | Stripe | [Collections Program Manager](https://stripe.com/jobs/search?gh_jid=8499999) | Chicago, Atlanta, San Francisco, Seattle, NYC, US-Remote, To | 5813 Product Experience Operations S&O | dropped: no-intern-word |
+| 2026-12-21 | Stripe | [Backend Engineer, Datalake](https://stripe.com/jobs/search?gh_jid=8318745) | Dublin | 8125 Core Compute | dropped: no-intern-word |
+| 2026-12-21 | Stripe | [Operations Program Manager (Collections)](https://stripe.com/jobs/search?gh_jid=8499999) | San Francisco, NYC | 5813 Product Experience Operations S&O | dropped: no-intern-word |
+| 2026-12-21 | Stripe | [Solutions Architect, Platforms](https://stripe.com/jobs/search?gh_jid=8488438) | Madrid | 1152 Solutions Architecture (EMEA) | dropped: no-intern-word |
 | 2026-12-21 | Cohere | [Forward Deployed Engineer, Agentic Platform Japan](https://jobs.ashbyhq.com/cohere/5fbbddd8-3eb1-484e-8bf5-9c2a3f42606d) | Japan |  | dropped: no-intern-word |
 | 2026-12-21 | Databricks | [Lakebase Sales Specialist, Benelux](https://databricks.com/company/careers/open-positions/job?gh_jid=8569531002) | Amsterdam, Netherlands | HQ Management / Databricks B.V. / Sales | dropped: no-intern-word |
 | 2026-12-21 | Databricks | [Technical Program Manager](https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002) | Brisbane, Australia; Melbourne, Australia; Sydney, Australia | Professional Services Operations / Databricks New Zealand Limited / Forward Depl | dropped: no-intern-word |
 | 2026-12-21 | LinkedIn | [Sales Development Representative, Talent Solutions](https://jobs.smartrecruiters.com/LinkedIn3/744000168183529) | Shanghai, SH, cn |  | dropped: no-intern-word |
 | 2026-12-21 | Mistral | [AI4ENG Data Quality Analyst](https://jobs.ashbyhq.com/mistral.ai/2e6ccffb-73f8-4852-874b-73bd0cc94f3e) | Paris |  | dropped: no-intern-word |
+| 2026-12-21 | Snap | [Machine Learning Engineer](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer_R0047431) | London, United Kingdom |  | dropped: no-intern-word |
+| 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306711) | Lisboa, Portugal |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306694) | Dublin, Co. Dublin, Ireland |  | dropped: no-intern-word |
-| 2026-12-21 | Uber | [Account Representative, Eats SMB INT (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306711) | Lisboa, Portugal |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Onboarding Specialist, Restaurant Partnerships, Uber Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306710) | Warszawa, Mazowieckie, Poland |  | dropped: no-intern-word |
 | 2026-12-19 | Qube | [Machine Learning Research Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002) | London | Event / Professional / Research & Trading / Students and New Grads / Hong Kong, | dropped: no-intern-word |
 | 2026-12-19 | Anthropic | [Finance Systems Integration Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
@@ -589,7 +595,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-15 | SpaceX | [Technician, Mobile Construction](https://boards.greenhouse.io/spacex/jobs/8987251002?gh_jid=8987251002) | Starbase, TX | Temporary / Operations - Construction / Starship | dropped: no-intern-word |
 | 2026-12-15 | SpaceX | [Test Engineer, Integration (Starship)](https://boards.greenhouse.io/spacex/jobs/8986172002?gh_jid=8986172002) | Starbase, TX | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Account Representative, Uber Eats, UK - South Asian Restaurant Specialist (Bengali Speaker)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302068) | London, United Kingdom |  | dropped: no-intern-word |
-| 2026-12-15 | Uber | [Operations Analyst, Grocery - Enterprise Strategic](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305812) | London, United Kingdom |  | dropped: no-intern-word |
 | 2026-12-15 | Uber | [Software Engineer II - Data](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306242) | Hyderabad, Telangana, India; Bengaluru, Karnataka, India |  | dropped: no-intern-word |
 | 2026-12-15 | Waymo | [Rapid Deploy Specialist, APAC](https://careers.withwaymo.com/jobs?gh_jid=8349830) | Singapore | GPS Offices/Labs/Mfg (69Z) / Finance, Business Systems, and Global Places & Serv | dropped: no-intern-word |
 
