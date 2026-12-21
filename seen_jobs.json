@@ -19864,7 +19864,9 @@
       "4f9612ec": "2026-12-21",
       "0ba2f4f7": "2026-12-21",
       "cc262562": "2026-12-21",
-      "7f427668": "2026-12-21"
+      "7f427668": "2026-12-21",
+      "59294dab": "2026-12-21",
+      "0d9f686e": "2026-12-21"
     },
     "n": 728,
     "at": "2026-12-21"
@@ -20045,9 +20047,11 @@
       "361689eb": "2026-12-18",
       "fe6ea7dd": "2026-12-19",
       "cff43218": "2026-12-21",
-      "e863f60a": "2026-12-21"
+      "e863f60a": "2026-12-21",
+      "828e5cd4": "2026-12-21",
+      "46584d4b": "2026-12-21"
     },
-    "n": 138,
+    "n": 140,
     "at": "2026-12-21"
   },
   "seen7::greenhouse:worldquant": {
@@ -20072,10 +20076,11 @@
       "a9e68a4c": "2026-12-15",
       "1b272ceb": "2026-12-17",
       "7da96259": "2026-12-18",
-      "545984db": "2026-12-18"
+      "545984db": "2026-12-18",
+      "e318f652": "2026-12-21"
     },
     "n": 139,
-    "at": "2026-12-19"
+    "at": "2026-12-21"
   },
   "seen7::ashby:ramp": {
     "base": "00d5385b 01fa4bde 04a5bc67 04ca7f0e 05994a54 06531658 07dbfddb 0b0e4da6 0c005d9d 0c1bffef 0fe5489a 104766bf 133f65fb 174f8d74 182480b7 183bbb61 184e52b5 19f8aa80 1b1020bd 1bd62f9f 1e90ea90 1f980444 2364af3b 236e4110 23cb025d 26560dc8 28a7f538 2943db2d 2d7064d1 2e8a82ed 30fa78b7 313ba85e 31d3a201 31fe4581 337dfaa4 3406f27b 36fa5714 3a88d774 3aa4344a 3d1f9bc7 3e2ef15d 3f514c42 3f7c3890 431d9362 47661a4c 4823a1e0 490dc084 4b94ddb7 4bc34a52 4c411518 4d91a245 4e54a1e8 4f79d5ff 4ff75899 510fb1a3 51dfa8e4 536c106c 54aeb718 55ba193f 58af1b73 58df1e49 5919ab8c 59406011 5b3b082b 5c87d677 5e963da0 5eb46b07 62f54e46 674037e1 685d6a4d 6af78b3c 6b6861e0 6caf86c0 6e84dcf8 6f12dac2 6f2aae15 704c4414 71f1ed08 735d6369 73755fa0 73a856bf 749af227 74b3719d 7530e756 7559584b 756e1824 76272832 774ed120 78bb7a42 78c81e95 7e3abf53 7eb39975 7fb5d636 800156ab 81d551f5 84ea2c1b 8650ce04 87ff2c19 8969d179 8a7a0ffc 8dad0181 8dc01fa4 8f05d33b 908f7709 9100e398 928a8453 93600655 95ba8b67 961c7388 967e7519 9791226e 986ba16d 99a82b3c 99c5019e 9a9e0112 9c04282f 9c1d3f10 9cd1681b 9d3c9e80 9e785bab a1099150 a1934da2 a235401e a2dde8d3 a6fdd8ec a7781f23 a89a66d9 ac803dfb ad06cf68 af8e51c9 b03b7029 b079f922 b1c9c153 b2b3e60f bad2f7f2 bbebde43 bc11312d bd79ecc4 bedaa2c7 c05b4b98 c08ce1b5 c1811bd8 c46f9f05 cac518ee cc2db021 cd3f97c1 cf31b481 d1d14970 d4064307 d566c8c2 d593b6b1 da86d6f0 db1dec15 dc9d17be dca22479 df733c87 e1367667 e1d04400 e44864fb e4ba2812 e4c5be08 e587287e e58b8301 e6b42bfc e6bcb652 eac18a42 eaf3eef2 eb1df939 eb3eead7 ee86cf4a eed89f01 ef0efc3b efd0817d f17b600d f1a0c825 f3d84273 f4dc662e f598fad8 f8be2806 f94bb298 fba88f82 fd6c9977 fd700acc feaeffef ff04c3ef",
@@ -20272,7 +20277,8 @@
       "b1717804": "2026-12-21",
       "59a99474": "2026-12-21",
       "263db04f": "2026-12-21",
-      "1cfe2bb3": "2026-12-21"
+      "1cfe2bb3": "2026-12-21",
+      "13c91272": "2026-12-21"
     },
     "n": 745,
     "at": "2026-12-21"
@@ -20426,7 +20432,8 @@
       "e5afb8bf": "2026-12-21",
       "5ca348ee": "2026-12-21",
       "1473087a": "2026-12-21",
-      "fa103974": "2026-12-21"
+      "fa103974": "2026-12-21",
+      "1c8c77a8": "2026-12-21"
     },
     "n": 193,
     "at": "2026-12-21"
@@ -20443,7 +20450,8 @@
       "8833f526": "2026-12-16",
       "bb590632": "2026-12-17",
       "04a9b97d": "2026-12-17",
-      "7c3b3e4a": "2026-12-21"
+      "7c3b3e4a": "2026-12-21",
+      "8e61b3c6": "2026-12-21"
     },
     "n": 333,
     "at": "2026-12-21"
@@ -20464,7 +20472,8 @@
       "dca28e88": "2026-12-17",
       "e174cae8": "2026-12-17",
       "f058edd1": "2026-12-18",
-      "bf56d206": "2026-12-21"
+      "bf56d206": "2026-12-21",
+      "845829fd": "2026-12-21"
     },
     "n": 150,
     "at": "2026-12-21"
@@ -20828,9 +20837,12 @@
       "41ec73b2": "2026-12-21",
       "a6e3c085": "2026-12-21",
       "3fd2946b": "2026-12-21",
-      "978d7d19": "2026-12-21"
+      "978d7d19": "2026-12-21",
+      "57c15c0a": "2026-12-21",
+      "27694b27": "2026-12-21",
+      "13dca9c6": "2026-12-21"
     },
-    "n": 3596,
+    "n": 3599,
     "at": "2026-12-21"
   },
   "seen7::greenhouse:figureai": {
@@ -20843,10 +20855,11 @@
       "1c85a5eb": "2026-12-16",
       "2ef10437": "2026-12-16",
       "419dfd8a": "2026-12-16",
-      "bff66210": "2026-12-16"
+      "bff66210": "2026-12-16",
+      "29210e50": "2026-12-21"
     },
     "n": 117,
-    "at": "2026-12-20"
+    "at": "2026-12-21"
   },
   "seen7::ashby:applied": {
     "base": "00591020 034338d9 06ca6acb 0839eb3c 08ecf6d5 09c5d2f1 0cebe124 0d1febeb 0d56227b 0dc4f788 15301dee 1556f0b2 17bd15e8 1849dc32 18770bd3 18f45816 19f702f8 1a2f0cec 1bfdd497 1c284cfc 1c58d13c 2005d846 2176c060 21ceabf0 22d99595 246f91ee 25c9a914 29a40d79 2a875fb5 2b46318a 2b8a16ca 2bcefed8 2c30d06d 2cf91ad6 2d418ed8 2d584a43 2d7f064a 2e5bb790 2f25a4fa 302ea655 317fa9e1 32d55ef4 33829dce 33c68e41 33e269d8 356d4933 3763ed4d 376fee2b 38251040 38442d18 38c9a1de 3b189e35 3ddd9e1d 3dfbd662 3f961ab5 3fd3b6a6 40de744a 41111c6f 414ea21c 4177e300 42903098 436ae4f8 43aba95f 44e341bb 44f7922e 45c3774a 4749fbd9 481bf8bc 48403a74 494a9599 49ca7cd8 49ee86fa 4b162fa5 4b928b2d 4cb988e5 4da8a8eb 4f22e399 51781d8e 521dafd1 55ae310e 56f7998b 57166986 5a03b4a1 5a380b09 5b7ecaf7 5c11b894 5dadaac7 5de8a8b5 5f3ab26a 5f4bee8a 5fe2d03d 5ff01652 620d2c3c 63195f81 65c397d9 672a05c7 678e6359 69e58023 6ac8e86f 6b8fe128 6bd91d63 6e411367 710e377a 72503be0 7266b807 74d8b628 757ad01f 76025550 78d32e1c 78e20302 7a6a8adf 7a8e008f 7bf6e5ac 7d688af2 7da5bf88 7e530184 7e5c5c06 80ebebd5 81f781e8 8288e34c 8354f0a1 8421a902 843630df 85279264 89f67308 8bc247d5 8cd5b0da 8d5d9c79 8d63eb85 8e1a5e2c 8f05367f 9037c6ed 906fd9e4 909de065 933d8867 9357927d 9377abc8 94190f75 9695190c 9729f8f1 974c3d42 974e3a20 99e13b61 9a7de317 9bcecd65 9c0d2928 9c241c12 9c4fa8ce 9cefe9d4 9d21aecb 9d66343b a08f6085 a17242bd a1d8973e a2a6276f a34b810e a3696460 a37cde77 a3cad461 a4fff4e6 a64efde5 a65628d5 a6de2fa0 a71c0cef a722fa64 a78f2f70 a7db8c66 a83e042b a8a34a37 a916b771 aa4fea9d ab07ba00 ab45ff94 abf81374 ac05a340 adaf36ee adc3bf0e aeea396b b03cc81e b1811966 b18e11c7 b322f23e b448032f b4dc487b b5af79d8 b5f4f3b3 b9782c4b baa4d150 bb04bfde bbf939fb bc10afff bc8225db bcac4e09 bec552ab bfeb01f2 c17db002 c1ad6201 c26489a0 c2c44de4 c3661f86 c3918731 c4f7349b c611fa0d c7f6d7a6 c88a14b3 c9ba620b cbb044a7 ccdc4864 cde3b509 d060caa7 d1a0d861 d27b8314 d72e3ea4 d8452b19 d94788ab dab12703 dc73174a dc9f72ee e0d999fc e0e347a6 e242d9c2 e3a418c8 e4363f01 e4488a7d e6e4c34a e7e21c9a e7e75a99 ea02a24f ea2afd12 eb3facbe ebb6230b ed9977a7 ef7cb23f ef947711 f10309ec f174f6fb f17a22b8 f2bee05d f3314a83 f3dd6025 f46180cb f4d017f8 f56dfcde f694a6cb f6db66f5 f7cac427 f98d19f8 f9b35f1c fad462a9 fb77d994 fb9879f9 fc3b073c fd8b1fff fddd5d3f fe14e4f6 feab781e ff254eb1 ff32dbd9 ffbdef84",
@@ -20944,9 +20957,10 @@
     "base": "4c40493e 57120b1c 5f8f6fcb 76cb5554 799e50ee 7be0244d 833c65ff a5920645 a5a85b74 ae504734 b99ed870 feca4c3b",
     "new": {
       "2dffc798": "2026-12-15",
-      "fe7618e3": "2026-12-21"
+      "fe7618e3": "2026-12-21",
+      "c1b59fed": "2026-12-21"
     },
-    "n": 14,
+    "n": 15,
     "at": "2026-12-21"
   },
   "seen7::ashby:perplexity": {
@@ -21090,7 +21104,8 @@
       "4cd29128": "2026-12-19",
       "f02aa36a": "2026-12-21",
       "e36dfc07": "2026-12-21",
-      "407e5ea2": "2026-12-21"
+      "407e5ea2": "2026-12-21",
+      "20caf40f": "2026-12-21"
     },
     "n": 407,
     "at": "2026-12-21"
@@ -21399,7 +21414,10 @@
       "9e8fe036": "2026-12-21",
       "440bffb4": "2026-12-21",
       "a7b4b388": "2026-12-21",
-      "90ec2142": "2026-12-21"
+      "90ec2142": "2026-12-21",
+      "7958f001": "2026-12-21",
+      "fb2cee2b": "2026-12-21",
+      "615fe72b": "2026-12-21"
     },
     "n": 200,
     "at": "2026-12-21"
@@ -22863,6 +22881,18 @@
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557141678": {
     "title": "Microsoft: Research Intern - Algorithms for Inference Acceleration",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557141678",
+    "seen": "2026-12-21",
+    "held": "undated"
+  },
+  "alert::prog::https://jobs.ashbyhq.com/cohere/5c02747e-95fb-4e8e-923c-fd3135edc3e7": {
+    "title": "Talent Acquisition Programs and Data Partner",
+    "url": "https://jobs.ashbyhq.com/cohere/5c02747e-95fb-4e8e-923c-fd3135edc3e7",
+    "seen": "2026-12-21",
+    "emailed": "2026-12-21"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557141753": {
+    "title": "Microsoft: Research Intern - MSR AI Interaction and Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753",
     "seen": "2026-12-21",
     "held": "undated"
   }
