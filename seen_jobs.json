@@ -13672,8 +13672,7 @@
   "alertpw::https://arts.gatech.edu/events": {
     "h": "fdacdfbf20d49fcc",
     "sent": "2026-12-21",
-    "title": "Event: GT Arts / Ferst Center",
-    "emailed": "2026-12-21"
+    "title": "Event: GT Arts / Ferst Center"
   },
   "alertpw::https://news.gatech.edu/daily-digest": {
     "h": "bf9455ebaa195b10",
@@ -19781,10 +19780,11 @@
   "seen7::lever:belvederetrading": {
     "base": "0f686ff4 3f7edc17 746054f4 76527eb4 b5d7deb9 b98a6654 bbb98ceb c05f6380 d04080c1 f49bfe20",
     "new": {
-      "83dbbbcd": "2026-12-17"
+      "83dbbbcd": "2026-12-17",
+      "820b66ab": "2026-12-21"
     },
     "n": 10,
-    "at": "2026-12-18"
+    "at": "2026-12-21"
   },
   "seen7::greenhouse:chicagotradingcampus": {
     "base": "19397fc5 87003d3c b951e641 d258e9ac",
@@ -20439,7 +20439,8 @@
       "5ca348ee": "2026-12-21",
       "1473087a": "2026-12-21",
       "fa103974": "2026-12-21",
-      "1c8c77a8": "2026-12-21"
+      "1c8c77a8": "2026-12-21",
+      "ef31e865": "2026-12-21"
     },
     "n": 193,
     "at": "2026-12-21"
@@ -20457,7 +20458,8 @@
       "bb590632": "2026-12-17",
       "04a9b97d": "2026-12-17",
       "7c3b3e4a": "2026-12-21",
-      "8e61b3c6": "2026-12-21"
+      "8e61b3c6": "2026-12-21",
+      "5c4e9292": "2026-12-21"
     },
     "n": 333,
     "at": "2026-12-21"
@@ -20855,9 +20857,12 @@
       "9d953434": "2026-12-21",
       "7e0904c6": "2026-12-21",
       "80ea01fd": "2026-12-21",
-      "f3e5b3c2": "2026-12-21"
+      "f3e5b3c2": "2026-12-21",
+      "fc9f9a93": "2026-12-21",
+      "423e3645": "2026-12-21",
+      "130e33c4": "2026-12-21"
     },
-    "n": 3608,
+    "n": 3609,
     "at": "2026-12-21"
   },
   "seen7::greenhouse:figureai": {
@@ -21120,7 +21125,8 @@
       "f02aa36a": "2026-12-21",
       "e36dfc07": "2026-12-21",
       "407e5ea2": "2026-12-21",
-      "20caf40f": "2026-12-21"
+      "20caf40f": "2026-12-21",
+      "bc663b4f": "2026-12-21"
     },
     "n": 407,
     "at": "2026-12-21"
@@ -21458,9 +21464,11 @@
   },
   "seen7::apple_jobs:big tech: apple (internships team, us)": {
     "base": "0d79fa7d 15393c66 39f1d2bb 3f125ecb 52e3f88f 69fd748a 70121bd1 74ad1ec3 86b8f6ca 93d7974b 93f02727 9f57faaa ab7eb947 b4f95a9b b5785e87 bbd0f997 d9bb4725 db98e48b decbeee1 e493577a e586508d ea9abc4e effad2d3 ffc98f94",
-    "new": {},
-    "n": 24,
-    "at": "2026-12-13"
+    "new": {
+      "283dc98c": "2026-12-21"
+    },
+    "n": 25,
+    "at": "2026-12-21"
   },
   "seen7::workday:wd1.myworkdaysite.com": {
     "base": "0055f0c9 009f1ec1 03593954 064219ce 0effa4d3 113d18e7 11688b1e 15a0fd84 18968aad 1d880357 201299fe 25f216b4 265f050a 2d0a7b2c 31100974 3429fcc0 37dc7410 39d1fce7 3a277b7a 3a8eab3d 3dac5bed 3ec19736 3fa16ac7 417c7cf5 41f4bd5b 443aaf1d 4966dbf9 4b10b85f 557e5e84 575a7241 583e87a1 5b820c17 5d9569dc 6043004a 6127e958 656e0b15 6c5f9bf6 6c69deaf 6c8d0836 6c9d26b4 6e5c8efa 7480e108 77f33877 7c18223e 801ca767 806f48e3 81a2dbc5 840b9940 85ec901d 88ecd90a 8a4adae5 8b2a0ed3 91bf781e 947eb6f9 94f70f8c 965110db 96bea2ce 99b25ad9 9b9f4519 9d0b83b1 a079fe39 a822967e aa1589f0 aea4b8f3 b49fb8e1 b8117731 b8512b75 ba027044 bcf23640 c0499138 c0a2aaba c244b286 c30f36b3 c4d5df7b c555d946 c7ceddf9 c94ada11 cbc18f78 cc36e352 cd09075c d3ca656d da2346fd dd1fd8d0 dfa171a6 e2bd75f7 e2d2751a e403e331 e68a5e1f e762452c ebce55a0 ebeee959 edd59eb3 f07e8146 f108b1f1 f370d1d9 f4ac59db f6254e29 f6c4d7ca f81d1816 f88c21ce",
