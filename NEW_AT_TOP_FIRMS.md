@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-21 07:30 UTC. 572 posting(s): 572 not pushed, 0 pushed. 498 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-21 08:30 UTC. 573 posting(s): 573 not pushed, 0 pushed. 499 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (572)
+## Not pushed: judge these (573)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-21 | Jane Street | [Network Engineer, Security](https://www.janestreet.com/join-jane-street/apply/8961679002?gh_jid=8961679002) | Hong Kong, Hong Kong | Network Engineering / Full-Time: Experienced / Permanent / Network Engineer | dropped: no-intern-word |
 | 2026-12-21 | OpenAI | [Technical Threat Investigator (Violent Activities)](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) | New York City |  | dropped: no-intern-word |
 | 2026-12-21 | Databricks | [Technical Program Manager](https://databricks.com/company/careers/open-positions/job?gh_jid=8994844002) | Brisbane, Australia; Melbourne, Australia; Sydney, Australia | Professional Services Operations / Databricks New Zealand Limited / Forward Depl | dropped: no-intern-word |
 | 2026-12-19 | Qube | [Machine Learning Research Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002) | London | Event / Professional / Research & Trading / Students and New Grads / Hong Kong, | dropped: no-intern-word |
@@ -80,10 +81,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Stripe | [Operations Associate, Financial Crimes EDD/PEP](https://stripe.com/jobs/search?gh_jid=8102597) | Bangalore | 3313 SDC - Financial Crimes | dropped: no-intern-word |
 | 2026-12-18 | Stripe | [Specialist Solutions Architect, Payments (OCS)](https://stripe.com/jobs/search?gh_jid=8465988) | USA | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | Coinbase | [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912) | Remote - USA | HR & Recruiting / People Success / 209562 / HR & Recruiting | dropped: no-intern-word |
