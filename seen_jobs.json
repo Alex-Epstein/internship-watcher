@@ -13645,9 +13645,10 @@
     "title": "Event: ML@GT events"
   },
   "alertpw::https://math.gatech.edu/seminars-colloquia": {
-    "h": "27228f52e14e0a16",
-    "sent": "2026-12-14",
-    "title": "Event: GT Math seminars & colloquia"
+    "h": "b8e1f80bd70ae078",
+    "sent": "2026-12-21",
+    "title": "Event: GT Math seminars & colloquia",
+    "emailed": "2026-12-21"
   },
   "alertpw::https://www.scheller.gatech.edu/events/": {
     "h": "259e011b3aea6db9",
@@ -19481,10 +19482,11 @@
       "0b530535": "2026-12-14",
       "f0404481": "2026-12-15",
       "aeb457a0": "2026-12-17",
-      "c5f2b6ed": "2026-12-17"
+      "c5f2b6ed": "2026-12-17",
+      "b947de56": "2026-12-21"
     },
     "n": 140,
-    "at": "2026-12-20"
+    "at": "2026-12-21"
   },
   "seen7::greenhouse:optiverus": {
     "base": "025ebb50 0320eee0 08870046 0b16b0f1 0d06caa1 116ac82d 1379bbb6 16cebd45 17ecbb74 1a473ba5 1ab682ce 1af302fd 1c11f9d6 1d1d120c 1f5bc24c 1f5bee83 1f688ba1 2145da28 22040547 243389ed 24f6674a 252fbada 2c19efaf 317aadd1 33c7cedc 3422a20b 343549ce 3440e322 34ca0fa7 35409068 35659c19 389977e7 3e6b78b5 3eb85728 3fbd24d5 4088f9df 431c55a6 47116176 499ac249 4a16109a 4c578e4d 4e4334ba 4ee814cb 508d71cf 52103850 569123a0 59249cab 5a3e281f 5a5a0016 5ab0da2a 5c8e83b8 5e5c1ebb 60cddbdd 61279615 629abe91 62e7a870 64952e24 66b63989 6b161726 6f6abb76 719c2e87 7289b45d 72947a84 759d055a 7a4b8b62 7aa626cb 7b240052 7bdc657c 808c7d84 8109a805 8309f7d1 83924885 858c000a 86aac21b 87a9ba44 87be5706 88279662 8b1bf282 8b6f6fbc 8b70ec91 8bfd6864 95ef579f 98f057d5 9c1433dd 9c7dd044 9cad323e a247bd26 a64817e4 a76c2b93 a8eabcff ac16ff99 b07086f5 b15f5197 b4178b3f b547d83f b5ccdd28 b71ba455 bc7121bf bdb2610d be071bb9 be6bfdd9 be9fe05e c42c112c c5b6aad3 c865cc45 c8d5e179 ca795ed7 cbd2af31 cd64b2f0 cd743b58 ce3edde6 d06e43a9 d0dbbacf d179f0c3 d3e272b0 d601ed25 d67c6682 d7730c32 d939bb3e da4c8ffd dbb5a8de e3fd4a45 e6d46520 e8b01b4f ebba5aec edd0b999 ef98ad99 f12d580d f2a459cc f2e36a1e f586af10 f7c334ee f82483b2 f903d16e fa2ff518 fb582034 fc362f5c fedd04a5",
@@ -21151,10 +21153,11 @@
       "87630982": "2026-12-18",
       "1f9e174a": "2026-12-18",
       "55775fc0": "2026-12-18",
-      "05ab77c5": "2026-12-18"
+      "05ab77c5": "2026-12-18",
+      "a541ae0a": "2026-12-21"
     },
     "n": 228,
-    "at": "2026-12-18"
+    "at": "2026-12-21"
   },
   "seen7::deshaw:https://www.deshaw.com/careers": {
     "base": "00f59208 02948581 064c86f5 0afd934b 0b9c167c 0deca3a5 10cf4b0a 1420ba57 15c6799b 175a35a2 186a3701 1abed76d 22651e03 28ba9928 2ade1241 3054402c 339a6396 35564c66 3571c25d 3bf6dc33 3d8e91be 3f1b25f8 405edbda 41c5adaf 49618a1d 4a9190e7 4b57fe15 4d0e0b47 4d201500 4f6c61ef 50dfbff6 51f1c1b2 530d8109 5e17c3cd 609fee9e 61345e20 62917ffe 63f08fad 7183ca94 71847fcd 71cac196 72cc8a6b 75ac9144 78c1e8de 795d84b5 7f97e04f 8083610a 880ddd79 881c0230 88360bc6 8ac325bd 8ae1d856 8cdb5f0b 8ce24ab2 905a5c88 9410742c 949b02b2 98de7e9f 9b567643 9ce0754d 9ce14cb3 9d317d0d 9d7e81a6 a0800e26 a22e09e4 a300ac7d a64f34aa a657c433 a84b9c50 a96e2e8b aa8d08b5 aad6bfd9 ad46e741 ad6fc5a6 af8e42d6 b7b42a54 b8447576 babc8ce9 c145871e cb314e0f d12aad4a d1d72a26 d533ee34 d99e9fcc da75ee93 dc4ef86f dc6acb6e df6dae87 e11ef6f6 e27c7f6e e2e64c00 eb2fc14d ec461b74 f17a07e0 f2a8831a f7280779 f8ad0bfa",
@@ -21291,10 +21294,11 @@
       "a99d4fc2": "2026-12-18",
       "24503096": "2026-12-19",
       "3bc807c7": "2026-12-19",
-      "9fd203ef": "2026-12-19"
+      "9fd203ef": "2026-12-19",
+      "04a3c0e5": "2026-12-21"
     },
     "n": 200,
-    "at": "2026-12-19"
+    "at": "2026-12-21"
   },
   "seen7::avature:https://careers.twosigma.com/careers/openroles": {
     "base": "0174596a 0194f03d 04ccd39f 0606483b 0f7e8e91 131ab4bd 15adc5c9 18110462 192e6043 24173264 24424b78 24c0a43e 27cc050e 27d4430a 288483dc 2a602fcb 2f741e93 3064c16b 3182fb79 33009c31 3817162f 38620d31 3ace6aba 3b264d05 415f20f0 42f59a4c 464d94eb 4aa55eba 4ff1e768 5719cc22 5d198def 64d1152a 6a7b6b1c 6e155abc 7021b469 755cfcd2 75eb50e0 7a2a2ea6 7b728fa4 7dc44419 7e79b44d 7ebe1326 83eb80c7 85b54919 91f2db1e 923df3c9 9a68e152 9bb30561 9c0f1aee 9db0da81 a5c8f67b aa8f970a aaf2482c b24e845c b54e5f7e baf5b83d c1223fa8 c7281b89 cf00cc51 d1d596c4 d2dd6649 d525b2e8 d79921ac d7c2fe20 de573d71 e11a1f8d e34fbac0 e76d618a eee1dfd4 f0263998 f4276731 f433e5d3 f800ef94",
