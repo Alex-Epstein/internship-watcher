@@ -2,15 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-22 09:43 UTC. 560 posting(s): 558 not pushed, 2 pushed. 466 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-22 10:43 UTC. 565 posting(s): 563 not pushed, 2 pushed. 467 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (558)
+## Not pushed: judge these (563)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-22 | Point72 / Cubist | [SDLC Engineer](https://boards.greenhouse.io/point72/jobs/8555513002?gh_jid=8555513002) | India | Technology / Full Time | dropped: no-intern-word |
+| 2026-12-22 | Point72 / Cubist | [Software Engineer, Macro Middle Office](https://boards.greenhouse.io/point72/jobs/8605296002?gh_jid=8605296002) | India | Technology / Full Time | dropped: no-intern-word |
+| 2026-12-22 | WorldQuant | [Full-stack Engineer (Front-end focus)](https://job-boards.greenhouse.io/worldquant/jobs/4388442006) | Hanoi OR Ho Chi Minh City | Technology Division | dropped: no-intern-word |
 | 2026-12-22 | Anthropic | [Community Platform & Analytics Architect](https://job-boards.greenhouse.io/anthropic/jobs/5517700008) | San Francisco, CA / New York City, NY | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-22 | Microsoft | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | United States, California, Mountain View |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-22 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557141753) | United States, California, Mountain View; United States, Was |  | held (undated), listed in OPEN_ROLES.md |
@@ -20,7 +22,11 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | OpenAI | [Sales Strategy & Operations - Korea](https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Solutions Architect (Southeast Asia)](https://stripe.com/jobs/search?gh_jid=8505825) | Singapore | 1153 Solutions Architecture (APAC) | dropped: no-intern-word |
+| 2026-12-22 | Lyft | [Associate, Customer Support (Italian and English)](https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
+| 2026-12-22 | Lyft | [Associate, Customer Support (Polish and English)](https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Senior Program & Partnerships Manager - Autonomous Vehicle](https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002) | Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, | AV & Fleet Operations / Project & Program Management | dropped: no-intern-word |
+| 2026-12-22 | Mistral | [EMEA Labour Legal Counsel](https://jobs.ashbyhq.com/mistral.ai/107b42a9-97b5-4f17-ae4b-36f154a8d49c) | Paris |  | dropped: no-intern-word |
+| 2026-12-22 | Mistral | [Labour Legal Counsel](https://jobs.ashbyhq.com/mistral.ai/8e50f176-b9b3-4b5d-83eb-c7dc5df1b837) | Paris |  | dropped: no-intern-word |
 | 2026-12-22 | Notion | [Outcomes Architect](https://jobs.ashbyhq.com/notion/a944b470-18fc-4f78-985e-b1160d4cb882) | Sydney, Australia |  | dropped: no-intern-word |
 | 2026-12-22 | Pinterest | [Sr. Technical Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8474066) | Palo Alto, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
 | 2026-12-22 | Roblox | [Support Escalations Specialist](https://careers.roblox.com/jobs/8496858?gh_jid=8496858) | Gurugram, Haryana, India | Safety Operations (Non-Tech) / Support Escalations Specialist / Salaried Employe | dropped: no-intern-word |
@@ -107,7 +113,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306711) | Lisboa, Portugal |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306694) | Dublin, Co. Dublin, Ireland |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Expansion Program Manager, AV Fleets](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305806) | San Francisco, CA, United States |  | dropped: no-intern-word |
-| 2026-12-21 | Uber | [Global Mobility Specialist](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305972) | Amsterdam, Noord-Holland, Netherlands |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Onboarding Specialist, Restaurant Partnerships, Uber Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306710) | Warszawa, Mazowieckie, Poland |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Safety Investigations Specialist III - TSI](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306887) | Phoenix, AZ, United States |  | dropped: no-intern-word |
 | 2026-12-21 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) | San Francisco, California | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: excluded:phd |
@@ -178,10 +183,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Stripe | [Operations Associate, Financial Crimes EDD/PEP](https://stripe.com/jobs/search?gh_jid=8102597) | Bangalore | 3313 SDC - Financial Crimes | dropped: no-intern-word |
 | 2026-12-18 | Stripe | [Specialist Solutions Architect, Payments (OCS)](https://stripe.com/jobs/search?gh_jid=8465988) | USA | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | Coinbase | [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912) | Remote - USA | HR & Recruiting / People Success / 209562 / HR & Recruiting | dropped: no-intern-word |
