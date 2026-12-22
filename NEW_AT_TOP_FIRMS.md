@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-22 11:43 UTC. 566 posting(s): 564 not pushed, 2 pushed. 469 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-22 12:43 UTC. 566 posting(s): 564 not pushed, 2 pushed. 469 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (564)
 
@@ -114,7 +114,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306711) | Lisboa, Portugal |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Account Representative, Eats SMB INT](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306694) | Dublin, Co. Dublin, Ireland |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Expansion Program Manager, AV Fleets](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305806) | San Francisco, CA, United States |  | dropped: no-intern-word |
-| 2026-12-21 | Uber | [Onboarding Specialist, Restaurant Partnerships, Uber Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306710) | Warszawa, Mazowieckie, Poland |  | dropped: no-intern-word |
+| 2026-12-21 | Uber | [Onboarding Specialist, Restaurant Partnerships, Uber Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306710) | Warszawa, Mazowieckie, Poland; Amsterdam, Noord-Holland, Net |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Safety Investigations Specialist III - TSI](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306887) | Phoenix, AZ, United States |  | dropped: no-intern-word |
 | 2026-12-21 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) | San Francisco, California | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: excluded:phd |
 | 2026-12-19 | Qube | [Machine Learning Research Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002) | London | Event / Professional / Research & Trading / Students and New Grads / Hong Kong, | dropped: no-intern-word |
