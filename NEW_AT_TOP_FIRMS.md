@@ -2,21 +2,26 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-22 04:41 UTC. 552 posting(s): 550 not pushed, 2 pushed. 452 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-22 05:41 UTC. 557 posting(s): 555 not pushed, 2 pushed. 454 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (550)
+## Not pushed: judge these (555)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-22 | Anthropic | [Community Platform & Analytics Architect](https://job-boards.greenhouse.io/anthropic/jobs/5517700008) | San Francisco, CA / New York City, NY | Marketing & Brand / On-Site | dropped: no-intern-word |
+| 2026-12-22 | Microsoft | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | United States, California, Mountain View |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-22 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557141753) | United States, California, Mountain View; United States, Was |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-22 | OpenAI | [Data Scientist, Identity](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-22 | OpenAI | [Designer - AI Product & Experience](https://jobs.ashbyhq.com/openai-deployment-company/018665bd-af10-47db-9999-98b23cb3f298) | Singapore |  | dropped: no-intern-word |
 | 2026-12-22 | OpenAI | [GTM Strategy & Operations, Commercial](https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-22 | OpenAI | [Sales Strategy & Operations - Korea](https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | 1510 Global Business Services | dropped: no-intern-word |
+| 2026-12-22 | Stripe | [Solutions Architect (Southeast Asia)](https://stripe.com/jobs/search?gh_jid=8505825) | Singapore | 1153 Solutions Architecture (APAC) | dropped: no-intern-word |
 | 2026-12-22 | Notion | [Outcomes Architect](https://jobs.ashbyhq.com/notion/a944b470-18fc-4f78-985e-b1160d4cb882) | Sydney, Australia |  | dropped: no-intern-word |
 | 2026-12-22 | Pinterest | [Sr. Technical Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8474066) | Palo Alto, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
+| 2026-12-22 | Snowflake | [Recruiter](https://jobs.ashbyhq.com/snowflake/0ded6dad-82a0-4c4e-a618-e442fd02ec63) | SG-Singapore |  | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002) | Southaven, MS | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Development Test Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starshield | dropped: no-intern-word |
