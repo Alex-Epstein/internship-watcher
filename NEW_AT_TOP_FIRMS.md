@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-22 02:39 UTC. 551 posting(s): 549 not pushed, 2 pushed. 447 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-22 03:39 UTC. 552 posting(s): 550 not pushed, 2 pushed. 449 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (549)
+## Not pushed: judge these (550)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | OpenAI | [Sales Strategy & Operations - Korea](https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728) | Seoul, South Korea |  | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-22 | Notion | [Outcomes Architect](https://jobs.ashbyhq.com/notion/a944b470-18fc-4f78-985e-b1160d4cb882) | Sydney, Australia |  | dropped: no-intern-word |
+| 2026-12-22 | Pinterest | [Sr. Technical Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8474066) | Palo Alto, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002) | Southaven, MS | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Development Test Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starshield | dropped: no-intern-word |
@@ -49,7 +50,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | Anthropic | [Corporate Compliance Officer](https://job-boards.greenhouse.io/anthropic/jobs/5515236008) | New York City, NY; San Francisco, CA; Washington, DC | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-21 | Anthropic | [International Revenue Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5511175008) | Dublin, IE | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-21 | Anthropic | [Product Support Specialist](https://job-boards.greenhouse.io/anthropic/jobs/5515416008) | San Francisco, CA / New York City, NY | Product Management, Support, & Operations / On-Site | dropped: no-intern-word |
-| 2026-12-21 | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | San Francisco, CA / New York City, NY | Legal / On-Site | dropped: no-intern-word |
+| 2026-12-21 | Anthropic | [Sanctions Operations Analyst](https://job-boards.greenhouse.io/anthropic/jobs/5515221008) | New York City, NY; San Francisco, CA; Washington, DC | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-21 | Apple | [ESCI Safer Design & Manufacturing Intern](https://jobs.apple.com/en-us/details/200683925/esci-safer-design-manufacturing-intern) | Cupertino |  | dropped: non-cs-domain:manufacturing |
 | 2026-12-21 | OpenAI | [Technical Threat Investigator (Violent Activities)](https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0) | New York City |  | dropped: no-intern-word |
 | 2026-12-21 | Stripe | [Backend Engineer, Datalake](https://stripe.com/jobs/search?gh_jid=8318745) | Dublin | 8125 Core Compute | dropped: no-intern-word |
