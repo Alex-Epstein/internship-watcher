@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-22 12:43 UTC. 566 posting(s): 564 not pushed, 2 pushed. 469 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-22 13:43 UTC. 567 posting(s): 565 not pushed, 2 pushed. 477 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (564)
+## Not pushed: judge these (565)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | Stripe | [Program Manager, Deal Operations](https://stripe.com/jobs/search?gh_jid=8209633) | US-Remote | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Solutions Architect (China Market)](https://stripe.com/jobs/search?gh_jid=8486944) | Singapore | 1153 Solutions Architecture (APAC) | dropped: no-intern-word |
 | 2026-12-22 | Stripe | [Solutions Architect (Southeast Asia)](https://stripe.com/jobs/search?gh_jid=8505825) | Singapore | 1153 Solutions Architecture (APAC) | dropped: no-intern-word |
+| 2026-12-22 | DoorDash | [Design Sculptor (Digital & ID Hybrid) - DoorDash Air](https://job-boards.greenhouse.io/doordashusa/jobs/8508861) | San Francisco, CA | 311 Autonomy / 2026-12-22 / 2026-12-22 / Marketplace / Corporate / DoorDash, Inc | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Associate, Customer Support (Italian and English)](https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Associate, Customer Support (Polish and English)](https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Senior Program & Partnerships Manager - Autonomous Vehicle](https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002) | Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, | AV & Fleet Operations / Project & Program Management | dropped: no-intern-word |
