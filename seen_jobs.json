@@ -17011,7 +17011,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-21"
+    "at": "2026-12-22"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18189,7 +18189,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-21"
+    "at": "2026-12-22"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -19875,9 +19875,11 @@
       "327deaa4": "2026-12-21",
       "28a02706": "2026-12-21",
       "c0e49eab": "2026-12-22",
-      "0ea2c181": "2026-12-22"
+      "0ea2c181": "2026-12-22",
+      "16c8f37b": "2026-12-22",
+      "0953d43a": "2026-12-22"
     },
-    "n": 728,
+    "n": 730,
     "at": "2026-12-22"
   },
   "seen7::ashby:old-mission-capital": {
@@ -20877,7 +20879,9 @@
       "fe5d225e": "2026-12-22",
       "85f63694": "2026-12-22",
       "c8da6129": "2026-12-22",
-      "dc7b6a2a": "2026-12-22"
+      "dc7b6a2a": "2026-12-22",
+      "b5e266ea": "2026-12-22",
+      "c0e8d28f": "2026-12-22"
     },
     "n": 3609,
     "at": "2026-12-22"
@@ -21293,7 +21297,8 @@
       "8ba1505b": "2026-12-21",
       "08e59bb3": "2026-12-21",
       "40316ac5": "2026-12-21",
-      "e2abe845": "2026-12-21"
+      "e2abe845": "2026-12-21",
+      "032172ae": "2026-12-22"
     },
     "n": 228,
     "at": "2026-12-22"
@@ -22943,5 +22948,9 @@
     "title": "DragonHacks",
     "url": "https://dragonhacks.xyz",
     "emailed": "2026-12-21"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557141753": {
+    "title": "Research Intern - MSR AI Interaction and Learning",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557141753"
   }
 }
