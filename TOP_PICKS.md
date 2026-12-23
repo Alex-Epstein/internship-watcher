@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 139 of 222 open roles. Rebuilt every sweep: 2026-12-23 10:12 UTC._
+_Quant / SWE / ML roles in target cities. 140 of 223 open roles. Rebuilt every sweep: 2026-12-23 17:26 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -58,6 +58,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - Quantum Algorithms](https://apply.careers.microsoft.com/careers/job/1970393557021663) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Quantum Applications](https://apply.careers.microsoft.com/careers/job/1970393557076525) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Quantum Error Correction](https://apply.careers.microsoft.com/careers/job/1970393557132215) — Redmond, WA
+- [Qube — Quantitative Research Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) — Houston, TX
 - [SIG — Trading Operations Co-op with Drexel University](https://careers.sig.com/jobs/11666) — Bala Cynwyd
 
 ## Other SWE / ML in target cities

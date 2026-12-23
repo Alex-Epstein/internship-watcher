@@ -19896,10 +19896,11 @@
       "2e7a8078": "2026-12-17",
       "417027f0": "2026-12-17",
       "28a0a22c": "2026-12-17",
-      "bbf52540": "2026-12-22"
+      "bbf52540": "2026-12-22",
+      "5cc084a7": "2026-12-23"
     },
     "n": 71,
-    "at": "2026-12-22"
+    "at": "2026-12-23"
   },
   "seen7::greenhouse:bridgewater89": {
     "base": "021e10b0 08cc5dff 1c62b9b4 2e26d5ed 35fa7dd1 45839212 47eab609 6630b5c3 6c9be2f0 8328e23e 87aa58ff a3a26c8f abc29dc1 ba26f309 d86de782 e1df25f9 e93d8556",
@@ -20908,7 +20909,8 @@
       "09ff96a6": "2026-12-23",
       "3dc57f6c": "2026-12-23",
       "86fa0ffc": "2026-12-23",
-      "ece45ae1": "2026-12-23"
+      "ece45ae1": "2026-12-23",
+      "a16ad937": "2026-12-23"
     },
     "n": 3628,
     "at": "2026-12-23"
@@ -21367,7 +21369,8 @@
       "0a5d8e00": "2026-12-23",
       "c6f0e4d6": "2026-12-23",
       "fc5f3823": "2026-12-23",
-      "d0806c79": "2026-12-23"
+      "d0806c79": "2026-12-23",
+      "fb133e9e": "2026-12-23"
     },
     "n": 228,
     "at": "2026-12-23"
@@ -23107,5 +23110,15 @@
     "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002",
     "seen": "2026-12-23",
     "held": "undated"
+  },
+  "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002": {
+    "title": "Quantitative Research Intern",
+    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002"
+  },
+  "pw::https://www.gtsx.com/careers::#bc81dfc859beb17d": {
+    "title": "Page changed - check Quant SPA: GTS (may mean applications opened)",
+    "url": "https://www.gtsx.com/careers",
+    "changed": "2026-12-23",
+    "page": "GTS"
   }
 }
