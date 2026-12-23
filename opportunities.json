@@ -2317,7 +2317,8 @@
       "prizes": "Not announced yet",
       "perks": "Free entry; tracks: World Model AI, AI for Science, AI x Business, Personal Agent; demo to judges from industry, research and investment",
       "eligibility": "Students and graduates of every discipline; each member screened individually, then teams of 2 to 4",
-      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Two rounds: individual application, then a registered team. Priority review if a team has 2 members by Dec 20 (UK time); teams hear by Jan 5. Very competitive (770+ applications from 68+ universities)."
+      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Two rounds: individual application, then a registered team. Priority review if a team has 2 members by Dec 20 (UK time); teams hear by Jan 5. Very competitive (770+ applications from 68+ universities).",
+      "conflict": "personal calendar"
     },
     {
       "id": "beyondcode-hackathon-urjc-2027",
@@ -2351,7 +2352,8 @@
       "prizes": "Not stated",
       "perks": "Free; open flight data and simulators; tracks for autonomy, air traffic, maintenance, travel agents and satellite data",
       "eligibility": "By application, open to anyone who builds; teams up to 4 or matched",
-      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Civil aviation and space tracks. Same weekend as the Cambridge Hackbridge hackathon, so pick one."
+      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Civil aviation and space tracks. Same weekend as the Cambridge Hackbridge hackathon, so pick one.",
+      "conflict": "personal calendar"
     },
     {
       "id": "ai-hackathon-greece-2027",
@@ -2585,6 +2587,25 @@
       "perks": "Free; food, drinks and mattresses provided.",
       "eligibility": "Open to all (technical students explicitly welcome). Teams of 2-5, no solo entries. 80 hackers.",
       "notes": "Scout find 2026-12-19: hackathonhub.eu. 2 days building on Apertus (Swiss open LLM), 3 partner challenges. Apply via Luma. Flight Madrid to Zurich then train."
+    },
+    {
+      "id": "open-gateway-hackathon-2027",
+      "name": "Open Gateway Hackathon at Talent Arena (MWC Barcelona, Nokia Network as Code)",
+      "type": "hackathon",
+      "url": "https://talentarena.tech/open-gateway-hackathon/",
+      "apply_url": "https://talentarena.tech/",
+      "event_date": "2027-03-02",
+      "deadline": null,
+      "location": "Barcelona, Spain (Fira Montjuic, Hall 8, Hackathon Zone)",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "Not stated",
+      "prizes": "Over EUR 25,000 plus gift cards, MWC passes and top team recognition (organizer page).",
+      "perks": "Build on live telecom network APIs (Nokia Network as Code: QoS on Demand, Number Verification, SIM Swap, Location Verification...); finals on the XPRO Stage Mar 3.",
+      "eligibility": "Register for Talent Arena and pick 'Hackathon' as an interest, then apply as a team when the official call opens. No student, age or residency limits stated.",
+      "notes": "Scout find 2026-12-21: hackathonhub.eu + talentarena.tech. Mar 2 (8:30-19:00) and Mar 3 (morning, finals 16:00). Organizer page mixes 2026 and 2027 years in places; hackathonhub and the page footer say Mar 2027. Separate from the general talent-arena-2027 entry because of the prize pool. Madrid to Barcelona by AVE.",
+      "pipeline": false,
+      "always_show": false
     }
   ]
 }
