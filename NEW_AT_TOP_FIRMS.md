@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 11:54 UTC. 516 posting(s): 514 not pushed, 2 pushed. 475 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 12:54 UTC. 515 posting(s): 513 not pushed, 2 pushed. 474 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (514)
+## Not pushed: judge these (513)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -138,7 +138,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | DRW | [Junior Infrastructure Support Technician](https://job-boards.greenhouse.io/drweng/jobs/8506824) | Montreal | IO - Infrastructure Support / Regular / Immediate / Technology | dropped: no-intern-word |
 | 2026-12-21 | Man Group | [Wealth Client Relations Associate](https://job-boards.eu.greenhouse.io/mangroup/jobs/5085926101) | Boston | Sales | dropped: no-intern-word |
 | 2026-12-21 | Qube | [Content & Brand Officer - External Communications](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964687002) | London | Communications and Philanthropy / Full-time / Professional / Central Functions / | dropped: no-intern-word |
-| 2026-12-21 | Schonfeld | [Trading Assistant](https://job-boards.greenhouse.io/schonfeld/jobs/8203953) | London, England, United Kingdom | DMFI COO Office | dropped: no-intern-word |
 | 2026-12-21 | Verition | [Junior Facilities Associate](https://www.verition.com/open-positions?gh_jid=5333418007) | New York, NY, USA | Facilities | dropped: no-intern-word |
 | 2026-12-21 | Verition | [Trade Application Support Engineer](https://www.verition.com/open-positions?gh_jid=5278069007) | New York, New York, United States | Technology | dropped: no-intern-word |
 | 2026-12-21 | Amazon | [Marketing Intern](https://www.amazon.jobs/en/jobs/10634787/marketing-intern) | Shanghai, CHN |  | dropped: no-domain-match |
