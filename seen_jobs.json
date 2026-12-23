@@ -17011,7 +17011,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-22"
+    "at": "2026-12-23"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18189,7 +18189,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-22"
+    "at": "2026-12-23"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -20851,9 +20851,18 @@
       "223d5e18": "2026-12-23",
       "c5549069": "2026-12-23",
       "c02e828a": "2026-12-23",
-      "6e6bb4f1": "2026-12-23"
+      "6e6bb4f1": "2026-12-23",
+      "0004233c": "2026-12-23",
+      "85f769b0": "2026-12-23",
+      "7896425a": "2026-12-23",
+      "059a3a73": "2026-12-23",
+      "3d5f4ceb": "2026-12-23",
+      "88d18616": "2026-12-23",
+      "ed23dc36": "2026-12-23",
+      "d216a5e3": "2026-12-23",
+      "4bfbe51d": "2026-12-23"
     },
-    "n": 3616,
+    "n": 3623,
     "at": "2026-12-23"
   },
   "seen7::greenhouse:figureai": {
@@ -21292,7 +21301,8 @@
       "fad6e2b1": "2026-12-22",
       "7e553fb6": "2026-12-22",
       "cc834123": "2026-12-22",
-      "f534006d": "2026-12-23"
+      "f534006d": "2026-12-23",
+      "eeac7ee0": "2026-12-23"
     },
     "n": 228,
     "at": "2026-12-23"
@@ -21324,9 +21334,11 @@
   },
   "seen7::eightfold:mlp.eightfold.ai": {
     "base": "02491a64 0d87f8a1 1202fb4c 2cceb9ba 31290abf 373c21d2 4291c85d 4c1980e0 5046c596 62e41211 6d1e5bae 7420b26d a4ce90d4 ad5c5ff4 bad7619c bb7ddd9f c4253e05 c9039f07 da173eb4 e0a1ca42 e0da9f32 ea794d0d fdfdd5e6",
-    "new": {},
+    "new": {
+      "3a3588ed": "2026-12-23"
+    },
     "n": 23,
-    "at": "2026-12-13"
+    "at": "2026-12-23"
   },
   "seen7::oracle_hcm:iaziqy.fa.ocs.oraclecloud.com": {
     "base": "00de3513 02edb5ae 031a84e2 046f4727 07398570 07475a78 0760edcd 076e830d 081852f5 08361a42 087fd7be 09e44cc0 0a2d5b2f 0b61d571 0cbb9588 0efb73f5 0f270422 0fa782d6 0feef07b 0fffb1e7 10768881 12dd4bc6 1579a1c0 17dfbe66 192dd7e1 19474660 1b849d54 1bd1ab2c 1c30f2ac 1d8e056a 1eeca5d3 1f9c4792 222aee47 26311168 26f2c9f5 274e80a4 2756c974 29183fcf 29745cab 2adcabb2 2b72afcc 2bd0c3a0 2d914c9a 328a5b20 32e9f401 334ceddc 336293f6 337af73f 339cf75f 35695b9c 3575d49a 361c7fbd 37e957b2 38b23858 39c2e19d 3a18bef9 3b8836fd 3c5b6b8a 3ce08dfb 3cfd4a45 3d55e36c 3d8e2853 3f320feb 4198e741 435141ea 44cb8166 45b4e999 45fbb96b 47045eea 4782dbf4 4825544a 4a158c65 4a8796b6 4c1bbba0 4e4e83b8 4f020de5 4f14fce0 51953d41 51f6cf68 544ff3b7 55384617 56d42c4b 578ff194 589ef5e2 5a31bdf3 5aff23d4 5b19b199 5c5c9a7f 5eb988a8 5fd9e66c 621dffb6 6224e664 63361a1e 637e09a7 66cfc12e 67b00cdb 6ade3ffb 6ade5d00 6f49a3a0 70958d51 70b5e904 7153abb9 7274ba44 74a9114b 75b55508 77a07686 793763af 7d0e47e4 7e91878e 7eb2b156 7f736217 7fc217a2 807bfb71 834e2167 840bdaa0 87f931fb 89249848 8ad0e3ff 90089def 904ba6fe 92a6131b 930e6fe5 937c0adf 93f638e4 94b4ba1c 959c39be 96de1f1b 96e16bff 98436d99 9a11b63e 9a1feb1d 9a45d828 9bf4f819 a0c7e7d2 a23028f5 a7d884c4 a8268d37 aa1fa1dc aac290ed ab810d9f ab87293e ade54967 ade6329a aecdce31 b19526dd b2ea1ae9 b31562b7 b55b7a29 b5d45c4a b6973001 b90b448b b9cc98d8 bb2c362e bca9e0dc bd16b747 bdeb8722 be0cb67e be4121ea be45ccac bf26ddb4 bf4e8929 bf930188 bfcebcd3 c02680b6 c0bacc68 c1247378 c1e24a56 c2f27a85 c3b47cd1 c3ed0a3d c4a30a2c c7bb34a9 cb040b98 cb67aa05 cc249f64 cc65c207 cdd05b3a cf0b161c cf40741f d182b293 d3ad7e18 d536eec0 d53c9f71 d5614c2a d5820779 d9e019f0 dac5cbc4 db5d1959 e016f53d e33f20c5 e3436f14 e3e92956 e5e22854 e7761283 e7a8bae3 e8e757fb e927a3b5 e95335d3 eba516b1 ebd1614f ed76bd6d ef61188f f03a9c46 f07c37b8 f19097f3 f3a37ab8 f5e03063 f5efee4d f60d97a4 f6dc5450 f7f2f50e f9392501 fc425f68 fc809753 fcc7b462 fd51cf1f ff831f90 ffdbd60f",
