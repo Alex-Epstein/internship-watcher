@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 05:50 UTC. 508 posting(s): 506 not pushed, 2 pushed. 470 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 05:52 UTC. 509 posting(s): 507 not pushed, 2 pushed. 469 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (506)
+## Not pushed: judge these (507)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -19,6 +19,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Airbnb | [Spécialiste du soutien, Réponse réglementaire](https://careers.airbnb.com/positions/8510955?gh_jid=8510955) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Superviseur(e), Réponse réglementaire](https://careers.airbnb.com/positions/8510573?gh_jid=8510573) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Supervisor, Regulatory Response](https://careers.airbnb.com/positions/8510575?gh_jid=8510575) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
+| 2026-12-23 | Airbnb | [Support Specialist, Regulatory Response](https://careers.airbnb.com/positions/8510957?gh_jid=8510957) | Montreal, Quebec, Canada / Toronto, Ontario, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Pinterest | [Sr. Staff Technical Program Manager, Monetization](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) | San Francisco, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
