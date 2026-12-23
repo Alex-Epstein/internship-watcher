@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 10:54 UTC. 514 posting(s): 512 not pushed, 2 pushed. 475 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 11:54 UTC. 516 posting(s): 514 not pushed, 2 pushed. 475 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (512)
+## Not pushed: judge these (514)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-23 | IMC | [Network Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5087619101) | Amsterdam, Netherlands | Systems & Infrastructure (Group) / Experienced / Technology / eu | dropped: no-intern-word |
 | 2026-12-23 | Jane Street | [Commercial Contracts Lawyer](https://www.janestreet.com/join-jane-street/apply/8984920002?gh_jid=8984920002) | Hong Kong, Hong Kong | Legal and Compliance / Full-Time: Experienced / Permanent / Lawyer | dropped: no-intern-word |
 | 2026-12-23 | Millennium | [2027 Operations & Middle Office Intern, Singapore](https://mlp.eightfold.ai/careers/job/755957778888) | Singapore, Singapore |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Operations Engineering Intern - start date Q2 2027](https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027) | Clichy, Ile-de-France, FRA |  | dropped: no-domain-match |
@@ -54,6 +55,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | Anthropic | [Community Platform & Analytics Architect](https://job-boards.greenhouse.io/anthropic/jobs/5517700008) | San Francisco, CA / New York City, NY | Marketing & Brand / On-Site | dropped: no-intern-word |
 | 2026-12-22 | Anthropic | [US Public Sector Compliance, Security GRC](https://job-boards.greenhouse.io/anthropic/jobs/5517542008) | San Francisco, CA / New York City, NY | Security / On-Site | dropped: no-intern-word |
 | 2026-12-22 | Microsoft | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | United States, California, Mountain View |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-22 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557141753) | United States, California, Mountain View; United States, Was |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-22 | OpenAI | [Data Scientist, Identity](https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-22 | OpenAI | [Designer - AI Product & Experience](https://jobs.ashbyhq.com/openai-deployment-company/018665bd-af10-47db-9999-98b23cb3f298) | Singapore |  | dropped: no-intern-word |
 | 2026-12-22 | OpenAI | [GTM Strategy & Operations, Commercial](https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12) | San Francisco |  | dropped: no-intern-word |
