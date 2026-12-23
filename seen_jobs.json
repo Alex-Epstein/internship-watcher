@@ -23022,5 +23022,66 @@
     "new": {},
     "n": 8,
     "at": "2026-12-23"
+  },
+  "alert::opp::buildarena-stockholm-2027": {
+    "title": "BuildArena Hackathon at Techarena (Stockholm, with Lovable, Sinch, Nordea)",
+    "url": "https://luma.com/buildarena-2027",
+    "emailed": "2026-12-23"
+  },
+  "alert::opp::postman-claude-hackathon-london-2027": {
+    "title": "Agents & APIs Hackathon London (Postman x Claude)",
+    "url": "https://luma.com/anthropic-postman-LDN-hack",
+    "emailed": "2026-12-23"
+  },
+  "alert::opp::cloudfest-hackathon-2027": {
+    "title": "CloudFest Hackathon 2027 (Europa-Park, free 4-star hotel)",
+    "url": "https://hackathon.cloudfest.com/",
+    "emailed": "2026-12-23"
+  },
+  "alert::opp::speed-demon-2-online-2027": {
+    "title": "Speed Demon II: Golden Gate Grand Prix (online code optimisation race)",
+    "url": "https://speeddemon.dev/2027/",
+    "emailed": "2026-12-23"
+  },
+  "alert::opp::pytorch-conference-europe-2027": {
+    "title": "PyTorch Conference Europe 2027 (Amsterdam, scholarships + travel fund)",
+    "url": "https://events.linuxfoundation.org/pytorch-conference-europe/"
+  },
+  "alert::opp::ai-london-encode-2027": {
+    "title": "AI London 2027: Hackathon + Conference (Encode Club)",
+    "url": "https://luma.com/ai-london-2027"
+  },
+  "alert::opp::draki-pink-hackathon-london-2027": {
+    "title": "Draki Pink Hackathon II (London, one-day mobile app build)",
+    "url": "https://luma.com/hwxktcn9"
+  },
+  "alert::opp::draki-pink-hackathon-berlin-2027": {
+    "title": "Draki Pink Hackathon III (Berlin, one-day mobile app build)",
+    "url": "https://luma.com/ifjmjp7u"
+  },
+  "alert::opp::startup-weekend-valencia-2027": {
+    "title": "Techstars Startup Weekend Valencia (Feb 2027)",
+    "url": "https://startupweekendvalencia.com/"
+  },
+  "alert::opp::wearables-hackathon-berlin-2027": {
+    "title": "Wearables Hackathon (Berlin, keep the smart ring)",
+    "url": "https://luma.com/egrsmmq0"
+  },
+  "alert::opp::oxford-hardware-hackathon-2-2027": {
+    "title": "The Hardware Hackathon: Edition 2 (Oxford Robotics Club)",
+    "url": "https://luma.com/sniq0m0x"
+  },
+  "alert::opp::etherlaken-sprints-tourism-2027": {
+    "title": "ETHERLAKEN Sprints: Tourism Edition (Interlaken, CHF 2k)",
+    "url": "https://app.sprintd.org/events/etherlaken-tourism"
+  },
+  "alert::opp::kenthackit-2027": {
+    "title": "KentHackIt 2027 (University of Kent, Canterbury)",
+    "url": "https://www.kenthackit.co.uk/"
+  },
+  "alertpw::https://madrid.pytorch.es/": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: PyTorch Madrid meetups"
   }
 }
