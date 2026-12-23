@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 07:52 UTC. 509 posting(s): 507 not pushed, 2 pushed. 472 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 08:52 UTC. 511 posting(s): 509 not pushed, 2 pushed. 472 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (507)
+## Not pushed: judge these (509)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-23 | Jane Street | [Commercial Contracts Lawyer](https://www.janestreet.com/join-jane-street/apply/8984920002?gh_jid=8984920002) | Hong Kong, Hong Kong | Legal and Compliance / Full-Time: Experienced / Permanent / Lawyer | dropped: no-intern-word |
 | 2026-12-23 | Millennium | [2027 Operations & Middle Office Intern, Singapore](https://mlp.eightfold.ai/careers/job/755957778888) | Singapore, Singapore |  | dropped: no-domain-match |
+| 2026-12-23 | Amazon | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) | Shenzhen, CHN |  | dropped: non-US |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Account Abuse](https://job-boards.greenhouse.io/anthropic/jobs/5518026008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
@@ -20,6 +21,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Airbnb | [Superviseur(e), Réponse réglementaire](https://careers.airbnb.com/positions/8510573?gh_jid=8510573) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Supervisor, Regulatory Response](https://careers.airbnb.com/positions/8510575?gh_jid=8510575) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Support Specialist, Regulatory Response](https://careers.airbnb.com/positions/8510957?gh_jid=8510957) | Montreal, Quebec, Canada / Toronto, Ontario, Canada | CS / Hybrid | dropped: no-intern-word |
+| 2026-12-23 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002) | India | Field Engineering - Other / Databricks India Private Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Pinterest | [Sr. Staff Technical Program Manager, Monetization](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) | San Francisco, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
@@ -261,23 +263,23 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Stripe | [Operations Associate, Financial Crimes EDD/PEP](https://stripe.com/jobs/search?gh_jid=8102597) | Bangalore | 3313 SDC - Financial Crimes | dropped: no-intern-word |
 | 2026-12-18 | Stripe | [Specialist Solutions Architect, Payments (OCS)](https://stripe.com/jobs/search?gh_jid=8465988) | USA | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | Coinbase | [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912) | Remote - USA | HR & Recruiting / People Success / 209562 / HR & Recruiting | dropped: no-intern-word |
 | 2026-12-18 | Da Vinci | [Equity Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/5084382101) | Miami, Florida, United States | Trading | dropped: no-intern-word |
 | 2026-12-18 | Da Vinci | [Equity Analyst](https://job-boards.eu.greenhouse.io/davinciderivatives/jobs/4079543101) | Amsterdam, North Holland, Netherlands | Trading | dropped: no-intern-word |
 | 2026-12-18 | Databricks | [Solutions Architect - Financial Services (Insurance)](https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002) | Boston, Massachusetts; Chicago, Illinois; New Jersey; New Yo | Field Engineering - FE Direct Regulated / Databricks, Inc. / Field Engineering | dropped: no-intern-word |
+| 2026-12-18 | Databricks | [Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)](https://databricks.com/company/careers/open-positions/job?gh_jid=8783416002) | United States | Field Engineering - FE Direct Enterprise / Databricks, Inc. / Field Engineering | dropped: no-intern-word |
 | 2026-12-18 | DoorDash | [3D Printing Technician](https://job-boards.greenhouse.io/doordashusa/jobs/8502147) | San Francisco, CA | 631 Autonomy Operations / 2026-12-19 / 2026-12-19 / Marketplace / Corporate / Do | dropped: no-intern-word |
 | 2026-12-18 | DoorDash | [Associate Manager, Marketing Science, Organic Search & AI Discovery](https://job-boards.greenhouse.io/doordashusa/jobs/8501052) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO | 412 Growth Marketing / 2026-12-18 / 2026-12-18 / Marketplace / Corporate / DoorD | dropped: no-intern-word |
 | 2026-12-18 | DoorDash | [Associate, Strategy and Operations Fraud](https://job-boards.greenhouse.io/doordashusa/jobs/8502135) | United States - Remote | 621 Support Management / 2026-12-19 / 2026-12-19 / Marketplace / Corporate / Doo | dropped: no-intern-word |
 | 2026-12-18 | DoorDash | [Marketing Web Developer, Organic Search & AI Discovery (Senior Associate)](https://job-boards.greenhouse.io/doordashusa/jobs/8500235) | Atlanta, GA; Austin, TX; Boston, MA; Chicago, IL; Denver, CO | 412 Growth Marketing / 2026-12-18 / 2026-12-18 / Marketplace / Corporate / DoorD | dropped: no-intern-word |
 | 2026-12-18 | DoorDash | [Supervisor, MXO Catering Support (AM Shift)](https://job-boards.greenhouse.io/doordashusa/jobs/8500304) | Tempe, AZ | 118 Merchant Support Management / 2026-12-18 / 2026-12-18 / Marketplace / Corpor | dropped: no-intern-word |
 | 2026-12-18 | Figma | [Technical Program Manager, Business Systems](https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004) | San Francisco, CA • New York, NY • United States | Business Operations | dropped: no-intern-word |
-| 2026-12-18 | LinkedIn | [Project/Program Manager GTM Vendor Solutions](https://jobs.smartrecruiters.com/LinkedIn3/744000167804959) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-18 | LinkedIn | [Sales Development Representative](https://jobs.smartrecruiters.com/LinkedIn3/744000167804919) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-18 | Mistral | [Applied Scientist - Chip Design / Semiconductor](https://jobs.ashbyhq.com/mistral.ai/b1d1dca2-5ecb-4706-a950-ee380973ea3d) | Paris |  | dropped: no-intern-word |
 | 2026-12-18 | Mistral | [Payroll Specialist](https://jobs.ashbyhq.com/mistral.ai/f498a2c5-73de-4508-ad44-84c1b03574ef) | Paris |  | dropped: no-intern-word |
