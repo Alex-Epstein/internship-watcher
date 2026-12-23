@@ -2190,3 +2190,12 @@ def test_firm_program_never_hidden_by_whereabouts():
     assert not w._hidden_season({**prog, "type": "fellowship", "pipeline": True}, f)
     comp = {**prog, "type": "trading-competition"}
     assert w._hidden_season(comp, f)
+
+
+def test_opp_state_past_deadline_is_expired_even_with_future_event():
+    # 2026-12-23: Palantir ATF (deadline Dec 11, event Jan 13) showed as "closes in -12d".
+    import datetime as dt
+    today = dt.date(2026, 12, 23)
+    assert w._opp_state({"deadline": "2026-12-11", "event_date": "2027-01-13"}, today) == ("expired", None)
+    assert w._opp_state({"deadline": "2027-01-02"}, today) == ("closing", 10)
+    assert w._opp_state({"event_date": "2027-03-01"}, today) == ("open", None)

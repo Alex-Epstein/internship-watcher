@@ -3720,7 +3720,10 @@ def _opp_state(o, today):
         except ValueError:
             return None
     dl, ev = d(o.get("deadline")), d(o.get("event_date"))
-    if dl and dl < today and (not ev or ev < today):
+    # A passed deadline means you can no longer apply, even if the event is
+    # still ahead (2026-12-23: Palantir ATF and Seven Research sat in
+    # "Closing within 10 days" as "closes in -12d").
+    if dl and dl < today:
         return "expired", None
     if ev and ev < today and not dl:
         return "expired", None
@@ -4137,11 +4140,17 @@ def send_weekly_digest():
     for o in opps:
         o["_also_in_feed"] = _norm_name(o.get("name")) in feed_norms
     visible, hidden, expired, new_ids = [], [], [], []
-    applied = []
+    applied, prepared, dropped_opps = [], [], []
     for o in opps:
         status, days = _opp_state(o, today)
-        if (o.get("status") or "").lower() in ("applied", "done", "prepared"):
-            applied.append(o); new_seen.setdefault(f"opp::{o.get('id')}", {"title": o.get("name", ""), "url": o.get("url", "")}); continue
+        st = (o.get("status") or "").lower()
+        if st in ("applied", "done", "prepared"):
+            (prepared if st == "prepared" else applied).append(o)
+            new_seen.setdefault(f"opp::{o.get('id')}", {"title": o.get("name", ""), "url": o.get("url", "")}); continue
+        # Dismissed / skipped items and excluded companies (no Palantir, no
+        # defense) are not "open" for Alex (2026-12-23: they filled the list).
+        if st in ("dismissed", "skip", "skipped", "ignore") or _excluded_company(o.get("name", ""), filters):
+            dropped_opps.append(o); continue
         if status == "expired":
             expired.append(o); continue
         key = f"opp::{o.get('id')}"
@@ -4179,6 +4188,9 @@ def send_weekly_digest():
     if applied:
         parts.append("<p style='font-size:12px;color:#2f6f4f'>&#9989; Applied: "
                      + ", ".join(f"<a href='{escape(a.get('url',''))}'>{escape(a['name'])}</a>" + (f" ({a['applied_on']})" if a.get('applied_on') else "") for a in applied) + "</p>")
+    if prepared:
+        parts.append("<p style='font-size:12px;color:#b45309'>&#128221; Prepared, NOT submitted yet: "
+                     + ", ".join(f"<a href='{escape(a.get('url',''))}'>{escape(a['name'])}</a>" + (f" (due {a['deadline']})" if a.get('deadline') else "") for a in prepared) + "</p>")
 
     if FEED_ERRORS:
         parts.append("<div style='border-left:4px solid #b91c1c;padding:6px 12px;margin:12px 0;background:#fef2f2'>"
