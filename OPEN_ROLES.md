@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-23 19:56 UTC. 152 role(s): 12 with a target term, 0 off-cycle with no year, 140 with no year posted. 46 program(s)._
+_Last changed: 2026-12-23 22:58 UTC. 148 role(s): 12 with a target term, 0 off-cycle with no year, 136 with no year posted. 46 program(s)._
 
 ## Roles with a target term (12)
 
@@ -75,7 +75,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 14d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (140)
+## No year posted (136)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -114,7 +114,6 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - Physical Engineering AI](https://www.metacareers.com/jobs/1081255008061721) | - | Seattle, WA, NYC | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Ranking & Recommendations](https://www.metacareers.com/jobs/1625515955324134) | - | Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 16d+) |
 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156) | - | Redmond, WA, NYC · Redmond, WA, Mountain View, CA | by 2026-12-07 (open 16d+) |
-| Microsoft | [Research Intern - Office of Applied Research](https://apply.careers.microsoft.com/careers/job/1970393557051409) | - | Redmond, WA, NYC | by 2026-12-07 (open 16d+) |
 | Microsoft | [Research Intern - Quantum Error Correction](https://apply.careers.microsoft.com/careers/job/1970393557132215) | - | Redmond, WA | 2026-12-10 (open 13d) |
 | Amazon | [Data Science Intern](https://amazon.jobs/en/jobs/10556927/2027-data-science-internship-united-states-phd-or-masters-student) | - | Seattle, WA | by 2026-12-08 (open 15d+) |
 | Amazon | [Frontier AI & Robotics Intern - Undergraduate](https://amazon.jobs/en/jobs/10564599/2027-frontier-ai-robotics-internship-undergraduate-united-states-frontier-ai-robotics-frontier-ai-robotics) | - | SF | by 2026-12-08 (open 15d+) |
@@ -133,14 +132,12 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - AI Maps](https://www.metacareers.com/jobs/2439439363131036) | - | Seattle, WA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Applied Perception Science](https://www.metacareers.com/jobs/1416472113892601) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Audio - Machine Learning and Computer Vision](https://www.metacareers.com/jobs/2211974449401350) | - | Burlingame, CA, Redmond, WA | by 2026-12-07 (open 16d+) |
-| Meta | [Research Scientist Intern - Audio AI](https://www.metacareers.com/jobs/1160814043168431) | - | Menlo Park, CA, Bellevue, WA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Audio Systems](https://www.metacareers.com/jobs/1100150399514897) | - | Sunnyvale, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Computational Photography & Computer Vision](https://www.metacareers.com/jobs/1670489511324528) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1789380188995838) | - | Menlo Park, CA, Bellevue, WA · Menlo Park, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Egocentric Vision-Language Models](https://www.metacareers.com/jobs/2067000203934229) | - | Redmond, WA, Sunnyvale, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Feed Recommendations](https://www.metacareers.com/jobs/29044546168568671) | - | Bellevue, WA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - FM Quality ML](https://www.metacareers.com/jobs/1125383989877928) | - | Menlo Park, CA | by 2026-12-07 (open 16d+) |
-| Meta | [Research Scientist Intern - GenAI Safety](https://www.metacareers.com/jobs/993713283787464) | - | SF, Menlo Park, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) | - | Menlo Park, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) | - | Redmond, WA | 2026-12-10 (open 13d) |
 | Meta | [Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
@@ -169,7 +166,6 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - VLM and Omni Model Post-Training](https://www.metacareers.com/jobs/2988199118196184) | - | Sunnyvale, CA | by 2026-12-07 (open 16d+) |
 | Meta | [Robotics Intern](https://www.metacareers.com/jobs/1019098644606906) | - | Menlo Park, CA | 2026-12-16 (open 7d) |
 | Microsoft | [Applied Scientist Intern](https://apply.careers.microsoft.com/careers/job/1970393557050150) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
-| Microsoft | [Research Intern](https://apply.careers.microsoft.com/careers/job/1970393557045445) | - | Redmond, WA, Mountain View, CA | by 2026-12-07 (open 16d+) |
 | Microsoft | [Research Intern - Agentic Data Memory](https://apply.careers.microsoft.com/careers/job/1970393557040344) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
 | Microsoft | [Research Intern - Agentic Graph Learning](https://apply.careers.microsoft.com/careers/job/1970393557039243) | - | Redmond, WA | by 2026-12-07 (open 16d+) |
 | Microsoft | [Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) | - | Redmond, WA, Mountain View, CA | by 2026-12-07 (open 16d+) |
