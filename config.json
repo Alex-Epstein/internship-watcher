@@ -524,6 +524,14 @@
       "verified": true
     },
     {
+      "name": "Quant: Optiver (NeurIPS board)",
+      "ats": "greenhouse",
+      "token": "optiverneurips",
+      "company": "Optiver",
+      "verified": true,
+      "note": "2026-12-23: Greenhouse board 'Optiver - NeurIPS', 8 postings incl. Quantitative Research Internship 2028 - Expression of Interest (Amsterdam / London), Graduate QR 2028, QR HFT Futures/Equities (Chicago, Austin, NYC). No US intern posting yet; polled in case one lands here first."
+    },
+    {
       "name": "Walleye (Quantic)",
       "ats": "greenhouse",
       "token": "walleyecapital-external-students",
