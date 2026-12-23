@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 140 of 223 open roles. Rebuilt every sweep: 2026-12-23 17:26 UTC._
+_Quant / SWE / ML roles in target cities. 137 of 220 open roles. Rebuilt every sweep: 2026-12-23 23:04 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -92,15 +92,12 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Ads Recommendations](https://www.metacareers.com/jobs/1691709792593561) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Applied Perception Science](https://www.metacareers.com/jobs/1416472113892601) — Redmond, WA
 - [Meta — Research Scientist Intern - Audio - Machine Learning and Computer Vision](https://www.metacareers.com/jobs/2211974449401350) — Burlingame, CA, Redmond, WA
-- [Meta — Research Scientist Intern - Audio AI](https://www.metacareers.com/jobs/1160814043168431) — Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - Audio Systems](https://www.metacareers.com/jobs/1100150399514897) — Sunnyvale, CA
 - [Meta — Research Scientist Intern - Computational Photography & Computer Vision](https://www.metacareers.com/jobs/1670489511324528) — Redmond, WA
 - [Meta — Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1789380188995838) — Menlo Park, CA, Bellevue, WA
 - [Meta — Research Scientist Intern - Computer Vision - Video Intelligence](https://www.metacareers.com/jobs/1126899676481179) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Egocentric Vision-Language Models](https://www.metacareers.com/jobs/2067000203934229) — Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Feed Recommendations](https://www.metacareers.com/jobs/29044546168568671) — Bellevue, WA
-- [Meta — Research Scientist Intern - GenAI Safety](https://www.metacareers.com/jobs/993713283787464) — SF, Menlo Park, CA
-- [Meta — Research Scientist Intern - Generative AI & Computational Photography](https://www.metacareers.com/jobs/2572072169967580) — Cambridge, MA, Burlingame, CA, Redmond, WA, Sunnyvale, CA
 - [Meta — Research Scientist Intern - Generative Recommendation Systems](https://www.metacareers.com/jobs/3265378000517806) — Menlo Park, CA
 - [Meta — Research Scientist Intern - Image Sensor Design and Characterization](https://www.metacareers.com/jobs/2317716962106354) — Redmond, WA
 - [Meta — Research Scientist Intern - Intelligent Camera Systems](https://www.metacareers.com/jobs/971210335715482) — Redmond, WA
