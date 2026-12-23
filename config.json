@@ -7349,6 +7349,16 @@
       "digest": true
     },
     {
+      "name": "Event: PyTorch Madrid meetups",
+      "ats": "pagewatch",
+      "url": "https://madrid.pytorch.es/",
+      "digest": true,
+      "watch_keywords": [
+        "2027",
+        "#002"
+      ]
+    },
+    {
       "name": "Big Tech: Etched",
       "ats": "ashby",
       "token": "etched",
