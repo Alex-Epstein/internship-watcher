@@ -14375,6 +14375,7 @@
       "greenhouse:mangroup",
       "greenhouse:mavensecuritiesevents",
       "greenhouse:mavensecuritiesholdingltd",
+      "greenhouse:optiverneurips",
       "greenhouse:optiverprivate",
       "greenhouse:optiverus",
       "greenhouse:optiveruscampusevents",
@@ -14413,7 +14414,7 @@
       "workable:huggingface",
       "workable:trexquant"
     ],
-    "at": "2026-12-17"
+    "at": "2026-12-23"
   },
   "alertpw::https://prosperity.imc.com/": {
     "h": "a8d747931790dede",
@@ -15935,6 +15936,7 @@
       "greenhouse:memx",
       "greenhouse:modoenergy",
       "greenhouse:mwinternshipprogram",
+      "greenhouse:optiverneurips",
       "greenhouse:optiverprivate",
       "greenhouse:optiverus",
       "greenhouse:optiveruscampusevents",
@@ -16159,7 +16161,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-20"
+    "at": "2026-12-23"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -19327,8 +19329,7 @@
   "alertpw::https://apartresearch.com/sprints": {
     "h": "eaece466fc142e92",
     "sent": "2026-12-23",
-    "title": "Program: Apart Research sprints (AI safety hackathons)",
-    "emailed": "2026-12-23"
+    "title": "Program: Apart Research sprints (AI safety hackathons)"
   },
   "alertpw::https://openai.com/student-collective/": {
     "h": "91c7766f3f9370a5",
@@ -19900,9 +19901,11 @@
   },
   "seen7::greenhouse:bridgewater89": {
     "base": "021e10b0 08cc5dff 1c62b9b4 2e26d5ed 35fa7dd1 45839212 47eab609 6630b5c3 6c9be2f0 8328e23e 87aa58ff a3a26c8f abc29dc1 ba26f309 d86de782 e1df25f9 e93d8556",
-    "new": {},
+    "new": {
+      "ed6439ee": "2026-12-23"
+    },
     "n": 17,
-    "at": "2026-12-19"
+    "at": "2026-12-23"
   },
   "seen7::greenhouse:pdtpartners": {
     "base": "09c849a2 11458f2c 28f9692e 428fc356 63265020 a110f0c2 a8c2ed59 aceae731 bf8cf304 c4075551 dfc2c4c6 f0ce63f3 f0fdc461 f4a49ffc f75d40de",
@@ -19960,7 +19963,11 @@
       "62576adc": "2026-12-17",
       "65c0d601": "2026-12-17",
       "af54ab2d": "2026-12-17",
-      "47699451": "2026-12-21"
+      "47699451": "2026-12-21",
+      "7bd3367a": "2026-12-23",
+      "e516b1d0": "2026-12-23",
+      "b98a7bfe": "2026-12-23",
+      "3974f89b": "2026-12-23"
     },
     "n": 65,
     "at": "2026-12-23"
@@ -20018,7 +20025,8 @@
       "c5ac1bd3": "2026-12-15",
       "59af6ef5": "2026-12-18",
       "cc15f16c": "2026-12-19",
-      "98827823": "2026-12-21"
+      "98827823": "2026-12-21",
+      "fc360a04": "2026-12-23"
     },
     "n": 211,
     "at": "2026-12-23"
@@ -20285,7 +20293,8 @@
       "d8436228": "2026-12-22",
       "db0f0e4d": "2026-12-22",
       "b04fab63": "2026-12-22",
-      "7eee4fa1": "2026-12-23"
+      "7eee4fa1": "2026-12-23",
+      "2050e857": "2026-12-23"
     },
     "n": 745,
     "at": "2026-12-23"
@@ -20490,7 +20499,9 @@
       "e631e1f8": "2026-12-22",
       "46a352a7": "2026-12-22",
       "3b3a0eec": "2026-12-22",
-      "cc23ed8c": "2026-12-22"
+      "cc23ed8c": "2026-12-22",
+      "33093451": "2026-12-23",
+      "ca89bc55": "2026-12-23"
     },
     "n": 159,
     "at": "2026-12-23"
@@ -21009,7 +21020,8 @@
       "6bd0a0c0": "2026-12-22",
       "02366947": "2026-12-23",
       "2e45d17b": "2026-12-23",
-      "79496c76": "2026-12-23"
+      "79496c76": "2026-12-23",
+      "6d4fca8d": "2026-12-23"
     },
     "n": 411,
     "at": "2026-12-23"
@@ -21169,7 +21181,8 @@
       "76bbcdbb": "2026-12-22",
       "b8c8b189": "2026-12-23",
       "5bf01eea": "2026-12-23",
-      "9d297c96": "2026-12-23"
+      "9d297c96": "2026-12-23",
+      "58e0a019": "2026-12-23"
     },
     "n": 407,
     "at": "2026-12-23"
@@ -21224,9 +21237,12 @@
   },
   "seen7::workable:huggingface": {
     "base": "18c32b94 2474ac3c 26852211 811f2dd8 9795dfaa dc79fef1 f1997126",
-    "new": {},
+    "new": {
+      "7e959b3c": "2026-12-23",
+      "a2f029f3": "2026-12-23"
+    },
     "n": 7,
-    "at": "2026-12-13"
+    "at": "2026-12-23"
   },
   "seen7::greenhouse:xtxmarketstechnologiesprivate": {
     "base": "da200b9e",
@@ -21507,7 +21523,9 @@
       "95a93367": "2026-12-22",
       "1dee2a8d": "2026-12-23",
       "9badf14b": "2026-12-23",
-      "b37dc433": "2026-12-23"
+      "b37dc433": "2026-12-23",
+      "65917d6a": "2026-12-23",
+      "d5c7cf85": "2026-12-23"
     },
     "n": 200,
     "at": "2026-12-23"
@@ -22998,5 +23016,11 @@
     "title": "Open Gateway Hackathon at Talent Arena (MWC Barcelona, Nokia Network as Code)",
     "url": "https://talentarena.tech/open-gateway-hackathon/",
     "emailed": "2026-12-23"
+  },
+  "seen7::greenhouse:optiverneurips": {
+    "base": "3570f029 47a27926 a4e52584 c572cddb cdf9218a cff97621 dd5969c2 f7114e51",
+    "new": {},
+    "n": 8,
+    "at": "2026-12-23"
   }
 }

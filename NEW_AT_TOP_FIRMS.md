@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 14:54 UTC. 518 posting(s): 516 not pushed, 2 pushed. 481 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 15:54 UTC. 529 posting(s): 527 not pushed, 2 pushed. 485 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (516)
+## Not pushed: judge these (527)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -15,6 +15,11 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002) | Amsterdam, North Holland, Netherlands | Institutional Traders / Experienced / Experienced / {name: Aldo van Audenaerde, | dropped: no-intern-word |
 | 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002) | London, England, United Kingdom | Institutional Traders / Experienced / Experienced / {name: John Rothstein, email | dropped: no-intern-word |
 | 2026-12-23 | Millennium | [2027 Operations & Middle Office Intern, Singapore](https://mlp.eightfold.ai/careers/job/755957778888) | Singapore, Singapore |  | dropped: no-domain-match |
+| 2026-12-23 | Qube | [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston | Internship - Research/Trading / Full-time / Professional / Technology / Experien | dropped: not-target-cycle:title-year |
+| 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511389) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
+| 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
+| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511405) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
+| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Amazon | [Operations Engineering Intern - start date Q2 2027](https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027) | Clichy, Ile-de-France, FRA |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) | Shenzhen, CHN |  | dropped: non-US |
 | 2026-12-23 | Amazon | [WHS Intern](https://www.amazon.jobs/en/jobs/10636380/whs-intern) | Durham, England, GBR |  | dropped: no-domain-match |
@@ -24,6 +29,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
+| 2026-12-23 | Stripe | [Marketing Operations, Events Program Manager](https://stripe.com/jobs/search?gh_jid=8501492) | San Francisco, New York, Seattle, Chicago, Atlanta, Remote i | 2315 Marketing - Marketing Operations | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Spécialiste du soutien, Réponse réglementaire](https://careers.airbnb.com/positions/8510955?gh_jid=8510955) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Superviseur(e), Réponse réglementaire](https://careers.airbnb.com/positions/8510573?gh_jid=8510573) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Airbnb | [Supervisor, Regulatory Response](https://careers.airbnb.com/positions/8510575?gh_jid=8510575) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
@@ -31,9 +37,14 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002) | India | Field Engineering - Other / Databricks India Private Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
+| 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - EMEA Remote](https://apply.workable.com/j/8BAF068A58) | Paris, Île-de-France, France |  | dropped: no-intern-word |
+| 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - US Remote](https://apply.workable.com/j/B702FCB6B1) | New York, New York, United States |  | dropped: no-intern-word |
+| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002) | San Francisco, CA | Rider Science & Analytics / Data Science | dropped: no-intern-word |
+| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002) | New York, NY | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Notion | [GTM Engineer, Marketing Systems](https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26) | San Francisco, California |  | dropped: no-intern-word |
 | 2026-12-23 | Pinterest | [Sr. Staff Technical Program Manager, Monetization](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) | San Francisco, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
 | 2026-12-23 | Snap | [Law Enforcement Response Specialist](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Sydney-Australia/Law-Enforcement-Response-Specialist_R0047850-1) | Sydney, Australia |  | dropped: no-intern-word |
+| 2026-12-23 | Snowflake | [AI Product Support Specialist, SW Region](https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374) | US-FL-Remote |  | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Accountant, Revenue](https://boards.greenhouse.io/spacex/jobs/8998133002?gh_jid=8998133002) | San Francisco, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector - Manual](https://boards.greenhouse.io/spacex/jobs/8998150002?gh_jid=8998150002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector -CMM](https://boards.greenhouse.io/spacex/jobs/8998126002?gh_jid=8998126002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
@@ -372,7 +383,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-17 | Microsoft | [Applied Science: PhD Internship Opportunities - Multiple Locations](https://apply.careers.microsoft.com/careers/job/1970393556986140) | United States, Washington, Redmond; United States, Californi |  | dropped: excluded:phd |
 | 2026-12-17 | Netflix | [Video Algorithms & Media Systems Intern, Spring/Summer 2027](https://explore.jobs.netflix.net/careers/job/790320138886) | Los Gatos,California,United States of America |  | dropped: not-target-cycle:title-term |
 | 2026-12-17 | OpenAI | [AI Support Engineer, Ads - San Francisco](https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819) | San Francisco |  | dropped: no-intern-word |
-| 2026-12-17 | OpenAI | [Enterprise Account Associate - EMEA (Arabic Speaking)](https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82) | Dublin, Ireland |  | dropped: no-intern-word |
+| 2026-12-17 | OpenAI | [Enterprise Account Associate - EMEA (Arabic Speaking)](https://jobs.ashbyhq.com/openai/2c97f0c7-203f-44da-a9ea-875e9a755a82) | London, UK |  | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Forward Deployed Engineer - Cybersecurity - AU](https://jobs.ashbyhq.com/openai-deployment-company/eaf9d9af-ef60-4258-8ae1-206a90895af7) | Melbourne, Australia |  | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Forward Deployed Engineer - Cybersecurity - EU](https://jobs.ashbyhq.com/openai-deployment-company/cf5e0da6-fdd1-456c-a37c-74957510c6b5) | Paris, France |  | dropped: no-intern-word |
 | 2026-12-17 | OpenAI | [Forward Deployed Engineer - Cybersecurity - SGP](https://jobs.ashbyhq.com/openai-deployment-company/189cd33d-2795-46d0-8308-40969e69cbc8) | Singapore |  | dropped: no-intern-word |
