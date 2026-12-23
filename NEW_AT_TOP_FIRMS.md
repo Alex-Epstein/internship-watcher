@@ -2,16 +2,18 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 12:54 UTC. 515 posting(s): 513 not pushed, 2 pushed. 474 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 14:54 UTC. 518 posting(s): 516 not pushed, 2 pushed. 481 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (513)
+## Not pushed: judge these (516)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-23 | IMC | [Network Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5087619101) | Amsterdam, Netherlands | Systems & Infrastructure (Group) / Experienced / Technology / eu | dropped: no-intern-word |
 | 2026-12-23 | Jane Street | [Commercial Contracts Lawyer](https://www.janestreet.com/join-jane-street/apply/8984920002?gh_jid=8984920002) | Hong Kong, Hong Kong | Legal and Compliance / Full-Time: Experienced / Permanent / Lawyer | dropped: no-intern-word |
+| 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002) | Amsterdam, North Holland, Netherlands | Institutional Traders / Experienced / Experienced / {name: Aldo van Audenaerde, | dropped: no-intern-word |
+| 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002) | London, England, United Kingdom | Institutional Traders / Experienced / Experienced / {name: John Rothstein, email | dropped: no-intern-word |
 | 2026-12-23 | Millennium | [2027 Operations & Middle Office Intern, Singapore](https://mlp.eightfold.ai/careers/job/755957778888) | Singapore, Singapore |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Operations Engineering Intern - start date Q2 2027](https://www.amazon.jobs/en/jobs/10541508/operations-engineering-intern-start-date-q2-2027) | Clichy, Ile-de-France, FRA |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team](https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team) | Shenzhen, CHN |  | dropped: non-US |
@@ -29,6 +31,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002) | India | Field Engineering - Other / Databricks India Private Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
+| 2026-12-23 | Notion | [GTM Engineer, Marketing Systems](https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26) | San Francisco, California |  | dropped: no-intern-word |
 | 2026-12-23 | Pinterest | [Sr. Staff Technical Program Manager, Monetization](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) | San Francisco, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
 | 2026-12-23 | Snap | [Law Enforcement Response Specialist](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Sydney-Australia/Law-Enforcement-Response-Specialist_R0047850-1) | Sydney, Australia |  | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Accountant, Revenue](https://boards.greenhouse.io/spacex/jobs/8998133002?gh_jid=8998133002) | San Francisco, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
