@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-23 04:50 UTC. 505 posting(s): 503 not pushed, 2 pushed. 466 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-23 05:50 UTC. 508 posting(s): 506 not pushed, 2 pushed. 470 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (503)
+## Not pushed: judge these (506)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -16,6 +16,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Child Safety](https://job-boards.greenhouse.io/anthropic/jobs/5518018008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Cryptography](https://job-boards.greenhouse.io/anthropic/jobs/5518008008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
 | 2026-12-23 | Anthropic | [Safeguards Enforcement Analyst, Health](https://job-boards.greenhouse.io/anthropic/jobs/5518016008) | Boston, MA; New York City, NY; San Francisco, CA; Seattle, W | Safeguards (Trust & Safety) / On-Site | dropped: no-intern-word |
+| 2026-12-23 | Airbnb | [Spécialiste du soutien, Réponse réglementaire](https://careers.airbnb.com/positions/8510955?gh_jid=8510955) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
+| 2026-12-23 | Airbnb | [Superviseur(e), Réponse réglementaire](https://careers.airbnb.com/positions/8510573?gh_jid=8510573) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
+| 2026-12-23 | Airbnb | [Supervisor, Regulatory Response](https://careers.airbnb.com/positions/8510575?gh_jid=8510575) | Montreal, Quebec, Canada | CS / Hybrid | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) - Utilities/ Energy](https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Pinterest | [Sr. Staff Technical Program Manager, Monetization](https://www.pinterestcareers.com/jobs/?gh_jid=8499452) | San Francisco, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
@@ -257,10 +260,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-18 | Stripe | [Operations Associate, Financial Crimes EDD/PEP](https://stripe.com/jobs/search?gh_jid=8102597) | Bangalore | 3313 SDC - Financial Crimes | dropped: no-intern-word |
 | 2026-12-18 | Stripe | [Specialist Solutions Architect, Payments (OCS)](https://stripe.com/jobs/search?gh_jid=8465988) | USA | 1154 Specialized Solutions Architecture | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Lead Program Manager, Marketing, APAC](https://careers.airbnb.com/positions/8490917?gh_jid=8490917) | Singapore | PMO | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8495898?gh_jid=8495898) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
-| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Associate (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501812?gh_jid=8501812) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
 | 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501301?gh_jid=8501301) | Paris, France | Geos / Hybrid | dropped: no-intern-word |
+| 2026-12-18 | Airbnb | [Market Coordinator (12 Month Fixed-Term Contract)](https://careers.airbnb.com/positions/8501288?gh_jid=8501288) | Milan, Italy | Geos / Onsite | dropped: no-intern-word |
 | 2026-12-18 | Applied Intuition | [Solution Engineer](https://jobs.ashbyhq.com/applied/bf83cfbe-ea98-4696-9f75-09968f505a35) | Seoul |  | dropped: no-intern-word |
 | 2026-12-18 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0) | Ottawa |  | dropped: no-intern-word |
 | 2026-12-18 | Coinbase | [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912) | Remote - USA | HR & Recruiting / People Success / 209562 / HR & Recruiting | dropped: no-intern-word |
