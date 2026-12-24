@@ -19332,9 +19332,10 @@
     "title": "Program: OpenAI Student Collective (campus)"
   },
   "alertpw::https://gatewaynetwork.us/ambassadors": {
-    "h": "4de28d549561d3ff",
-    "sent": "2026-12-17",
-    "title": "Program: Gateway Network Founding Ambassadors (AI safety chapters)"
+    "h": "210429fbf2795e0c",
+    "sent": "2026-12-24",
+    "title": "Program: Gateway Network Founding Ambassadors (AI safety chapters)",
+    "emailed": "2026-12-24"
   },
   "alertpw::https://www.cbai.ai/cambria": {
     "h": "98de2e8dc1de58aa",
@@ -19737,7 +19738,8 @@
       "d6708031": "2026-12-24",
       "20fefb32": "2026-12-24",
       "c65ca8fb": "2026-12-24",
-      "a6f3d688": "2026-12-24"
+      "a6f3d688": "2026-12-24",
+      "b4a4a05a": "2026-12-24"
     },
     "n": 803,
     "at": "2026-12-24"
@@ -19891,10 +19893,11 @@
       "37f5cd83": "2026-12-18",
       "8d790eca": "2026-12-18",
       "a8639ade": "2026-12-21",
-      "987c2d9b": "2026-12-22"
+      "987c2d9b": "2026-12-22",
+      "494251df": "2026-12-24"
     },
     "n": 55,
-    "at": "2026-12-23"
+    "at": "2026-12-24"
   },
   "seen7::greenhouse:squarepointcapital": {
     "base": "018452f7 0496333d 04d7ca5a 06429a43 087bb864 092cdbf3 0a632672 10950163 132b2162 165475a5 1a12033d 264d8f9a 2717e232 29fbc861 31296649 37165793 38bcc60a 3a2b1cc4 3a889d8d 3b544cb6 3c2781cb 411bb02c 490db456 4c53a0c2 50ea0520 5330eb7e 53b194d8 561dffcd 56e23f32 58d5b06c 5f12fa9e 5f43c2ab 5f912fcb 617621ba 61e634df 6b8c30d3 70da55f3 739d94b4 73bacb25 7799d35a 79704fe2 797e6c9d 7dc33bdd 7ee6358b 7f425994 85f655a1 884e9386 8c5f0ed7 8e2205eb 8f8d021e 94e46381 94e5c208 950daaee 97a171db 97bfd96a 983d6b62 99911e32 9f76a4ba a345d5b7 a364eb31 a4b1b3c7 a5098365 b058183d b0c5cf69 b4472ba0 b73283e4 b8c4f268 b9aecdce ba103a68 ba72498f c463e2d7 c7791b49 d333339d d7914976 db929613 dece789b e19d6758 e310c948 eae66e8c f056eddc f51fa976 fa140815 fa4f6e63 fabd3c43 fe3314ea feba5582",
@@ -20874,7 +20877,8 @@
       "79496c76": "2026-12-23",
       "6d4fca8d": "2026-12-23",
       "e60b481a": "2026-12-23",
-      "a810a2e1": "2026-12-23"
+      "a810a2e1": "2026-12-23",
+      "5f9f0dd2": "2026-12-24"
     },
     "n": 411,
     "at": "2026-12-24"
@@ -21347,7 +21351,8 @@
       "b37dc433": "2026-12-23",
       "65917d6a": "2026-12-23",
       "d5c7cf85": "2026-12-23",
-      "8dad8fc8": "2026-12-23"
+      "8dad8fc8": "2026-12-23",
+      "d4234828": "2026-12-24"
     },
     "n": 200,
     "at": "2026-12-24"
