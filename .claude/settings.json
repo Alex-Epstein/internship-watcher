@@ -19,6 +19,11 @@
             "type": "command",
             "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/log_prompt.sh",
             "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/submit_gate.py prompt",
+            "timeout": 5
           }
         ]
       }
@@ -50,6 +55,18 @@
             "type": "command",
             "command": "[ -x \"$CLAUDE_PROJECT_DIR\"/recruiting/check_gt_mail.sh ] && \"$CLAUDE_PROJECT_DIR\"/recruiting/check_gt_mail.sh --hook || true",
             "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude-in-chrome__(computer|browser_batch|javascript_tool|form_input)|mcp__Claude_Browser__(computer|browser_batch|javascript_tool|form_input)",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/submit_gate.py tool",
+            "timeout": 5
           }
         ]
       }
