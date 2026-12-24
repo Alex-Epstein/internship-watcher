@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-24 14:04 UTC. 380 posting(s): 378 not pushed, 2 pushed. 425 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-24 15:04 UTC. 383 posting(s): 381 not pushed, 2 pushed. 426 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: Belvedere Trading, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (378)
+## Not pushed: judge these (381)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -18,7 +18,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-24 | Amazon | [2027 WHS Intern](https://www.amazon.jobs/en/jobs/10637240/2027-whs-intern) | Riyadh, SAU |  | dropped: no-domain-match |
 | 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-24 | Stripe | [Recruiting Scheduler](https://stripe.com/jobs/search?gh_jid=8351504) | Chicago | 6523 Recruiting Enablement | dropped: no-intern-word |
+| 2026-12-24 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
+| 2026-12-24 | Databricks | [Specialist Solutions Architect (Data Warehousing)](https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-24 | Databricks | [Workday Integration Developer](https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002) | Bengaluru, India | Integration, Data, Engineering and Applications / Databricks India Private Limit | dropped: no-intern-word |
+| 2026-12-24 | Databricks | [デリバリーソリューションアーキテクト](https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002) | Tokyo, Japan | Delivery Solutions Architects / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
 | 2026-12-24 | Sierra | [Sales Recruiter](https://jobs.ashbyhq.com/Sierra/26d1f737-94a6-497e-a672-93f4f652fca7) | Tokyo |  | dropped: no-intern-word |
 | 2026-12-24 | Snowflake | [Software Engineer Intern - Warsaw Security](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) | PL-Warsaw-Lixa C |  | dropped: non-US |
 | 2026-12-24 | SpaceX | [Supplier Development Engineer, Materials and Special Processes (Satellites)](https://boards.greenhouse.io/spacex/jobs/8993405002?gh_jid=8993405002) | Redmond, WA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starlink | dropped: no-intern-word |
