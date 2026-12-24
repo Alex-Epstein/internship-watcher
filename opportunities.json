@@ -1853,7 +1853,7 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "prepared"
     },
     {
       "id": "mlh-fellowship-spring-2027",
@@ -2187,7 +2187,7 @@
       "notes": "Gateway-like backup found 2026-12-12. Organizer inferred from the form's Aspen Digital branding. Public-interest AI focus, not safety. The chapter is at your institution, so a co-lead on campus is needed during a semester abroad.",
       "pipeline": false,
       "always_show": false,
-      "status": "prepared"
+      "status": "dismissed"
     },
     {
       "id": "yai-singapore-youth-ai-hackathon-2027",
