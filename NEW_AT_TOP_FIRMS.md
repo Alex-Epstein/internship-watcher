@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-24 21:06 UTC. 390 posting(s): 388 not pushed, 2 pushed. 440 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-24 22:06 UTC. 391 posting(s): 389 not pushed, 2 pushed. 444 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (388)
+## Not pushed: judge these (389)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -23,6 +23,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-24 | Amazon | [2027 WHS Intern](https://www.amazon.jobs/en/jobs/10637240/2027-whs-intern) | Riyadh, SAU |  | dropped: no-domain-match |
 | 2026-12-24 | Amazon | [Product Manager Technical (PMT) Intern - Summer 2027](https://www.amazon.jobs/en/jobs/10637588/product-manager-technical-pmt-intern-summer-2027) | Vancouver, British Columbia, CAN |  | dropped: no-domain-match |
 | 2026-12-24 | Amazon | [Recruiter, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10636534/recruiter-amazon-university-talent-acquisition) | Seattle, Washington, USA |  | dropped: no-intern-word |
+| 2026-12-24 | Amazon | [Senior University Recruiter, MBA Programs, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10636535/senior-university-recruiter-mba-programs-amazon-university-talent-acquisition) | Seattle, Washington, USA |  | dropped: no-intern-word |
 | 2026-12-24 | OpenAI | [Global Head of AI Transformation Academy](https://jobs.ashbyhq.com/openai/046e0795-a31d-4436-8cd2-e02b764e36b1) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-24 | Stripe | [Recruiting Scheduler](https://stripe.com/jobs/search?gh_jid=8351504) | Chicago | 6523 Recruiting Enablement | dropped: no-intern-word |
 | 2026-12-24 | Databricks | [Solutions Architect (Pre-sales) – Manufacturing & Automotive](https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002) | Tokyo, Japan | Field Engineering - Other / Databricks Japan K.K. / Field Engineering | dropped: no-intern-word |
