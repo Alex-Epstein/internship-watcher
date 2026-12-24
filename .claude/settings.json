@@ -24,6 +24,11 @@
             "type": "command",
             "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/submit_gate.py prompt",
             "timeout": 5
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/lessons.py capture",
+            "timeout": 5
           }
         ]
       }
@@ -57,9 +62,28 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/session_start.py 2>/dev/null; exit 0",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/gate.sh",
+            "timeout": 30
+          }
+        ]
+      },
       {
         "matcher": "mcp__claude-in-chrome__(computer|browser_batch|javascript_tool|form_input)|mcp__Claude_Browser__(computer|browser_batch|javascript_tool|form_input)",
         "hooks": [

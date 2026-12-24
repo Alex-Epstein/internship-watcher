@@ -9,8 +9,13 @@ Three modes:
   submit_gate.py prompt   UserPromptSubmit hook: records each prompt Alex sends.
   submit_gate.py tool     PreToolUse hook on browser tools: blocks a submit click
                           unless a go was given AFTER the review was shown.
-  submit_gate.py shown "<what>"   Run by Claude right after showing Alex the
-                          filled form (screenshot + resume + answers list).
+  submit_gate.py shown "<what>" --resume <pdf> [--europe]
+                          Run by Claude right after showing Alex the filled form
+                          (screenshot + resume + answers list). Runs presubmit.py
+                          first (1 page, required resume content, Europe rules
+                          from a private rules file) and REFUSES the
+                          mark (exit 2) if a check fails. A form with no resume
+                          field: --no-resume "<why>".
 
 A go = a prompt sent after the latest `shown` mark that contains go / submit /
 send it / yes. It is single use: one go, one submit. State lives outside the
@@ -18,8 +23,10 @@ public repo, in ~/.claude/state/submit-gate.json.
 """
 import json, os, re, sys, time
 
-STATE = os.path.expanduser("~/.claude/state/submit-gate.json")
-LOG = os.path.expanduser("~/.claude/state/submit-gate.log")
+# SUBMIT_GATE_STATE_DIR lets the tests run without touching the real state.
+_DIR = os.environ.get("SUBMIT_GATE_STATE_DIR") or os.path.expanduser("~/.claude/state")
+STATE = os.path.join(_DIR, "submit-gate.json")
+LOG = os.path.join(_DIR, "submit-gate.log")
 SHOWN_TTL = 6 * 3600  # a review older than 6 hours no longer counts
 
 SUBMIT_RE = re.compile(
@@ -86,10 +93,26 @@ def main():
     now = time.time()
 
     if mode == "shown":
-        what = " ".join(sys.argv[2:]) or "(unnamed)"
-        s["shown"] = {"t": now, "what": what}
+        args = sys.argv[2:]
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import presubmit
+            verdict = presubmit.report(args)
+            opts = presubmit.parse(args)
+        except Exception as e:  # a broken checklist must not wave a submit through
+            print(f"submit gate: presubmit.py could not run ({type(e).__name__}: {e}). "
+                  "Fix .claude/hooks/presubmit.py; shown mark NOT recorded.")
+            return 2
+        what = opts["name"] or "(unnamed)"
+        if verdict != 0:
+            log(f"REFUSED shown for {what!r}: presubmit failed")
+            print(f"submit gate: shown mark for '{what}' REFUSED by the presubmit checklist. "
+                  "Fix the FAIL lines (right resume, re-filled form), show Alex again, then rerun.")
+            return 2
+        s["shown"] = {"t": now, "what": what, "resume": opts["resume"], "no_resume": opts["no_resume"]}
         s.pop("go", None)
         save(s)
+        log(f"SHOWN {what!r} resume={opts['resume']!r}")
         print(f"submit gate: review of '{what}' marked shown; waiting for Alex's go.")
         return 0
 
@@ -125,7 +148,8 @@ def main():
             "SUBMIT GATE: blocked. Alex has not given a go AFTER seeing this filled form.\n"
             "An order like 'SUBMIT X' sent before he saw the answers is NOT a go.\n"
             "Do this: screenshot the filled form, send the exact resume PDF, list every answer,\n"
-            "then run: python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/submit_gate.py shown \"<firm + program>\"\n"
+            "then run: python3 \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/submit_gate.py shown \"<firm + program>\" --resume <pdf> [--europe]\n"
+            "(it runs the presubmit checklist first and refuses the mark if the resume fails it)\n"
             "and stop. His next message containing go / submit / yes unlocks ONE submit.\n")
         return 2
     return 0

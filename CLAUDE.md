@@ -928,6 +928,35 @@ Read the Actions log to see which sources actually resolved.
   every open opportunity (event + a `DEADLINE:` event) and every attendable
   MLH event. Subscribe in Google Calendar via the raw GitHub URL.
 
+## Claude Code hooks (`.claude/hooks`, 2026-12-24, ported from FXE-Tennis)
+
+Local only (they run in Claude Code on this laptop, not in Actions). Tests:
+`python3 -m pytest -q tests/test_hooks.py` (temp state, generated PDFs).
+A hook never blocks the person: every failure path exits 0, except these
+deliberate refusals.
+
+- `lessons.py capture` (UserPromptSubmit): spots a correction or standing
+  rule in the prompt ("never", "HARD RULE", "did u forget", shouting...) and
+  queues it inside `.git/watcher-lessons/` (never pushed). Close it in the
+  same turn: `lessons.py memory <slug> "<line>" --text ...` (writes the
+  auto-memory file and its MEMORY.md line), `personal`, `saved <path>` or
+  `none "<why>"`.
+- `gate.sh` -> `push_gate.py` (PreToolUse on Bash): refuses a `git push`
+  while this session has an unsaved lesson, or while any hook fails to parse
+  (`bash -n`, Python compile, the Python inside `.sh` heredocs and
+  `python3 -c` blocks, settings.json). It only sees Claude's own Bash
+  commands, so script pushes (the tracker sync hook, `sync_status.py
+  --push`, `save_state.py`, CI) are never held: a lost status sync costs more
+  than a lesson saved a minute later. A crashed gate refuses pushes only.
+- `submit_gate.py shown "<firm + program>" --resume <pdf> [--europe]` runs
+  `presubmit.py` first and refuses the shown mark (so no submit unlocks) if
+  the PDF is not exactly one page or lacks required content. The required
+  content, the Europe rules and the form reminders are personal, so they
+  live in the gitignored `resumes/presubmit.json`, read at run time.
+- `session_start.py` (SessionStart): prints the live status from the files
+  (PREPARED / not submitted headers, deadlines in 14 days, APPLY-NOW's
+  "Last updated", the submit gate's pending mark, unsaved lessons).
+
 ## Testing
 
 Filters are pure functions — test them without any network:
