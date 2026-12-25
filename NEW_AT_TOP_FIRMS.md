@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-25 03:10 UTC. 275 posting(s): 273 not pushed, 2 pushed. 321 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-25 04:10 UTC. 276 posting(s): 274 not pushed, 2 pushed. 321 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (273)
+## Not pushed: judge these (274)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-25 | Amazon | [Business Analyst Intern](https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern) | Shanghai, CHN |  | dropped: no-domain-match |
 | 2026-12-24 | Man Group | [Trader](https://job-boards.eu.greenhouse.io/mangroup/jobs/5083935101) | China | Trading / Fixed Term / CN Shanghai Hubin Road | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Application Support Engineer, Risk Technology](https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002) | Singapore | Quant Management / Full Time | dropped: no-intern-word |
