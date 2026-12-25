@@ -7373,6 +7373,35 @@
       "company": "Kalshi",
       "verified": true,
       "note": "2026-12-20 scout: 43 postings (newest 2026-12-11) incl. Quant Researcher, Software Engineer Trading Platform, all NYC; no interns yet. Its Greenhouse board `kalshi` (28, last update 2026-11-06) looks older. SWE Tier List A tier. Not on BIG_TECH."
+    },
+    {
+      "name": "Program: Weiss Summer 2028 internship (Quantitative track)",
+      "ats": "pagewatch",
+      "url": "https://job-boards.greenhouse.io/weissassetmanagement",
+      "watch_keywords": [
+        "summer 2028",
+        "internship -",
+        "fellowship",
+        "underclass"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-25: the live Fundamental posting (8894681002, Boston, Jun 5 to Aug 11 2028) says the Quantitative track should open in February. Weiss is not in QUANT_FIRM_NAMES, so its polled Greenhouse board never pushes; this page watch does. Counts, so a second Summer 2028 posting fires."
+    },
+    {
+      "name": "Event: Marshall Wace student events board",
+      "ats": "pagewatch",
+      "url": "https://job-boards.greenhouse.io/mwamevents",
+      "watch_keywords": [
+        "2027",
+        "insight",
+        "spring",
+        "sophomore",
+        "georgia tech",
+        "atlanta"
+      ],
+      "verified": true,
+      "note": "2026-12-25: Greenhouse board mwamevents (12 postings, mostly fall 2026 campus workshops in the US), linked from mwam.com/student-events. A page watch, not program_board: Marshall Wace is not in QUANT_FIRM_NAMES, so the programs sweep would skip it."
     }
   ],
   "alerts": {
