@@ -2,15 +2,16 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-25 06:10 UTC. 276 posting(s): 274 not pushed, 2 pushed. 321 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-25 07:10 UTC. 276 posting(s): 274 not pushed, 2 pushed. 321 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (274)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-25 | Amazon | [Business Analyst Intern](https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern) | Shanghai, CHN |  | dropped: no-domain-match |
+| 2026-12-25 | Amazon | [【2029年卒 / インターンシップ】Construction Manager Intern](https://www.amazon.jobs/en/jobs/10637614/2029-construction-manager-intern) | Tokyo, JPN |  | dropped: no-domain-match |
 | 2026-12-24 | Man Group | [Trader](https://job-boards.eu.greenhouse.io/mangroup/jobs/5083935101) | China | Trading / Fixed Term / CN Shanghai Hubin Road | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Application Support Engineer, Risk Technology](https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002) | Singapore | Quant Management / Full Time | dropped: no-intern-word |
@@ -270,7 +271,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-19 | Anthropic | [Finance Systems Integration Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-19 | Anthropic | [Financial Controls & Governance, Corporate Controllership](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-19 | Anthropic | [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) | San Francisco, CA | AI Research & Engineering / On-Site | dropped: no-intern-word |
-| 2026-12-19 | Microsoft | [Program Manager, Intern Skilling & Mentorship](https://apply.careers.microsoft.com/careers/job/1970393557114733) | United States, Washington, Redmond |  | dropped: no-domain-match |
 | 2026-12-19 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | United States, California, Mountain View; United States, Was |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-19 | OpenAI | [Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10](https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e) | Singapore |  | dropped: no-intern-word |
 | 2026-12-19 | OpenAI | [Sustaining Test Engineer](https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5) | San Francisco |  | dropped: no-intern-word |
