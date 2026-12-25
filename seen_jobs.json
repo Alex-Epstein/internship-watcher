@@ -22981,5 +22981,111 @@
     "h": "e3b0c44298fc1c14",
     "sent": "",
     "title": "Event: Marshall Wace student events board"
+  },
+  "alert::opp::hackuc3m-2027": {
+    "title": "HackUC3M '27 (UC3M, Leganés campus, Madrid)",
+    "url": "https://hackuc3m.com/",
+    "emailed": "2026-12-25"
+  },
+  "alert::opp::preply-openai-aws-hackathon-barcelona-2027": {
+    "title": "Preply x OpenAI x AWS Hackathon: Tailored Learning (Barcelona, EUR 12k)",
+    "url": "https://luma.com/93yzrg3i",
+    "emailed": "2026-12-25"
+  },
+  "alert::opp::algothon-2027": {
+    "title": "Algothon 2026/27 (Imperial College London, quant trading hackathon)",
+    "url": "https://algosoc.com/programmes/algothon",
+    "emailed": "2026-12-25"
+  },
+  "alert::opp::hackasturias-2027": {
+    "title": "HackAsturIAs 2027 (Oviedo, AI and data science, first edition)",
+    "url": "https://hackasturias.com/"
+  },
+  "alert::opp::hsil-hackathon-madrid-2027": {
+    "title": "HSIL Hackathon 2027 (Harvard Health Systems Innovation Lab, Madrid hub)",
+    "url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/"
+  },
+  "alert::opp::start-hack-league-barcelona-2027": {
+    "title": "START Barcelona 2027 (START Hack League)",
+    "url": "https://hackleague.org/"
+  },
+  "alert::opp::start-hack-league-lausanne-2027": {
+    "title": "START Lausanne 2027 (START Hack League, EPFL)",
+    "url": "https://hackleague.org/"
+  },
+  "alert::opp::hackon-urjc-2027": {
+    "title": "HackOn 2027 (URJC Madrid, security talks + team CTF)",
+    "url": "https://hackon.es/"
+  },
+  "alert::opp::growic-prediction-markets-hackathon-2027": {
+    "title": "growic Prediction Markets Hackathon (online, AI trading + market making tracks)",
+    "url": "https://www.growic.com/hackathon"
+  },
+  "alert::opp::iicpc-codefest-2027": {
+    "title": "IICPC Global CodeFest 2027 (competitive programming, online prelims)",
+    "url": "https://codefest.iicpc.com/"
+  },
+  "alert::opp::drivendata-social-science-prediction-league-2027": {
+    "title": "AI & Social Science Prediction League (DrivenData, $500k)",
+    "url": "https://www.drivendata.org/competitions/317/ai-social-science-prediction-league/"
+  },
+  "alert::opp::aicd-global-hackathon-2027": {
+    "title": "AICD Global Hackathon 2027: App + Agent (online)",
+    "url": "https://aicommunitydays.ai/hackathon"
+  },
+  "alert::opp::deploy-rl-street-fighter-london-2027": {
+    "title": "Deploy RL: Street Fighter Hackathon (London, reinforcement learning)",
+    "url": "https://luma.com/yfsjkv2u"
+  },
+  "alert::opp::hackception-lovable-london-2027": {
+    "title": "HACKCEPTION: a hack within a hack (Lovable, London)",
+    "url": "https://luma.com/xjd0fs6x"
+  },
+  "alert::opp::etherlaken-sprints-longevity-2027": {
+    "title": "ETHERLAKEN Sprints: Longevity & Health Edition (Interlaken, CHF 2k)",
+    "url": "https://app.sprintd.org/events/etherlaken-longevity"
+  },
+  "alert::opp::black-forest-hackathon-energy-2027": {
+    "title": "Black Forest Hackathon: SMART ENERGY (Offenburg, EUR 6k)",
+    "url": "https://hackathon.badencampus.de/de/hackathons/3170c1d3-3eb4-4b4e-8868-c8696e218dd3"
+  },
+  "alert::opp::sotonhack-2027": {
+    "title": "SotonHack 27 (University of Southampton, 24h)",
+    "url": "https://sotonhack.org/"
+  },
+  "alert::opp::exehacks-2027": {
+    "title": "ExeHacks 2027 (University of Exeter)",
+    "url": "https://exehacks.excs.uk/"
+  },
+  "alert::opp::hacking-health-camp-strasbourg-2027": {
+    "title": "Hacking Health Camp 2027 (Strasbourg, 50h)",
+    "url": "https://hackinghealth.camp/en/"
+  },
+  "alert::opp::hackathon-movilidad-madrid-2027": {
+    "title": "Hackathon Movilidad Madrid 2027 (2nd edition, mobility)",
+    "url": "https://onklub.com/eventos/ii-edicion-hackathon-movilidad-madrid-2027"
+  },
+  "alert::opp::ethglobal-cannes-2027": {
+    "title": "ETHGlobal Cannes 2027 (Ethereum hackathon)",
+    "url": "https://ethglobal.com/events/cannes2027"
+  },
+  "alert::opp::ethglobal-new-york-2027": {
+    "title": "ETHGlobal New York 2027 (Ethereum hackathon)",
+    "url": "https://ethglobal.com/events/newyork2027"
+  },
+  "alertpw::https://hackuc3m.com/": {
+    "h": "75a283d95747176b",
+    "sent": "",
+    "title": "Event: HackUC3M (UC3M Madrid)"
+  },
+  "alertpw::https://hackleague.org/": {
+    "h": "a42cd23e4f4fcaf9",
+    "sent": "",
+    "title": "Event: START Hack League"
+  },
+  "alertpw::https://algosoc.com/programmes/algothon": {
+    "h": "7dd36681143896ac",
+    "sent": "",
+    "title": "Event: Algothon (Imperial AlgoSoc)"
   }
 }
