@@ -3242,6 +3242,25 @@
       "eligibility": "By application",
       "notes": "Scout find 2026-12-25: ethglobal.com/events list (the event page itself returned an error). Jun 14-16, Monday to Wednesday, so it overlaps work days.",
       "quiet_add": true
+    },
+    {
+      "id": "jane-street-protocol-emulator-asic-2027",
+      "name": "Jane Street Protocol Emulator ASIC Competition (chip design, online)",
+      "type": "competition",
+      "url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+      "apply_url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+      "event_date": null,
+      "deadline": "2027-01-18",
+      "location": "Online",
+      "format": "online",
+      "season": "winter",
+      "travel": "N/A",
+      "prizes": "No cash prize stated. Jane Street pays to fabricate around four winning designs; winners get their chip on a Tiny Tapeout demo board.",
+      "perks": "Design an open-source, reprogrammable protocol emulator chip (UART, SPI, I2C; stretch goals low-speed USB and 10Mbit Ethernet). Free open-source tools, any hardware language, AI-assisted verification welcome.",
+      "eligibility": "\"Students and professionals are both welcome.\" Alone or in a team of any size (teams recommended), one entry per team.",
+      "notes": "LinkedIn scan 2026-12-25 (from a QuantCrest roundup), read on Jane Street's blog. Submissions due Jan 18, 2027, 11:59pm AoE; winners planned for early February; targets the March 2027 shuttle. The submission form is emailed to people who fill in the sign-up form on the blog post, so sign up first. A big hardware project: Verilog template, up to 8x4 Tiny Tapeout tiles. No recruiting language on the page.",
+      "pipeline": false,
+      "always_show": false
     }
   ]
 }
