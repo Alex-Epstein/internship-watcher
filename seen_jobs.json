@@ -22971,5 +22971,15 @@
   "alert::due3::ai4life-drug-discovery-hackathon-2027": {
     "title": "AI4Life Hackathon Season One (online, AI drug discovery)",
     "emailed": "2026-12-24"
+  },
+  "alertpw::https://job-boards.greenhouse.io/weissassetmanagement": {
+    "h": "d6081728723a2cdd",
+    "sent": "",
+    "title": "Program: Weiss Summer 2028 internship (Quantitative track)"
+  },
+  "alertpw::https://job-boards.greenhouse.io/mwamevents": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Event: Marshall Wace student events board"
   }
 }
