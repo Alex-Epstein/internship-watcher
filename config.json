@@ -7402,6 +7402,48 @@
       ],
       "verified": true,
       "note": "2026-12-25: Greenhouse board mwamevents (12 postings, mostly fall 2026 campus workshops in the US), linked from mwam.com/student-events. A page watch, not program_board: Marshall Wace is not in QUANT_FIRM_NAMES, so the programs sweep would skip it."
+    },
+    {
+      "name": "Event: HackUC3M (UC3M Madrid)",
+      "ats": "pagewatch",
+      "url": "https://hackuc3m.com/",
+      "digest": true,
+      "watch_keywords": [
+        "preinscri",
+        "por anunciar",
+        "inscripciones"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-25 scout: pre-registration open; counts change when registration opens or tracks are named."
+    },
+    {
+      "name": "Event: START Hack League",
+      "ats": "pagewatch",
+      "url": "https://hackleague.org/",
+      "digest": true,
+      "watch_keywords": [
+        "coming soon",
+        "barcelona",
+        "lausanne"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-25 scout: counts change when the Barcelona / Lausanne event pages go live."
+    },
+    {
+      "name": "Event: Algothon (Imperial AlgoSoc)",
+      "ats": "pagewatch",
+      "url": "https://algosoc.com/programmes/algothon",
+      "digest": true,
+      "watch_keywords": [
+        "provisional",
+        "announced soon",
+        "applications are open"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-25 scout: dates provisional, sponsors and prizes to come."
     }
   ],
   "alerts": {
