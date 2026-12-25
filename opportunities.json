@@ -1853,7 +1853,8 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "prepared"
+      "status": "applied",
+      "applied_on": "2026-12-24"
     },
     {
       "id": "mlh-fellowship-spring-2027",
