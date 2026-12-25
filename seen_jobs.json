@@ -23087,5 +23087,10 @@
     "h": "7dd36681143896ac",
     "sent": "",
     "title": "Event: Algothon (Imperial AlgoSoc)"
+  },
+  "alert::opp::jane-street-protocol-emulator-asic-2027": {
+    "title": "Jane Street Protocol Emulator ASIC Competition (chip design, online)",
+    "url": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+    "emailed": "2026-12-25"
   }
 }
