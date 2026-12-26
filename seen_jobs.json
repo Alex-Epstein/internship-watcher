@@ -16153,10 +16153,11 @@
       "workable:universa",
       "workday:arrowstreetcapital.wd5.myworkdayjobs.com",
       "workday:jainglobal.wd5.myworkdayjobs.com",
+      "workday:nvidia.wd5.myworkdayjobs.com",
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-26"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -18244,7 +18245,7 @@
   },
   "https://nvidia.wd5.myworkdayjobs.com/en-us/nvidiaexternalcareersite/job/armenia-yerevan/software-engineering-intern_jr2030226": {
     "title": "Software Engineering Intern",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Armenia-Yerevan/Software-Engineering-Intern_JR2030226"
   },
   "https://amazon.jobs/en/jobs/10532796/asic-engineer": {
     "title": "ASIC Engineer Intern",
@@ -22784,5 +22785,16 @@
   "https://bambusdev.my.site.com/s/details?jobreq=quantitative-developer---alpha-capture--summer-internship-_req8860": {
     "title": "Quantitative Developer - Alpha Capture (Summer Internship)",
     "url": "https://bambusdev.my.site.com/s/details?jobReq=Quantitative-Developer---Alpha-Capture--Summer-Internship-_REQ8860"
+  },
+  "jd::nvidia.wd5.myworkdayjobs.com/en-us/nvidiaexternalcareersite/job/armenia-yerevan/software-engineering-intern_jr2030226": {
+    "d": "2026-12-26",
+    "fail": 1,
+    "ft": 1798264642
+  },
+  "seen7::workday:nvidia.wd5.myworkdayjobs.com": {
+    "base": "019b8e16 0330bbb3 04c7c738 05402e55 05c22912 05ec0bfd 065a2394 06c7f3d0 0759441d 07aba7a0 087c6e03 096766d2 09dabe17 0a8e1558 0aa7d386 0c3d007e 0f53b748 106db018 108bd1fa 1179588c 140aacff 1468bd55 155dbdf2 15617f61 161f73e0 164e8134 172398a5 17331b1c 176e2b7c 185dc2d6 1ad37a64 1b5c1501 1c372fb5 1cbd1f24 1e8b93ab 21004642 21a84150 24d18208 28b9ec8a 2a8770fb 2a8d9ff7 2aa7188d 2b52244a 2c89ae2b 2f2377b0 2f9e3acf 309f1992 322babec 3363bdc5 33ed62ee 36e09d4a 390cb876 399d84ab 3d0ee45f 3d311278 3d57869a 3da21689 3dcae56a 3e2f322e 3e31d1f9 3f15e417 4014b1cd 40600d3b 4125158f 41d4d5b5 42473dbf 44bc973e 45ff6f53 49cc29b2 49d10f78 4a1508e9 4b6f781d 4bd33a72 4ddc8e1f 4e7571ff 4eb060a5 4ed9834b 4f7f2cef 51860bce 527a6961 528b9bdc 52d65418 54324a7e 557944f8 58a73a92 5a285759 5aad939f 5d084717 5e1663f1 5f731e12 6424f603 6493d1aa 6548c874 6662f4af 680424ab 692bfaf5 6940b7cf 698c9b05 6a48ea03 6a546378 6bd7f5ac 6c882387 6cfb7338 6d3516ed 6d8a8d55 6eaf3c3c 6f7eb1f2 70f15e44 714ab2f6 7180d0df 7186d78e 72e4e28c 7335517d 74bc2476 76b8d26f 771a64aa 77b755f2 789c9289 79b0dcdd 7c7c71f4 7d566092 7e17f674 7eb9e662 808df0d2 826d404c 82a74ad1 8811cf8e 897e19e1 8c1183c9 8c9648a3 8df4954c 8fe43053 9034757b 915aa568 92a829f5 932a9d9e 936788aa 94a09331 951b729e 954005bc 96ebaf3e 970e7f90 974f0389 97bf3ea1 993aac8c 9cfe993a 9ef7da41 9f2941a4 9fd04ef2 a053f822 a309bb95 a34e1ea8 a4ea5db0 a6e09e25 a7168fae a92b82fd a94565e2 a9846cf1 ac704f3f ae4d345b b30181c8 b3433780 b4c932bf b4cc23d9 b52dac90 b760dcab b7dd9b0c b86ec446 bc6d4fe8 be396106 bead96ec bf901681 c037c78b c11b931f c3fcc674 c4a96b08 c5554ea6 c5b8ce3e c611f578 c7936ef2 c8dc50bd c9b3dfa5 ca3a3a0d ca5cc287 ca625145 ca934fcc cb13cb15 cb184d1a cd2309ce cf4c8814 d00c36fb d040df2b d16a56e5 d174c780 d2054b20 d2980e13 d45a657c d526bad2 d60287af d658e846 d9469da6 d95e1224 da3e47cb db94b43a dc2db208 dcd19c67 dcd2ee3e ddf6007d de18b669 df55d17c df81a902 e0c4126f e258e9c8 e284b0dc e2e58973 e36a43a1 e42c8e9d e535aa40 e62c5b39 e7b6edb0 e8b419bc ecea1468 ef702d4d efb77b1f f0d38dd2 f242aed7 f341520f f34ca7e4 f4f7e6c2 f50dd5d4 f5603c53 f619e374 f624964e f969b8a3 fa1c9a5e faaa2fce fadb4f7b fc90a0f5 fd609d79 fee8ab0c fef54b84",
+    "new": {},
+    "n": 241,
+    "at": "2026-12-26"
   }
 }
