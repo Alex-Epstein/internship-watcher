@@ -3431,7 +3431,7 @@ PROGRAM_TITLE_RE = re.compile(
     r"launchpad|challenge|competition|datathon|hackathon|workshop|bootcamp|"
     r"boot camp|fellowship|scholarship|academy|trek|externship|case study|"
     r"experience day|open day|immersion|\bweek\b|\bday\b|symposium|trading game|"
-    r"\bexplore\b|\bpreview\b|sneak peek|early (?:engagement|access|insight)",  # Explore HRT (gh 8447676) was missed 12/11
+    r"\bexplore\b|\bdiscover\b|\bpreview\b|sneak peek|early (?:engagement|access|insight)",  # Explore HRT (gh 8447676) was missed 12/11
     re.I)
 # Staff-role words: a title with any of these is a job for an employee, not a
 # student program, even if it says "Program"/"Insights" ("Programs Lead",
@@ -5200,10 +5200,7 @@ def alerts_role_check(config, filters, budget=None, state=None):
     (cached in `state`). Returns the jobs."""
     cfg = config.get("alerts", {})
     budget = budget or int(cfg.get("role_check_budget_seconds", 150))
-    boards = [f for f in config.get("firms", [])
-              if f.get("enabled", True) and f.get("ats") in ROLE_ATS and not _is_digest_source(f)
-              and not f.get("program_board")   # events-only boards: the programs sweep owns them
-              and (f.get("alert_source") or (f.get("ats") != "github_json" and _is_top_firm(f.get("name", ""))))]
+    boards = _role_boards(config)
     t0 = time.time()
     results = _poll_boards(boards, budget=budget, label="roles")
     out, n_raw = [], 0
@@ -5280,6 +5277,146 @@ def _short_alert_title(company, title, term=None, prefix="OPEN"):
     return f"{prefix}: {company} {t}".strip()[:90]
 
 
+# ---- known postings that deserve a second look (2026-12-26 audit) ----
+# A record used to be final, so a firm that reopens last year's URL for 2028
+# (Jane Street, HRT and Citadel Securities links are already on record) could
+# never push again. Two signals now decide a known posting again: it was gone
+# from the gated list for REOPEN_GAP_DAYS and is back, or it names a target term
+# it never had. `last` = last day it passed the gates (rewritten weekly, so the
+# state file does not churn); `terms` = every target term seen on it.
+REOPEN_GAP_DAYS = 28
+
+
+def _settled_keys(opps):
+    """Postings the tracker already marks applied / dismissed: a widened title
+    gate or a repost must not say "apply today" about them (2026-12-26: "Discover
+    DRW", applied two weeks before the gate learned the word "discover")."""
+    return {_role_key({"url": u}) for o in opps if (o.get("status") or "").lower() in ("applied", "dismissed", "done")
+            for u in (o.get("url"), o.get("apply_url")) if u}
+
+
+def _back_after_gap(rec, today):
+    """True when a known posting returns after REOPEN_GAP_DAYS away. Otherwise
+    refreshes rec['last'] (records from before this rule fall back to `seen`)."""
+    import datetime as _dt
+    try:
+        away = (today - _dt.date.fromisoformat(rec.get("last") or rec.get("seen") or "")).days
+    except (TypeError, ValueError):
+        away = None
+    if away is not None and away >= REOPEN_GAP_DAYS:
+        return True
+    if away is None or not rec.get("last") or away >= 7:
+        rec["last"] = today.isoformat()
+    return False
+
+
+def _role_term(j):
+    """The target term a gated role names: 'Summer 2028', 'dated' when only its
+    graduation window fits, '' when undated."""
+    return "" if j.get("_cycle", "undated") == "undated" else (j.get("_term") or "dated")
+
+
+def _names_new_term(rec, j, silent):
+    """True when a known role now names a target term it never had. `silent`
+    (a path's first run with this rule) only records the term."""
+    t, had = _role_term(j), rec.get("terms")
+    if not t:
+        rec.setdefault("terms", [])
+        return False
+    new = had is not None and t not in had and "dated" not in had and (t != "dated" or not had)
+    if new and not silent:
+        return True
+    if t not in (had or []):
+        rec["terms"] = sorted(set(had or []) | {t})
+    return False
+
+
+# ---- a push that failed waits for the next run (2026-12-26 audit) ----
+PUSH_PENDING = "alert::push_pending"
+
+
+def _push_or_hold(state, title, body, url, priority, tags, filters):
+    """notify(), and when ntfy refuses it, hold it for the next run. Before
+    this the item was already recorded as alerted, so a failed push was lost."""
+    if notify(title, body, url, priority=priority, tags=tags, filters=filters):
+        return True
+    if os.environ.get("NTFY_TOPIC", "").strip() and not DRY_RUN:
+        held = (state.get(PUSH_PENDING) or {}).get("items") or []
+        state[PUSH_PENDING] = {"items": (held + [[title, body, url, priority, tags]])[-20:]}
+        print(f"  push held for the next run: {title}")
+    return False
+
+
+def _flush_held_pushes(state, filters):
+    items = (state.pop(PUSH_PENDING, None) or {}).get("items") or []
+    for it in items:
+        _push_or_hold(state, *it, filters)
+
+
+# ---- say so when the watcher goes blind or dies (2026-12-26 audit) ----
+def _role_boards(config):
+    """Boards the fast role check polls."""
+    return [f for f in config.get("firms", [])
+            if f.get("enabled", True) and f.get("ats") in ROLE_ATS and not _is_digest_source(f)
+            and not f.get("program_board")   # events-only boards: the programs sweep owns them
+            and (f.get("alert_source") or (f.get("ats") != "github_json" and _is_top_firm(f.get("name", ""))))]
+
+
+def check_blind_firms(boards, ok_ids, state, today):
+    """Count consecutive polls in which NO board of a firm loaded. Returns
+    (newly blind firms, firms back up). A tier-1 firm is reported after 6 failed
+    hourly polls, others after 24, then again weekly while it lasts. OpenQuant
+    counts as tier-1: it is the only automated source of Citadel's roles."""
+    import datetime as _dt
+    if not ok_ids:
+        return [], []   # nothing loaded at all: our network, not theirs
+    firms = {}
+    for f in boards:
+        if f.get("ats") == "github_json":
+            continue
+        name = "OpenQuant (Citadel's roles)" if f.get("ats") == "openquant" else \
+            _canonical_company(_display_company({"company": f.get("company")}, f.get("name", "")))
+        firms.setdefault(name, []).append(_board_id(f) in ok_ids)
+    blind, back = [], []
+    for name, oks in sorted(firms.items()):
+        key = f"alert::blind::{name.lower()}"
+        rec = state.get(key)
+        if any(oks):
+            if rec:
+                if rec.get("told"):
+                    back.append(name)
+                del state[key]
+            continue
+        rec = dict(rec or {"since": today.isoformat(), "n": 0})
+        rec["n"] += 1
+        need = 6 if name.startswith("OpenQuant") or firm_tier(name) == 0 else 24
+        told = rec.get("told")
+        if rec["n"] >= need and (not told or (today - _dt.date.fromisoformat(told)).days >= 7):
+            rec["told"] = today.isoformat()
+            blind.append(f"{name} (since {rec['since']})")
+        state[key] = rec
+    return blind, back
+
+
+def send_heartbeat(state, filters, n_ok, n_boards):
+    """One quiet push a day, first poll after 9am local. Its absence is the
+    alarm: a dead loop, a changed ntfy topic or a muted app all look like
+    "nothing new" otherwise. Sundays it also tests the Discord channel."""
+    _, local, _ = _local_now(filters)
+    day = local.date().isoformat()
+    if not n_boards or local.hour < 9 or (state.get("alertbase::heartbeat") or {}).get("at") == day:
+        return False
+    down = sorted(k.split("::", 2)[2] for k, v in state.items() if k.startswith("alert::blind::") and v.get("told"))
+    body = f"{n_ok} of {n_boards} job boards loaded." + (f" Not loading: {', '.join(down)}." if down else "") \
+        + " You get this every morning. If it's missing by noon, the watcher is broken."
+    if not notify("Watcher is alive", body, priority="low", tags="white_check_mark", filters=filters):
+        return False
+    if local.weekday() == 6:
+        send_discord(discord_payload("Watcher is alive (Sunday test of this channel)", body))
+    state["alertbase::heartbeat"] = {"at": day}
+    return True
+
+
 def run_alerts(config, filters, state, new_roles=None, roles=None):
     """Decide what deserves a buzz, send it, record it in `state` (mutated).
 
@@ -5294,6 +5431,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
        link. `roles` = the hourly sweep's gated roles; when None (the fast
        ALERTS_ONLY poll) the boards are checked here via alerts_role_check.
     6. A 2028 tracker repo appearing (config alerts.tracker_probes).
+    7. A top firm whose boards stopped loading, and one quiet daily heartbeat
+       (fast poll only).
     First run of each category is a silent baseline (no flood)."""
     import datetime as _dt
     cfg = config.get("alerts", {})
@@ -5309,6 +5448,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     # their order.
     prio = {}
 
+    _flush_held_pushes(state, filters)
+
     def baseline(prefix):
         return not any(k.startswith(prefix) for k in state)
 
@@ -5321,15 +5462,20 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         print(f"  x alerts: programs sweep failed: {e}")
     first = baseline("alert::prog::")
     fresh = _fresh_boards(progs, state, "prog", lambda p: f"alert::prog::{p['url'].lower()}")
-    n_base, far = 0, []
+    n_base, far, settled = 0, [], _settled_keys(_load_opps())
     for p in progs:
         key = f"alert::prog::{p['url'].lower()}"
-        if key in state:
+        again = isinstance(state.get(key), dict) and _back_after_gap(state[key], today)
+        if key in state and not again:
             continue
-        state[key] = {"title": p["title"], "url": p["url"], "seen": today.isoformat()}
-        if first or p.get("_board") in fresh:
+        state[key] = {"title": p["title"], "url": p["url"], "seen": today.isoformat(), "last": today.isoformat()}
+        if first or (p.get("_board") in fresh and not again):
             state[key]["baseline"] = True
             n_base += 1
+            continue
+        if not again and _role_key(p) in settled:
+            state[key]["held"] = "tracker"
+            _drop("already-settled-in-tracker", p.get("title") or "")
             continue
         # 2026-12-09, the user: "Sydney/London would be sick... true to my rule I
         # should always at least apply." Programs abroad (London, Dublin, Hong
@@ -5405,7 +5551,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         last = (state.get(k) or {}).get("sent", "")
         state[k] = {"h": h, "sent": last, "title": f.get("name", "")}
         if old and old != h:
-            if last and (today - _dt.date.fromisoformat(last)).days < 7:
+            # Inside the cooldown keep the OLD fingerprint, so the change still
+            # pushes when it ends. Saving the new one lost it for good: a typo
+            # fix Monday hid "applications open" Thursday (2026-12-26 audit).
+            quiet = 2 if firm_tier(re.sub(r"^[^:]+:\s*", "", f.get("name", ""))) == 0 else 7
+            if last and (today - _dt.date.fromisoformat(last)).days < quiet:
+                state[k]["h"] = old
                 continue
             state[k]["sent"] = today.isoformat()
             queue.append((1, f"Page changed: {re.sub(r'^[^:]+:\\s*', '', f['name'])[:50]}",
@@ -5516,6 +5667,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             mig = f"alertbase::rolekey2::{path}"
             migrating = mig not in state
             n_mig = 0
+            tmark = f"alertbase::terms::{path}"
+            terms_silent = tmark not in state
+            n_again = 0
             for j in _dedup_prefer_dated(roles):
                 if j.get("pagewatch") or j.get("bypass_filters"):
                     continue
@@ -5524,6 +5678,14 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     continue
                 key = rkey(j)
                 prev = state.get(key)
+                rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat(),
+                       "last": today.isoformat(), "terms": [t for t in (_role_term(j),) if t]}
+                if isinstance(prev, dict) and not first and (
+                        _back_after_gap(prev, today) or _names_new_term(prev, j, terms_silent)):
+                    rec["terms"] = sorted(set(prev.get("terms") or []) | set(rec["terms"]))
+                    pre.append((j, key, rec))
+                    n_again += 1
+                    continue
                 if prev is not None:
                     # held only because its JD could not be read: decide again
                     # (the JD is retried every JD_RETRY_DAYS); anything else is final
@@ -5533,7 +5695,6 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     elif isinstance(prev, dict) and prev.get("held") == "fall-2027" and prev.get("f27v") != F27_RULE:
                         pre.append((j, key, {k: v for k, v in prev.items() if k not in ("held", "f27v")}))
                     continue
-                rec = {"title": f"{comp}: {j.get('title','')}", "url": j.get("url", ""), "seen": today.isoformat()}
                 if migrating and f"alert::role::{_role_key_legacy(j)}" in state:
                     state[key] = dict(rec, baseline=True, migrated=True)
                     n_mig += 1
@@ -5556,7 +5717,11 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                     state[key] = dict(rec, dropped=j.get("_cycle_why") or "grad-window")
                 elif j.get("_jd_pending"):
                     n_wait += 1   # JD unread (budget / transient error): decide next run, record nothing
-                elif not _cycle_alertable(j.get("_cycle", "undated"), filters, today):
+                elif not _cycle_alertable(j.get("_cycle", "undated"), filters, today) \
+                        and firm_tier(_display_company(j)) != 0:
+                    # Tier-1 quant with no year pushes now (2026-12-26): Citadel never
+                    # writes the year, and holding it until June would bury a 2028
+                    # opening. None of the 32 roles held so far was tier-1.
                     if not (state.get(key) or {}).get("held"):
                         n_held += 1
                     state[key] = dict(rec, held="undated", **({"jd": "unread"} if j.get("_jd_unread") else {}))
@@ -5578,7 +5743,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                        "terms": "tracker term label", "body-cycle": "term in the JD", "body-year": "year in the JD",
                        "start-date": "start date in the JD",
                        "off-cycle-no-year": "off-cycle, no year posted",
-                       "no-year": "no year posted"}.get(j.get("_cycle_why"), "target cycle")
+                       "no-year": "no year posted, so check which summer it is"}.get(j.get("_cycle_why"), "target cycle")
                 queue.append((0, _short_alert_title(comp, j.get("title", ""), j.get("_term")),
                               f"{comp}: {j.get('title','')}. {(j.get('location') or 'location n/a')[:60]}. "
                               f"{why}. Tap to open the posting and apply today.",
@@ -5586,10 +5751,12 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                               f"{j.get('title', '')} · {(j.get('location') or 'location n/a')[:120]}"))
                 prio[key] = alert_priority(j, True, comp)
             state[mig] = {"at": today.isoformat()}
+            state.setdefault(tmark, {"at": today.isoformat()})
             print(f"Role alerts ({path}): {len(roles)} candidate(s), {len(cand)} new"
                   + (" [baseline, silent]" if first else "")
                   + (f", {n_mig} re-keyed silently (role-key migration)" if n_mig else "")
                   + (f", {n_base} on newly added board(s) recorded silently ({', '.join(sorted(fresh))})" if n_base else "")
+                  + (f", {n_again} known one(s) reopened or newly dated" if n_again else "")
                   + (f", {n_held} undated held" if n_held else "")
                   + (f", {n_f27} Fall 2027 outside the hub cities listed only" if n_f27 else "")
                   + (f", {len(dropped)} dropped after JD check" if dropped else "")
@@ -5607,6 +5774,25 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: tracker probe failed: {e}")
 
+    # 7. a firm we can no longer see, and the daily sign of life (fast poll only)
+    try:
+        if checked["roles"] is not None:
+            boards = _role_boards(config)
+            blind, back = check_blind_firms(boards, _BOARD_OK, state, today)
+            link = "https://github.com/%s/blob/main/%s" % (
+                os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher"), NEW_AT_TOP_FILE)
+            if blind:
+                queue.append((1, f"CAN'T SEE: {', '.join(b.split(' (since')[0] for b in blind)}"[:90],
+                              f"Their job boards stopped loading: {', '.join(blind)}. "
+                              "Check their careers pages by hand until I say they're back.", link, "alert::blindmsg"))
+            if back:
+                queue.append((1, f"BACK UP: {', '.join(back)}"[:90],
+                              "Their job boards load again. Anything you were waiting to apply to there can go in now.",
+                              link, "alert::backmsg"))
+            send_heartbeat(state, filters, sum(_board_id(f) in _BOARD_OK for f in boards), len(boards))
+    except Exception as e:  # noqa: BLE001
+        print(f"  x alerts: health check failed: {type(e).__name__}: {e}")
+
     if not queue:
         print("Alerts: nothing new.")
         _sms_alerts(state, filters, [])   # still deliver texts held overnight
@@ -5621,15 +5807,15 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     send, rest = queue[:cap], queue[cap:]
     if rest:
         repo = os.environ.get("GITHUB_REPOSITORY", "Alex-Epstein/internship-watcher")
-        notify(f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
-               f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", priority="default", tags="bell", filters=filters)
+        _push_or_hold(state, f"+{len(rest)} more opportunities", "; ".join(t for _, t, *_ in rest)[:400],
+                      f"https://github.com/{repo}/blob/main/OPEN_ROLES.md", "default", "bell", filters)
     # Phones list the newest notification on top, so the pushes go out in
     # reverse: the best item is sent last and sits on top of the stack.
     # Discord and the email read top-down and keep the queue order.
     for item in reversed(send):
         rank, title, body, url, key = item[:5]
         tags = item[5] if len(item) > 5 else "rotating_light"
-        notify(title, body, url, priority="urgent" if rank == 0 else "high", tags=tags, filters=filters)
+        _push_or_hold(state, title, body, url, "urgent" if rank == 0 else "high", tags, filters)
     # the same urgent (rank-0) items also go out as a text (email-to-SMS;
     # skipped for Verizon, whose gateway is gone) and to the Discord webhook,
     # the urgent overflow as one "+N more" message (any hour, see send_discord)
@@ -6039,7 +6225,7 @@ def alerts_only():
 
 
 _ALERT_STATE_PREFIXES = ("alert::", "alertbase::", "alertpw::")
-_PENDING_KEYS = ("alert::sms_pending", "alert::email_pending")
+_PENDING_KEYS = ("alert::sms_pending", "alert::email_pending", PUSH_PENDING)
 
 
 def merge_remote_alert_state(state, remote=None):

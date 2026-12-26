@@ -1011,7 +1011,7 @@ def test_unread_jd_waits_then_held_role_is_redecided_once_readable(monkeypatch):
     calls = _fake_jd(monkeypatch, table)
     cfg = {"alerts": {"max_per_run": 6}, "firms": []}
     state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"}}
-    role = lambda: {"title": "Software Engineer Intern", "company": "Citadel", "location": "Chicago",  # noqa: E731
+    role = lambda: {"title": "Software Engineer Intern", "company": "Stripe", "location": "Chicago",  # noqa: E731
                     "url": u, "_cycle": "undated", "content": ""}
     w.run_alerts(cfg, FILTERS, state, roles=[role()])
     assert "alert::role::greenhouse:77" not in state and len(calls) == 1      # JD unread: nothing recorded yet
@@ -2199,3 +2199,152 @@ def test_opp_state_past_deadline_is_expired_even_with_future_event():
     assert w._opp_state({"deadline": "2026-12-11", "event_date": "2027-01-13"}, today) == ("expired", None)
     assert w._opp_state({"deadline": "2027-01-02"}, today) == ("closing", 10)
     assert w._opp_state({"event_date": "2027-03-01"}, today) == ("open", None)
+
+
+# ---------------- 2026-12-26 audit: ways a real opening stayed silent ----------------
+def _aged(rec, days):
+    d = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    return dict(rec, **{k: d for k in ("seen", "last") if k in rec})
+
+
+ROLE_READY = {"alertbase::role::sweep": {"at": "x"}, "alertbase::rolekey2::sweep": {"at": "x"},
+              "alertbase::terms::sweep": {"at": "x"}}
+CFG6 = {"alerts": {"max_per_run": 6}, "firms": []}
+
+
+def _role(comp="Jane Street", title="Quantitative Trader Intern", cyc="undated", term=None, n=1):
+    return {"title": title, "company": comp, "location": "New York, NY", "url": f"https://example.com/{n}",
+            "_cycle": cyc, "_term": term, "content": "x"}
+
+
+def test_same_link_reopened_for_2028_pushes_once(monkeypatch):
+    pushed, _ = _alert_env(monkeypatch)
+    key = "alert::role::example.com/1"
+    state = dict(ROLE_READY, **{key: {"title": "t", "url": "u", "baseline": True, "terms": [], "seen": dt.date.today().isoformat()}})
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role()])
+    assert pushed == []                                                        # known, unchanged
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role(cyc="dated", term="Summer 2028")])
+    assert len(pushed) == 1 and state[key]["terms"] == ["Summer 2028"]         # same link, now 2028
+    for r in (_role(), _role(cyc="dated"), _role(cyc="dated", term="Summer 2028")):
+        w.run_alerts(CFG6, FILTERS, state, roles=[r])                          # sources disagreeing never re-push
+    assert len(pushed) == 1
+
+
+def test_role_and_program_back_after_a_month_push_again(monkeypatch):
+    pushed, _ = _alert_env(monkeypatch)
+    old = {"title": "t", "url": "u", "baseline": True, "seen": "x"}
+    state = dict(ROLE_READY, **{"alert::role::example.com/1": _aged(old, 40), "alert::role::example.com/2": _aged(old, 19)})
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role(n=1), _role(n=2)])
+    assert [u for _, u in pushed] == ["https://example.com/1"]                 # 40 days away yes, 19 no
+    assert state["alert::role::example.com/2"]["last"] == dt.date.today().isoformat()
+    prog = {"company": "Citadel", "title": "Discover Citadel", "url": "https://gh/c/1", "location": "New York", "_board": "b"}
+    pushed, _ = _alert_env(monkeypatch, progs=[prog])
+    state = {"alertbase::boards::prog": {"ids": ["b"]}, "alert::prog::https://gh/c/1": _aged(old, 300)}
+    w.run_alerts(CFG6, FILTERS, state)
+    w.run_alerts(CFG6, FILTERS, state)
+    assert [u for _, u in pushed if u] == ["https://gh/c/1"]
+
+
+def test_first_run_of_the_term_rule_is_silent(monkeypatch):
+    pushed, _ = _alert_env(monkeypatch)
+    state = {k: v for k, v in ROLE_READY.items() if "terms" not in k}
+    today = dt.date.today().isoformat()
+    state.update({f"alert::role::example.com/{n}": {"title": "t", "url": "u", "baseline": True, "seen": today} for n in range(30)})
+    roles = [_role(cyc="dated", term="Summer 2028", n=n) for n in range(30)]
+    w.run_alerts(CFG6, FILTERS, state, roles=roles)
+    w.run_alerts(CFG6, FILTERS, state, roles=roles)
+    assert pushed == [] and state["alert::role::example.com/7"]["terms"] == ["Summer 2028"]
+
+
+def test_tier1_with_no_year_pushes_others_wait(monkeypatch):
+    pushed, _ = _alert_env(monkeypatch)
+    filters = dict(FILTERS, target_cycle=dict(FILTERS["target_cycle"], undated_alert_from="2099-01-01"))
+    state = dict(ROLE_READY)
+    w.run_alerts(CFG6, filters, state, roles=[_role("Citadel", "Software Engineer - Intern (US)", n=1), _role("Amazon", n=2)])
+    assert [u for _, u in pushed] == ["https://example.com/1"] and state["alert::role::example.com/2"]["held"] == "undated"
+
+
+def test_failed_push_is_retried_next_run(monkeypatch):
+    _alert_env(monkeypatch)
+    monkeypatch.setenv("NTFY_TOPIC", "t")
+    up, got = {"ok": False}, []
+    monkeypatch.setattr(w, "notify", lambda title, body, url=None, **k: up["ok"] and (got.append(url) or True))
+    state = dict(ROLE_READY)
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role("Citadel")])
+    assert got == [] and len(state[w.PUSH_PENDING]["items"]) == 1
+    up["ok"] = True
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role("Citadel")])
+    w.run_alerts(CFG6, FILTERS, state, roles=[_role("Citadel")])
+    assert got == ["https://example.com/1"] and w.PUSH_PENDING not in state
+
+
+def test_page_change_inside_the_cooldown_still_pushes_later(monkeypatch):
+    pushed, _ = _alert_env(monkeypatch)
+    page = {"name": "Program: Millennium Meet", "ats": "pagewatch", "url": "https://p", "watch_keywords": ["apply"]}
+    now = {"h": "a"}
+    monkeypatch.setattr(w, "fetch_pagewatch", lambda f: [{"id": now["h"]}])
+    state, cfg, k = {}, {"alerts": {}, "firms": [page]}, "alertpw::https://p"
+    ago = lambda n: (dt.date.today() - dt.timedelta(days=n)).isoformat()  # noqa: E731
+    for h in ("a", "b", "c"):
+        now["h"] = h
+        w.run_alerts(cfg, FILTERS, state, roles=[])
+    assert len(pushed) == 1 and state[k]["h"] == "b"                           # c waits, not lost
+    state[k]["sent"] = ago(8)
+    w.run_alerts(cfg, FILTERS, state, roles=[])
+    assert len(pushed) == 2 and state[k]["h"] == "c"
+
+
+def test_blind_firm_is_reported_once_then_weekly_then_back():
+    b = lambda name, tok, **k: dict({"name": name, "ats": "greenhouse", "token": tok}, **k)  # noqa: E731
+    boards = [b("Quant: Jump Trading", "jump"), b("Quant: IMC", "imc"), b("Quant: IMC events", "imc2", company="IMC"),
+              b("Quant: Akuna Capital", "akuna")]
+    ok, state, day = {"greenhouse:imc2"}, {}, dt.date(2027, 1, 4)
+    said = [w.check_blind_firms(boards, ok, state, day)[0] for _ in range(6)]
+    assert said[:5] == [[]] * 5 and len(said[5]) == 1 and said[5][0].startswith("Jump")   # IMC: one board is enough
+    assert w.check_blind_firms(boards, ok, state, day)[0] == []
+    assert len(w.check_blind_firms(boards, ok, state, day + dt.timedelta(days=7))[0]) == 1
+    assert w.check_blind_firms(boards, set(), dict(state), day) == ([], [])    # our own network down: say nothing
+    blind, back = w.check_blind_firms(boards, ok | {"greenhouse:jump"}, state, day)
+    assert blind == [] and len(back) == 1 and not any("jump" in k for k in state)
+
+
+def test_heartbeat_once_a_day_after_nine(monkeypatch):
+    got = []
+    monkeypatch.setattr(w, "notify", lambda t, b, **k: got.append((b, k["priority"])) or True)
+    monkeypatch.setattr(w, "send_discord", lambda p: got.append("discord"))
+    at = {"t": dt.datetime(2027, 1, 4, 8, 59)}
+    monkeypatch.setattr(w, "_local_now", lambda f: (None, at["t"], -5))
+    state = {"alert::blind::sig": {"told": "2027-01-03"}}
+    assert not w.send_heartbeat(state, {}, 9, 10)
+    at["t"] = dt.datetime(2027, 1, 4, 9, 5)
+    assert w.send_heartbeat(state, {}, 9, 10) and not w.send_heartbeat(state, {}, 9, 10)
+    assert len(got) == 1 and "sig" in got[0][0] and got[0][1] == "low"
+    at["t"] = dt.datetime(2027, 1, 10, 9, 5)                                   # Sunday: Discord is tested too
+    assert w.send_heartbeat(state, {}, 9, 10) and got[-1] == "discord"
+
+
+@pytest.mark.parametrize("title", [
+    "STEP Intern, Second Year Student, Summer 2028", "Meta University - Engineering Intern",
+    "Explore Program Internship Opportunities: First and Second Year Students",
+    "2028 Uber STAR Internship Program", "Amazon Propel Program (APP) - 2028 SDE Intern"])
+def test_big_tech_sophomore_programs_pass_the_title_gates(title):
+    assert w.is_relevant({"title": title, "company": "Google", "location": "New York, NY", "content": ""}, FILTERS)
+
+
+@pytest.mark.parametrize("title", ["University Relations Intern", "Sales Development Program Intern", "Marketing Intern"])
+def test_sophomore_words_do_not_let_business_interns_in(title):
+    assert not w.is_relevant({"title": title, "company": "Google", "location": "New York, NY", "content": ""}, FILTERS)
+
+
+def test_discover_citadel_is_a_program():
+    assert w._is_program_posting("Discover Citadel")
+
+
+def test_a_program_already_applied_to_never_says_apply_today(monkeypatch):
+    prog = lambda n: {"company": "DRW", "title": f"Discover DRW {n}", "location": "Chicago", "_board": "b",  # noqa: E731
+                      "url": f"https://job-boards.greenhouse.io/drweng/jobs/{n}"}
+    pushed, _ = _alert_env(monkeypatch, progs=[prog(1), prog(2)])
+    monkeypatch.setattr(w, "_load_opps", lambda *a, **k: [{"id": "x", "name": "Discover DRW", "status": "applied", "url": prog(1)["url"]}])
+    state = {"alertbase::boards::prog": {"ids": ["b"]}, "alert::prog::old": {"title": "t"}, "alert::opp::x": {}}
+    w.run_alerts(CFG6, FILTERS, state)
+    assert [u for _, u in pushed if u] == [prog(2)["url"]] and state["alert::prog::" + prog(1)["url"].lower()]["held"] == "tracker"

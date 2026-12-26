@@ -483,6 +483,21 @@ speedyapply / NUFT / zapply / notify-careers / Boardsweep / jobbie / sndsh404
 2028 names; Ouckah and cvrve have no tracker repos as of 2026-12-07) are checked via the GitHub API
 (`GITHUB_TOKEN` in Actions) each alert run; the first 200 pushes "NEW 2028
 TRACKER LIVE" once. Then add that repo as a source.
+**Silent-miss audit (2026-12-26).** Ways a real opening could stay quiet, now closed (one test each):
+- *Reused link.* `alert::` keys are permanent, so a posting URL reopened for the next cycle never pushed. Records now
+  carry `last` (last day seen) and `terms`: a role or program back after `REOPEN_GAP_DAYS` (28) away, or a role that
+  newly names a target term, is decided again. First run of the term rule is silent (`alertbase::terms::<path>`).
+- *Tier-1 quant with no year* pushes now ("no year posted, so check which summer it is"); other firms still wait for
+  `undated_alert_from`.
+- *Recorded but never delivered.* A push ntfy refused was still marked done. It waits in `alert::push_pending` and is
+  resent next run.
+- *Blind firm.* `check_blind_firms()`: no board of a firm loading for 6 polls (tier-1, OpenQuant) or 24 (others) pushes
+  "can't see <firm>", weekly after that, then "BACK UP" (`alert::blind::<firm>`). Says nothing if every board failed.
+- *Dead watcher.* `send_heartbeat()`: one quiet push a day after 9am local; its absence is the alarm. Sundays also Discord.
+- *Page change inside the cooldown* keeps the old fingerprint, so it still fires later (2 days tier-1, 7 others).
+- *Program names.* `discover` joined `PROGRAM_TITLE_RE`; `title_require_any` gained STEP, Explore, Propel, STAR, Meta
+  University and first/second-year wording. A posting the tracker marks applied / dismissed never pushes (`_settled_keys`).
+
 **Alerts loop (2026-12-12).** GitHub fired 31 of ~504 scheduled slots in a
 week (~6%, `recruiting/SOURCE-AUDIT-2026-12-10.md`), so the twice-hourly cron
 polled 2-4 times a day. The poll now runs as a self-chaining loop: job

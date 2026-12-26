@@ -170,7 +170,19 @@ def main():
             print("sync:", c)
     pending = subprocess.run(["git", "diff", "--quiet", "--", "opportunities.json"], cwd=ROOT).returncode != 0
     if not changed and not pending:
-        say("sync: in step (tracker == opportunities.json == pushed)"); return 0
+        # A commit whose push failed last time leaves the files in step but main
+        # ahead; until 2026-12-26 that read as "pushed" and stayed on the laptop.
+        ahead = subprocess.run(["git", "rev-list", "--count", "origin/main..HEAD", "--", "opportunities.json"],
+                               cwd=ROOT, capture_output=True, text=True).stdout.strip()
+        if ahead in ("", "0"):
+            say("sync: in step (tracker == opportunities.json == pushed)"); return 0
+        if "--push" not in sys.argv:
+            say(f"sync: {ahead} commit(s) not pushed yet"); return 0
+        for c in (["git", "pull", "--rebase", "--autostash", "-q", "origin", "main"], ["git", "push", "-q", "origin", "main"]):
+            r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True)
+            if r.returncode:
+                print("sync: git step failed (will retry next sync):", " ".join(c[:2]), r.stderr.strip()[:160]); return 0
+        print("sync: pushed a commit left over from an earlier sync"); return 0
     if "--push" in sys.argv:
         sys.path.insert(0, ROOT)
         try:
@@ -182,7 +194,7 @@ def main():
             print("sync: NOT pushing, opportunities.json invalid:", "; ".join(probs[:5])); return 1
         if not changed:
             changed = ["opportunities.json edited by a session (validated)"]
-        msg = "Sync status from applications.md\n\n" + "\n".join(changed) + "\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+        msg = "Sync status from applications.md\n\n" + "\n".join(changed) + "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
         cmds = [["git", "add", "opportunities.json"], ["git", "commit", "-q", "-m", msg],
                 ["git", "pull", "--rebase", "--autostash", "-q", "origin", "main"], ["git", "push", "-q", "origin", "main"]]
         for c in cmds:
