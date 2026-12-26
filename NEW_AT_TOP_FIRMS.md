@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-26 20:27 UTC. 262 posting(s): 260 not pushed, 2 pushed. 301 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-26 21:27 UTC. 263 posting(s): 261 not pushed, 2 pushed. 301 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (260)
+## Not pushed: judge these (261)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-26 | Anthropic | [Commercial Counsel, EMEA](https://job-boards.greenhouse.io/anthropic/jobs/5519911008) | Dublin, IE | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Commercial Counsel, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5519906008) | Tokyo, Japan | Legal / On-Site | dropped: no-intern-word |
+| 2026-12-26 | Anthropic | [Compute & Infrastructure Counsel, Hardware](https://job-boards.greenhouse.io/anthropic/jobs/5519901008) | San Francisco, CA / New York City, NY; Seattle, WA | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Legal Program Manager, AI Model Development](https://job-boards.greenhouse.io/anthropic/jobs/5516474008) | San Francisco, CA / New York City, NY | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-25 | Amazon | [Business Analyst Intern](https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern) | Shanghai, CHN |  | dropped: no-domain-match |
 | 2026-12-25 | Amazon | [【2029年卒 / インターンシップ】Construction Manager Intern](https://www.amazon.jobs/en/jobs/10637614/2029-construction-manager-intern) | Tokyo, JPN |  | dropped: no-domain-match |
