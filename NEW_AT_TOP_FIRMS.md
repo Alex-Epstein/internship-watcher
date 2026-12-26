@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-25 23:19 UTC. 276 posting(s): 274 not pushed, 2 pushed. 318 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-26 00:07 UTC. 259 posting(s): 257 not pushed, 2 pushed. 301 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), Big Tech: Netflix, NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (274)
+## Not pushed: judge these (257)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -16,9 +16,9 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-24 | Point72 / Cubist | [Application Support Engineer, Risk Technology](https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002) | Singapore | Quant Management / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8033188002?gh_jid=8033188002) | Hong Kong | Quant Management / Full Time | dropped: no-intern-word |
+| 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | London, Paris, Hong Kong | Quant Management / Full Time | dropped: non-US |
 | 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | Singapore | Quant Management / Full Time | dropped: non-US |
 | 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002) | Singapore | Quant Management / Full Time | dropped: non-US |
-| 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | London, Paris, Hong Kong | Quant Management / Full Time | dropped: non-US |
 | 2026-12-24 | Point72 / Cubist | [Software Engineer, BPA](https://boards.greenhouse.io/point72/jobs/8985348002?gh_jid=8985348002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Amazon | [2027 Business Analyst Intern - UAE National](https://www.amazon.jobs/en/jobs/10637244/2027-business-analyst-intern-uae-national) | Dubai, ARE |  | dropped: no-domain-match |
 | 2026-12-24 | Amazon | [2027 HR Partner Intern - UAE National](https://www.amazon.jobs/en/jobs/10637242/2027-hr-partner-intern-uae-national) | Dubai, ARE |  | dropped: no-domain-match |
@@ -42,15 +42,15 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | IMC | [Operations Engineer](https://job-boards.eu.greenhouse.io/imc/jobs/5087344101) | New York, United States | Systems & Infrastructure (Group) / Experienced / Technology / us | dropped: no-intern-word |
 | 2026-12-23 | Jane Street | [Commercial Contracts Lawyer](https://www.janestreet.com/join-jane-street/apply/8984920002?gh_jid=8984920002) | Hong Kong, Hong Kong | Legal and Compliance / Full-Time: Experienced / Permanent / Lawyer | dropped: no-intern-word |
 | 2026-12-23 | Jump Trading | [Portfolio Finance](https://www.jumptrading.com/hr/job?gh_jid=8477761) | Singapore | Operations / Full-time - Experienced | dropped: no-intern-word |
-| 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002) | London, England, United Kingdom | Institutional Traders / Experienced / Experienced / {name: John Rothstein, email | dropped: no-intern-word |
 | 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998789002/?gh_jid=8998789002) | Amsterdam, North Holland, Netherlands | Institutional Traders / Experienced / Experienced / {name: Aldo van Audenaerde, | dropped: no-intern-word |
+| 2026-12-23 | Optiver | [Institutional Trader](https://www.optiver.com/join-us/jobs/8998790002/?gh_jid=8998790002) | London, England, United Kingdom | Institutional Traders / Experienced / Experienced / {name: John Rothstein, email | dropped: no-intern-word |
 | 2026-12-23 | Bridgewater | [Senior Program Associate, Real Estate Strategy & Workplace Experience](https://job-boards.greenhouse.io/bridgewater89/jobs/8991727002) | Westport, CT | Real Estate and Facilities / $165,000 - $250,000 | dropped: no-intern-word |
 | 2026-12-23 | Millennium | [2027 Operations & Middle Office Intern, Singapore](https://mlp.eightfold.ai/careers/job/755957778888) | Singapore, Singapore |  | dropped: no-domain-match |
 | 2026-12-23 | Qube | [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston | Internship - Research/Trading / Full-time / Professional / Technology / Experien | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511389) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
-| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511405) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
+| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Amazon | [Applied Scientist II, AGI Science](https://www.amazon.jobs/en/jobs/10637071/applied-scientist-ii-agi-science) | Haifa, Haifa, ISR |  | dropped: no-intern-word |
 | 2026-12-23 | Amazon | [AWS Demand Generation Intern](https://www.amazon.jobs/en/jobs/10637024/aws-demand-generation-intern) | Bogota, D.C., COL |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Financial Analyst Intern](https://www.amazon.jobs/en/jobs/10637112/financial-analyst-intern) | Mexico City, Mexico City, MEX |  | dropped: no-domain-match |
@@ -82,8 +82,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - US Remote](https://apply.workable.com/j/B702FCB6B1) | New York, New York, United States |  | dropped: no-intern-word |
 | 2026-12-23 | LinkedIn | [Account Executive, LinkedIn Marketing Solutions, Program Sales](https://jobs.smartrecruiters.com/LinkedIn3/744000168796859) | Detroit, MI, us |  | dropped: no-intern-word |
 | 2026-12-23 | LinkedIn | [Branded Content Producer, LinkedIn Studio, North America](https://jobs.smartrecruiters.com/LinkedIn3/744000168797929) | New York, NY, us |  | dropped: no-intern-word |
-| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002) | New York, NY | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002) | San Francisco, CA | Rider Science & Analytics / Data Science | dropped: no-intern-word |
+| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002) | New York, NY | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Mistral | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris |  | dropped: non-US |
 | 2026-12-23 | Mistral | [Applied Scientist - Cybersecurity](https://jobs.ashbyhq.com/mistral.ai/276bfc3a-8954-4158-843a-5cd38d35ec32) | Paris |  | dropped: no-intern-word |
 | 2026-12-23 | Mistral | [Applied Scientist - Formal Methods](https://jobs.ashbyhq.com/mistral.ai/9582b3c4-3ba5-441d-88c6-0a435156a09e) | Paris |  | dropped: no-intern-word |
@@ -100,8 +100,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | SpaceX | [Certified Welding Inspector, NDE (Launch)](https://boards.greenhouse.io/spacex/jobs/8999374002?gh_jid=8999374002) | Vandenberg, CA | Regular / Manufacturing - NonDestructive Evaluation / Falcon | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector - Manual](https://boards.greenhouse.io/spacex/jobs/8998150002?gh_jid=8998150002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector -CMM](https://boards.greenhouse.io/spacex/jobs/8998126002?gh_jid=8998126002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997940002?gh_jid=8997940002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997915002?gh_jid=8997915002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997940002?gh_jid=8997940002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Machine Learning Engineer, Ads](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | Regular / Engineering - Software & Analytics / SpaceXSI | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Machine Learning Engineer, Recommendation Systems](https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002) | Palo Alto, CA | Regular / Engineering - Software & Analytics / SpaceXSI | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [NDE Level II Inspector](https://boards.greenhouse.io/spacex/jobs/8999364002?gh_jid=8999364002) | Vandenberg, CA | Regular / Manufacturing - NonDestructive Evaluation / Falcon | dropped: no-intern-word |
@@ -162,23 +162,23 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | Snowflake | [Recruiter](https://jobs.ashbyhq.com/snowflake/0ded6dad-82a0-4c4e-a618-e442fd02ec63) | SG-Singapore |  | dropped: no-intern-word |
 | 2026-12-22 | Snowflake | [Solution Engineer](https://jobs.ashbyhq.com/snowflake/985889d2-d7a7-4ca4-9e4c-946d08e14655) | US-NY-New York |  | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [ASIC Validation Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8997366002?gh_jid=8997366002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994649002?gh_jid=8994649002) | Southaven, MS | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993317002?gh_jid=8993317002) | Washington, DC | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8996341002?gh_jid=8996341002) | Hawthorne, CA | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [CAD Specialist – Power & Infrastructure](https://boards.greenhouse.io/spacex/jobs/8994647002?gh_jid=8994647002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993357002?gh_jid=8993357002) | Cape Canaveral, FL | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993356002?gh_jid=8993356002) | Starbase, TX | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8996341002?gh_jid=8996341002) | Hawthorne, CA | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993317002?gh_jid=8993317002) | Washington, DC | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993332002?gh_jid=8993332002) | Bastrop, TX | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [Counsel, Litigation](https://boards.greenhouse.io/spacex/jobs/8993356002?gh_jid=8993356002) | Starbase, TX | Regular / Corporate - Legal / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Development Test Engineer (Starshield)](https://boards.greenhouse.io/spacex/jobs/8996123002?gh_jid=8996123002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starshield | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Electrician](https://boards.greenhouse.io/spacex/jobs/8997532002?gh_jid=8997532002) | Hawthorne, CA | Regular / Operations - Facilities / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Manufacturing Engineer, Supply Chain (Starship)](https://boards.greenhouse.io/spacex/jobs/8997849002?gh_jid=8997849002) | Starbase, TX | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starship | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994666002?gh_jid=8994666002) | Southaven, MS | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [Power Systems Specialist – Modeling & Studies](https://boards.greenhouse.io/spacex/jobs/8994662002?gh_jid=8994662002) | Memphis, TN | Regular / Engineering - Electrical / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Recruiter, SpaceX Legal and Regulatory (Hawthorne)](https://boards.greenhouse.io/spacex/jobs/8995428002?gh_jid=8995428002) | Hawthorne, CA | Regular / Human Resources / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Recruiter, SpaceX Legal and Regulatory (Washington, D.C.)](https://boards.greenhouse.io/spacex/jobs/8995433002?gh_jid=8995433002) | Washington, DC | Regular / Human Resources / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8996358002?gh_jid=8996358002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8996216002?gh_jid=8996216002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8996267002?gh_jid=8996267002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8996216002?gh_jid=8996216002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8996299002?gh_jid=8996299002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Security Operator 3](https://boards.greenhouse.io/spacex/jobs/8996332002?gh_jid=8996332002) | Palo Alto, CA | Regular / Operations - Physical Security / Corporate | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Sourcing Specialist, Construction (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8997577002?gh_jid=8997577002) | Memphis, TN | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
@@ -267,23 +267,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-21 | Uber | [Onboarding Specialist, Restaurant Partnerships, Uber Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306710) | Warszawa, Mazowieckie, Poland; Amsterdam, Noord-Holland, Net |  | dropped: no-intern-word |
 | 2026-12-21 | Uber | [Safety Investigations Specialist III - TSI](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306887) | Phoenix, AZ, United States |  | dropped: no-intern-word |
 | 2026-12-21 | Waymo | [2027 Summer Intern, MS/PhD, Software Engineer](https://careers.withwaymo.com/jobs?gh_jid=8193731) | San Francisco, California | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: excluded:phd |
-| 2026-12-19 | Qube | [Machine Learning Research Scientist](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002) | London | Event / Professional / Research & Trading / Students and New Grads / Hong Kong, | dropped: no-intern-word |
-| 2026-12-19 | Anthropic | [Finance Systems Integration Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5515771008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
-| 2026-12-19 | Anthropic | [Financial Controls & Governance, Corporate Controllership](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
-| 2026-12-19 | Anthropic | [Research Operations, Security Labs](https://job-boards.greenhouse.io/anthropic/jobs/5514560008) | San Francisco, CA | AI Research & Engineering / On-Site | dropped: no-intern-word |
-| 2026-12-19 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | United States, California, Mountain View; United States, Was |  | held (undated), listed in OPEN_ROLES.md |
-| 2026-12-19 | OpenAI | [Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10](https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e) | Singapore |  | dropped: no-intern-word |
-| 2026-12-19 | OpenAI | [Sustaining Test Engineer](https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5) | San Francisco |  | dropped: no-intern-word |
-| 2026-12-19 | Snowflake | [Workplace Coordinator](https://jobs.ashbyhq.com/snowflake/dfb5f245-c9a2-431a-bdaf-8d2a329b4d7d) | US-NY-New York |  | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Integration Technician (Dragon)](https://boards.greenhouse.io/spacex/jobs/8994295002?gh_jid=8994295002) | Hawthorne, CA | Regular / Manufacturing - Assembly & Integration / Dragon | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supervisor, Field Sales (Starlink) - East](https://boards.greenhouse.io/spacex/jobs/8994155002?gh_jid=8994155002) | Lewes, DE | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supervisor, Field Sales (Starlink) - East](https://boards.greenhouse.io/spacex/jobs/8994156002?gh_jid=8994156002) | Pensacola, FL | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supplier Quality Specialist (Starlink) - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8982107002?gh_jid=8982107002) | Bastrop, TX | Regular / Supply Chain & Logistics - Sourcing & Planning / Starlink | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994232002?gh_jid=8994232002) | Memphis, TN | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994254002?gh_jid=8994254002) | Starbase, TX | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
-| 2026-12-19 | SpaceX | [Supply Chain Planner (SpaceXSI)](https://boards.greenhouse.io/spacex/jobs/8994225002?gh_jid=8994225002) | Bastrop, TX | Regular / Supply Chain & Logistics - Sourcing & Planning / SpaceXSI | dropped: no-intern-word |
-| 2026-12-19 | Uber | [Software Engineering Intern (PhD)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243) | San Francisco, CA, United States; Seattle, WA, United States |  | held (undated), listed in OPEN_ROLES.md |
-| 2026-12-19 | Uber | [Tax Counsel, International Tax](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306234) | Washington, DC, United States |  | dropped: no-intern-word |
 
 ## Already pushed (2)
 
