@@ -3,9 +3,7 @@
 # copy status into opportunities.json and push (in the background, so the
 # editing session never waits on git). Log: .backups/sync.log
 input=$(cat)
-path=$(printf '%s' "$input" | python3 -c 'import sys,json
-try: print(json.load(sys.stdin).get("tool_input",{}).get("file_path",""))
-except Exception: print("")')
+path=$(printf '%s' "$input" | python3 "$(dirname "$0")/edited_path.py")
 case "$path" in
   *internship-watcher/applications.md|*internship-watcher/opportunities.json)
     cd "$(dirname "$0")/../.." || exit 0
