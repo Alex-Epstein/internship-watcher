@@ -14431,7 +14431,7 @@
     "url": "https://frost-byte.devpost.com/"
   },
   "alertbase::role::fast": {
-    "at": "2026-12-25"
+    "at": "2026-12-26"
   },
   "alert::role::boards.greenhouse.io/transmarketgroup/jobs/5151577007": {
     "title": "TransMarket Group: DevOps/SRE Intern",
@@ -17558,7 +17558,7 @@
     "baseline": true
   },
   "alertbase::rolekey2::fast": {
-    "at": "2026-12-25"
+    "at": "2026-12-26"
   },
   "https://www.metacareers.com/jobs/1788979895518004": {
     "title": "Embodied AI Intern - Advanced Manufacturing",
