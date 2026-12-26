@@ -3749,7 +3749,42 @@ def _hidden_season(o, filters):
     return not ok
 
 
+def _fit_gmail(html_out, limit=98_000):
+    """Gmail clips a message over ~102 KB. Shorten the long rows first (notes,
+    perks, then eligibility, only on items that are neither new nor closing
+    within 10 days: _opp_li marks them), and only then drop whole sections,
+    lowest value first. 2026-12-26: with 116 open items every section had been
+    dropped, firm programs included, and the email was still 130 KB."""
+    size = lambda: len(html_out.encode("utf-8"))  # noqa: E731
+    if size() > limit:   # lossless: the same styling in fewer bytes, ~100 bytes a row
+        html_out = html_out.replace("<li style='margin:6px 0'>", "<li>")
+        html_out = re.sub(r"<span style='font-size:12px;color:#(?:444|666)'>(.*?)</span>", r"<small>\1</small>", html_out, flags=re.S)
+        html_out = html_out.replace("<span style='font-size:12px'>", "<span>")
+    cut = []
+    for part in ("notes", "perks", "elig"):
+        if len(re.sub(r"<!--/?x(:\w+)?-->", "", html_out).encode("utf-8")) <= limit:
+            break
+        html_out, n = re.subn(rf"<!--x:{part}-->.*?<!--/x-->", "", html_out, flags=re.S)
+        if n:
+            cut.append(part)
+    html_out = re.sub(r"<!--/?x(:\w+)?-->", "", html_out)
+    if cut:
+        print(f"  clip guard: shortened older rows ({', '.join(cut)})")
+        html_out += ("<p style='color:#888;font-size:12px'>(Older rows are shortened to fit Gmail. Every item is still "
+                     "listed; full details are behind each link.)</p>")
+    for sec in ("discovery", "devpost-online", "health", "local", "programs"):  # programs last: gotcha #10
+        if size() <= limit:
+            break
+        html_out, n = re.subn(rf"<!--sec:{sec}-->.*?<!--/sec:{sec}-->", "", html_out, flags=re.S)
+        if n:
+            html_out += f"<p style='color:#888;font-size:12px'>(Section '{sec}' omitted to stay under Gmail's size limit.)</p>"
+            print(f"  clip guard: dropped section {sec}")
+    return html_out
+
+
 def _opp_li(o, days, status, is_new):
+    full = is_new or (days is not None and days <= 10)   # these rows are never shortened (_fit_gmail)
+    opt = lambda part, h: h if full or not h else f"<!--x:{part}-->{h}<!--/x-->"  # noqa: E731
     tag = " <b style='color:#b45309'>NEW</b>" if is_new else ""
     if o.get("_also_in_feed"):
         tag += " <span style='color:#888;font-size:11px'>(also in hackathon feeds)</span>"
@@ -3766,15 +3801,15 @@ def _opp_li(o, days, status, is_new):
         f"&#128205; {escape(o['location'])}" if o.get("location") else "",
         f"&#9992;&#65039; {escape(o['travel'])}" if o.get("travel") else "",
         f"&#127942; {escape(o['prizes'])}" if o.get("prizes") else "",
-        f"&#127881; {escape(o['perks'])}" if o.get("perks") else "",
     ] if x]
+    perks = opt("perks", f" &middot; &#127881; {escape(o['perks'])}" if o.get("perks") else "")
     line = (f"<li style='margin:6px 0'><a href='{escape(o.get('url',''))}'><b>{escape(o['name'])}</b></a>"
             f"{tag} &mdash; {when}<br><span style='font-size:12px;color:#444'>"
-            + " &middot; ".join(bits) + "</span>")
+            + " &middot; ".join(bits) + perks + "</span>")
     if o.get("eligibility"):
-        line += f"<br><span style='font-size:12px;color:#666'>Eligibility: {escape(o['eligibility'])}</span>"
+        line += opt("elig", f"<br><span style='font-size:12px;color:#666'>Eligibility: {escape(o['eligibility'])}</span>")
     if o.get("notes"):
-        line += f"<br><span style='font-size:12px;color:#666'>{escape(o['notes'])}</span>"
+        line += opt("notes", f"<br><span style='font-size:12px;color:#666'>{escape(o['notes'])}</span>")
     if o.get("apply_url"):
         line += f"<br><span style='font-size:12px'><a href='{escape(o['apply_url'])}'>apply &rarr;</a></span>"
     return line + "</li>"
@@ -4367,14 +4402,7 @@ def send_weekly_digest():
         parts.append("</p><!--/sec:health-->")
 
     html_out = "\n".join(parts)
-    # ---- Gmail clips messages over ~102 KB. Shed optional sections, lowest value first. ----
-    for sec in ("discovery", "devpost-online", "health", "local", "programs"):  # programs last: gotcha #10
-        if len(html_out.encode("utf-8")) <= 95_000:
-            break
-        html_out, n = re.subn(rf"<!--sec:{sec}-->.*?<!--/sec:{sec}-->", "", html_out, flags=re.S)
-        if n:
-            html_out += f"<p style='color:#888;font-size:12px'>(Section '{sec}' omitted to stay under Gmail's size limit.)</p>"
-            print(f"  clip guard: dropped section {sec}")
+    html_out = _fit_gmail(html_out)
 
     try:
         write_ics([o for _, o, *_ in visible], mlh_vis, filters)

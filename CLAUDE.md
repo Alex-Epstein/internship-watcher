@@ -932,8 +932,9 @@ Read the Actions log to see which sources actually resolved.
 - **Cross-feed dedup.** `_norm_name()` (strips years/editions/subtitles) — a
   Devpost entry that's an MLH event shows once under MLH; curated entries also
   in feeds get a tag.
-- **Gmail clip guard.** >95 KB sheds `<!--sec:…-->` blocks in order: discovery
-  → programs → devpost-online → health. Gmail clips at ~102 KB.
+- **Gmail clip guard (`_fit_gmail`, 2026-12-26).** Gmail clips at ~102 KB. Over 98 KB it first compacts styling,
+  then cuts notes → perks → eligibility on rows that are neither new nor closing within 10 days, and only then sheds
+  `<!--sec:…-->` blocks (discovery → devpost-online → health → local → programs). Every item is always listed.
 - **SMTP retry.** 3 attempts with backoff before the run fails.
 - **Validation.** `validate_config()` (unknown ats, missing token/url,
   duplicate urls/tokens, bad whereabouts) and `validate_opportunities()`

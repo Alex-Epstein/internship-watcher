@@ -2348,3 +2348,18 @@ def test_a_program_already_applied_to_never_says_apply_today(monkeypatch):
     state = {"alertbase::boards::prog": {"ids": ["b"]}, "alert::prog::old": {"title": "t"}, "alert::opp::x": {}}
     w.run_alerts(CFG6, FILTERS, state)
     assert [u for _, u in pushed if u] == [prog(2)["url"]] and state["alert::prog::" + prog(1)["url"].lower()]["held"] == "tracker"
+
+
+def test_long_digest_shortens_old_rows_before_dropping_sections():
+    opp = lambda n: {"id": str(n), "name": f"Item {n}", "url": "https://x/" + str(n), "notes": "N" * 300,  # noqa: E731
+                     "perks": "P" * 100, "eligibility": "E" * 100}
+    rows = [w._opp_li(opp(0), 5, "closing", False), w._opp_li(opp(1), 60, "open", True)] + [
+        w._opp_li(opp(n), 60, "open", False) for n in range(2, 150)]
+    page = "<ul>" + "".join(rows) + "</ul><!--sec:programs--><p>PROGRAMS HERE</p><!--/sec:programs-->"
+    out = w._fit_gmail(page, limit=60_000)
+    assert len(page) > 90_000 > 61_000 > len(out)
+    assert "PROGRAMS HERE" in out and all(f"Item {n}<" in out for n in range(150))   # nothing dropped
+    assert out.count("N" * 300) == 2 and "<!--x" not in out                          # closing + new rows stay whole
+    small = w._fit_gmail("<ul>" + rows[5] + "</ul>")
+    assert "N" * 300 in small and "<!--" not in small                                # room to spare: nothing cut
+    assert "omitted" in w._fit_gmail(page, limit=10_000)                             # sections go only after that
