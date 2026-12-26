@@ -7444,6 +7444,29 @@
       "watch_counts": true,
       "verified": true,
       "note": "2026-12-25 scout: dates provisional, sponsors and prizes to come."
+    },
+    {
+      "name": "Program: Citadel 2028 quant internships + Trading Invitational (via Waddle Street)",
+      "ats": "pagewatch",
+      "url": "https://waddlestreet.com/programs/citadel/2027-citadel-securities-trading-invitational",
+      "watch_keywords": [
+        "not posted for summer 2027 yet",
+        "quantitative research intern , 2028",
+        "quantitative trader intern , 2028"
+      ],
+      "verified": true,
+      "note": "2026-12-26 scout: citadel.com answers 403 to scripts; this third-party page says it checks citadel.com daily and lists every Citadel program with its year (today: Quantitative Research / Trader Intern 2027). Keyword presence, so it fires when a 2028 quant intern row appears or the invitational posts (the 'not posted' line goes away)."
+    },
+    {
+      "name": "Program: Citadel Securities 2028 quant internships (via Waddle Street)",
+      "ats": "pagewatch",
+      "url": "https://waddlestreet.com/programs/citadel-securities/2027-citadel-securities-spark",
+      "watch_keywords": [
+        "quantitative research intern , 2028",
+        "quantitative trader intern , 2028"
+      ],
+      "verified": true,
+      "note": "2026-12-26 scout: same idea for citadelsecurities.com (403 to scripts). The Spark page also lists the firm's other programs with their year; fires when a 2028 quant intern row appears."
     }
   ],
   "alerts": {
