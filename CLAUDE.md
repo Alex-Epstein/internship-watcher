@@ -866,6 +866,17 @@ Read the Actions log to see which sources actually resolved.
      watcher push it) and sends a desktop push. Its log and state live in
      `recruiting/` (private).
 
+19. **A many-page board fails when one page fails (2026-12-27).** Workday and
+   Microsoft answer 429 to GitHub's shared addresses most of the time. From
+   Dec 13 to 27 Arrowstreet and Peak6 (1 request each) failed in about 80% of
+   400 saves, NVIDIA (13 pages, all needed) in 399: one refusal dropped every
+   page, in the sweep and the fast poll alike. `_polite()` waits and retries a
+   429 (3, 8, 20 s or `Retry-After`, at most `RETRY_DEADLINE` seconds per
+   board), then still fails loudly. Second route: a private script on the
+   laptop reads the boards marked `alert::blind::` a few times a day, since
+   they load fine from a home address. The blind-firm alert found this one
+   day after it was added; before it, "NVIDIA skipped" was only a log line.
+
 ## Pending / next upgrades
 
 - **Simplify is wired in (2026-12-06):** `SimplifyJobs/Summer2027-Internships`
