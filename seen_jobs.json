@@ -22989,17 +22989,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 25,
+    "n": 26,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 25,
+    "n": 26,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 25,
+    "n": 26,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23007,10 +23007,6 @@
   },
   "alertbase::terms::sweep": {
     "at": "2026-12-27"
-  },
-  "alert::blind::microsoft": {
-    "since": "2026-12-27",
-    "n": 16
   },
   "alertpw::https://job-boards.greenhouse.io/thealleninstitute": {
     "h": "ab4a1e03e3ba5714",
@@ -23092,11 +23088,11 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-27",
-    "n": 6
+    "n": 7
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-27",
-    "n": 5
+    "n": 6
   },
   "pwflap::https://www.treehacks.com/": {
     "n": 1,
@@ -23455,9 +23451,5 @@
     "n": 1,
     "title": "Competition: Putnam (MAA)",
     "err": "HTTPSConnectionPool(host='maa.org', port=443): Read timed out. (read timeout=15)"
-  },
-  "alert::blind::netflix": {
-    "since": "2026-12-27",
-    "n": 1
   }
 }
