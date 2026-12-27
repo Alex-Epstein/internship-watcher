@@ -17251,7 +17251,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-26"
+    "at": "2026-12-27"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -17866,13 +17866,17 @@
     "title": "Pinterest: Software Engineer Intern, AI Enablement (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:8140217": {
     "title": "Pinterest: UX Quantitative Research Intern (USA)",
     "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:8779957002": {
     "title": "Bridgewater: 2028 Investment Associate Intern",
@@ -18199,37 +18203,57 @@
     "title": "Susquehanna International Group: Risk and Controls Co-op with Drexel University",
     "url": "https://careers-sig.icims.com/jobs/11663/job",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": [
+      "2027"
+    ]
   },
   "alert::role::careers-sig.icims.com/jobs/11666/job": {
     "title": "Susquehanna International Group: Trading Operations Co-op with Drexel University",
     "url": "https://careers-sig.icims.com/jobs/11666/job",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": [
+      "2027"
+    ]
   },
   "alert::role::careers.sig.com/jobs/11666": {
     "title": "Susquehanna International Group: Trading Operations Co-op with Drexel University",
     "url": "https://careers.sig.com/jobs/11666",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": [
+      "2027"
+    ]
   },
   "alert::role::careers.sig.com/jobs/11663": {
     "title": "Susquehanna International Group: Risk and Controls Co-op with Drexel University",
     "url": "https://careers.sig.com/jobs/11663",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": [
+      "2027"
+    ]
   },
   "alert::role::citadel.com/careers/details/trader-fixed-income-macro-rotational-trader-intern-us": {
     "title": "Citadel: Fixed Income & Macro Rotational Trader – Intern (US)",
     "url": "https://www.citadel.com/careers/details/trader-fixed-income-macro-rotational-trader-intern-us/",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us": {
     "title": "Citadel: Quantitative Trader: Equity Quantitative Research – Intern (US)",
     "url": "https://www.citadel.com/careers/details/quantitative-trader-equity-quantitative-research-intern-us/",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::citadelsecurities.com/careers/details/quantitative-trader-intern-us": {
     "title": "Citadel Securities: Quantitative Trader – Intern (US) (Trading and Research)",
@@ -18241,7 +18265,9 @@
     "title": "Citadel Securities: Trading Fundamental Analyst – Intern (US)",
     "url": "https://www.citadelsecurities.com/careers/details/trading-fundamental-analyst-intern-us/",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:7668776": {
     "title": "DRW: Quantitative Trading Analyst Intern",
@@ -18253,19 +18279,25 @@
     "title": "Jane Street: Fundamental Research Analyst Intern",
     "url": "https://www.janestreet.com/join-jane-street/apply/8347286002",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:8384490002": {
     "title": "Jane Street: Machine Learning Researcher (Summer Internship)",
     "url": "https://job-boards.greenhouse.io/janestreet/jobs/8384490002",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::janestreet.com/join-jane-street/apply/8617344002": {
     "title": "Jane Street: Quantitative Trader Intern",
     "url": "https://www.janestreet.com/join-jane-street/apply/8617344002",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:7982648": {
     "title": "Jump Trading: Campus Quantitative Researcher, UG/MS (Intern)",
@@ -18278,7 +18310,9 @@
     "url": "https://www.jumptrading.com/hr/job?gh_jid=7848371",
     "seen": "2026-12-08",
     "baseline": true,
-    "migrated": true
+    "migrated": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:5151581007": {
     "title": "TransMarket Group: Algorithmic Trader Intern",
@@ -18348,7 +18382,9 @@
     "title": "Coinbase: Security Engineer Intern",
     "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557077583": {
     "title": "Microsoft: Research Intern - AI System Architecture Modeling and Performance",
@@ -18410,7 +18446,9 @@
     "title": "Meta: Battery Algorithms Engineering Intern",
     "url": "https://www.metacareers.com/jobs/1161973130109332/",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557054069": {
     "title": "Microsoft: Research Intern - Research in Software Engineering, ML Systems, Agents",
@@ -18498,7 +18536,9 @@
     "title": "Coinbase: Machine Learning Engineer Intern",
     "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::greenhouse:8175517": {
     "title": "Coinbase: People Analytics Intern",
@@ -18534,7 +18574,9 @@
     "title": "Apple: Machine Learning and Artificial Intelligence Undergrad Internships",
     "url": "https://jobs.apple.com/en-us/details/200664780-3810/machine-learning-and-artificial-intelligence-undergrad-internships",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::jobs.apple.com/en-us/details/200663981-3810/hardware-undergrad-engineering-internships": {
     "title": "Apple: Hardware Undergrad Engineering Internships",
@@ -18552,10 +18594,12 @@
     "title": "Apple: Software Undergrad Engineering Internships",
     "url": "https://jobs.apple.com/en-us/details/200664785-3810/software-undergrad-engineering-internships",
     "seen": "2026-12-08",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-26"
+    "at": "2026-12-27"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -19789,7 +19833,9 @@
     "title": "Microsoft (US interns): Research Intern - Compiler and Runtime Optimization of LLM Inference",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
     "seen": "2026-12-13",
-    "baseline": true
+    "baseline": true,
+    "last": "2026-12-27",
+    "terms": []
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557136624": {
     "title": "Microsoft (US interns): Research Intern - OneDrive and SharePoint",
@@ -20999,7 +21045,8 @@
       "87420017": "2026-12-21",
       "a1314ff8": "2026-12-22",
       "a62dc771": "2026-12-23",
-      "8586086b": "2026-12-23"
+      "8586086b": "2026-12-23",
+      "12b8260b": "2026-12-27"
     },
     "n": 100,
     "at": "2026-12-27"
@@ -23021,5 +23068,8 @@
   "alert::blind::microsoft": {
     "since": "2026-12-26",
     "n": 4
+  },
+  "alertbase::terms::sweep": {
+    "at": "2026-12-27"
   }
 }
