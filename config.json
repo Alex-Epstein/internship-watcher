@@ -7480,6 +7480,27 @@
       ],
       "verified": true,
       "note": "2026-12-26 scout: same idea for citadelsecurities.com (403 to scripts). The Spark page also lists the firm's other programs with their year; fires when a 2028 quant intern row appears."
+    },
+    {
+      "name": "AI Lab: Ai2 (Allen Institute for AI)",
+      "ats": "greenhouse",
+      "token": "thealleninstitute",
+      "company": "Ai2",
+      "verified": true,
+      "note": "2026-12-27 scout: 21 postings, 4 of them research internships in Seattle. Open Ecosystem (Olmo / Molmo) takes undergraduates with a strong research background, start dates in 2027; the other three ask for PhD students. Found through YeziShanYang/Internship-Opportunity-Tracker. Not on BIG_TECH, so this board alone never pushes; the page watch below does."
+    },
+    {
+      "name": "Program: Ai2 internships (Allen Institute for AI)",
+      "ats": "pagewatch",
+      "url": "https://job-boards.greenhouse.io/thealleninstitute",
+      "watch_keywords": [
+        "research intern",
+        "engineering intern",
+        "software engineer intern",
+        "2028"
+      ],
+      "verified": true,
+      "note": "2026-12-27 scout: Ai2 says it takes research interns year-round, and engineering interns who are juniors, seniors or graduate students. Keyword presence, so it fires when an engineering or 2028 internship title appears, or when research internships close and later reopen."
     }
   ],
   "alerts": {
