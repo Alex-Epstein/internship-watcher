@@ -20933,7 +20933,8 @@
       "98c304c8": "2026-12-23",
       "a9913318": "2026-12-23",
       "872c4f9a": "2026-12-23",
-      "24cb30ed": "2026-12-27"
+      "24cb30ed": "2026-12-27",
+      "638e7891": "2026-12-27"
     },
     "n": 228,
     "at": "2026-12-27"
@@ -23049,26 +23050,26 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 19
+    "n": 20
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 19
+    "n": 20
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 19,
+    "n": 20,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
-    "at": "2026-12-26"
+    "at": "2026-12-27"
   },
   "alertbase::terms::sweep": {
     "at": "2026-12-27"
   },
   "alert::blind::microsoft": {
     "since": "2026-12-27",
-    "n": 10
+    "n": 11
   },
   "alertpw::https://job-boards.greenhouse.io/thealleninstitute": {
     "h": "ab4a1e03e3ba5714",
@@ -23080,11 +23081,75 @@
     "sent": "",
     "title": "Program: Tradebot Summer 2028 internship"
   },
-  "alert::blind::arrowstreet": {
-    "since": "2026-12-27",
-    "n": 1
+  "alert::opp::eth-quantum-hackathon-2027": {
+    "title": "ETH Quantum Hackathon 2027 (Zurich, 6th edition)",
+    "url": "https://qec.amiv.ethz.ch/qhack-2027/",
+    "emailed": "2026-12-27"
   },
-  "alert::blind::netflix": {
+  "alert::opp::interactive-cinema-hackathon-london-2027": {
+    "title": "Interactive Cinema Hackathon (Big Screen Hack, London, AI film)",
+    "url": "https://luma.com/v0es7o51",
+    "emailed": "2026-12-27"
+  },
+  "alert::opp::builders-rooftop-atlanta-jan-2027": {
+    "title": "builder's rooftop v2.0 (Atlanta, dinner + demos)",
+    "url": "https://luma.com/bakufym4",
+    "emailed": "2026-12-27"
+  },
+  "alert::opp::europe-tech-hackathon-vienna-2027": {
+    "title": "Europe Tech Hackathon 2027 (Vienna, ViennaUP warm-up)",
+    "url": "https://www.sustainista.net/hackathon"
+  },
+  "alert::opp::algotrade-hackathon-zagreb-2027": {
+    "title": "AlgoTrade Hackathon 2027 (Zagreb, algorithmic trading)",
+    "url": "https://algotrade.hr/"
+  },
+  "alert::opp::tech-venture-challenge-upc-2027": {
+    "title": "Tech Venture Challenge (FIBVisiona, UPC Barcelona)",
+    "url": "https://luma.com/nwc04o1q"
+  },
+  "alert::opp::global-game-jam-2027-ucm-madrid": {
+    "title": "Global Game Jam 2027 (Universidad Complutense site, Madrid)",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdAH96I5B5UjcMbl9i4DICxKSLX7qDKzYUkiwCJTEgTMpz8jg/viewform"
+  },
+  "alert::opp::human-ai-madrid-2027": {
+    "title": "Human AI: La Cultura del Talento (Madrid, 2-day AI hackathon) - WAITLIST",
+    "url": "https://tally.so/r/o9BVRx"
+  },
+  "alert::opp::wtc-buildathon-amsterdam-feb-2027": {
+    "title": "AI Builders WTC Buildathon (Amsterdam, overnight)",
+    "url": "https://luma.com/ams-feb11"
+  },
+  "alert::opp::etsiidia-sevilla-2027": {
+    "title": "ETSIIdIA 2027 (Universidad de Sevilla AI day + vibe-coding hackathon)",
+    "url": "https://etsiidia.asociacioniacus.es/"
+  },
+  "alert::opp::nebius-ai-builder-hackathon-2027": {
+    "title": "Nebius AI Builder Hackathon (online, NVIDIA + Tavily tracks)",
+    "url": "https://nebiusaibuilderhackathon.devpost.com/"
+  },
+  "alert::opp::google-agents-for-impact-digital-2027": {
+    "title": "Google Cloud Agents for Impact: Digital Hackathon (online)",
+    "url": "https://cloud.google.com/resources/agents-for-impact-2026"
+  },
+  "alert::opp::apart-capability-progress-hackathon-2027": {
+    "title": "Apart Research: Characterizing Capability Progress Hackathon (with UK AISI)",
+    "url": "https://apartresearch.com/sprints/capability-progress-2027"
+  },
+  "alert::opp::callin-io-hackathon-jan-2027": {
+    "title": "Callin.io Hackathon (online, AI phone agents, 48h)",
+    "url": "https://callin.io/hackathon"
+  },
+  "alert::opp::felicis-ai-fellows-2027": {
+    "title": "Felicis AI Fellows (undergrad week in San Francisco)",
+    "url": "https://www.felicis.com/fellows"
+  },
+  "alertpw::https://algotrade.hr/": {
+    "h": "60d17b5860ed09be",
+    "sent": "",
+    "title": "Event: AlgoTrade Hackathon (Zagreb)"
+  },
+  "alert::blind::peak6": {
     "since": "2026-12-27",
     "n": 1
   }
