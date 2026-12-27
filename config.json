@@ -7513,6 +7513,45 @@
       ],
       "verified": true,
       "note": "2026-12-27 scout: the student page says internships are filled and hiring resumes in August 2027 for the Summer 2028 internship. Keyword presence, so it fires when any of those lines goes away. The older Tradebot entry watches only the homepage."
+    },
+    {
+      "name": "Hackathon: ETH Quantum Hackathon",
+      "ats": "pagewatch",
+      "url": "https://qec.amiv.ethz.ch/qhack-2027/",
+      "watch_keywords": [
+        "registration",
+        "apply",
+        "deadline",
+        "register now",
+        "closed"
+      ],
+      "digest": true
+    },
+    {
+      "name": "Event: AlgoTrade Hackathon (Zagreb)",
+      "ats": "pagewatch",
+      "url": "https://algotrade.hr/",
+      "watch_keywords": [
+        "applications are open",
+        "apply now",
+        "ordinance",
+        "2027",
+        "2028"
+      ],
+      "digest": true
+    },
+    {
+      "name": "Fellowship: Felicis Fellows",
+      "ats": "pagewatch",
+      "url": "https://www.felicis.com/fellows",
+      "watch_keywords": [
+        "registration",
+        "admissions closed",
+        "apply",
+        "2027",
+        "2028"
+      ],
+      "digest": true
     }
   ],
   "alerts": {
