@@ -7501,6 +7501,18 @@
       ],
       "verified": true,
       "note": "2026-12-27 scout: Ai2 says it takes research interns year-round, and engineering interns who are juniors, seniors or graduate students. Keyword presence, so it fires when an engineering or 2028 internship title appears, or when research internships close and later reopen."
+    },
+    {
+      "name": "Program: Tradebot Summer 2028 internship",
+      "ats": "pagewatch",
+      "url": "https://www.tradebot.com/careers/students",
+      "watch_keywords": [
+        "currently filled",
+        "not accepting new job applications",
+        "resume hiring in august 2027"
+      ],
+      "verified": true,
+      "note": "2026-12-27 scout: the student page says internships are filled and hiring resumes in August 2027 for the Summer 2028 internship. Keyword presence, so it fires when any of those lines goes away. The older Tradebot entry watches only the homepage."
     }
   ],
   "alerts": {
