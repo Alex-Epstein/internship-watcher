@@ -23049,23 +23049,23 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-26",
-    "n": 16
+    "n": 17
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 16
+    "n": 17
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 16
+    "n": 17
   },
   "alert::blind::peak6": {
     "since": "2026-12-26",
-    "n": 16
+    "n": 17
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 16,
+    "n": 17,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23076,6 +23076,16 @@
   },
   "alert::blind::microsoft": {
     "since": "2026-12-27",
-    "n": 7
+    "n": 8
+  },
+  "alertpw::https://job-boards.greenhouse.io/thealleninstitute": {
+    "h": "ab4a1e03e3ba5714",
+    "sent": "",
+    "title": "Program: Ai2 internships (Allen Institute for AI)"
+  },
+  "alertpw::https://www.tradebot.com/careers/students": {
+    "h": "6c6a0c8a5985976c",
+    "sent": "",
+    "title": "Program: Tradebot Summer 2028 internship"
   }
 }
