@@ -22989,17 +22989,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 26,
+    "n": 27,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 26,
+    "n": 27,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 26,
+    "n": 27,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23086,13 +23086,9 @@
     "sent": "",
     "title": "Event: AlgoTrade Hackathon (Zagreb)"
   },
-  "alert::blind::peak6": {
-    "since": "2026-12-27",
-    "n": 7
-  },
   "alert::blind::arrowstreet": {
     "since": "2026-12-27",
-    "n": 6
+    "n": 7
   },
   "pwflap::https://www.treehacks.com/": {
     "n": 1,
