@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-27 14:34 UTC. 263 posting(s): 261 not pushed, 2 pushed. 305 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-27 15:34 UTC. 263 posting(s): 261 not pushed, 2 pushed. 305 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (261)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-27 | Stripe | [Fraud Operations Associate SDC](https://stripe.com/jobs/search?gh_jid=8158943) | Bengaluru | 4378 SDC - Fraud Operations | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Commercial Counsel, EMEA](https://job-boards.greenhouse.io/anthropic/jobs/5519911008) | Dublin, IE | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Commercial Counsel, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5519906008) | Tokyo, Japan | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Compute & Infrastructure Counsel, Hardware](https://job-boards.greenhouse.io/anthropic/jobs/5519901008) | San Francisco, CA / New York City, NY; Seattle, WA | Legal / On-Site | dropped: no-intern-word |
@@ -85,7 +86,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - EMEA Remote](https://apply.workable.com/j/8BAF068A58) | Paris, Île-de-France, France |  | dropped: no-intern-word |
 | 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - US Remote](https://apply.workable.com/j/B702FCB6B1) | New York, New York, United States |  | dropped: no-intern-word |
 | 2026-12-23 | LinkedIn | [Account Executive, LinkedIn Marketing Solutions, Program Sales](https://jobs.smartrecruiters.com/LinkedIn3/744000168796859) | Detroit, MI, us |  | dropped: no-intern-word |
-| 2026-12-23 | LinkedIn | [Branded Content Producer, LinkedIn Studio, North America](https://jobs.smartrecruiters.com/LinkedIn3/744000168797929) | New York, NY, us |  | dropped: no-intern-word |
 | 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002) | San Francisco, CA | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002) | New York, NY | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Mistral | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris |  | dropped: non-US |

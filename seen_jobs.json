@@ -20416,7 +20416,8 @@
       "9102c812": "2026-12-23",
       "3fe39676": "2026-12-23",
       "fc6feb31": "2026-12-23",
-      "44f02dde": "2026-12-24"
+      "44f02dde": "2026-12-24",
+      "c6eda467": "2026-12-27"
     },
     "n": 745,
     "at": "2026-12-27"
@@ -23050,15 +23051,15 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 20
+    "n": 21
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 20
+    "n": 21
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 20,
+    "n": 21,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23069,7 +23070,7 @@
   },
   "alert::blind::microsoft": {
     "since": "2026-12-27",
-    "n": 11
+    "n": 12
   },
   "alertpw::https://job-boards.greenhouse.io/thealleninstitute": {
     "h": "ab4a1e03e3ba5714",
@@ -23150,6 +23151,10 @@
     "title": "Event: AlgoTrade Hackathon (Zagreb)"
   },
   "alert::blind::peak6": {
+    "since": "2026-12-27",
+    "n": 2
+  },
+  "alert::blind::arrowstreet": {
     "since": "2026-12-27",
     "n": 1
   }
