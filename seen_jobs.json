@@ -23049,23 +23049,23 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-26",
-    "n": 13
+    "n": 14
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 13
+    "n": 14
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 13
+    "n": 14
   },
   "alert::blind::peak6": {
     "since": "2026-12-26",
-    "n": 13
+    "n": 14
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 13,
+    "n": 14,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23076,10 +23076,6 @@
   },
   "alert::blind::microsoft": {
     "since": "2026-12-27",
-    "n": 4
-  },
-  "alert::blind::netflix": {
-    "since": "2026-12-27",
-    "n": 1
+    "n": 5
   }
 }
