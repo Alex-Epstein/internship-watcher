@@ -108,6 +108,30 @@ def fetch_lever(firm):
     return out
 
 
+RETRY_WAITS = (3, 8, 20)   # seconds before tries 2, 3 and 4 after a 429
+RETRY_DEADLINE = 75        # no wait may end later than this after a board's first request
+
+
+def _polite(send, started):
+    """Send one request; on a 429 wait (Retry-After when given) and try again.
+    2026-12-27: Workday and Microsoft refuse GitHub's shared addresses most of
+    the time, and one refusal threw the whole board away, so NVIDIA (13 pages)
+    had loaded in 1 of 400 saves. Bounded per board, so a sweep stays short."""
+    for wait in RETRY_WAITS + (None,):
+        r = send()
+        if getattr(r, "status_code", 200) != 429 or wait is None:
+            break
+        try:
+            wait = max(wait, float(r.headers.get("Retry-After") or 0))
+        except (TypeError, ValueError):
+            pass   # an HTTP-date: use our own wait
+        if time.time() - started + wait > RETRY_DEADLINE:
+            break
+        time.sleep(wait)
+    r.raise_for_status()
+    return r
+
+
 def fetch_workday(firm):
     """
     Poll a Workday tenant's public CXS feed.
@@ -127,19 +151,18 @@ def fetch_workday(firm):
     # myworkdaysite.com tenants (Snap) serve postings under /recruiting/<tenant>/<site>
     base = firm.get("link_base") or f"https://{host}/{locale}/{site}"
 
-    out = []
+    out, started = [], time.time()
     offset, limit = 0, 20
     total = None
     max_pages = int(firm.get("max_pages", 25))
     for _ in range(max_pages):
-        r = requests.post(
+        r = _polite(lambda: requests.post(
             api,
             json={"appliedFacets": firm.get("applied_facets") or {}, "limit": limit, "offset": offset,
                   "searchText": firm.get("search_text", "")},
             headers=HEADERS,
             timeout=TIMEOUT,
-        )
-        r.raise_for_status()
+        ), started)
         data = r.json()
         postings = data.get("jobPostings", []) or []
         if total is None:
@@ -1371,7 +1394,7 @@ def fetch_eightfold(firm):
     Optional `query`, `microsite`, `location`, `max_pages` (default 10)."""
     host, dom = firm["host"], firm["domain"]
     pcsx = firm.get("api") == "pcsx"
-    out, start = [], 0
+    out, start, started = [], 0, time.time()
     for _ in range(int(firm.get("max_pages", 10))):
         params = {"domain": dom, "start": start}
         for k in ("query", "microsite", "location"):
@@ -1379,9 +1402,8 @@ def fetch_eightfold(firm):
                 params[k] = firm[k]
         if not pcsx:
             params["num"] = 10
-        r = requests.get(f"https://{host}/api/{'pcsx/search' if pcsx else 'apply/v2/jobs'}",
-                         params=params, headers=HEADERS, timeout=TIMEOUT)
-        r.raise_for_status()
+        r = _polite(lambda: requests.get(f"https://{host}/api/{'pcsx/search' if pcsx else 'apply/v2/jobs'}",
+                                         params=params, headers=HEADERS, timeout=TIMEOUT), started)
         d = r.json()
         d = (d.get("data") or {}) if pcsx else d
         pos = d.get("positions") or []

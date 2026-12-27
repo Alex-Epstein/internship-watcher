@@ -472,6 +472,54 @@ def test_workday_sends_applied_facets(monkeypatch):
     assert sent[1]["appliedFacets"] == {}
 
 
+def _fake_429s(monkeypatch, codes, headers=None):
+    """requests.post answering `codes` in turn (the last one forever); returns
+    the sleeps. time.time() moves only when the code sleeps."""
+    clock, sleeps, left = [0.0], [], list(codes)
+
+    class R:
+        def __init__(self, code): self.status_code, self.headers = code, headers or {}
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise w.requests.HTTPError(str(self.status_code))
+        def json(self): return {"total": 1, "jobPostings": [{"title": "SWE Intern", "externalPath": "/job/x"}]}
+
+    def sleep(s):
+        sleeps.append(s)
+        clock[0] += s
+    monkeypatch.setattr(w.time, "time", lambda: clock[0])
+    monkeypatch.setattr(w.time, "sleep", sleep)
+    monkeypatch.setattr(w.requests, "post", lambda *a, **k: R(left.pop(0) if len(left) > 1 else left[0]))
+    return sleeps
+
+
+_WD = {"host": "n.wd5.myworkdayjobs.com", "tenant": "n", "site": "S"}
+
+
+def test_workday_429_is_retried(monkeypatch):
+    # NVIDIA loaded in 1 of 400 saves: one refusal threw the board away
+    sleeps = _fake_429s(monkeypatch, [429, 429, 200])
+    assert len(w.fetch_workday(_WD)) == 1 and sleeps == [3, 8]
+
+
+def test_workday_429_retry_is_bounded_and_still_fails_loudly(monkeypatch):
+    sleeps = _fake_429s(monkeypatch, [429])
+    with pytest.raises(w.requests.HTTPError):
+        w.fetch_workday(_WD)
+    assert sum(sleeps) <= w.RETRY_DEADLINE and len(sleeps) == 3
+    sleeps = _fake_429s(monkeypatch, [429], {"Retry-After": "600"})   # too long to wait: give up now
+    with pytest.raises(w.requests.HTTPError):
+        w.fetch_workday(_WD)
+    assert sleeps == []
+
+
+def test_workday_other_errors_are_not_retried(monkeypatch):
+    sleeps = _fake_429s(monkeypatch, [404])
+    with pytest.raises(w.requests.HTTPError):
+        w.fetch_workday(_WD)
+    assert sleeps == []
+
+
 def test_role_baseline_marks_only_boards_this_path_processed(monkeypatch):
     b = "greenhouse:hrtcampus"
     monkeypatch.setattr(w, "_BOARD_OK", {b})          # polled OK by the programs sweep only
