@@ -1160,7 +1160,8 @@
       "notes": "Deep scout 2026-12-05: arena.education. Runs Mar 1 to Apr 2, 2027. Deadline not stated on the page. It runs during the spring semester; if a month away doesn't fit, use the expression-of-interest form for a later cohort.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "status": "dismissed"
     },
     {
       "id": "neo-scholars-2027",
@@ -2392,7 +2393,8 @@
       "perks": "Real robots and hardware from partner companies; meals; overnight hacking; job and internship leads from partners",
       "eligibility": "By application; limited spots",
       "notes": "Scout find 2026-12-15: organizer Luma page. Mar 13-14. Tracks and partners not announced yet.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "hacklab-geia-physical-ai-munich-2027",
@@ -2448,7 +2450,8 @@
       "eligibility": "By application; open to developers, designers and founders",
       "notes": "Scout find 2026-12-15: organizer Luma page. Mar 6, 10:00 to 18:00. The cash share of the $10k is not stated. Weaker: small startup host, one day.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "music-tech-hackathon-paris-2027",
@@ -2467,7 +2470,8 @@
       "eligibility": "18+; students, developers, musicians and designers",
       "notes": "Scout find 2026-12-15: organizer site. Mar 6-7. EUR 50 ticket, refundable up to 7 days before. Weaker: paid entry, sponsors not confirmed.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "ai4life-drug-discovery-hackathon-2027",
@@ -2591,7 +2595,8 @@
       "prizes": "CHF 3,500 / 2,500 / 1,000; winner qualifies for the Hack Apertus Grand Finals (St. Gallen, 2027-05-14); ElevenLabs + Hugging Face credits.",
       "perks": "Free; food, drinks and mattresses provided.",
       "eligibility": "Open to all (technical students explicitly welcome). Teams of 2-5, no solo entries. 80 hackers.",
-      "notes": "Scout find 2026-12-19: hackathonhub.eu. 2 days building on Apertus (Swiss open LLM), 3 partner challenges. Apply via Luma. Flight Madrid to Zurich then train."
+      "notes": "Scout find 2026-12-19: hackathonhub.eu. 2 days building on Apertus (Swiss open LLM), 3 partner challenges. Apply via Luma. Flight Madrid to Zurich then train.",
+      "status": "dismissed"
     },
     {
       "id": "open-gateway-hackathon-2027",
@@ -2662,7 +2667,8 @@
       "perks": "All meals and drinks; free CloudFest Global pass (Mar 16-18); about 110 open-source builders.",
       "eligibility": "By application; individuals from across open source, fluent with AI tools. No student limit stated.",
       "notes": "Scout find 2026-12-23: organizer site. Mar 12-14. One public application window, Dec 7 to Jan 10; first answers mid-January.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "speed-demon-2-online-2027",
@@ -2716,7 +2722,8 @@
       "eligibility": "Ticketed with approval; there is a student ticket, but the page describes students as a select group from UK universities, so a non-UK student may need the standard ballot.",
       "notes": "Scout find 2026-12-23: organizer Luma page. Mar 12-14.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "draki-pink-hackathon-london-2027",
@@ -2894,7 +2901,8 @@
       "perks": "Three days of trading-strategy challenges, 450 expected, firm stands and on-site interviews. 2025/26 sponsors listed: IMC, HRT, Old Mission, Wintermute, Man Group, Susquehanna, Jump Trading",
       "eligibility": "Students from any university; selected by CV, organizers say apply early",
       "notes": "Scout find 2026-12-25: organizer page. Mar 5-7, provisional dates. Applications open; use the \"other universities\" button.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "hackasturias-2027",
@@ -3111,7 +3119,8 @@
       "eligibility": "18+; teams up to 4, matchmaking before the event",
       "notes": "Scout find 2026-12-25: organizer page; the Mar 5 closing date is from hackathonhub.eu. Mar 12-14.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "black-forest-hackathon-energy-2027",
@@ -3130,7 +3139,8 @@
       "eligibility": "No student or residency rule on the page",
       "notes": "Scout find 2026-12-25: organizer page. Mar 12-14; 55 of 110 spots left on Dec 25.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "sotonhack-2027",
@@ -3149,7 +3159,8 @@
       "eligibility": "Any university student 18+",
       "notes": "Scout find 2026-12-25: organizer site. Mar 13-14 (hackathonhub.eu wrongly says Mar 20-21). Interest form only so far.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "exehacks-2027",
@@ -3168,7 +3179,8 @@
       "eligibility": "Open to everyone",
       "notes": "Scout find 2026-12-25: organizer site. Mar 6-7. Pre-registration open. Weaker: small UK student event.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "status": "dismissed"
     },
     {
       "id": "hacking-health-camp-strasbourg-2027",
