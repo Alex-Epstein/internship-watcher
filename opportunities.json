@@ -2866,7 +2866,8 @@
       "prizes": "More than EUR 3,000 in prizes: one cash grand prize plus a prize per track",
       "perks": "300 builders, six company tracks with real industry challenges, meals on the schedule",
       "eligibility": "University students, teams of 3 to 5",
-      "notes": "Scout find 2026-12-25: organizer site. Feb 19-20. Pre-registration is open and gives priority when registration opens; it does not confirm a spot. Site is in Spanish."
+      "notes": "Scout find 2026-12-25: organizer site. Feb 19-20. Pre-registration is open and gives priority when registration opens; it does not confirm a spot. Site is in Spanish.",
+      "status": "prepared"
     },
     {
       "id": "preply-openai-aws-hackathon-barcelona-2027",
