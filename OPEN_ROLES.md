@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-28 22:55 UTC. 175 role(s): 12 with a target term, 0 off-cycle with no year, 163 with no year posted. 50 program(s)._
+_Last changed: 2026-12-28 23:55 UTC. 174 role(s): 12 with a target term, 0 off-cycle with no year, 162 with no year posted. 50 program(s)._
 
 ## Roles with a target term (12)
 
@@ -79,7 +79,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Cohere | [Talent Acquisition Programs and Data Partner](https://jobs.ashbyhq.com/cohere/5c02747e-95fb-4e8e-923c-fd3135edc3e7) | London | 2026-12-21 (open 7d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (163)
+## No year posted (162)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -120,7 +120,6 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Meta | [Research Scientist Intern - Physical Engineering AI](https://www.metacareers.com/jobs/1081255008061721) | - | Seattle, WA, NYC | by 2026-12-07 (open 21d+) |
 | Meta | [Research Scientist Intern - Ranking & Recommendations](https://www.metacareers.com/jobs/1625515955324134) | - | Menlo Park, CA, NYC, Bellevue, WA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - AI & Human Systems](https://apply.careers.microsoft.com/careers/job/1970393557056017) | - | United States, New York, New York; United States, Massachusetts, Cambridge | by 2026-12-08 (open 20d+) |
-| Microsoft | [Research Intern - Frontier Tuning](https://apply.careers.microsoft.com/careers/job/1970393557075074) | - | United States, Washington, Redmond; United States, California, Mountain View; United States, California, San Francisco; United States, California, Sunnyvale; United States, Maryland, Baltimore; United States, New York, New York; United States, Massachusetts, Boston | by 2026-12-08 (open 20d+) |
 | Microsoft | [Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145) | - | United States, New York, New York; United States, Massachusetts, Cambridge | by 2026-12-08 (open 20d+) |
 | Microsoft | [Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156) | - | Redmond, WA, NYC · Redmond, WA, Mountain View, CA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - Office of Applied Research](https://apply.careers.microsoft.com/careers/job/1970393557051409) | - | Redmond, WA, NYC | by 2026-12-07 (open 21d+) |
@@ -189,7 +188,7 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) | - | Redmond, WA | 2026-12-15 (open 13d) |
 | Microsoft | [Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142) | - | United States, Washington, Redmond; United States, California, Mountain View | by 2026-12-08 (open 20d+) |
 | Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | - | Redmond, WA | by 2026-12-07 (open 21d+) |
-| Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | - | Redmond, WA, Hillsboro, OR · United States, Oregon, Hillsboro | by 2026-12-07 (open 21d+) |
+| Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | - | Redmond, WA, Hillsboro, OR | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | - | United States, California, Mountain View; United States, Washington, Redmond | 2026-12-19 (open 9d) |
 | Microsoft | [Research Intern - AI-Assisted Hardware Design and Security](https://apply.careers.microsoft.com/careers/job/1970393557113289) | - | Redmond, WA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | - | United States, California, Mountain View | 2026-12-21 (open 7d) |
@@ -215,6 +214,7 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern - Machine Learning and Optimization](https://apply.careers.microsoft.com/careers/job/1970393557049981) | - | Redmond, WA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502) | - | Cambridge, MA, Redmond, WA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) | - | Cambridge, MA · Redmond, WA | by 2026-12-07 (open 21d+) |
+| Microsoft | [Research Intern - Memory Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557079448) | - | United States, California, Mountain View | by 2026-12-08 (open 20d+) |
 | Microsoft | [Research Intern - Microsoft Research Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | - | Redmond, WA | by 2026-12-07 (open 21d+) |
 | Microsoft | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) | - | United States, Washington, Redmond; United States, Massachusetts, Cambridge | by 2026-12-08 (open 20d+) |
 | Microsoft | [Research Intern - MSR Systems Research Group](https://apply.careers.microsoft.com/careers/job/1970393557050039) | - | Redmond, WA | by 2026-12-07 (open 21d+) |
