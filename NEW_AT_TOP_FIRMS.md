@@ -2,15 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-28 08:45 UTC. 187 posting(s): 187 not pushed, 0 pushed. 228 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-28 09:46 UTC. 189 posting(s): 189 not pushed, 0 pushed. 231 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (187)
+## Not pushed: judge these (189)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-28 | Amazon | [Graphic Designer Intern - Taiwan, Global Operations — Picasso](https://www.amazon.jobs/en/jobs/10637758/graphic-designer-intern-taiwan-global-operations-picasso) | Taipei City, TWN |  | dropped: no-domain-match |
 | 2026-12-28 | Amazon | [Risk Specialist Intern](https://www.amazon.jobs/en/jobs/10637722/risk-specialist-intern) | SGP |  | dropped: no-domain-match |
+| 2026-12-28 | Mistral | [Technical Recruiter, APAC](https://jobs.ashbyhq.com/mistral.ai/69e04ad2-f097-4b6d-a477-f9070c67ad16) | Singapore |  | dropped: no-intern-word |
 | 2026-12-27 | Stripe | [Fraud Operations Associate SDC](https://stripe.com/jobs/search?gh_jid=8158943) | Bengaluru | 4378 SDC - Fraud Operations | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Commercial Counsel, EMEA](https://job-boards.greenhouse.io/anthropic/jobs/5519911008) | Dublin, IE | Legal / On-Site | dropped: no-intern-word |
 | 2026-12-26 | Anthropic | [Commercial Counsel, Japan](https://job-boards.greenhouse.io/anthropic/jobs/5519906008) | Tokyo, Japan | Legal / On-Site | dropped: no-intern-word |
