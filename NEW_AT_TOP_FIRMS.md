@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-28 15:48 UTC. 192 posting(s): 192 not pushed, 0 pushed. 237 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-28 16:49 UTC. 189 posting(s): 189 not pushed, 0 pushed. 238 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (192)
+## Not pushed: judge these (189)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-28 | Amazon | [Graphic Designer Intern - Taiwan, Global Operations — Picasso](https://www.amazon.jobs/en/jobs/10637758/graphic-designer-intern-taiwan-global-operations-picasso) | Taipei City, TWN |  | dropped: no-domain-match |
 | 2026-12-28 | Amazon | [Risk Specialist Intern](https://www.amazon.jobs/en/jobs/10637722/risk-specialist-intern) | SGP |  | dropped: no-domain-match |
+| 2026-12-28 | Amazon | [Senior University Recruiter, MBA Programs, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10636536/senior-university-recruiter-mba-programs-amazon-university-talent-acquisition) | Seattle, Washington, USA |  | dropped: no-intern-word |
 | 2026-12-28 | Amazon | [Technical Infrastructure Program Manager Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | Mumbai, Maharashtra, IND |  | dropped: non-US |
 | 2026-12-28 | Mistral | [Technical Recruiter, APAC](https://jobs.ashbyhq.com/mistral.ai/69e04ad2-f097-4b6d-a477-f9070c67ad16) | Singapore |  | dropped: no-intern-word |
 | 2026-12-28 | Roblox | [Moderation Escalation Specialist](https://careers.roblox.com/jobs/8517398?gh_jid=8517398) | Gurugram, Haryana, India | Safety Operations (Non-Tech) / Moderation Escalation Specialist / Salaried Emplo | dropped: no-intern-word |
@@ -92,8 +93,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - EMEA Remote](https://apply.workable.com/j/8BAF068A58) | Paris, Île-de-France, France |  | dropped: no-intern-word |
 | 2026-12-23 | Hugging Face | [Trust & Safety Legal Operations Specialist - US Remote](https://apply.workable.com/j/B702FCB6B1) | New York, New York, United States |  | dropped: no-intern-word |
 | 2026-12-23 | LinkedIn | [Account Executive, LinkedIn Marketing Solutions, Program Sales](https://jobs.smartrecruiters.com/LinkedIn3/744000168796859) | Detroit, MI, us |  | dropped: no-intern-word |
-| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002) | San Francisco, CA | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995808002?gh_jid=8995808002) | New York, NY | Rider Science & Analytics / Data Science | dropped: no-intern-word |
+| 2026-12-23 | Lyft | [Data Scientist, Causal Inference - Lyft Go](https://app.careerpuck.com/job-board/lyft/job/8995781002?gh_jid=8995781002) | San Francisco, CA | Rider Science & Analytics / Data Science | dropped: no-intern-word |
 | 2026-12-23 | Mistral | [Applied Scientist (Internship), EMEA](https://jobs.ashbyhq.com/mistral.ai/c8beaf12-675c-4b63-a07c-8bad9260c08c) | Paris |  | dropped: non-US |
 | 2026-12-23 | Mistral | [Applied Scientist - Cybersecurity](https://jobs.ashbyhq.com/mistral.ai/276bfc3a-8954-4158-843a-5cd38d35ec32) | Paris |  | dropped: no-intern-word |
 | 2026-12-23 | Mistral | [Applied Scientist - Formal Methods](https://jobs.ashbyhq.com/mistral.ai/9582b3c4-3ba5-441d-88c6-0a435156a09e) | Paris |  | dropped: no-intern-word |
@@ -126,7 +127,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | Point72 / Cubist | [SDLC Engineer](https://boards.greenhouse.io/point72/jobs/8555513002?gh_jid=8555513002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-22 | Point72 / Cubist | [Software Engineer, Macro Middle Office](https://boards.greenhouse.io/point72/jobs/8605296002?gh_jid=8605296002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-22 | Verition | [2027 Platform, Non-Investment Internship (APAC)](https://job-boards.greenhouse.io/veritiongroupllcinternships/jobs/5335196007) | Hong Kong, Singapore | Internships | dropped: non-US |
-| 2026-12-22 | Virtu | [Software Engineer - Desktop Frontend Developer (C#)](https://job-boards.greenhouse.io/virtu/jobs/8516902002) | New York | Technology | dropped: no-intern-word |
 | 2026-12-22 | WorldQuant | [Full-stack Engineer (Front-end focus)](https://job-boards.greenhouse.io/worldquant/jobs/4388442006) | Hanoi OR Ho Chi Minh City | Technology Division | dropped: no-intern-word |
 | 2026-12-22 | Amazon | [Data Centre Technician - 2027 Internship](https://www.amazon.jobs/en/jobs/10635380/data-centre-technician-2027-internship) | Paris, Ile-de-France, FRA |  | dropped: non-cs-domain:technician |
 | 2026-12-22 | Anthropic | [Applied AI Architect, Financial Institutions (FSI)](https://job-boards.greenhouse.io/anthropic/jobs/5472099008) | Boston, MA; New York City, NY; San Francisco, CA; Washington | Applied AI / On-Site | dropped: no-intern-word |
@@ -156,8 +156,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | LinkedIn | [Global Support Consultant, SaaS (NAMER Shift)](https://jobs.smartrecruiters.com/LinkedIn3/744000168535069) | Bengaluru, KA, in |  | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Associate, Customer Support (Italian and English)](https://app.careerpuck.com/job-board/lyft/job/8995376002?gh_jid=8995376002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Associate, Customer Support (Polish and English)](https://app.careerpuck.com/job-board/lyft/job/8995392002?gh_jid=8995392002) | Athens, Greece | All Talent Team Access / Customer Experience | dropped: no-intern-word |
-| 2026-12-22 | Lyft | [Backend Engineer (m/f/d)](https://app.careerpuck.com/job-board/lyft/job/8996924002?gh_jid=8996924002) | Hamburg, Germany | All Talent Team Access / Software Engineering | dropped: no-intern-word |
-| 2026-12-22 | Lyft | [Backend Engineer (m/f/d)](https://app.careerpuck.com/job-board/lyft/job/8996937002?gh_jid=8996937002) | Barcelona, Spain | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Recruiting Coordinator (m/f/d)](https://app.careerpuck.com/job-board/lyft/job/8996624002?gh_jid=8996624002) | Barcelona, Spain | All Talent Team Access / People | dropped: no-intern-word |
 | 2026-12-22 | Lyft | [Senior Program & Partnerships Manager - Autonomous Vehicle](https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002) | Barcelona, Spain; Berlin, Germany; Hamburg, Germany; London, | AV & Fleet Operations / Project & Program Management | dropped: no-intern-word |
 | 2026-12-22 | Mistral | [EMEA Labour Legal Counsel](https://jobs.ashbyhq.com/mistral.ai/107b42a9-97b5-4f17-ae4b-36f154a8d49c) | Paris |  | dropped: no-intern-word |
@@ -166,7 +164,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | Pinterest | [Sr. Technical Program Manager](https://www.pinterestcareers.com/jobs/?gh_jid=8474066) | Palo Alto, CA, US; Remote, US | Oversight Engineering / Regular / Individual Contributor / Engineering | dropped: no-intern-word |
 | 2026-12-22 | Plaid | [Brand Design Program Manager](https://jobs.ashbyhq.com/plaid/0acad5ee-5caf-443a-abd3-3529b1e4692a) | San Francisco HQ |  | dropped: no-intern-word |
 | 2026-12-22 | Roblox | [Support Escalations Specialist](https://careers.roblox.com/jobs/8496858?gh_jid=8496858) | Gurugram, Haryana, India | Safety Operations (Non-Tech) / Support Escalations Specialist / Salaried Employe | dropped: no-intern-word |
-| 2026-12-22 | Snap | [Counsel II, Music](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Los-Angeles-California/Counsel-II--Music_R0047848) | Los Angeles, California |  | dropped: no-intern-word |
 | 2026-12-22 | Snowflake | [Commercial Solution Engineer - Expansion](https://jobs.ashbyhq.com/snowflake/37486eb0-a34a-4778-a8b4-5290c1c29675) | GB-London |  | dropped: no-intern-word |
 | 2026-12-22 | Snowflake | [Principal Program Manager - Migrations](https://jobs.ashbyhq.com/snowflake/9c7ebc37-2613-428a-91ed-2111174414b5) | CA-Ontario-Toronto |  | dropped: no-intern-word |
 | 2026-12-22 | Snowflake | [Recruiter](https://jobs.ashbyhq.com/snowflake/0ded6dad-82a0-4c4e-a618-e442fd02ec63) | SG-Singapore |  | dropped: no-intern-word |
