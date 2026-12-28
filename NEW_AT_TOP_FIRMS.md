@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-28 13:48 UTC. 190 posting(s): 190 not pushed, 0 pushed. 234 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
+_Last changed: 2026-12-28 14:48 UTC. 190 posting(s): 190 not pushed, 0 pushed. 236 obvious senior / staff / manager full-time title(s) left out (over 400 rows).
 
-Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (190)
 
@@ -58,8 +58,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Qube | [2027 - Internship, Quantitative Research](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | Houston | Internship - Research/Trading / Full-time / Professional / Technology / Experien | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511389) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Schonfeld | [Business Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511403) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
-| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511405) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511406) | New York, New York, United States | Investment Sciences | dropped: no-intern-word |
+| 2026-12-23 | Schonfeld | [Data Analyst](https://job-boards.greenhouse.io/schonfeld/jobs/8511405) | London, England, United Kingdom | Investment Sciences | dropped: no-intern-word |
 | 2026-12-23 | Amazon | [Applied Scientist II, AGI Science](https://www.amazon.jobs/en/jobs/10637071/applied-scientist-ii-agi-science) | Haifa, Haifa, ISR |  | dropped: no-intern-word |
 | 2026-12-23 | Amazon | [AWS Demand Generation Intern](https://www.amazon.jobs/en/jobs/10637024/aws-demand-generation-intern) | Bogota, D.C., COL |  | dropped: no-domain-match |
 | 2026-12-23 | Amazon | [Financial Analyst Intern](https://www.amazon.jobs/en/jobs/10637112/financial-analyst-intern) | Mexico City, Mexico City, MEX |  | dropped: no-domain-match |
@@ -194,8 +194,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-22 | SpaceX | [Supervisor, Field Sales (Starlink) - Midwest](https://boards.greenhouse.io/spacex/jobs/8997981002?gh_jid=8997981002) | Pittsburgh, PA | Regular / Corporate - Sales & Business Operations / Starlink | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Supplier Development Engineer (Starship)](https://boards.greenhouse.io/spacex/jobs/8997825002?gh_jid=8997825002) | Starbase, TX | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starship | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Supplier Development Engineer, Turbomachinery (Raptor)](https://boards.greenhouse.io/spacex/jobs/8996366002?gh_jid=8996366002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |
-| 2026-12-22 | SpaceX | [Trade Compliance Analyst](https://boards.greenhouse.io/spacex/jobs/8997546002?gh_jid=8997546002) | Washington, DC | Regular / Corporate - Legal / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | SpaceX | [Trade Compliance Analyst](https://boards.greenhouse.io/spacex/jobs/8984332002?gh_jid=8984332002) | Hawthorne, CA | Regular / Corporate - Legal / SpaceXSI | dropped: no-intern-word |
+| 2026-12-22 | SpaceX | [Trade Compliance Analyst](https://boards.greenhouse.io/spacex/jobs/8997546002?gh_jid=8997546002) | Washington, DC | Regular / Corporate - Legal / SpaceXSI | dropped: no-intern-word |
 | 2026-12-22 | Uber | [Customer Success Coordinator](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305829) | Mexico |  | dropped: no-intern-word |
 | 2026-12-22 | Uber | [Safety Investigations Specialist III](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305452) | Taguig City, NCR, Philippines |  | dropped: no-intern-word |
 | 2026-12-22 | Waymo | [2027 Summer Intern, MS/PhD, Machine Learning Intern](https://careers.withwaymo.com/jobs?gh_jid=8508232) | Mountain View, California | Pipeline (N/A) / Software Engineering / Intern / https://docs.google.com/documen | dropped: excluded:phd |

@@ -20635,7 +20635,8 @@
       "32379ece": "2026-12-24",
       "2e640c4a": "2026-12-24",
       "3e0adf0f": "2026-12-24",
-      "a724ea19": "2026-12-25"
+      "a724ea19": "2026-12-25",
+      "a56a8f85": "2026-12-28"
     },
     "n": 3638,
     "at": "2026-12-28"
@@ -22965,21 +22966,21 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 48,
+    "n": 49,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 48,
+    "n": 49,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 48,
+    "n": 49,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
-    "at": "2026-12-27"
+    "at": "2026-12-28"
   },
   "alertbase::terms::sweep": {
     "at": "2026-12-27"
@@ -23422,7 +23423,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-28",
-    "n": 13
+    "n": 14
   },
   "alertpw::https://sig.com/careers/interns-co-ops/": {
     "h": "3db309ec4de17a4c",
@@ -23433,5 +23434,13 @@
     "h": "a7e6a1ba2a8b9e09",
     "sent": "",
     "title": "Program: Five Rings campus recruiting schedule"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2026-12-28",
+    "n": 1
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-28",
+    "n": 1
   }
 }
