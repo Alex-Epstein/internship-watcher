@@ -20671,7 +20671,12 @@
       "340f0c97": "2026-12-28",
       "a2edc6c0": "2026-12-28",
       "ca325208": "2026-12-28",
-      "628abaf6": "2026-12-28"
+      "628abaf6": "2026-12-28",
+      "2c9c8da3": "2026-12-28",
+      "50cee1c5": "2026-12-28",
+      "1ed63951": "2026-12-28",
+      "64ee0385": "2026-12-28",
+      "dc72ceb8": "2026-12-28"
     },
     "n": 3638,
     "at": "2026-12-28"
@@ -21071,7 +21076,8 @@
       "8586086b": "2026-12-23",
       "12b8260b": "2026-12-27",
       "c616a84a": "2026-12-28",
-      "d8a4eb63": "2026-12-28"
+      "d8a4eb63": "2026-12-28",
+      "88a2d603": "2026-12-28"
     },
     "n": 100,
     "at": "2026-12-28"
@@ -23009,17 +23015,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 54,
+    "n": 55,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 54,
+    "n": 55,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 54,
+    "n": 55,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23474,10 +23480,6 @@
     "sent": "",
     "title": "Program: Five Rings campus recruiting schedule"
   },
-  "alert::blind::microsoft": {
-    "since": "2026-12-28",
-    "n": 2
-  },
   "https://apply.careers.microsoft.com/careers/job/1970393557167996": {
     "title": "Research Intern - AI Frameworks",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996"
@@ -23489,5 +23491,9 @@
     "last": "2026-12-28",
     "terms": [],
     "held": "undated"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2026-12-28",
+    "n": 1
   }
 }
