@@ -19973,10 +19973,11 @@
   "seen7::greenhouse:aqr": {
     "base": "08d175de 0a693827 0ed814bd 1c7cb958 1d50c42c 1ede248a 29da38ab 2dde4896 328bd8d3 32a6d271 442d83eb 494a9572 4f18346a 570f46be 5c3e7ee9 63bc67a5 682bbe8b 68a3fa69 69f2c116 6c83a4f2 72b520bb 75251e6c 76d5f9b5 782e0233 78436d82 817d877e 81a5d5af 83801f11 87c5052f 90f71d46 969e15a9 9ddea25a a16a27f3 a9769f27 b031e516 b2efe85a b7a1bc8b b991a85e bce900ce bdcebe50 ce09cfad cf841212 d14373ab e923f3c8 eb8eb474 f6f3a96b f76ad882 fcbe1a05 fec86b0f",
     "new": {
-      "476c38e7": "2026-12-21"
+      "476c38e7": "2026-12-21",
+      "a304a962": "2026-12-28"
     },
     "n": 49,
-    "at": "2026-12-21"
+    "at": "2026-12-28"
   },
   "seen7::greenhouse:dvtrading": {
     "base": "01798403 05737b3c 0befe4c6 0e552203 0feb57bf 1384ee05 164b6ae6 17e1d2a9 185b2d7f 1f4902c5 207d93a3 2184f9d6 23ce2f6b 27b82ebf 2a91b0ef 3888a5fe 3f655eac 47fde90f 4888a520 4e77173d 4f2afaa1 4f900fba 51f50e72 5c603a48 5d124ff8 61b323ab 61bb2e91 63966246 66614d69 66e3f843 68e484e1 6dd45905 6e0bb3ff 6e4b67cb 70524ec0 775a7e40 79199bab 7af75ba4 7b0fa507 7e965519 82a5d732 883cdb43 90963ca2 90bb9920 95e8299f 9726d3e7 99227085 9bc93fe8 9ded9304 9f655db6 a412148f a61aaa64 ae7bac80 b036b9fd b17cb5f3 b1855d29 b8e6a400 ba378962 c206a326 dd12a43d e06f8c33 e1ff7e55 e5029e4e e6a8126c ea1e47f1 f8ee4af1",
@@ -21061,9 +21062,10 @@
       "af9715e6": "2026-12-25",
       "966fe785": "2026-12-25",
       "deb44200": "2026-12-28",
-      "a0684ed0": "2026-12-28"
+      "a0684ed0": "2026-12-28",
+      "d5799360": "2026-12-28"
     },
-    "n": 523,
+    "n": 524,
     "at": "2026-12-28"
   },
   "seen7::workday:arrowstreetcapital.wd5.myworkdayjobs.com": {
@@ -22962,17 +22964,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 43,
+    "n": 44,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 43,
+    "n": 44,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 43,
+    "n": 44,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23419,10 +23421,10 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-28",
-    "n": 10
+    "n": 11
   },
   "alert::blind::peak6": {
     "since": "2026-12-28",
-    "n": 8
+    "n": 9
   }
 }
