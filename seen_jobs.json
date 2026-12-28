@@ -22964,17 +22964,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 44,
+    "n": 45,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 44,
+    "n": 45,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 44,
+    "n": 45,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23421,10 +23421,20 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-28",
-    "n": 11
+    "n": 12
   },
   "alert::blind::peak6": {
     "since": "2026-12-28",
-    "n": 9
+    "n": 10
+  },
+  "alertpw::https://sig.com/careers/interns-co-ops/": {
+    "h": "3db309ec4de17a4c",
+    "sent": "",
+    "title": "Program: SIG interns + co-ops page (works while careers.sig.com is down)"
+  },
+  "alertpw::https://fiverings.com/campus-recruiting/": {
+    "h": "a7e6a1ba2a8b9e09",
+    "sent": "",
+    "title": "Program: Five Rings campus recruiting schedule"
   }
 }
