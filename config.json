@@ -7552,6 +7552,36 @@
         "2028"
       ],
       "digest": true
+    },
+    {
+      "name": "Program: SIG interns + co-ops page (works while careers.sig.com is down)",
+      "ats": "pagewatch",
+      "url": "https://sig.com/careers/interns-co-ops/",
+      "watch_keywords": [
+        "currently experiencing an outage",
+        "completing this form",
+        "2028",
+        "discovery program",
+        "discovery day",
+        "applications open"
+      ],
+      "verified": true,
+      "note": "2026-12-28 scout: careers.sig.com (iCIMS) has been dark since Dec 17; sig.com answers 200 and carries a banner dated 28 December 2026 with an interest form. Keyword presence, so it fires when the banner goes away (SIG hiring is back) or when 2028 / Discovery wording appears."
+    },
+    {
+      "name": "Program: Five Rings campus recruiting schedule",
+      "ats": "pagewatch",
+      "url": "https://fiverings.com/campus-recruiting/",
+      "watch_keywords": [
+        "schedule coming soon",
+        "2028",
+        "information session",
+        "info session",
+        "workshop",
+        "register"
+      ],
+      "verified": true,
+      "note": "2026-12-28 scout: page says 'Spring 2027 Schedule Coming Soon!'. Keyword presence, so it fires when the schedule is posted."
     }
   ],
   "alerts": {
