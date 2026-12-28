@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 137 of 219 open roles. Rebuilt every sweep: 2026-12-28 08:18 UTC._
+_Quant / SWE / ML roles in target cities. 138 of 218 open roles. Rebuilt every sweep: 2026-12-28 19:14 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -128,6 +128,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) — Redmond, WA, Mountain View, CA
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) — Redmond, WA
+- [Microsoft — Research Intern - AI Frameworks](https://apply.careers.microsoft.com/careers/job/1970393557167996) — United States, Washington, Redmond
 - [Microsoft — Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) — Redmond, WA
 - [Microsoft — Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142) — United States, Washington, Redmond; United States, California, Mountain View
 - [Microsoft — Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) — Redmond, WA

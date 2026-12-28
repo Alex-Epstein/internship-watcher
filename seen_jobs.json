@@ -20408,10 +20408,12 @@
       "3fe39676": "2026-12-23",
       "fc6feb31": "2026-12-23",
       "44f02dde": "2026-12-24",
-      "c6eda467": "2026-12-27"
+      "c6eda467": "2026-12-27",
+      "f0a54700": "2026-12-28",
+      "4b88ad28": "2026-12-28"
     },
     "n": 745,
-    "at": "2026-12-27"
+    "at": "2026-12-28"
   },
   "seen7::greenhouse:instacart": {
     "base": "00d3bb76 026a60a9 04976a2c 0a3d11d4 0bab31f9 0d3dd506 1303a4fa 13e8db48 1ce8bcb3 1de13bee 1ec6ba52 1f393b6b 278b3f9e 29326b7f 29e66fcf 2ad4277e 2cba5c3e 2cbbd30d 2e1b9854 2f0fc9f3 3040ef62 3188c45f 326cbdee 33e23b48 367c3fc4 38fa8722 3908b92a 39860b6d 3bd6277e 444d3633 44d57e19 450e099b 461bfd6d 46b8e4ea 4adf09fb 4c543efa 4e20a32f 4f97ae80 51cb3b02 535ce388 5762e28f 592f66c3 5d203d50 5ec6d65a 5ed97e0c 5f624167 66757e21 693e41f4 6c65068d 710035b7 7325a50d 73f7a8f2 77233d75 78f73668 7ee093e1 7f27b8df 849fa5a7 87470855 8750f0c4 87ea4fa2 8953eeee 896930d6 8c81c1fb 8e782715 90977416 9756555c 97677a81 984a2de7 99b29ad0 9c5d8d47 9f1e0888 9fef4fc0 9ff87d96 a081b4f8 a25a3590 a4d3729a a5834369 a5bcf515 a757e682 a7d34180 a9ef52aa aa2a4b96 b10e95d7 b2b9598d b5f550c2 b68d0603 b6d7c895 bb3812b7 bd7536af bd8f11a8 befae66c bfec635f c1ab4d9a c3424010 c3b573ff c4e15221 c570b35c c7ca87da c98d432b caed62c7 cb296fe8 d1a5b3f9 d1ce1a32 d450b8cc d66df1d1 d6a6c1d4 d7a3c6bf d979430b d97e28b7 db3b7ae7 ddcd3f50 de7dff65 e05c21ac e10f8cad e159b8e3 e2ee9e56 e757124f e75ac0f4 ebeedd85 ec8404e8 eca7129b edc503a7 f1db37f0 f614df56 f7843da0 f80ef791 fc99b023",
@@ -20652,7 +20654,24 @@
       "1c2b5943": "2026-12-28",
       "049e650e": "2026-12-28",
       "b9bd19e1": "2026-12-28",
-      "2bd02810": "2026-12-28"
+      "2bd02810": "2026-12-28",
+      "e2b1cfc7": "2026-12-28",
+      "9a58ddd4": "2026-12-28",
+      "a1b5c263": "2026-12-28",
+      "a69fee15": "2026-12-28",
+      "7464a206": "2026-12-28",
+      "97c8ca4f": "2026-12-28",
+      "b3e9f148": "2026-12-28",
+      "7d374991": "2026-12-28",
+      "17381932": "2026-12-28",
+      "27546fba": "2026-12-28",
+      "42cd9966": "2026-12-28",
+      "e92074e2": "2026-12-28",
+      "3f2dd434": "2026-12-28",
+      "340f0c97": "2026-12-28",
+      "a2edc6c0": "2026-12-28",
+      "ca325208": "2026-12-28",
+      "628abaf6": "2026-12-28"
     },
     "n": 3638,
     "at": "2026-12-28"
@@ -21109,7 +21128,8 @@
     "base": "0023a127 01f02e99 04e0fa88 0849bfa3 0d61fe5d 0f929c82 17cb472f 1851b02e 1fe9bd60 21b2603b 265e0a1f 27d76e36 2caed970 2e6ff263 33e38a70 35aa09f4 3ba617f7 3f4094b0 42d2194c 42e333c0 46b616cd 4a23f981 4b9330ea 4fa7991e 568fcaf9 66d20acf 67d73473 69785976 6c19feb6 7057dd11 73dfe8c0 757a7901 779cec00 7812b50c 7aede546 7ba0804a 859a588d 8645d7e7 8c724747 8cb00885 8edb7370 90e969b8 91ca12bb 947354e8 95773e5c 972d2296 9c53a29e a04f8f51 a58f97d2 aa99cb9a af523056 b004012c b42a9d95 b60eeb49 b91d59a8 ba3426c3 bc2ec6a2 bc9654ae bd29089a bd54d437 bfd3690b c169dca5 c8abf85b ca3ddd7f cadc4de8 cf454344 d16959ca d663c015 da6826c0 dbac7af3 e11847a5 e89fa1dc e8c01f2d eb175d94 eb2d61ad eb5da7fa edcb2d5c edd7e30a f0a20c72 f19a7438 f271c82b f330cba3 f4c3f264 f4ea5061",
     "new": {
       "2b2cfed4": "2026-12-22",
-      "57f44ace": "2026-12-22"
+      "57f44ace": "2026-12-22",
+      "0bbf6ced": "2026-12-28"
     },
     "n": 77,
     "at": "2026-12-28"
@@ -23457,5 +23477,17 @@
   "alert::blind::microsoft": {
     "since": "2026-12-28",
     "n": 2
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557167996": {
+    "title": "Research Intern - AI Frameworks",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557167996": {
+    "title": "Microsoft (US interns): Research Intern - AI Frameworks",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+    "seen": "2026-12-28",
+    "last": "2026-12-28",
+    "terms": [],
+    "held": "undated"
   }
 }
