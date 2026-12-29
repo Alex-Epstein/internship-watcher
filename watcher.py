@@ -3463,7 +3463,7 @@ PROGRAM_EXCLUDE_RE = re.compile(
     r"\bphd\b|manager|director|head of|\blead\b|leader|specialist|coordinator|"
     r"instructor|\banalyst\b|\bengineer\b|economist|operations|compliance|strategy|"
     r"partnerships|executive|customer|\bgtm\b|\bads\b|marketing|sales|"
-    r"recruit|associate\b|counsel|officer|\bvp\b|president|"
+    r"recruit|talent acquisition|associate\b|counsel|officer|\bvp\b|president|"
     r"\bdesigner\b|assistant|\bscientist\b|\bstaff\b|program management|"
     r"special programs|\boffice\b|"
     r"\bjunior\b|\bgraduate\b|\bshift\b|strategist|\btrader\b|\bsre\b|"
@@ -3977,7 +3977,7 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
     ineligible / calendar-conflict items drop out. Returns sorted dicts with
     a human 'why'."""
     cands = []
-    def add(kind, name, url, place, date, deadline, prize_txt, travel_txt, is_new, applied, elig, conflict, base, pipe=False):
+    def add(kind, name, url, place, date, deadline, prize_txt, travel_txt, is_new, applied, elig, conflict, base, pipe=False, unconfirmed=None):
         if applied or _NOTELIG_RE.search(elig or "") or _NOTELIG_RE.search(travel_txt or ""):
             return
         if _excluded_company(name, filters):   # no Palantir, no defense (2026-12-09)
@@ -4023,6 +4023,8 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
         if not date and not deadline:
             score -= 22; why.append("no date posted")
         if conflict: score -= 30; why.append(f"calendar conflict: {conflict}")
+        # An entry whose page disappeared stays listed, but must not lead the digest.
+        if unconfirmed: score -= 60; why.append(f"unconfirmed: {unconfirmed}")
         # 2026-12-09, the user: "def do not prioritize international roles, my
         # chances are so much lower." Firm programs abroad stay listed, ranked low.
         if kind == "firm-program" and intl_rank({"title": name, "location": place}):
@@ -4036,7 +4038,7 @@ def _rank_candidates(today, filters, opps_vis, programs, hacks_vis, mlh_vis):
         add(o.get("type", "event"), o["name"], o.get("apply_url") or o.get("url", ""), o.get("location", ""), o.get("event_date"),
             o.get("deadline"), f"{o.get('prizes','')} {o.get('perks','')}", f"{o.get('travel','')} {o.get('perks','')}",
             o.get("_is_new"), (o.get("status") or "").lower() in ("applied", "done", "skip", "dismissed", "ignore"), o.get("eligibility", "") + " " + o.get("notes", ""),
-            o.get("conflict"), base, bool(o.get("pipeline")))
+            o.get("conflict"), base, bool(o.get("pipeline")), o.get("unconfirmed"))
     for pr in programs:
         add("firm-program", f"{pr['company']}: {pr['title']}", pr["url"], pr.get("location", ""), None, None, "", "",
             pr.get("is_new"), False, "", None, 40)

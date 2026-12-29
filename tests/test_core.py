@@ -156,7 +156,8 @@ def test_program_posting_detector():
     assert w._is_program_posting("Akuna Sneak Peek: Trading")
     for junk in ["Summer Intern 2027 - Software Developer", "Junior Software Developer (C++)", "Programs Lead, ISV",
                  "Software Engineer, Insights", "Program Coordinator, Investment", "Chief Engineers, Advanced Aircraft Programs",
-                 "Dean of Students, Academy of Math and Programming (AMP)", "Career Kickstarter: Women in Tech 2027"]:
+                 "Dean of Students, Academy of Math and Programming (AMP)", "Career Kickstarter: Women in Tech 2027",
+                 "Talent Acquisition Programs and Data Partner"]:   # Cohere staff job, pushed as a program 2026-12-21
         assert not w._is_program_posting(junk), junk
 
 
@@ -1854,6 +1855,21 @@ def test_liked_role_types_rank_first_within_a_firm():
                      "Risk Technology Intern"], key=lambda t: w.alert_priority(dict(base, title=t)))
     assert ranked[-2:] == ["Data Engineer Intern", "Risk Technology Intern"]
     assert w.role_rank("Member of Technical Staff Intern") == 0 and w.role_rank("Forward Deployed Engineer Intern") == 0
+
+
+def test_unconfirmed_entry_stays_listed_but_never_leads_the_digest():
+    """2026-12-29: a program whose pages 404 led every digest subject for two weeks."""
+    today = dt.date(2026, 12, 29)
+    base = {"type": "trading-competition", "location": "New York, NY", "format": "in-person", "deadline": "2027-02-25",
+            "travel": "Paid: airfare and hotel", "prizes": "$10,000", "pipeline": True}
+    gone = dict(base, id="a", name="Gone Invitational", url="https://x/a", unconfirmed="page gone")
+    live = {"id": "b", "name": "Live Comp", "url": "https://x/b", "type": "trading-competition",
+            "location": "New York, NY", "format": "in-person", "deadline": "2027-02-25"}
+    got = w._rank_candidates(today, FILTERS, [gone, live], [], [], [])
+    assert [c["name"] for c in got] == ["Live Comp", "Gone Invitational"]
+    assert "unconfirmed: page gone" in got[1]["why"]
+    without = w._rank_candidates(today, FILTERS, [dict(gone, unconfirmed=None), live], [], [], [])
+    assert without[0]["name"] == "Gone Invitational"
 
 
 def test_digest_top_picks_skip_excluded_and_rank_programs_abroad_low():
