@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-29 03:58 UTC. 175 role(s): 12 with a target term, 0 off-cycle with no year, 163 with no year posted. 50 program(s)._
+_Last changed: 2026-12-29 04:57 UTC. 176 role(s): 12 with a target term, 0 off-cycle with no year, 164 with no year posted. 50 program(s)._
 
 ## Roles with a target term (12)
 
@@ -79,7 +79,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Cohere | [Talent Acquisition Programs and Data Partner](https://jobs.ashbyhq.com/cohere/5c02747e-95fb-4e8e-923c-fd3135edc3e7) | London | 2026-12-21 (open 8d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (163)
+## No year posted (164)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -190,6 +190,7 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern - AI Safety, Alignment, and Post-Training](https://apply.careers.microsoft.com/careers/job/1970393557076142) | - | United States, Washington, Redmond; United States, California, Mountain View | by 2026-12-08 (open 21d+) |
 | Microsoft | [Research Intern - AI Software Systems](https://apply.careers.microsoft.com/careers/job/1970393557075527) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
 | Microsoft | [Research Intern - AI System Architecture Modeling and Performance](https://apply.careers.microsoft.com/careers/job/1970393557115280) | - | Redmond, WA, Hillsboro, OR · United States, Oregon, Hillsboro | by 2026-12-07 (open 22d+) |
+| Microsoft | [Research Intern - AI Systems Architecture & Codesign](https://apply.careers.microsoft.com/careers/job/1970393557140508) | - | United States, California, Mountain View; United States, Washington, Redmond | 2026-12-19 (open 10d) |
 | Microsoft | [Research Intern - AI-Assisted Hardware Design and Security](https://apply.careers.microsoft.com/careers/job/1970393557113289) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
 | Microsoft | [Research Intern - Algorithms for Inference Acceleration](https://apply.careers.microsoft.com/careers/job/1970393557141678) | - | United States, California, Mountain View | 2026-12-21 (open 8d) |
 | Microsoft | [Research Intern - Algorithms Group - Generative Modeling](https://apply.careers.microsoft.com/careers/job/1970393557043740) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
