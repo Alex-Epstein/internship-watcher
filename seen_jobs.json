@@ -20194,10 +20194,11 @@
       "7bd3367a": "2026-12-23",
       "e516b1d0": "2026-12-23",
       "b98a7bfe": "2026-12-23",
-      "3974f89b": "2026-12-23"
+      "3974f89b": "2026-12-23",
+      "be1ce5fe": "2026-12-29"
     },
     "n": 65,
-    "at": "2026-12-26"
+    "at": "2026-12-29"
   },
   "seen7::greenhouse:vaticlabs": {
     "base": "142689c4 303aad1e 8507e8af c19b3ac7",
@@ -20214,10 +20215,11 @@
   "seen7::greenhouse:virtu": {
     "base": "037c4bab 0664bc30 1402e0c2 16549379 17421494 1a89612f 2717b9f2 2780be2f 2a34292c 2aeabace 2b1850da 2bf68c3a 31c0e4e4 34db4e6b 3a89fffd 3cc1a5bb 471dbdd1 47f20bbb 4f380692 5a9de85b 6cf83532 7010ee96 71fdd610 7fec2030 87d90582 8c257259 8f9f5574 954004df 9b39af95 a096479c b8056e75 b9e4ba3a bfdacadc c3bfbf77 caf8cb49 cc3fa9bb d0837734 da37da57 dfed4bcd e9ffb32f f35cb37a f8f6484d fe59fb0c",
     "new": {
-      "b26a5734": "2026-12-22"
+      "b26a5734": "2026-12-22",
+      "74f5f8d7": "2026-12-29"
     },
     "n": 41,
-    "at": "2026-12-27"
+    "at": "2026-12-29"
   },
   "seen7::greenhouse:towerresearchcapital": {
     "base": "05aedf0f 084f141c 0a8278d9 0e584052 212e10f7 2472dfbf 249fd962 24ed18b6 24fc13b4 26858775 28dc4727 2d3d08e0 2fb24cb7 318ba3ee 329499f5 346dbd81 34f2a7f9 37e0b30c 39d238c1 3b90d692 3d03dd5f 432bce85 4577bd68 4a7f8313 4ae8faa3 51002b9b 536a21e6 53b242ff 5db61459 60cd488a 62d77da7 6e0b9420 7033d392 71cd56da 73541e85 73a2e8c9 7807d6ef 78dc064d 7a574f3f 7e5a6957 81720be0 81e7cdb8 82554687 83c03131 84532179 8a6c41cd 8dbd7883 8dd2a445 942b7dae 96ac9717 97d8de8f 983cff8d 9a61e32c 9abbeb0a a2aab017 a60f6a64 a8dc6185 aa49110e afdf55d2 afe4000f b13d6506 b1969c1c b48dae96 b6ca440d b89e50c5 b9ec785d bbf98765 c0ac2672 c639e2da cbfbe6e8 d0444474 d25f586a d8142db3 d944c28f d9b2ac02 dcd849fe e18d5779 e543f4e3 e5c9a177 e9f5c1b8 edb37995 edbefbfc ee38c29e ef0f0d6b f2af5428 f9ff3709 fb41bb31 fba849d1 fcc532a7 fd5c7804 fff4cc58",
@@ -20727,7 +20729,9 @@
       "7248d2f6": "2026-12-29",
       "90219f1a": "2026-12-29",
       "995c485f": "2026-12-29",
-      "20e837d9": "2026-12-29"
+      "20e837d9": "2026-12-29",
+      "d89db6dc": "2026-12-29",
+      "88bd74aa": "2026-12-29"
     },
     "n": 3638,
     "at": "2026-12-29"
@@ -23086,12 +23090,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 84,
+    "n": 85,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 84,
+    "n": 85,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23558,10 +23562,6 @@
     "terms": [],
     "held": "undated"
   },
-  "alert::blind::microsoft": {
-    "since": "2026-12-29",
-    "n": 10
-  },
   "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8992813002": {
     "title": "Academy of Math and Programming (AMP) 2027",
     "url": "https://job-boards.greenhouse.io/jshiddenevents/jobs/8992813002",
@@ -23571,10 +23571,6 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-29",
-    "n": 4
-  },
-  "alert::blind::arrowstreet": {
-    "since": "2026-12-29",
-    "n": 1
+    "n": 5
   }
 }
