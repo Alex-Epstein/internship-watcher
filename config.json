@@ -7582,6 +7582,18 @@
       ],
       "verified": true,
       "note": "2026-12-28 scout: page says 'Spring 2027 Schedule Coming Soon!'. Keyword presence, so it fires when the schedule is posted."
+    },
+    {
+      "name": "Event: HackSpain (Madrid)",
+      "ats": "pagewatch",
+      "url": "https://hackspain.com/",
+      "digest": true
+    },
+    {
+      "name": "Competition: UChicago AI competitions",
+      "ats": "pagewatch",
+      "url": "https://careeradvancement.uchicago.edu/careers-in/artificial-intelligence/artificial-intelligence-sig-programs-col2/",
+      "digest": true
     }
   ],
   "alerts": {
