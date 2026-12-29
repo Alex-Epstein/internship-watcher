@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 08:00 UTC. 311 posting(s): 311 not pushed, 0 pushed.
+_Last changed: 2026-12-29 09:00 UTC. 311 posting(s): 311 not pushed, 0 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (311)
 
@@ -299,14 +299,14 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | SpaceX | [Sr. High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997943002?gh_jid=8997943002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. MMIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997841002?gh_jid=8997841002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997879002?gh_jid=8997879002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Sr. RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997898002?gh_jid=8997898002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997890002?gh_jid=8997890002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Sr. RFIC Design Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997898002?gh_jid=8997898002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997907002?gh_jid=8997907002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997902002?gh_jid=8997902002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997777002?gh_jid=8997777002) | Palo Alto, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997800002?gh_jid=8997800002) | Hawthorne, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997801002?gh_jid=8997801002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997800002?gh_jid=8997800002) | Hawthorne, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997873002?gh_jid=8997873002) | Hawthorne, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Telecommunications Engineer, Data Centers](https://boards.greenhouse.io/spacex/jobs/8998987002?gh_jid=8998987002) | Starbase, TX | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
