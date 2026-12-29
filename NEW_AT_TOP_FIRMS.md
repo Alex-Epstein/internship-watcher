@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 16:03 UTC. 329 posting(s): 328 not pushed, 1 pushed.
+_Last changed: 2026-12-29 17:03 UTC. 334 posting(s): 333 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (328)
+## Not pushed: judge these (333)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -19,6 +19,11 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-29 | Amazon | [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/en/jobs/10638506/operations-human-resources-partner-intern-3-months-2027) | Hull, England, GBR |  | dropped: no-domain-match |
 | 2026-12-29 | Amazon | [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/en/jobs/10638505/operations-human-resources-partner-intern-3-months-2027) | North Ferriby, England, GBR |  | dropped: no-domain-match |
 | 2026-12-29 | Amazon | [质量工程实习生（供应商质量管理，深圳，2027实习）](https://www.amazon.jobs/en/jobs/10638359/2027) | Shenzhen, CHN |  | dropped: no-intern-word |
+| 2026-12-29 | NVIDIA | [ASIC Design Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Design-Intern---2027_JR2032228) | 2 Locations |  | dropped: non-cs-domain:asic |
+| 2026-12-29 | NVIDIA | [ASIC Verification Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer--RDSS-Intern-_JR2032227) | 2 Locations |  | dropped: non-cs-domain:asic |
+| 2026-12-29 | NVIDIA | [Enterprise Software Test Development Engineer (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/Enterprise-Software-Test-Development-Engineer--RDSS-Intern-_JR2032342) | Taiwan, Taipei |  | dropped: non-US |
+| 2026-12-29 | NVIDIA | [Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152) | US, CA, Santa Clara |  | dropped: excluded:marketing |
+| 2026-12-29 | NVIDIA | [Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420) | US, CA, Santa Clara |  | dropped: not-target-cycle:title-term |
 | 2026-12-29 | DoorDash | [Assistant Site Manager, Minneapolis, MN](https://job-boards.greenhouse.io/doordashusa/jobs/8518419) | Minneapolis, MN | 113 Order Fulfillment Management / 2026-12-29 / 2026-12-29 / In-Store / Corporat | dropped: no-intern-word |
 | 2026-12-29 | Mistral | [Procurement Category Manager, GPU as a Service](https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab) | Paris |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
