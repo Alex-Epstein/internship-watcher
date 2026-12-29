@@ -20725,7 +20725,9 @@
       "7bf1239a": "2026-12-29",
       "717385b3": "2026-12-29",
       "7248d2f6": "2026-12-29",
-      "90219f1a": "2026-12-29"
+      "90219f1a": "2026-12-29",
+      "995c485f": "2026-12-29",
+      "20e837d9": "2026-12-29"
     },
     "n": 3638,
     "at": "2026-12-29"
@@ -23084,12 +23086,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 83,
+    "n": 84,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 83,
+    "n": 84,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23558,7 +23560,7 @@
   },
   "alert::blind::microsoft": {
     "since": "2026-12-29",
-    "n": 9
+    "n": 10
   },
   "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8992813002": {
     "title": "Academy of Math and Programming (AMP) 2027",
@@ -23569,10 +23571,10 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-29",
-    "n": 3
+    "n": 4
   },
-  "alert::blind::peak6": {
+  "alert::blind::arrowstreet": {
     "since": "2026-12-29",
-    "n": 3
+    "n": 1
   }
 }
