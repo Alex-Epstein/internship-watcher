@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 12:00 UTC. 315 posting(s): 315 not pushed, 0 pushed.
+_Last changed: 2026-12-29 13:00 UTC. 316 posting(s): 316 not pushed, 0 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (315)
+## Not pushed: judge these (316)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -24,6 +24,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-29 | SpaceX | [Reliability Technician, Solar Cells (Starlink)](https://boards.greenhouse.io/spacex/jobs/8993365002?gh_jid=8993365002) | Bastrop, TX | Regular / Manufacturing - PCB, Silicon, and Solar / Starlink | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Sr. Manufacturing Engineer, Solar Cell Equipment (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8987806002?gh_jid=8987806002) | Bastrop, TX | Regular / Engineering - Aerospace & Mechanical / Starlink | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Sr. Tooling & Fabrication Engineer, Solar Cell Equipment (Starlink/Starmind)](https://boards.greenhouse.io/spacex/jobs/8987808002?gh_jid=8987808002) | Bastrop, TX | Regular / Engineering - Aerospace & Mechanical / Starlink | dropped: no-intern-word |
+| 2026-12-29 | Uber | [Account Representative, Eats SMB INT (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306879) | ROO, Mexico |  | dropped: no-intern-word |
 | 2026-12-28 | IMC | [Recruiter (9 month Fixed Term Contract)](https://job-boards.eu.greenhouse.io/imc/jobs/5079933101) | Sydney, Australia | Human Resources (Group) / Temporary / Business Operations / au | dropped: no-intern-word |
 | 2026-12-28 | AQR | [Engineering - Enterprise Engineering - Executive Director](https://careers.aqr.com/jobs?gh_jid=8333978&gh_jid=8333978) | Bengaluru | Engineering / Enterprise Eng | dropped: no-intern-word |
 | 2026-12-28 | Voleon | [Operations Associate Intern](https://jobs.ashbyhq.com/voleon/0aecd38f-0338-4772-9523-99308a90a980) | Berkeley, CA |  | dropped: no-domain-match |

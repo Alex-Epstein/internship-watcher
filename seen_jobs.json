@@ -21072,10 +21072,11 @@
       "8dad8fc8": "2026-12-23",
       "d4234828": "2026-12-24",
       "ee2218d1": "2026-12-28",
-      "1fb80a7c": "2026-12-28"
+      "1fb80a7c": "2026-12-28",
+      "e7d8e67e": "2026-12-29"
     },
     "n": 200,
-    "at": "2026-12-28"
+    "at": "2026-12-29"
   },
   "seen7::avature:https://careers.twosigma.com/careers/openroles": {
     "base": "0174596a 0194f03d 04ccd39f 0606483b 0f7e8e91 131ab4bd 15adc5c9 18110462 192e6043 24173264 24424b78 24c0a43e 27cc050e 27d4430a 288483dc 2a602fcb 2f741e93 3064c16b 3182fb79 33009c31 3817162f 38620d31 3ace6aba 3b264d05 3d8ef7e8 415f20f0 42f59a4c 464d94eb 4aa55eba 4ff1e768 53aa0b64 5719cc22 5d198def 64d1152a 6a7b6b1c 6e155abc 7021b469 755cfcd2 75eb50e0 7a2a2ea6 7b728fa4 7dc44419 7e79b44d 7ebe1326 83eb80c7 85b54919 91f2db1e 923df3c9 9a68e152 9bb30561 9c0f1aee 9db0da81 a5c8f67b aa8f970a aaf2482c b24e845c b54e5f7e baf5b83d c1223fa8 c7281b89 ca645f37 cf00cc51 d1d596c4 d2dd6649 d525b2e8 d79921ac d7c2fe20 de573d71 e11a1f8d e34fbac0 e76d618a eee1dfd4 f0263998 f3957211 f4276731 f433e5d3 f800ef94 f859d5ba",
@@ -23048,17 +23049,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 74,
+    "n": 75,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 74,
+    "n": 75,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 74,
+    "n": 75,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23527,9 +23528,13 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-29",
-    "n": 1
+    "n": 2
   },
   "alert::blind::peak6": {
+    "since": "2026-12-29",
+    "n": 2
+  },
+  "alert::blind::microsoft": {
     "since": "2026-12-29",
     "n": 1
   }
