@@ -7594,6 +7594,143 @@
       "ats": "pagewatch",
       "url": "https://careeradvancement.uchicago.edu/careers-in/artificial-intelligence/artificial-intelligence-sig-programs-col2/",
       "digest": true
+    },
+    {
+      "name": "Quant: InfiniteQuant (NYC HFT)",
+      "ats": "smartrecruiters",
+      "token": "InfiniteQuant",
+      "company": "InfiniteQuant",
+      "verified": true,
+      "note": "2026-12-29 scout: 3 postings, 2 of them NYC internships (Quantitative Developer and Quantitative Researcher, Summer 2027; the developer one takes Bachelor's students). Small high-frequency prop firm. Not on QUANT_FIRMS, so this board alone never pushes; the page watch below does."
+    },
+    {
+      "name": "Program: InfiniteQuant internships (NYC)",
+      "ats": "pagewatch",
+      "url": "https://api.smartrecruiters.com/v1/companies/InfiniteQuant/postings",
+      "watch_keywords": [
+        "summer 2028",
+        "fall 2027",
+        "winter 2028",
+        "spring 2028",
+        "fall 2028",
+        "off-cycle"
+      ],
+      "verified": true,
+      "note": "2026-12-29 scout: the firm's own posting list as JSON; titles carry the term. None of the words is there today, so it fires when a target-cycle posting appears."
+    },
+    {
+      "name": "Program: Summer 2028 quant openings (via Trackr timeline)",
+      "ats": "pagewatch",
+      "url": "https://the-trackr.com/blog/us-finance-summer-2028-timeline/",
+      "watch_keywords": [
+        "we expect jane street to post",
+        "we expect gts to post",
+        "we expect d.e. shaw to post",
+        "we expect susquehanna international group to post",
+        "we expect aquatic capital management to post",
+        "we expect millennium management to post",
+        "we expect optiver to post",
+        "we expect two sigma to post",
+        "we expect tower research capital to post",
+        "we expect virtu financial to post",
+        "we expect flow traders to post",
+        "we expect arrowstreet capital to post",
+        "we expect drw to post",
+        "we expect five rings to post",
+        "we expect blackedge capital to post",
+        "we expect peak6 to post",
+        "we expect dv trading to post"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-29 scout: Trackr lists 173 Summer 2028 programs as either 'we expect X to post' or 'X opened applications on <date>'. Counts the 'expect' line for 17 quant firms, so it fires when one of them opens. Second route to GTS and SIG while iCIMS is down. Third party; open the page to see which firm moved."
+    },
+    {
+      "name": "Program: Balyasny US internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/balyasny/",
+      "watch_keywords": [
+        "new york · internship",
+        "san francisco · internship",
+        "chicago · internship",
+        "miami · internship",
+        "2028"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-29 scout: Balyasny's own job site is JavaScript we cannot poll. This third-party page lists its postings with direct links (14 internships, 7 of them in New York or San Francisco). Counts them, so it fires when a US internship opens or closes."
+    },
+    {
+      "name": "Program: Group One Trading internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/group-one-trading/",
+      "watch_keywords": [
+        "· internship",
+        "2028"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-29 scout: Group One posts on ApplicantPro, which we have no fetcher for. One internship listed today (Trading Analyst, Chicago). Fires when the count moves."
+    },
+    {
+      "name": "Program: GTS internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/gts/",
+      "watch_keywords": [
+        "no open student roles right now",
+        "2028"
+      ],
+      "verified": true,
+      "note": "2026-12-29 scout: Quant Roles says it reads this firm's careers page daily; it shows 'No open student roles right now' today. Fires when that line goes away. Second route while GTS's iCIMS board is down."
+    },
+    {
+      "name": "Program: Quantlab internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/quantlab/",
+      "watch_keywords": [
+        "no open student roles right now",
+        "2028"
+      ],
+      "verified": true,
+      "note": "2026-12-29 scout: Quant Roles says it reads this firm's careers page daily; it shows 'No open student roles right now' today. Fires when that line goes away. quantlab.com answers 403 to our scripts."
+    },
+    {
+      "name": "Program: Hudson Bay Capital internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/hudson-bay-capital/",
+      "watch_keywords": [
+        "no open student roles right now",
+        "2028"
+      ],
+      "verified": true,
+      "note": "2026-12-29 scout: Quant Roles says it reads this firm's careers page daily; it shows 'No open student roles right now' today. Fires when that line goes away. No public job board found for this firm."
+    },
+    {
+      "name": "Program: Brevan Howard New York internships (via Quant Roles)",
+      "ats": "pagewatch",
+      "url": "https://quantroles.com/firms/brevan-howard/",
+      "watch_keywords": [
+        "new york · internship",
+        "2028"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-29 scout: 6 New York internships today, all Summer 2027, among them Systematic Trading and Trading Technology Software Engineer. Fires when the count moves. Workday board brevanhoward.wd3 / BH_ExternalCareers if the firm joins QUANT_FIRMS."
+    },
+    {
+      "name": "Program: SQS Trading internships (NYC)",
+      "ats": "pagewatch",
+      "url": "https://www.sqs.cx/",
+      "watch_keywords": [
+        "winter 2026 internship",
+        "internship",
+        "sophomore",
+        "2027",
+        "2028"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-29 scout: small New York crypto market maker whose own page lists a Winter 2026 quant developer and researcher internship and mentions sophomores. It hires off-cycle, so it fires when the posting changes to a new term."
     }
   ],
   "alerts": {
