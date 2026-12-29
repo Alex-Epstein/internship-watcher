@@ -20495,10 +20495,12 @@
       "6054d612": "2026-12-23",
       "e9569384": "2026-12-28",
       "e7e33680": "2026-12-28",
-      "4f8b9708": "2026-12-28"
+      "4f8b9708": "2026-12-28",
+      "64620bcd": "2026-12-29",
+      "c1d02c79": "2026-12-29"
     },
     "n": 333,
-    "at": "2026-12-28"
+    "at": "2026-12-29"
   },
   "seen7::greenhouse:lyft": {
     "base": "04ad299b 061a7108 07929b09 0859f373 08a9a71a 0bf55d13 0cb197c6 10446805 123fbc52 13f7d702 148ff1ee 165ede24 17979cd6 1896ce0e 18b349b7 235fe976 25946bb9 25e73ae7 26c641a3 271e8667 29e9eac7 2a5fb694 2b508322 2bef9f74 2d2b0bfe 2e230d72 2e7a2bad 3050e39a 30e9502c 373a7587 37b94865 39fa1284 3b8b647a 3d263f03 3e326f4b 4104d5e3 4173e77e 41be5d8f 430cfade 438d3ac3 443c2712 449e390f 48a59b9f 4916f54e 4a680768 4b972306 4c14c325 4c68e5f8 4e37ee25 4e67b053 4ef30a49 5105e0ce 5323b007 535c08bc 53a30a0c 53fbdf5e 584dbe15 589faa4e 5a6b684d 6109acf9 620d07d5 6344267d 659960a5 6b8a7242 6de44da7 6fd4119e 7116b06e 71da4282 71fc857c 722ab634 732dddc8 752e4c93 7878bcf9 78a644a7 7a91bcb5 83382764 849f7f39 87d93d15 89bac1b3 89c8b584 8aa3a831 8adef507 8c610156 8eeae65f 8fa7c20b 917e93a4 92d18027 935aaca7 93dedf28 945bb7a0 95dc3165 968f8180 993bf369 9a195348 9a5c425a 9be363ca 9c716883 9dd5d8e5 9ececbf8 9f769e80 9fe799e2 a281882d a389fc20 a87170ae a98342ca af3a05ac b2bfa175 b667fca4 b86a36ab bede7869 c0f98559 c2234b99 c2624483 c4669609 c6cc6b16 c8324868 c868a6cc c9a87b27 cb65c03b cb8cf7ac cbdd858f cc21f4c6 d3f31d06 d44a4c3d d60a4a1e d7835f26 d7f88b76 d85fd19f d8e9133a daeb2d3b dca28e88 dde21c61 ddf8d54b dea0e25f deec18d0 e055d79b e0c18197 e174cae8 e39f2666 e8b45ea3 ed26aa12 ed337ea0 edba5ab6 f058edd1 f1e6e7fb f2934c07 f38be8ff f3ffb72d f57f9e19 f6f9c64a f78f2d60 f8fbce5d f9608086 fb7d5e48 fca5183a fd8ed5d9 fdb033e7 fe48f44e ff41112e ffad6208",
@@ -20731,7 +20733,8 @@
       "995c485f": "2026-12-29",
       "20e837d9": "2026-12-29",
       "d89db6dc": "2026-12-29",
-      "88bd74aa": "2026-12-29"
+      "88bd74aa": "2026-12-29",
+      "f8f84967": "2026-12-29"
     },
     "n": 3638,
     "at": "2026-12-29"
@@ -23090,12 +23093,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 85,
+    "n": 86,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 85,
+    "n": 86,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23571,6 +23574,122 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-29",
-    "n": 5
+    "n": 6
+  },
+  "alert::opp::inventure-prize-2027": {
+    "title": "Georgia Tech InVenture Prize 2027",
+    "url": "https://inventureprize.gatech.edu/",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::create-x-info-session-jan-2027": {
+    "title": "CREATE-X Info Session (Georgia Tech)",
+    "url": "https://calendar.gatech.edu/event/2027/01/11/create-x-info-session",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::wednesdai-atlanta-tech-village-jan-13-2027": {
+    "title": "WednesdAI at Atlanta Tech Village (AI show and tell)",
+    "url": "https://atlantatechvillage.com/events/wednesdai-20270113"
+  },
+  "alert::opp::ai-tinkerers-hackathon-warsaw-jan-2027": {
+    "title": "AI Tinkerers Hackathon Warsaw",
+    "url": "https://poland.aitinkerers.org/p/save-the-date-ai-tinkerers-hackathon-warsaw-january-30-2027",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::built-in-a-day-health-hackathon-milan-2027": {
+    "title": "Built in a Day: Future of Health Hackathon (Milan)",
+    "url": "https://luma.com/v306zvrj",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::industrial-ai-hackathon-munich-2027": {
+    "title": "Industrial AI Hackathon (Munich, AI Factory Austria)",
+    "url": "https://events.asc.ac.at/event/457/"
+  },
+  "alert::opp::wehack-marseille-2027": {
+    "title": "Wehack Hackathon (Marseille, first edition)",
+    "url": "https://luma.com/ipbm2b0b"
+  },
+  "alert::opp::cslabs-hackathon-namur-2027": {
+    "title": "CSLabs Hackathon 2027: AI for Good (Namur, Belgium)",
+    "url": "https://hackathon.cslabs.be/"
+  },
+  "alert::opp::twente-hackathon-ai-in-education-2027": {
+    "title": "University of Twente Hackathon on AI in Education 2027",
+    "url": "https://www.utwente.nl/onderwijs/pre-university/pro-u/activiteiten/hackathon/hackathon-ai-2027-eng/"
+  },
+  "alert::opp::uchicago-ai-enabled-investing-2027": {
+    "title": "UChicago AI-Enabled Investing Competition 2027 (finals in New York)",
+    "url": "https://careeradvancement.uchicago.edu/careers-in/artificial-intelligence/artificial-intelligence-sig-programs-col2/"
+  },
+  "alert::opp::nvidia-physical-ai-tme-intern-fall-2027": {
+    "title": "NVIDIA: Physical AI Technical Marketing Engineering Intern, Events and Program (Fall 2027)",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::blackstone-investment-data-science-summer-2028": {
+    "title": "Blackstone: Investment Data Science Summer Analyst (Summer 2028, NYC)",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+    "emailed": "2026-12-29"
+  },
+  "alert::opp::blackstone-future-innovators-2027": {
+    "title": "Blackstone Future Innovators Program 2027 (sophomores in tech, Miami)",
+    "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037",
+    "emailed": "2026-12-29"
+  },
+  "alertpw::https://api.smartrecruiters.com/v1/companies/infinitequant/postings": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: InfiniteQuant internships (NYC)"
+  },
+  "alertpw::https://the-trackr.com/blog/us-finance-summer-2028-timeline/": {
+    "h": "26eaed1d83ff24cc",
+    "sent": "",
+    "title": "Program: Summer 2028 quant openings (via Trackr timeline)"
+  },
+  "alertpw::https://quantroles.com/firms/balyasny/": {
+    "h": "9d3e0e48ac933177",
+    "sent": "",
+    "title": "Program: Balyasny US internships (via Quant Roles)"
+  },
+  "alertpw::https://quantroles.com/firms/group-one-trading/": {
+    "h": "ce2cf9c1d87e1d99",
+    "sent": "",
+    "title": "Program: Group One Trading internships (via Quant Roles)"
+  },
+  "alertpw::https://quantroles.com/firms/gts/": {
+    "h": "49430ec0305af8b4",
+    "sent": "",
+    "title": "Program: GTS internships (via Quant Roles)"
+  },
+  "alertpw::https://quantroles.com/firms/quantlab/": {
+    "h": "49430ec0305af8b4",
+    "sent": "",
+    "title": "Program: Quantlab internships (via Quant Roles)"
+  },
+  "alertpw::https://quantroles.com/firms/hudson-bay-capital/": {
+    "h": "49430ec0305af8b4",
+    "sent": "",
+    "title": "Program: Hudson Bay Capital internships (via Quant Roles)"
+  },
+  "alertpw::https://quantroles.com/firms/brevan-howard/": {
+    "h": "02430f67adc50db3",
+    "sent": "",
+    "title": "Program: Brevan Howard New York internships (via Quant Roles)"
+  },
+  "alertpw::https://www.sqs.cx/": {
+    "h": "2f8e63862e489847",
+    "sent": "",
+    "title": "Program: SQS Trading internships (NYC)"
+  },
+  "alert::due3::nvidia-physical-ai-tme-intern-fall-2027": {
+    "title": "NVIDIA: Physical AI Technical Marketing Engineering Intern, Events and Program (Fall 2027)",
+    "emailed": "2026-12-29"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2026-12-29",
+    "n": 1
+  },
+  "alert::blind::peak6": {
+    "since": "2026-12-29",
+    "n": 1
   }
 }
