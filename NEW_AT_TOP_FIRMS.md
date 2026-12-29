@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 02:57 UTC. 307 posting(s): 307 not pushed, 0 pushed.
+_Last changed: 2026-12-29 03:58 UTC. 308 posting(s): 308 not pushed, 0 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (307)
+## Not pushed: judge these (308)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-29 | Snowflake | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | CL-Chile-Remote |  | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Dimensional Inspector - Turbine Wheels](https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Materials Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8998172002?gh_jid=8998172002) | Redmond, WA | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Materials R&D Technician - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8994667002?gh_jid=8994667002) | Hawthorne, CA | Regular / Manufacturing - Other Manufacturing / Corporate | dropped: no-intern-word |

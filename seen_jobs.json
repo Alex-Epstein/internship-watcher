@@ -20768,10 +20768,11 @@
       "a810a2e1": "2026-12-23",
       "5f9f0dd2": "2026-12-24",
       "bfd9ed37": "2026-12-25",
-      "8935c323": "2026-12-28"
+      "8935c323": "2026-12-28",
+      "cf80d689": "2026-12-29"
     },
     "n": 411,
-    "at": "2026-12-28"
+    "at": "2026-12-29"
   },
   "seen7::greenhouse:veritiongroupllc": {
     "base": "2dffc798 4c40493e 57120b1c 5f8f6fcb 76cb5554 799e50ee 7be0244d 833c65ff a5920645 a5a85b74 ae504734 b99ed870 feca4c3b",
@@ -23039,17 +23040,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 64,
+    "n": 65,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 64,
+    "n": 65,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 64,
+    "n": 65,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23516,8 +23517,8 @@
     "terms": [],
     "held": "undated"
   },
-  "alert::blind::arrowstreet": {
+  "alert::blind::peak6": {
     "since": "2026-12-29",
-    "n": 3
+    "n": 1
   }
 }
