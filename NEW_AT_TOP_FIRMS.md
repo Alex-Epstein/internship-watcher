@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 15:03 UTC. 327 posting(s): 326 not pushed, 1 pushed.
+_Last changed: 2026-12-29 16:03 UTC. 329 posting(s): 328 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (326)
+## Not pushed: judge these (328)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -16,6 +16,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-29 | DRW | [Trading Systems Engineer, Cumberland Mining](https://job-boards.greenhouse.io/drweng/jobs/7614634) | London | Cumberland Engineering & DevOps / Regular / Immediate / Technology | dropped: no-intern-word |
 | 2026-12-29 | Point72 / Cubist | [EMEA Data Center Engineer](https://boards.greenhouse.io/point72/jobs/8987319002?gh_jid=8987319002) | UK | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-29 | Qube | [AWS Infrastructure Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8363088002) | New York | Technology-Cloud / Full-time / Professional / Technology / Experienced Candidate | dropped: no-intern-word |
+| 2026-12-29 | Amazon | [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/en/jobs/10638506/operations-human-resources-partner-intern-3-months-2027) | Hull, England, GBR |  | dropped: no-domain-match |
+| 2026-12-29 | Amazon | [Operations Human Resources Partner Intern (3 Months) - 2027](https://www.amazon.jobs/en/jobs/10638505/operations-human-resources-partner-intern-3-months-2027) | North Ferriby, England, GBR |  | dropped: no-domain-match |
 | 2026-12-29 | Amazon | [质量工程实习生（供应商质量管理，深圳，2027实习）](https://www.amazon.jobs/en/jobs/10638359/2027) | Shenzhen, CHN |  | dropped: no-intern-word |
 | 2026-12-29 | DoorDash | [Assistant Site Manager, Minneapolis, MN](https://job-boards.greenhouse.io/doordashusa/jobs/8518419) | Minneapolis, MN | 113 Order Fulfillment Management / 2026-12-29 / 2026-12-29 / In-Store / Corporat | dropped: no-intern-word |
 | 2026-12-29 | Mistral | [Procurement Category Manager, GPU as a Service](https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab) | Paris |  | dropped: no-intern-word |
@@ -177,8 +179,8 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-24 | Sierra | [Sales Recruiter](https://jobs.ashbyhq.com/Sierra/26d1f737-94a6-497e-a672-93f4f652fca7) | Tokyo |  | dropped: no-intern-word |
 | 2026-12-24 | Snowflake | [Software Engineer Intern - Warsaw Security](https://jobs.ashbyhq.com/snowflake/896c7fd4-7eb4-4d61-95f5-4b9d07502f52) | PL-Warsaw-Lixa C |  | dropped: non-US |
 | 2026-12-24 | SpaceX | [Principal DFT Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8999754002?gh_jid=8999754002) | Austin, TX | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
-| 2026-12-24 | SpaceX | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8999746002?gh_jid=8999746002) | Austin, TX | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-24 | SpaceX | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8999749002?gh_jid=8999749002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-24 | SpaceX | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8999746002?gh_jid=8999746002) | Austin, TX | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-24 | SpaceX | [Supplier Development Engineer, Materials and Special Processes (Satellites)](https://boards.greenhouse.io/spacex/jobs/8993405002?gh_jid=8993405002) | Redmond, WA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starlink | dropped: no-intern-word |
 | 2026-12-24 | SpaceX | [Supplier Development Engineer, PCB (Starlink)](https://boards.greenhouse.io/spacex/jobs/8994285002?gh_jid=8994285002) | Redmond, WA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starlink | dropped: no-intern-word |
 | 2026-12-24 | SpaceX | [Supplier Development Engineer, Photonics (Starlink)](https://boards.greenhouse.io/spacex/jobs/8996077002?gh_jid=8996077002) | Redmond, WA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Starlink | dropped: no-intern-word |
@@ -296,12 +298,12 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | SpaceX | [Billing Manager, SI Enterprise](https://boards.greenhouse.io/spacex/jobs/8998114002?gh_jid=8998114002) | Palo Alto, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Business Immigration Specialist](https://boards.greenhouse.io/spacex/jobs/8998152002?gh_jid=8998152002) | Austin, TX | Regular / Corporate - Human Resources / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Certified Welding Inspector, NDE (Launch)](https://boards.greenhouse.io/spacex/jobs/8999374002?gh_jid=8999374002) | Vandenberg, CA | Regular / Manufacturing - NonDestructive Evaluation / Falcon | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Credit and Collections Manager, SI Enterprise](https://boards.greenhouse.io/spacex/jobs/8998120002?gh_jid=8998120002) | Palo Alto, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Credit and Collections Manager, SI Enterprise](https://boards.greenhouse.io/spacex/jobs/8998129002?gh_jid=8998129002) | San Francisco, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Credit and Collections Manager, SI Enterprise](https://boards.greenhouse.io/spacex/jobs/8998120002?gh_jid=8998120002) | Palo Alto, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector - Manual](https://boards.greenhouse.io/spacex/jobs/8998150002?gh_jid=8998150002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Dimensional Inspector -CMM](https://boards.greenhouse.io/spacex/jobs/8998126002?gh_jid=8998126002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997915002?gh_jid=8997915002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997940002?gh_jid=8997940002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997915002?gh_jid=8997915002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Machine Learning Engineer, Ads](https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002) | Palo Alto, CA | Regular / Engineering - Software & Analytics / SpaceXSI | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Machine Learning Engineer, Recommendation Systems](https://boards.greenhouse.io/spacex/jobs/8975375002?gh_jid=8975375002) | Palo Alto, CA | Regular / Engineering - Software & Analytics / SpaceXSI | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [NDE Level II Inspector](https://boards.greenhouse.io/spacex/jobs/8999364002?gh_jid=8999364002) | Vandenberg, CA | Regular / Manufacturing - NonDestructive Evaluation / Falcon | dropped: no-intern-word |
@@ -319,11 +321,11 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997908002?gh_jid=8997908002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997902002?gh_jid=8997902002) | Irvine, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. RFIC Layout Designer (RFIC Engineering)](https://boards.greenhouse.io/spacex/jobs/8997907002?gh_jid=8997907002) | Palo Alto, CA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997801002?gh_jid=8997801002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997800002?gh_jid=8997800002) | Hawthorne, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997777002?gh_jid=8997777002) | Palo Alto, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Identity and Access (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997801002?gh_jid=8997801002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
-| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997873002?gh_jid=8997873002) | Hawthorne, CA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
+| 2026-12-23 | SpaceX | [Sr. Software Security Engineer, Infrastructure (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997853002?gh_jid=8997853002) | Redmond, WA | Regular / Engineering - Security / Starlink | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Sr. Telecommunications Engineer, Data Centers](https://boards.greenhouse.io/spacex/jobs/8998987002?gh_jid=8998987002) | Starbase, TX | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Strategic Account Executive, Retail, Hospitality and Entertainment](https://boards.greenhouse.io/spacex/jobs/8996097002?gh_jid=8996097002) | Remote, United States | Regular / Go To Market - Sales / SpaceXSI | dropped: no-intern-word |
 | 2026-12-23 | SpaceX | [Structures and Composites Engineer](https://boards.greenhouse.io/spacex/jobs/8996256002?gh_jid=8996256002) | Hawthorne, CA | Regular / Engineering - Aerospace & Mechanical / Starship | dropped: no-intern-word |

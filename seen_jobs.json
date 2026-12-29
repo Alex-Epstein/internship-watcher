@@ -21158,9 +21158,11 @@
       "d5799360": "2026-12-28",
       "b4db1531": "2026-12-28",
       "979c26d9": "2026-12-29",
-      "895da1ba": "2026-12-29"
+      "895da1ba": "2026-12-29",
+      "dec8bfb1": "2026-12-29",
+      "2a0b5381": "2026-12-29"
     },
-    "n": 524,
+    "n": 525,
     "at": "2026-12-29"
   },
   "seen7::workday:arrowstreetcapital.wd5.myworkdayjobs.com": {
@@ -23060,17 +23062,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 78,
+    "n": 79,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 78,
+    "n": 79,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 78,
+    "n": 79,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23539,7 +23541,7 @@
   },
   "alert::blind::microsoft": {
     "since": "2026-12-29",
-    "n": 4
+    "n": 5
   },
   "alert::prog::https://job-boards.greenhouse.io/jshiddenevents/jobs/8992813002": {
     "title": "Academy of Math and Programming (AMP) 2027",
@@ -23547,5 +23549,9 @@
     "seen": "2026-12-29",
     "last": "2026-12-29",
     "emailed": "2026-12-29"
+  },
+  "alert::blind::peak6": {
+    "since": "2026-12-29",
+    "n": 1
   }
 }
