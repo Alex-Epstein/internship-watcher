@@ -2,17 +2,19 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 13:03 UTC. 316 posting(s): 316 not pushed, 0 pushed.
+_Last changed: 2026-12-29 14:03 UTC. 318 posting(s): 318 not pushed, 0 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (316)
+## Not pushed: judge these (318)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-29 | IMC | [Office Manager (6 Month Fixed Term Contract)](https://job-boards.eu.greenhouse.io/imc/jobs/5089655101) | Sydney, Australia | Operations (Group) / Temporary / Business Operations / au | dropped: no-intern-word |
 | 2026-12-29 | DRW | [Trading Systems Engineer, Cumberland Mining](https://job-boards.greenhouse.io/drweng/jobs/7614634) | London | Cumberland Engineering & DevOps / Regular / Immediate / Technology | dropped: no-intern-word |
+| 2026-12-29 | Qube | [AWS Infrastructure Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8363088002) | New York | Technology-Cloud / Full-time / Professional / Technology / Experienced Candidate | dropped: no-intern-word |
 | 2026-12-29 | Amazon | [质量工程实习生（供应商质量管理，深圳，2027实习）](https://www.amazon.jobs/en/jobs/10638359/2027) | Shenzhen, CHN |  | dropped: no-intern-word |
+| 2026-12-29 | DoorDash | [Assistant Site Manager, Minneapolis, MN](https://job-boards.greenhouse.io/doordashusa/jobs/8518419) | Minneapolis, MN | 113 Order Fulfillment Management / 2026-12-29 / 2026-12-29 / In-Store / Corporat | dropped: no-intern-word |
 | 2026-12-29 | Mistral | [Procurement Category Manager, GPU as a Service](https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab) | Paris |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4) | San Francisco |  | dropped: no-intern-word |
