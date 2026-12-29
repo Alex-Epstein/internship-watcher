@@ -21141,10 +21141,12 @@
       "deb44200": "2026-12-28",
       "a0684ed0": "2026-12-28",
       "d5799360": "2026-12-28",
-      "b4db1531": "2026-12-28"
+      "b4db1531": "2026-12-28",
+      "979c26d9": "2026-12-29",
+      "895da1ba": "2026-12-29"
     },
     "n": 524,
-    "at": "2026-12-28"
+    "at": "2026-12-29"
   },
   "seen7::workday:arrowstreetcapital.wd5.myworkdayjobs.com": {
     "base": "6c7b1ff1 6d047b6c a1786708 cae5f8c9 cdb619ce ef93c073",
@@ -23043,17 +23045,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 71,
+    "n": 72,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 71,
+    "n": 72,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 71,
+    "n": 72,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23519,13 +23521,5 @@
     "last": "2026-12-28",
     "terms": [],
     "held": "undated"
-  },
-  "alert::blind::arrowstreet": {
-    "since": "2026-12-29",
-    "n": 3
-  },
-  "alert::blind::peak6": {
-    "since": "2026-12-29",
-    "n": 2
   }
 }
