@@ -3734,6 +3734,24 @@
       "eligibility": "Form takes any university, graduation years 2027 to 2030; teams of 2 to 4 or individuals",
       "notes": "Scout find 2026-12-29: organizer page and registration form. Finals Sep 17, 2027. Resume required, and the form makes you commit to being in New York that day. No registration deadline posted. Weak spot: no cash prize.",
       "quiet_add": true
+    },
+    {
+      "id": "nvidia-physical-ai-tme-intern-fall-2027",
+      "name": "NVIDIA: Physical AI Technical Marketing Engineering Intern, Events and Program (Fall 2027)",
+      "type": "internship",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152",
+      "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Physical-AI-Technical-Marketing-Engineering-Intern--Events-and-Program---Fall-2027_JR2028152",
+      "event_date": null,
+      "deadline": "2027-01-01",
+      "location": "Santa Clara, CA",
+      "format": "in-person",
+      "season": "fall",
+      "travel": "",
+      "prizes": "",
+      "perks": "",
+      "eligibility": "Pursuing a BS, MS or PhD in Computer Science, Engineering, Robotics or equivalent. Python, plus robotics or AI fundamentals (simulation, computer vision, deep learning or generative AI) from coursework or projects. No graduation date stated.",
+      "notes": "Chrome check 2026-12-29: JR2028152, posted 2026-12-28. The posting says applications are accepted 'at least until January 1, 2027'. Builds and tests robotics / physical AI demos (Cosmos, Isaac Sim, Isaac Lab) for events and developer workshops, with some event planning and logistics. $20-94/hour. The watcher's title filter dropped it on the word 'marketing'.",
+      "pipeline": true
     }
   ]
 }
