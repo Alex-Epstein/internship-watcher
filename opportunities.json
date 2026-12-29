@@ -3752,6 +3752,42 @@
       "eligibility": "Pursuing a BS, MS or PhD in Computer Science, Engineering, Robotics or equivalent. Python, plus robotics or AI fundamentals (simulation, computer vision, deep learning or generative AI) from coursework or projects. No graduation date stated.",
       "notes": "Chrome check 2026-12-29: JR2028152, posted 2026-12-28. The posting says applications are accepted 'at least until January 1, 2027'. Builds and tests robotics / physical AI demos (Cosmos, Isaac Sim, Isaac Lab) for events and developer workshops, with some event planning and logistics. $20-94/hour. The watcher's title filter dropped it on the word 'marketing'.",
       "pipeline": true
+    },
+    {
+      "id": "blackstone-investment-data-science-summer-2028",
+      "name": "Blackstone: Investment Data Science Summer Analyst (Summer 2028, NYC)",
+      "type": "internship",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+      "event_date": null,
+      "deadline": "2027-01-15",
+      "location": "New York, NY",
+      "format": "in-person",
+      "season": "summer",
+      "travel": "",
+      "prizes": "",
+      "perks": "10-week in-person program; $110,000 annualized base; own one ML / data project end to end",
+      "eligibility": "Undergraduates graduating Fall 2028 to Spring 2029. Python required, SQL preferred; statistics, probability, ML and LLM tools. No finance experience required.",
+      "notes": "LinkedIn scan 2026-12-29: req 46788, posted 2026-12-28 on Blackstone's campus Workday board (not polled by the watcher). Due Jan 15, 2027 at 12:00 pm ET (noon), reviewed on a rolling basis. Resume must be a PDF showing graduation month/year and GPA; the posting says an AI tool helps screen resumes. The work is data science (BXDS team) in support of deal teams.",
+      "pipeline": true,
+      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788"
+    },
+    {
+      "id": "blackstone-future-innovators-2027",
+      "name": "Blackstone Future Innovators Program 2027 (sophomores in tech, Miami)",
+      "type": "firm-program",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037",
+      "event_date": "2027-03-18",
+      "deadline": "2027-02-12",
+      "location": "Miami, FL",
+      "format": "in-person",
+      "season": "spring",
+      "travel": "Not stated",
+      "prizes": "",
+      "perks": "One day (10am-5pm) with Blackstone Technology & Innovations: tech seminars, networking, skill-building, intro to the technology Summer Analyst program",
+      "eligibility": "Undergraduate sophomores graduating Fall 2028 to Spring 2029, interested in technology careers",
+      "notes": "LinkedIn scan 2026-12-29: posted 2026-12-28. Two sessions, one day each: Thu Mar 18 (req 47037) or Fri Mar 19 (req 47038, https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-2--March-19-_47038). Due Feb 12, 2027, 11:59 pm EST. Travel support is not mentioned, so ask before accepting. The posting says attending does not guarantee an interview.",
+      "pipeline": true,
+      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037"
     }
   ]
 }
