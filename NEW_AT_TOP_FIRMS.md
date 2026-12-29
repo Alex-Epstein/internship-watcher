@@ -2,15 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 06:58 UTC. 309 posting(s): 309 not pushed, 0 pushed.
+_Last changed: 2026-12-29 07:57 UTC. 311 posting(s): 311 not pushed, 0 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (309)
+## Not pushed: judge these (311)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-29 | IMC | [Office Manager (6 Month Fixed Term Contract)](https://job-boards.eu.greenhouse.io/imc/jobs/5089655101) | Sydney, Australia | Operations (Group) / Temporary / Business Operations / au | dropped: no-intern-word |
+| 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
+| 2026-12-29 | Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | CL-Chile-Remote |  | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Dimensional Inspector - Turbine Wheels](https://boards.greenhouse.io/spacex/jobs/9001259002?gh_jid=9001259002) | Hawthorne, CA | Regular / Supply Chain & Logistics - Supply Chain Engineering / Falcon | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Materials Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8998172002?gh_jid=8998172002) | Redmond, WA | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
