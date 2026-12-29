@@ -19910,10 +19910,11 @@
       "e6495cd2": "2026-12-23",
       "edabc74f": "2026-12-23",
       "e4a1db6f": "2026-12-24",
-      "d2a910c6": "2026-12-28"
+      "d2a910c6": "2026-12-28",
+      "0e9cf00a": "2026-12-29"
     },
     "n": 143,
-    "at": "2026-12-28"
+    "at": "2026-12-29"
   },
   "seen7::greenhouse:optiverus": {
     "base": "025ebb50 0320eee0 08870046 0b16b0f1 0d06caa1 116ac82d 1379bbb6 16cebd45 1730efbd 17ecbb74 1a473ba5 1ab682ce 1af302fd 1c11f9d6 1d1d120c 1f5bc24c 1f5bee83 1f688ba1 2145da28 22040547 243389ed 24f6674a 252fbada 2c19efaf 317aadd1 33c7cedc 3422a20b 343549ce 3440e322 34ca0fa7 35409068 35659c19 389977e7 3e6b78b5 3eb85728 3fbd24d5 4088f9df 431c55a6 47116176 499ac249 4a16109a 4c578e4d 4e4334ba 4ee814cb 508d71cf 52103850 569123a0 59249cab 5a3e281f 5a5a0016 5ab0da2a 5c8e83b8 5e5c1ebb 60cddbdd 61279615 629abe91 62e7a870 64952e24 66b63989 6b161726 6da95619 6f6abb76 719c2e87 7289b45d 72947a84 759d055a 77a2ab5e 7964300a 7a037f30 7a4b8b62 7aa626cb 7b240052 7bdc657c 808c7d84 8109a805 8309f7d1 83924885 858c000a 86aac21b 87a9ba44 87be5706 88279662 8b1bf282 8b6f6fbc 8b70ec91 8bfd6864 8c8b1646 95ef579f 98f057d5 9c1433dd 9c7dd044 9cad323e a247bd26 a24d212c a64817e4 a76c2b93 a8eabcff ac16ff99 b07086f5 b15f5197 b4178b3f b547d83f b5ccdd28 b71ba455 bc7121bf bdb2610d be071bb9 be6bfdd9 be9fe05e c42c112c c5b6aad3 c865cc45 c8d5e179 ca795ed7 cbd2af31 cd3cab6b cd64b2f0 cd743b58 ce3edde6 d06e43a9 d0dbbacf d179f0c3 d3e272b0 d601ed25 d67c6682 d7730c32 d939bb3e da4c8ffd dbb5a8de e3fd4a45 e6d46520 e8b01b4f e8dbef0f ebba5aec edd0b999 ef98ad99 f12d580d f2a459cc f2e36a1e f586af10 f7c334ee f82483b2 f903d16e fa2ff518 fb582034 fc362f5c fda56c0f fedd04a5",
@@ -23040,17 +23041,17 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 67,
+    "n": 68,
     "told": "2026-12-27"
   },
   "alert::blind::nvidia": {
     "since": "2026-12-26",
-    "n": 67,
+    "n": 68,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 67,
+    "n": 68,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23516,5 +23517,13 @@
     "last": "2026-12-28",
     "terms": [],
     "held": "undated"
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-29",
+    "n": 1
+  },
+  "alert::blind::peak6": {
+    "since": "2026-12-29",
+    "n": 1
   }
 }
