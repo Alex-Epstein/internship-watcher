@@ -2,17 +2,18 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-29 10:00 UTC. 312 posting(s): 312 not pushed, 0 pushed.
+_Last changed: 2026-12-29 11:00 UTC. 314 posting(s): 314 not pushed, 0 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (312)
+## Not pushed: judge these (314)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-29 | IMC | [Office Manager (6 Month Fixed Term Contract)](https://job-boards.eu.greenhouse.io/imc/jobs/5089655101) | Sydney, Australia | Operations (Group) / Temporary / Business Operations / au | dropped: no-intern-word |
-| 2026-12-29 | Amazon | [商业分析实习生（全球采购团队，深圳，2027实习）](https://www.amazon.jobs/en/jobs/10638389/2027) | Shenzhen, CHN |  | dropped: no-intern-word |
+| 2026-12-29 | DRW | [Trading Systems Engineer, Cumberland Mining](https://job-boards.greenhouse.io/drweng/jobs/7614634) | London | Cumberland Engineering & DevOps / Regular / Immediate / Technology | dropped: no-intern-word |
 | 2026-12-29 | Amazon | [质量工程实习生（供应商质量管理，深圳，2027实习）](https://www.amazon.jobs/en/jobs/10638359/2027) | Shenzhen, CHN |  | dropped: no-intern-word |
+| 2026-12-29 | Mistral | [Procurement Category Manager, GPU as a Service](https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab) | Paris |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | CL-Chile-Remote |  | dropped: no-intern-word |
@@ -30,6 +31,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-28 | Amazon | [Senior University Recruiter, MBA Programs, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10636536/senior-university-recruiter-mba-programs-amazon-university-talent-acquisition) | Seattle, Washington, USA |  | dropped: no-intern-word |
 | 2026-12-28 | Amazon | [Technical Infrastructure Program Manager Intern](https://www.amazon.jobs/en/jobs/10563243/technical-infrastructure-program-manager-intern) | Mumbai, Maharashtra, IND |  | dropped: non-US |
 | 2026-12-28 | Anthropic | [Strategic Sourcing Business Partner, Life Sciences](https://job-boards.greenhouse.io/anthropic/jobs/5520359008) | San Francisco, CA; Seattle, WA | Finance / On-Site | dropped: no-intern-word |
+| 2026-12-28 | Microsoft | [Research Intern - AI Frameworks](https://apply.careers.microsoft.com/careers/job/1970393557167996) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-28 | Stripe | [Deal Pricing Strategist](https://stripe.com/jobs/search?gh_jid=8495249) | Singapore | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-28 | Stripe | [Deal Strategist](https://stripe.com/jobs/search?gh_jid=8473601) | Singapore | 1510 Global Business Services | dropped: no-intern-word |
 | 2026-12-28 | Databricks | [Enterprise Hunter Account Executive - Malaysia](https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002) | Singapore | Enterprise Sales / Databricks Asiapac Unified Analytics PTE.LTD. / Sales | dropped: no-intern-word |
@@ -226,7 +228,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-23 | Databricks | [Solutions Architect Greenfield Enterprise France](https://databricks.com/company/careers/open-positions/job?gh_jid=8966773002) | Paris, France | Field Engineering - Other / Databricks SARL / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Sr. Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8438773002) | Mumbai, India | Field Engineering - Other / Databricks India Private Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-23 | Databricks | [Sr. Specialist Solutions Architect - AI Natives](https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002) | Remote - California; San Francisco, California; West Coast - | Field Engineering - FE Direct Enterprise / Databricks, Inc. / Field Engineering | dropped: no-intern-word |
-| 2026-12-23 | DoorDash | [Assistant Site Manager, Wyoming, MI](https://job-boards.greenhouse.io/doordashusa/jobs/8511923) | Wyoming, MI | 113 Order Fulfillment Management / 2026-12-23 / 2026-12-23 / In-Store / Corporat | dropped: no-intern-word |
+| 2026-12-23 | DoorDash | [Assistant Site Manager, Wyoming, MI](https://job-boards.greenhouse.io/doordashusa/jobs/8511923) | Tampa, FL | 113 Order Fulfillment Management / 2026-12-23 / 2026-12-23 / In-Store / Corporat | dropped: no-intern-word |
 | 2026-12-23 | DoorDash | [Associate Manager - Dashmart, People Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8511303) | Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ | 113 Order Fulfillment Management / 2026-12-23 / 2026-12-23 / Marketplace / Corpo | dropped: no-intern-word |
 | 2026-12-23 | DoorDash | [Premium Resolution Partner (PRP)](https://job-boards.greenhouse.io/doordashusa/jobs/8512050) | Phoenix, AZ; Tempe, AZ | 117 Merchant Support / 2026-12-24 / 2026-12-24 / Marketplace / Corporate / DoorD | dropped: no-intern-word |
 | 2026-12-23 | DoorDash | [Senior Associate, DashMart - Learning & Development Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8511311) | Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ | 113 Order Fulfillment Management / 2026-12-23 / 2026-12-23 / In-Store / Corporat | dropped: no-intern-word |

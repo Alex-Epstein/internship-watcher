@@ -4,7 +4,7 @@ Top quant firms and big tech only, Fall 2027 through Fall 2028 cycles, US. Auto-
 
 Order: anything outside the US last; **new** first (first seen under 3 days ago); then tier-1 quant, other quant, top big tech / AI labs, the rest; Fall 2027 after the other terms of the same tier; NYC first, then Chicago / SF Bay / Seattle / Boston / London; ML / AI, trading systems, quant and SWE roles first; Summer 2028, then Winter / Spring 2028, then Fall 2028. Fall 2027 roles below tier-1 quant are listed here but don't push. "Open since" is the day the watcher first saw the role; "by" means it was already open when the watcher started tracking it.
 
-_Last changed: 2026-12-29 10:00 UTC. 175 role(s): 12 with a target term, 0 off-cycle with no year, 163 with no year posted. 49 program(s)._
+_Last changed: 2026-12-29 11:00 UTC. 176 role(s): 12 with a target term, 0 off-cycle with no year, 164 with no year posted. 49 program(s)._
 
 ## Roles with a target term (12)
 
@@ -78,7 +78,7 @@ _Not internships: insight days, discovery programs, invitationals. These fill in
 | Point72 / Cubist | [Point72 Academy Coffee Chats — Class of 2029 (EMEA)](https://boards.greenhouse.io/point72/jobs/8974521002?gh_jid=8974521002) | United Kingdom | 2026-12-09 (open 20d) |
 | Lyft | [Gestionnaire de Programme Matériel, Lyft Solutions Urbaines](https://app.careerpuck.com/job-board/lyft/job/8948822002?gh_jid=8948822002) | Longueuil, Canada | - |
 
-## No year posted (163)
+## No year posted (164)
 
 _Usually the Summer 2027 cycle until about June 2027; listed so nothing is missed. These don't buzz your phone yet._
 
@@ -214,6 +214,7 @@ _Usually the Summer 2027 cycle until about June 2027; listed so nothing is misse
 | Microsoft | [Research Intern - Machine Learning and Optimization](https://apply.careers.microsoft.com/careers/job/1970393557049981) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
 | Microsoft | [Research Intern - Machine Learning and Statistics](https://apply.careers.microsoft.com/careers/job/1970393557040502) | - | Cambridge, MA, Redmond, WA | by 2026-12-07 (open 22d+) |
 | Microsoft | [Research Intern - Machine Learning for Biology and Healthcare](https://apply.careers.microsoft.com/careers/job/1970393557040333) | - | Cambridge, MA · Redmond, WA | by 2026-12-07 (open 22d+) |
+| Microsoft | [Research Intern - Memory Pathfinding](https://apply.careers.microsoft.com/careers/job/1970393557079448) | - | United States, California, Mountain View | by 2026-12-08 (open 21d+) |
 | Microsoft | [Research Intern - Microsoft Research Software-Hardware Co-design](https://apply.careers.microsoft.com/careers/job/1970393557073455) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
 | Microsoft | [Research Intern - Mind Gliders](https://apply.careers.microsoft.com/careers/job/1970393557109739) | - | United States, Washington, Redmond; United States, Massachusetts, Cambridge | by 2026-12-08 (open 21d+) |
 | Microsoft | [Research Intern - MSR Systems Research Group](https://apply.careers.microsoft.com/careers/job/1970393557050039) | - | Redmond, WA | by 2026-12-07 (open 22d+) |
