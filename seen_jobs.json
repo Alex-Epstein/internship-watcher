@@ -22967,12 +22967,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 100,
+    "n": 101,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 100,
+    "n": 101,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23560,11 +23560,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 8
-  },
-  "alert::blind::peak6": {
-    "since": "2026-12-30",
-    "n": 6
+    "n": 9
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23573,6 +23569,6 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 3
+    "n": 4
   }
 }
