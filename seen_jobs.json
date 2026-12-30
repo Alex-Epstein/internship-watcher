@@ -19792,9 +19792,10 @@
     "title": "Program: ARENA (London, AI safety engineering)"
   },
   "alertpw::https://humancompatible.ai/jobs/": {
-    "h": "2b7cdd213ce18815",
-    "sent": "",
-    "title": "Program: CHAI Internship (UC Berkeley)"
+    "h": "64ade76840b6165a",
+    "sent": "2026-12-30",
+    "title": "Program: CHAI Internship (UC Berkeley)",
+    "emailed": "2026-12-30"
   },
   "alertpw::https://caish.org/mars": {
     "h": "dadb0abf841ffd87",
@@ -21067,7 +21068,8 @@
       "2a0b5381": "2026-12-29",
       "cea5f327": "2026-12-29",
       "74872aff": "2026-12-30",
-      "ffcb3b20": "2026-12-30"
+      "ffcb3b20": "2026-12-30",
+      "c6b060ae": "2026-12-30"
     },
     "n": 525,
     "at": "2026-12-30"
@@ -22980,12 +22982,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 108,
+    "n": 109,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 108,
+    "n": 109,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23573,16 +23575,12 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 16
+    "n": 17
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
     "url": "https://students-in-ai-build-challenge.devpost.com/",
     "emailed": "2026-12-30"
-  },
-  "alert::blind::peak6": {
-    "since": "2026-12-30",
-    "n": 7
   },
   "alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
     "h": "0ad593dde9e9cd51",
@@ -23594,8 +23592,14 @@
     "sent": "",
     "title": "Program: Summer 2028 openings, second set (via Trackr timeline)"
   },
-  "alert::blind::microsoft": {
-    "since": "2026-12-30",
-    "n": 1
+  "alert::opp::amazon-bie-intern-fall-2027": {
+    "title": "Amazon: Business Intelligence Engineer Internship 2027 (Fall 2027 start offered)",
+    "url": "https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us",
+    "emailed": "2026-12-30"
+  },
+  "alert::opp::nsf-quantum-x-challenge-2027": {
+    "title": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
+    "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x",
+    "emailed": "2026-12-30"
   }
 }
