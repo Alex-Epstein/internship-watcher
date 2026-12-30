@@ -20052,7 +20052,9 @@
   },
   "seen7::lever:belvederetrading": {
     "base": "0f686ff4 3f7edc17 746054f4 76527eb4 820b66ab 83dbbbcd b5d7deb9 b98a6654 bbb98ceb c05f6380 d04080c1 f49bfe20",
-    "new": {},
+    "new": {
+      "7dd21a2e": "2026-12-30"
+    },
     "n": 10,
     "at": "2026-12-30"
   },
@@ -20399,10 +20401,11 @@
       "0f25267e": "2026-12-22",
       "5bc076d4": "2026-12-28",
       "30f3b558": "2026-12-28",
-      "ac3023ea": "2026-12-29"
+      "ac3023ea": "2026-12-29",
+      "1d92840a": "2026-12-30"
     },
     "n": 260,
-    "at": "2026-12-29"
+    "at": "2026-12-30"
   },
   "seen7::greenhouse:figma": {
     "base": "00764938 014d24f0 0187ee78 01f2fef7 04f33d4b 04fad4cd 066b5c2b 0a10ae33 0b333f3a 0c51764b 0fbae0af 10f59837 1149b7e6 1202a652 1491e7a9 185e7703 1955a5af 1b1bb203 1c51335f 1e537a8e 1ebd328d 2068d5fa 2179702b 28e77ef0 2a7e5b58 2b1bfc4e 2b8a051f 2c4bdd99 2c7a5081 2c7c64a1 2f52395d 2f70e867 31a98eea 350dccb8 379275da 398aa6de 39936431 3a328004 3a6caf00 3b352246 3db9ae71 3f0bca67 408a8c8d 41250bb1 445e0ded 4569ca71 471025ba 47ef5785 48b1a5e5 48f0b60b 4b9eb170 4c89f692 4d52dc31 5203a5e7 5577c5a6 5771a39e 5baa7406 5bb5b462 5cc25818 5d1ba5a0 5dc634eb 5e7a19ce 5fa03160 60f0d728 61aca090 61b21b8d 61d0cf93 65fcc94e 6876c445 6b04fab0 6c5b859a 6e5e16e6 6ec15ef0 6ec74ba1 6ffe2be5 708afd2c 72160e51 74697bd3 74f07bae 7645775e 772e93ba 77792cac 7848568a 7c071c91 7d6f1b73 7d78fc5c 7f84d5a9 7fc77d1f 81bd2384 856f8e0b 85edd0f0 86675c0a 88a167e6 8a4863bd 8f07ca5b 8f9bc5e1 907007c5 92c0673f 934e32d3 94aeb5c6 96d73f64 978bd3fe 9c68fa54 9ddd7fd2 9f5231de 9ff90a79 a295e2da a424ba1a a58f2a7f a5a279dd a5bc7c2f a5bcc508 a6657dc2 a670e096 a68845cd a7beaf4b aa0d9d3d aeca2216 b03d60ba b43548d8 b980339d bb57b9ab c07a97f5 c0d092cc c0dc0083 c51cb860 c5a26ce5 c5fca4f0 c6edc6b9 c83161a8 c9d2a332 caf38afa cb944523 cc157d05 ccc62a6a cd0b58fc cfb5b417 d1cc0dc7 d363c276 d3e0053b d4402639 d53592e0 d5427f35 d54cb1f6 d7a35c00 db054bf6 dbeec38e dd408347 dfaa8afb e00995fb e10731c2 e1824d0b ea475570 ea788888 ed9d8453 f1c5f0e2 f238eda2 f2ec1b84 f857eba8 faebf2ec fbbac8f8 fbd514d2 fd8487c1 fdb9d569 ff343647",
@@ -20661,7 +20664,8 @@
       "d89d60ec": "2026-12-30",
       "7e772e26": "2026-12-30",
       "e0e6a7ca": "2026-12-30",
-      "1523d11d": "2026-12-30"
+      "1523d11d": "2026-12-30",
+      "a529fddb": "2026-12-30"
     },
     "n": 3638,
     "at": "2026-12-30"
@@ -20767,7 +20771,8 @@
       "79287f5b": "2026-12-23",
       "9b676abd": "2026-12-28",
       "a13ff65f": "2026-12-29",
-      "1e700c34": "2026-12-30"
+      "1e700c34": "2026-12-30",
+      "798665e0": "2026-12-30"
     },
     "n": 297,
     "at": "2026-12-30"
@@ -21060,7 +21065,8 @@
       "dec8bfb1": "2026-12-29",
       "2a0b5381": "2026-12-29",
       "cea5f327": "2026-12-29",
-      "74872aff": "2026-12-30"
+      "74872aff": "2026-12-30",
+      "ffcb3b20": "2026-12-30"
     },
     "n": 525,
     "at": "2026-12-30"
@@ -22973,12 +22979,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 106,
+    "n": 107,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 106,
+    "n": 107,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23566,7 +23572,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 14
+    "n": 15
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23575,6 +23581,20 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-30",
-    "n": 5
+    "n": 6
+  },
+  "alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
+    "h": "0ad593dde9e9cd51",
+    "sent": "",
+    "title": "Program: Bank and fund quant roles for 2029 grads (via sifterfinance)"
+  },
+  "alertpw::https://the-trackr.com/blog/us-finance-summer-2028-timeline/?watch=set2": {
+    "h": "40565c50686c5dc0",
+    "sent": "",
+    "title": "Program: Summer 2028 openings, second set (via Trackr timeline)"
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-30",
+    "n": 1
   }
 }
