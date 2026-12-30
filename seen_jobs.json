@@ -20476,7 +20476,8 @@
       "7a29b398": "2026-12-30",
       "60b2f38f": "2026-12-30",
       "ce113f16": "2026-12-30",
-      "39d8c003": "2026-12-30"
+      "39d8c003": "2026-12-30",
+      "cc70a63a": "2026-12-30"
     },
     "n": 159,
     "at": "2026-12-30"
@@ -22979,12 +22980,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 107,
+    "n": 108,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 107,
+    "n": 108,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23572,7 +23573,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 15
+    "n": 16
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23581,7 +23582,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-30",
-    "n": 6
+    "n": 7
   },
   "alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
     "h": "0ad593dde9e9cd51",
@@ -23592,9 +23593,5 @@
     "h": "40565c50686c5dc0",
     "sent": "",
     "title": "Program: Summer 2028 openings, second set (via Trackr timeline)"
-  },
-  "alert::blind::microsoft": {
-    "since": "2026-12-30",
-    "n": 1
   }
 }

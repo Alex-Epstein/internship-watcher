@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 15:17 UTC. 260 posting(s): 259 not pushed, 1 pushed.
+_Last changed: 2026-12-30 16:16 UTC. 261 posting(s): 260 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (259)
+## Not pushed: judge these (260)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | Lyft | [Analytics Lead](https://app.careerpuck.com/job-board/lyft/job/9003102002?gh_jid=9003102002) | San Francisco, CA | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Analytics Manager](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002) | New York, NY | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Data Scientist](https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002) | Seattle, WA | All Talent Team Access / Data Science | dropped: no-intern-word |
+| 2026-12-30 | Lyft | [Healthcare & Business Support Associate, Support Operations](https://app.careerpuck.com/job-board/lyft/job/9001805002?gh_jid=9001805002) | Nashville, TN | Core Support Ops / Customer Experience | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) | New York, NY | All Talent Team Access / Software Engineering | dropped: no-intern-word |
