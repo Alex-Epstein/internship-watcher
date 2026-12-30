@@ -16380,6 +16380,7 @@
       "pagewatch:https://www3.teainc.org/careers/",
       "pinpoint:wolve",
       "sig:https://careers.sig.com/api/jobs",
+      "smartrecruiters:infinitequant",
       "smartrecruiters:linkedin3",
       "usajobs:usajobs (nasa / doe labs / nsa / federal research)",
       "workable:bestex-research",
@@ -16400,7 +16401,7 @@
       "workday:peak6group.wd1.myworkdayjobs.com",
       "workday:wd1.myworkdaysite.com"
     ],
-    "at": "2026-12-27"
+    "at": "2026-12-30"
   },
   "probe::gh_boards": {
     "at": "2026-12-07",
@@ -17252,7 +17253,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-29"
+    "at": "2026-12-30"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18600,7 +18601,7 @@
     "terms": []
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-29"
+    "at": "2026-12-30"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -20410,7 +20411,8 @@
       "9f5bc2fc": "2026-12-23",
       "4ae8fd9f": "2026-12-23",
       "f1c65e1f": "2026-12-23",
-      "ad08a548": "2026-12-23"
+      "ad08a548": "2026-12-23",
+      "09b46371": "2026-12-30"
     },
     "n": 200,
     "at": "2026-12-30"
@@ -20456,7 +20458,13 @@
       "33093451": "2026-12-23",
       "ca89bc55": "2026-12-23",
       "2c8ea355": "2026-12-23",
-      "cc46fb27": "2026-12-28"
+      "cc46fb27": "2026-12-28",
+      "d481a8f6": "2026-12-30",
+      "b390b717": "2026-12-30",
+      "7a29b398": "2026-12-30",
+      "60b2f38f": "2026-12-30",
+      "ce113f16": "2026-12-30",
+      "39d8c003": "2026-12-30"
     },
     "n": 159,
     "at": "2026-12-30"
@@ -20638,7 +20646,12 @@
       "3a12b2a8": "2026-12-30",
       "7d52d563": "2026-12-30",
       "04088562": "2026-12-30",
-      "26c060f6": "2026-12-30"
+      "26c060f6": "2026-12-30",
+      "c74fc6de": "2026-12-30",
+      "03db28e7": "2026-12-30",
+      "d89d60ec": "2026-12-30",
+      "7e772e26": "2026-12-30",
+      "e0e6a7ca": "2026-12-30"
     },
     "n": 3638,
     "at": "2026-12-30"
