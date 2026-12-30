@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 12:14 UTC. 251 posting(s): 250 not pushed, 1 pushed.
+_Last changed: 2026-12-30 13:15 UTC. 253 posting(s): 252 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (250)
+## Not pushed: judge these (252)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | Qube | [Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002) | Hong Kong | Trading-SRE / Full-time / Professional / Technology / Experienced Candidates / H | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Software Engineer – Site Reliability Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8642412002) | New York, Chicago | Technology-Latency / Full-time / Professional / Technology / Experienced Candida | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Talent Acquisition Recruiter - Legal & Compliance](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/7866566002) | London | Central Function-Ops / Full-time / Professional / Central Functions / Experience | dropped: no-intern-word |
+| 2026-12-30 | Amazon | [Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware](https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware) | Taipei City, TWN |  | dropped: non-US |
 | 2026-12-30 | NVIDIA | [ASIC Design Engineer - Hardware (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [ASIC Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [Developer Relations Manager Intern, CSP Team – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048) | US, CA, Santa Clara |  | dropped: not-target-cycle:title-term |
@@ -24,6 +25,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | Airbnb | [Senior Growth Marketing Lead (SEO, AEO, GEO)](https://careers.airbnb.com/positions/8280719?gh_jid=8280719) | United States | Growth Marketing / Remote | dropped: no-intern-word |
 | 2026-12-30 | Databricks | [Solutions Architect](https://databricks.com/company/careers/open-positions/job?gh_jid=8637779002) | Mumbai, India | Field Engineering - Other / Databricks India Private Limited / Field Engineering | dropped: no-intern-word |
 | 2026-12-30 | Databricks | [Sr. Strategic Core Account Executive - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002) | Dallas, Texas; New Jersey; New York | Enterprise Sales / Databricks, Inc. / Sales | dropped: no-intern-word |
+| 2026-12-30 | DoorDash | [Senior Manager, Analytics, DashOS](https://job-boards.greenhouse.io/doordashusa/jobs/8522115) | New York City, NY; San Francisco, CA; Seattle, WA; Sunnyvale | 331 Analytics / 2026-04-24 / 2026-04-24 / Marketplace / Corporate / DoorDash, In | dropped: no-intern-word |
 | 2026-12-30 | LinkedIn | [AI Architect - SaaS GTM Tech & Analytics / IC4](https://jobs.smartrecruiters.com/LinkedIn3/744000169353469) | Sunnyvale, CA, us |  | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Analytics Lead](https://app.careerpuck.com/job-board/lyft/job/9003102002?gh_jid=9003102002) | San Francisco, CA | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Analytics Manager](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002) | New York, NY | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
