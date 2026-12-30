@@ -7731,6 +7731,43 @@
       "watch_counts": true,
       "verified": true,
       "note": "2026-12-29 scout: small New York crypto market maker whose own page lists a Winter 2026 quant developer and researcher internship and mentions sophomores. It hires off-cycle, so it fires when the posting changes to a new term."
+    },
+    {
+      "name": "Program: Bank and fund quant roles for 2029 grads (via sifterfinance)",
+      "ats": "pagewatch",
+      "url": "https://raw.githubusercontent.com/sifterfinance/finance-internships/main/README.md?watch=quant-2029",
+      "watch_keywords": [
+        "| quant | 2029 |",
+        "| quant | 2028, 2029 |",
+        "| quant | 2029, 2030 |",
+        "| quant | 2028, 2029, 2030 |"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-30: daily finance tracker that labels each row by category and class year. Counts its Quant rows for 2029 grads, so a new bank or fund quant role fires (the role gates only pass top quant and big tech firms). Now lists Barclays, Jefferies and Goldman 2028 roles; 18 matches across its sections. A removed row fires too. The ?watch= part only keeps this URL apart from the tracker entry."
+    },
+    {
+      "name": "Program: Summer 2028 openings, second set (via Trackr timeline)",
+      "ats": "pagewatch",
+      "url": "https://the-trackr.com/blog/us-finance-summer-2028-timeline/?watch=set2",
+      "watch_keywords": [
+        "we expect d.e. shaw to post",
+        "we expect millennium management to post",
+        "we expect two sigma to post",
+        "we expect drw to post",
+        "we expect virtu financial to post",
+        "we expect morgan stanley to post",
+        "we expect bracebridge capital to post",
+        "we expect aqr capital management to post",
+        "we expect voloridge investment management to post",
+        "we expect walleye capital to post",
+        "we expect gsa capital to post",
+        "we expect anthelion capital to post",
+        "we expect trillium trading to post"
+      ],
+      "watch_counts": true,
+      "verified": true,
+      "note": "2026-12-30: same page as the first Trackr watch, in count mode. The first one checks presence, so D. E. Shaw (4 lines) and Millennium (2) would only fire when the last line goes; this fires on the first. Also adds AQR, Voloridge, Walleye, GSA, Anthelion, Trillium, Bracebridge and Morgan Stanley."
     }
   ],
   "alerts": {
