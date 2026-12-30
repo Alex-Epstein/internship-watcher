@@ -2,17 +2,18 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 11:14 UTC. 250 posting(s): 249 not pushed, 1 pushed.
+_Last changed: 2026-12-30 12:14 UTC. 251 posting(s): 250 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (249)
+## Not pushed: judge these (250)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-30 | IMC | [Risk Lead (Hong Kong)](https://job-boards.eu.greenhouse.io/imc/jobs/5087585101) | Hong Kong, Hong Kong | Risk Management (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-30 | Point72 / Cubist | [Software Engineer, Access & Identity Management](https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002) | Hong Kong | Trading-SRE / Full-time / Professional / Technology / Experienced Candidates / H | dropped: no-intern-word |
+| 2026-12-30 | Qube | [Software Engineer – Site Reliability Engineering](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8642412002) | New York, Chicago | Technology-Latency / Full-time / Professional / Technology / Experienced Candida | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Talent Acquisition Recruiter - Legal & Compliance](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/7866566002) | London | Central Function-Ops / Full-time / Professional / Central Functions / Experience | dropped: no-intern-word |
 | 2026-12-30 | NVIDIA | [ASIC Design Engineer - Hardware (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [ASIC Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1) | 2 Locations |  | dropped: non-cs-domain:asic |
@@ -73,7 +74,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Roblox | [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) | San Mateo, CA, United States | Software Engineering / Senior Software Engineer / Salaried Employee / Full Time | dropped: no-intern-word |
-| 2026-12-29 | Snap | [Machine Learning Engineer, Snapchat](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) | London, United Kingdom |  | dropped: no-intern-word |
+| 2026-12-29 | Snap | [Machine Learning Engineer, Consumer Gen AI](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) | London, United Kingdom |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | CL-Chile-Remote |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/38c3c584-a906-496a-baad-18001788a44a) | IL-Tel Aviv-MSO |  | dropped: no-intern-word |
 | 2026-12-29 | SpaceX | [Design Verification Engineer (Silicon Engineering)](https://boards.greenhouse.io/spacex/jobs/8996194002?gh_jid=8996194002) | Redmond, WA | Regular / Engineering - Silicon / Starlink | dropped: no-intern-word |
