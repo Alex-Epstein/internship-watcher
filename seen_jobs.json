@@ -19794,8 +19794,7 @@
   "alertpw::https://humancompatible.ai/jobs/": {
     "h": "64ade76840b6165a",
     "sent": "2026-12-30",
-    "title": "Program: CHAI Internship (UC Berkeley)",
-    "emailed": "2026-12-30"
+    "title": "Program: CHAI Internship (UC Berkeley)"
   },
   "alertpw::https://caish.org/mars": {
     "h": "dadb0abf841ffd87",
@@ -20774,7 +20773,8 @@
       "9b676abd": "2026-12-28",
       "a13ff65f": "2026-12-29",
       "1e700c34": "2026-12-30",
-      "798665e0": "2026-12-30"
+      "798665e0": "2026-12-30",
+      "d0c0edcb": "2026-12-30"
     },
     "n": 297,
     "at": "2026-12-30"
@@ -22982,12 +22982,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 109,
+    "n": 110,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 109,
+    "n": 110,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23575,7 +23575,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 17
+    "n": 18
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23601,5 +23601,13 @@
     "title": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
     "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x",
     "emailed": "2026-12-30"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2026-12-30",
+    "n": 1
+  },
+  "alert::blind::peak6": {
+    "since": "2026-12-30",
+    "n": 1
   }
 }
