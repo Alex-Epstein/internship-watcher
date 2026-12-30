@@ -3806,6 +3806,25 @@
       "eligibility": "Working towards a Bachelor's in statistics, computer science, computer engineering or an equivalent technical discipline, degree conferral October 2027 to December 2030, at least one term left after the internship. SQL, basic ETL / data models, a visualization tool and statistical methods.",
       "notes": "Chrome check 2026-12-30: job 10553765, posted 2026-09-18, found today. Start dates offered: January/February, May/June or August/September 2027; you give a start date preference when applying. Data role (SQL, dashboards, statistics, some code), not software engineering. The watcher had not listed it.",
       "pipeline": true
+    },
+    {
+      "id": "nsf-quantum-x-challenge-2027",
+      "name": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
+      "type": "competition",
+      "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x",
+      "apply_url": "https://www.nsfquantumxchallenge.com/",
+      "event_date": null,
+      "deadline": "2027-04-09",
+      "location": "Online",
+      "format": "online",
+      "season": "spring",
+      "travel": "N/A for Phase 1",
+      "prizes": "Up to 40 Phase 1 winners, $50,000 each ($33M total across phases)",
+      "perks": "Phase 1 winners are invited to an in-person workshop with industry partners (finance partners include Citi, JPMorganChase, Mastercard, Visa)",
+      "eligibility": "Students named as eligible. Individuals: U.S. citizen or permanent resident, 18+, solo or on a team, one application per person. Employees of the eight industry partners cannot apply.",
+      "notes": "Found on LinkedIn 2026-12-30, read on nsf.gov the same day. Written application, no quantum hardware run needed, but it must describe a new quantum algorithm with early benchmarks against classical methods, so it is research-level work. Finance topics: portfolio optimization, Monte Carlo risk, derivative pricing. Free online info session Jan 27, 2027, 12pm ET. Due Apr 9 11:59pm ET.",
+      "pipeline": false,
+      "always_show": false
     }
   ]
 }
