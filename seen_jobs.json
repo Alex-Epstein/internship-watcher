@@ -23593,5 +23593,9 @@
     "h": "40565c50686c5dc0",
     "sent": "",
     "title": "Program: Summer 2028 openings, second set (via Trackr timeline)"
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-30",
+    "n": 1
   }
 }

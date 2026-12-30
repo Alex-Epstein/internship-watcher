@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 134 of 216 open roles. Rebuilt every sweep: 2026-12-30 08:04 UTC._
+_Quant / SWE / ML roles in target cities. 136 of 218 open roles. Rebuilt every sweep: 2026-12-30 16:18 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 
@@ -16,7 +16,6 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Jane Street — Machine Learning Researcher (Summer Internship)](https://job-boards.greenhouse.io/janestreet/jobs/8384490002) ⚡elite — New York, NY
 - [Jane Street — Quantitative Researcher Intern](https://job-boards.greenhouse.io/janestreet/jobs/8498547002) ⚡elite — NYC
 - [Jane Street — Quantitative Trader Intern](https://www.janestreet.com/join-jane-street/apply/8617344002) ⚡elite — New York, NY
-- [Point72 / Cubist — Quantitative Research Intern (NLP)](https://boards.greenhouse.io/point72/jobs/8018862002?gh_jid=8018862002) ⚡elite — New York
 - [Point72 / Cubist — Quantitative Research Intern (NLP)](https://job-boards.greenhouse.io/point72/jobs/8018862002) ⚡elite — New York, NY
 - [Point72 / Cubist — Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) ⚡elite — New York
 
@@ -38,6 +37,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Software Engineer Intern](https://www.metacareers.com/jobs/1952991802037374) — Seattle, WA, Menlo Park, CA, NYC, Bellevue, WA
 - [Meta — Software Engineering Intern](https://www.metacareers.com/jobs/1952991802037374/) — Bellevue, WA; Menlo Park, CA; Seattle, WA; New York, NY
 - [Meta — Visiting Researcher Intern - AI Mentorship Program](https://www.metacareers.com/jobs/4529244430625751) — Seattle, WA, SF, Menlo Park, CA, NYC, Bellevue, WA
+- [Microsoft — Research Intern - AI & Human Systems](https://apply.careers.microsoft.com/careers/job/1970393557056017) — United States, New York, New York; United States, Massachusetts, Cambridge
 - [Microsoft — Research Intern - MSR AI Interaction and Learning](https://apply.careers.microsoft.com/careers/job/1970393557042156) — Redmond, WA, NYC
 - [Microsoft — Research Intern - Machine Learning at MSR NYC](https://apply.careers.microsoft.com/careers/job/1970393557042145) — United States, New York, New York; United States, Massachusetts, Cambridge
 - [Ramp — Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) — New York, NY (HQ)
@@ -55,6 +55,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 ## Quant elsewhere (other US / Europe)
 
 - [Microsoft — Research Intern - Quantum Algorithms](https://apply.careers.microsoft.com/careers/job/1970393557021663) — United States, Washington, Redmond
+- [Microsoft — Research Intern - Quantum Applications](https://apply.careers.microsoft.com/careers/job/1970393557076525) — United States, Washington, Redmond
 - [Microsoft — Research Intern - Quantum Error Correction](https://apply.careers.microsoft.com/careers/job/1970393557132215) — Redmond, WA
 - [Qube — Quantitative Research Intern](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) — Houston, TX
 - [SIG — Trading Operations Co-op with Drexel University](https://careers.sig.com/jobs/11666) — Bala Cynwyd
@@ -123,6 +124,7 @@ Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other 
 - [Meta — Research Scientist Intern - Video Recsys](https://www.metacareers.com/jobs/1553890293163197) — Menlo Park, CA
 - [Microsoft — Applied Scientist Intern](https://apply.careers.microsoft.com/careers/job/1970393557050150) — Redmond, WA
 - [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076159) — Redmond, WA, Mountain View, CA
+- [Microsoft — Research Intern - AI /Machine Learning Numerics & Efficiency](https://apply.careers.microsoft.com/careers/job/1970393557076215) — United States, California, Mountain View; United States, Washington, Redmond
 - [Microsoft — Research Intern - AI Coding Agents](https://apply.careers.microsoft.com/careers/job/1970393557073416) — Redmond, WA
 - [Microsoft — Research Intern - AI Frameworks](https://apply.careers.microsoft.com/careers/job/1970393557167996) — Redmond, WA
 - [Microsoft — Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831) — Redmond, WA
