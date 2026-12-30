@@ -20216,7 +20216,8 @@
     "new": {
       "fc360a04": "2026-12-23",
       "dc46a7a8": "2026-12-29",
-      "ca5660ff": "2026-12-30"
+      "ca5660ff": "2026-12-30",
+      "37e68d64": "2026-12-30"
     },
     "n": 211,
     "at": "2026-12-30"
@@ -20302,10 +20303,11 @@
       "c389bc50": "2026-12-22",
       "ebaa381e": "2026-12-22",
       "cb0bad05": "2026-12-22",
-      "9a726b6d": "2026-12-24"
+      "9a726b6d": "2026-12-24",
+      "17070a22": "2026-12-30"
     },
     "n": 201,
-    "at": "2026-12-28"
+    "at": "2026-12-30"
   },
   "seen7::greenhouse:mavensecuritiesholdingltd": {
     "base": "02159126 05cc4e4a 0c079062 0eb9ac65 1b2b44a1 35d7a49d 3a41693a 3d9b5738 54729ae9 59504e26 5ed377ca 5f08052e 609b07e6 64c81d25 67e55e07 765372e3 7eec9736 834b750b 8af2d9ed 8e0da202 9535393c 9b824ac2 a2e9a671 a319987c a8217506 a8ed80fe b552fb90 bbe657f4 be8f6836 bf6ea8bf c8e283ca cdc35f0a e06c92af ec499a8f ef93b911 f3d94609",
@@ -22965,12 +22967,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 98,
+    "n": 99,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 98,
+    "n": 99,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23558,11 +23560,11 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 6
+    "n": 7
   },
   "alert::blind::peak6": {
     "since": "2026-12-30",
-    "n": 4
+    "n": 5
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23571,10 +23573,6 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 1
-  },
-  "alert::blind::microsoft": {
-    "since": "2026-12-30",
-    "n": 1
+    "n": 2
   }
 }

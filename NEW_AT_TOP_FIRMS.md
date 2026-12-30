@@ -2,17 +2,18 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 08:11 UTC. 247 posting(s): 246 not pushed, 1 pushed.
+_Last changed: 2026-12-30 09:11 UTC. 249 posting(s): 248 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (246)
+## Not pushed: judge these (248)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-30 | IMC | [Risk Lead (Hong Kong)](https://job-boards.eu.greenhouse.io/imc/jobs/5087585101) | Hong Kong, Hong Kong | Risk Management (Group) / Experienced / Business Operations | dropped: no-intern-word |
 | 2026-12-30 | Point72 / Cubist | [Software Engineer, Access & Identity Management](https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002) | Hong Kong | Trading-SRE / Full-time / Professional / Technology / Experienced Candidates / H | dropped: no-intern-word |
+| 2026-12-30 | Qube | [Talent Acquisition Recruiter - Legal & Compliance](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/7866566002) | London | Central Function-Ops / Full-time / Professional / Central Functions / Experience | dropped: no-intern-word |
 | 2026-12-30 | NVIDIA | [ASIC Design Engineer - Hardware (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [ASIC Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [Developer Relations Manager Intern, CSP Team – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048) | US, CA, Santa Clara |  | dropped: not-target-cycle:title-term |
@@ -29,6 +30,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) | New York, NY | All Talent Team Access / Software Engineering | dropped: no-intern-word |
+| 2026-12-30 | Sierra | [Enterprise Sales Director, Financial Services](https://jobs.ashbyhq.com/Sierra/8e477331-3525-4e87-b311-e500f0fa61e9) | Sydney |  | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [CNC Programmer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997909002?gh_jid=8997909002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Data Center Technician](https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002) | Bastrop, TX | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [EDM Machinist (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997931002?gh_jid=8997931002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
