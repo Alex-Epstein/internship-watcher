@@ -2,14 +2,16 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 06:11 UTC. 245 posting(s): 244 not pushed, 1 pushed.
+_Last changed: 2026-12-30 07:11 UTC. 247 posting(s): 246 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (244)
+## Not pushed: judge these (246)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2026-12-30 | IMC | [Risk Lead (Hong Kong)](https://job-boards.eu.greenhouse.io/imc/jobs/5087585101) | Hong Kong, Hong Kong | Risk Management (Group) / Experienced / Business Operations | dropped: no-intern-word |
+| 2026-12-30 | Point72 / Cubist | [Software Engineer, Access & Identity Management](https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002) | India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-30 | Qube | [Site Reliability Engineer](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002) | Hong Kong | Trading-SRE / Full-time / Professional / Technology / Experienced Candidates / H | dropped: no-intern-word |
 | 2026-12-30 | NVIDIA | [ASIC Design Engineer - Hardware (RDSS Intern)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1) | 2 Locations |  | dropped: non-cs-domain:asic |
 | 2026-12-30 | NVIDIA | [ASIC Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1) | 2 Locations |  | dropped: non-cs-domain:asic |
@@ -207,11 +209,11 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-24 | IMC | [Business Operations Transformation Project Lead](https://job-boards.eu.greenhouse.io/imc/jobs/4988235101) | Amsterdam, Netherlands | Operations (Group) / Experienced / Business Operations / eu | dropped: no-intern-word |
 | 2026-12-24 | Man Group | [Trader](https://job-boards.eu.greenhouse.io/mangroup/jobs/5083935101) | China | Trading / Fixed Term / CN Shanghai Hubin Road | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Application Support Engineer, Risk Technology](https://boards.greenhouse.io/point72/jobs/8996505002?gh_jid=8996505002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
-| 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002) | Singapore | Quant Management / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8033188002?gh_jid=8033188002) | Hong Kong | Quant Management / Full Time | dropped: no-intern-word |
+| 2026-12-24 | Point72 / Cubist | [Data Operations Analyst - Reference Data](https://boards.greenhouse.io/point72/jobs/8005710002?gh_jid=8005710002) | Singapore | Quant Management / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | London, Paris, Hong Kong | Quant Management / Full Time | dropped: non-US |
-| 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | Singapore | Quant Management / Full Time | dropped: non-US |
 | 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002) | Singapore | Quant Management / Full Time | dropped: non-US |
+| 2026-12-24 | Point72 / Cubist | [Quantitative Researcher Intern](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | Singapore | Quant Management / Full Time | dropped: non-US |
 | 2026-12-24 | Point72 / Cubist | [Software Engineer, BPA](https://boards.greenhouse.io/point72/jobs/8985348002?gh_jid=8985348002) | Bengaluru, India | Technology / Full Time | dropped: no-intern-word |
 | 2026-12-24 | Amazon | [2027 Business Analyst Intern - UAE National](https://www.amazon.jobs/en/jobs/10637244/2027-business-analyst-intern-uae-national) | Dubai, ARE |  | dropped: no-domain-match |
 | 2026-12-24 | Amazon | [2027 HR Partner Intern - UAE National](https://www.amazon.jobs/en/jobs/10637242/2027-hr-partner-intern-uae-national) | Dubai, ARE |  | dropped: no-domain-match |

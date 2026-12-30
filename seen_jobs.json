@@ -19904,7 +19904,8 @@
       "edabc74f": "2026-12-23",
       "e4a1db6f": "2026-12-24",
       "d2a910c6": "2026-12-28",
-      "0e9cf00a": "2026-12-29"
+      "0e9cf00a": "2026-12-29",
+      "d8b6f242": "2026-12-30"
     },
     "n": 143,
     "at": "2026-12-30"
@@ -20153,10 +20154,11 @@
       "b8374377": "2026-12-24",
       "65be7ed0": "2026-12-24",
       "a1ba4d8a": "2026-12-24",
-      "fcd8f5ea": "2026-12-29"
+      "fcd8f5ea": "2026-12-29",
+      "8d98e872": "2026-12-30"
     },
     "n": 202,
-    "at": "2026-12-29"
+    "at": "2026-12-30"
   },
   "seen7::greenhouse:schonfeld": {
     "base": "082230c1 11151e6d 15e92cc4 1fd52045 224eba74 2306a1b8 23609e44 31f4225d 38fab07c 3be34254 41579871 47699451 4c8711f7 4ca903cf 4fe8166f 50be9d02 50cc0de6 5115f870 5b03cb59 5d2a7c28 62576adc 640141c0 6520939d 65c0d601 67885dc7 6af43ea1 6c9b4e93 78f171fc 7eb65eb3 7fbd1e3d 81885e8d 8ce077ee 99aba3fc 9afcc631 9b6fa39e a4178c12 a6a35e6d ab4545a1 af54ab2d b0005df3 b2ef322d b38c7567 b658f924 b81525a6 bec37ce5 c01feb0f c982bca8 ced986b7 cee11695 d0cf0e56 d3b8a6fe d4be5587 d5515dff dafc9638 deb41e38 e16ae775 e1f946ca e51041a6 e55fee18 e57a5e94 eaa6daf1 eb575cb8 eb635980 ef0056a4 f46a1777 f5c0812d f5f8f51e f6c5defb f8050e69 f9ca608c fe284671",
@@ -22963,12 +22965,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 96,
+    "n": 97,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 96,
+    "n": 97,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23556,10 +23558,15 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 4
+    "n": 5
   },
   "alert::blind::peak6": {
     "since": "2026-12-30",
-    "n": 2
+    "n": 3
+  },
+  "alert::hack::dp::32360": {
+    "title": "Students in AI Build Challenge",
+    "url": "https://students-in-ai-build-challenge.devpost.com/",
+    "emailed": "2026-12-30"
   }
 }
