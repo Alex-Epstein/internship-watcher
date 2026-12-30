@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 10:14 UTC. 249 posting(s): 248 not pushed, 1 pushed.
+_Last changed: 2026-12-30 11:14 UTC. 250 posting(s): 249 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (248)
+## Not pushed: judge these (249)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -30,6 +30,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003091002?gh_jid=9003091002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003104002?gh_jid=9003104002) | San Francisco, CA | All Talent Team Access / Software Engineering | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Software Engineer](https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002) | New York, NY | All Talent Team Access / Software Engineering | dropped: no-intern-word |
+| 2026-12-30 | Mistral | [Communications Lead, MENA](https://jobs.ashbyhq.com/mistral.ai/7ec4bee4-85b5-4c11-b9d2-71902f09fb00) | Abu Dhabi |  | dropped: no-intern-word |
 | 2026-12-30 | Sierra | [Enterprise Sales Director, Financial Services](https://jobs.ashbyhq.com/Sierra/8e477331-3525-4e87-b311-e500f0fa61e9) | Sydney |  | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [CNC Programmer (Starlink)](https://boards.greenhouse.io/spacex/jobs/8997909002?gh_jid=8997909002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Data Center Technician](https://boards.greenhouse.io/spacex/jobs/9003056002?gh_jid=9003056002) | Bastrop, TX | Regular / Engineering - Information Technology / Corporate | dropped: no-intern-word |
