@@ -3788,6 +3788,24 @@
       "notes": "LinkedIn scan 2026-12-29: posted 2026-12-28. Two sessions, one day each: Thu Mar 18 (req 47037) or Fri Mar 19 (req 47038, https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-2--March-19-_47038). Due Feb 12, 2027, 11:59 pm EST. Travel support is not mentioned, so ask before accepting. The posting says attending does not guarantee an interview.",
       "pipeline": true,
       "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037"
+    },
+    {
+      "id": "amazon-bie-intern-fall-2027",
+      "name": "Amazon: Business Intelligence Engineer Internship 2027 (Fall 2027 start offered)",
+      "type": "internship",
+      "url": "https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us",
+      "apply_url": "https://www.amazon.jobs/en/jobs/10553765/business-intelligence-engineer-internship-2027-us",
+      "event_date": null,
+      "deadline": null,
+      "location": "Seattle, WA (considered for all US locations)",
+      "format": "in-person",
+      "season": "fall",
+      "travel": "",
+      "prizes": "",
+      "perks": "",
+      "eligibility": "Working towards a Bachelor's in statistics, computer science, computer engineering or an equivalent technical discipline, degree conferral October 2027 to December 2030, at least one term left after the internship. SQL, basic ETL / data models, a visualization tool and statistical methods.",
+      "notes": "Chrome check 2026-12-30: job 10553765, posted 2026-09-18, found today. Start dates offered: January/February, May/June or August/September 2027; you give a start date preference when applying. Data role (SQL, dashboards, statistics, some code), not software engineering. The watcher had not listed it.",
+      "pipeline": true
     }
   ]
 }
