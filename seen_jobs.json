@@ -20690,9 +20690,14 @@
       "0bce80de": "2026-12-30",
       "afbfbddc": "2026-12-30",
       "ce6bfeec": "2026-12-30",
-      "e660c4b9": "2026-12-30"
+      "e660c4b9": "2026-12-30",
+      "22fc533c": "2026-12-30",
+      "91ad6e4d": "2026-12-30",
+      "1f22b74c": "2026-12-30",
+      "68acfd4f": "2026-12-30",
+      "8cd9ab66": "2026-12-30"
     },
-    "n": 3640,
+    "n": 3643,
     "at": "2026-12-30"
   },
   "seen7::greenhouse:figureai": {
@@ -23004,12 +23009,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 115,
+    "n": 116,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 115,
+    "n": 116,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23576,7 +23581,8 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 23
+    "n": 24,
+    "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
@@ -23605,11 +23611,11 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 6
+    "n": 7
   },
   "alert::blind::peak6": {
     "since": "2026-12-30",
-    "n": 3
+    "n": 4
   },
   "pw::https://www.treehacks.com/::#95e50b518355f504": {
     "title": "Page changed - check Hackathon: TreeHacks (Stanford) (may mean applications opened)",
@@ -23838,5 +23844,16 @@
   "opp::nsf-quantum-x-challenge-2027": {
     "title": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
     "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x"
+  },
+  "alert::push_pending": {
+    "items": [
+      [
+        "CAN'T SEE: NVIDIA",
+        "Their job boards stopped loading: NVIDIA (since 2026-12-30). Check their careers pages by hand until I say they're back.",
+        "https://github.com/Alex-Epstein/internship-watcher/blob/main/NEW_AT_TOP_FIRMS.md",
+        "high",
+        "rotating_light"
+      ]
+    ]
   }
 }
