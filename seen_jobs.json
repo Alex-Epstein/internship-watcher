@@ -20910,7 +20910,8 @@
       "a9913318": "2026-12-23",
       "872c4f9a": "2026-12-23",
       "24cb30ed": "2026-12-27",
-      "638e7891": "2026-12-27"
+      "638e7891": "2026-12-27",
+      "27a2cd2b": "2026-12-30"
     },
     "n": 228,
     "at": "2026-12-30"
@@ -22959,12 +22960,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 92,
+    "n": 93,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 92,
+    "n": 93,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23549,5 +23550,9 @@
   "alert::due3::yai-singapore-youth-ai-hackathon-2027": {
     "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
     "emailed": "2026-12-30"
+  },
+  "alert::blind::nvidia": {
+    "since": "2026-12-30",
+    "n": 1
   }
 }

@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-30 03:08 UTC. 241 posting(s): 240 not pushed, 1 pushed.
+_Last changed: 2026-12-30 04:08 UTC. 242 posting(s): 241 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (240)
+## Not pushed: judge these (241)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | OpenAI | [Deal Operations, AMER](https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca) | New York City |  | dropped: no-intern-word |
 | 2026-12-30 | Airbnb | [Senior Growth Marketing Lead (SEO, AEO, GEO)](https://careers.airbnb.com/positions/8280719?gh_jid=8280719) | United States | Growth Marketing / Remote | dropped: no-intern-word |
 | 2026-12-30 | Databricks | [Sr. Strategic Core Account Executive - Telco](https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002) | Dallas, Texas; New Jersey; New York | Enterprise Sales / Databricks, Inc. / Sales | dropped: no-intern-word |
+| 2026-12-30 | LinkedIn | [AI Architect - SaaS GTM Tech & Analytics / IC4](https://jobs.smartrecruiters.com/LinkedIn3/744000169353469) | Sunnyvale, CA, us |  | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Analytics Lead](https://app.careerpuck.com/job-board/lyft/job/9003102002?gh_jid=9003102002) | San Francisco, CA | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Analytics Manager](https://app.careerpuck.com/job-board/lyft/job/9003107002?gh_jid=9003107002) | New York, NY | All Talent Team Access / Data Analytics & Business Intelligence | dropped: no-intern-word |
 | 2026-12-30 | Lyft | [Data Scientist](https://app.careerpuck.com/job-board/lyft/job/9003096002?gh_jid=9003096002) | Seattle, WA | All Talent Team Access / Data Science | dropped: no-intern-word |
