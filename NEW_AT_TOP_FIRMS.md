@@ -2,16 +2,17 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-31 02:22 UTC. 277 posting(s): 276 not pushed, 1 pushed.
+_Last changed: 2026-12-31 03:23 UTC. 278 posting(s): 277 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (276)
+## Not pushed: judge these (277)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-31 | Jane Street | [Cybersecurity Engineer - Vulnerability Management](https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002) | London, England, United Kingdom | Cybersecurity / Full-Time: Experienced / Permanent / Cybersecurity Engineer | dropped: no-intern-word |
 | 2026-12-31 | Microsoft | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-31 | Databricks | [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Remote - India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Cyber Assurance Analyst - GRC / Third Party Risk Management (TPRM)](https://boards.greenhouse.io/spacex/jobs/8973362002?gh_jid=8973362002) | Palo Alto, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Food Services Specialist - Restaurants](https://boards.greenhouse.io/spacex/jobs/9002838002?gh_jid=9002838002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Food Services Specialist - Stocking](https://boards.greenhouse.io/spacex/jobs/9002849002?gh_jid=9002849002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
@@ -22,16 +23,17 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-31 | SpaceX | [Reliability Engineer (Starmind)](https://boards.greenhouse.io/spacex/jobs/9001233002?gh_jid=9001233002) | Bastrop, TX | Regular / Engineering - Aerospace & Mechanical / Starlink | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [RFIC Layout Designer (Starshield Silicon)](https://boards.greenhouse.io/spacex/jobs/9004177002?gh_jid=9004177002) | Irvine, CA | Regular / Engineering - Silicon / Starshield | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Software Engineer, Hardware Test & Automation (Starlink)](https://boards.greenhouse.io/spacex/jobs/9003982002?gh_jid=9003982002) | Redmond, WA | Regular / Engineering - Software & Analytics / Starlink | dropped: no-intern-word |
-| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004153002?gh_jid=9004153002) | Austin, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
+| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004152002?gh_jid=9004152002) | Palo Alto, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004157002?gh_jid=9004157002) | Washington, DC | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
+| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004153002?gh_jid=9004153002) | Austin, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
+| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9001129002?gh_jid=9001129002) | Hawthorne, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004156002?gh_jid=9004156002) | Redmond, WA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004155002?gh_jid=9004155002) | Bastrop, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004154002?gh_jid=9004154002) | Starbase, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
-| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9004152002?gh_jid=9004152002) | Palo Alto, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
-| 2026-12-31 | SpaceX | [Sr. Cyber Assurance Analyst, SOX](https://boards.greenhouse.io/spacex/jobs/9001129002?gh_jid=9001129002) | Hawthorne, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. PCB Reliability Engineer (Starmind)](https://boards.greenhouse.io/spacex/jobs/9001228002?gh_jid=9001228002) | Bastrop, TX | Regular / Engineering - Aerospace & Mechanical / Starlink | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Sr. Tax Analyst](https://boards.greenhouse.io/spacex/jobs/9004147002?gh_jid=9004147002) | Hawthorne, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Tax Analyst](https://boards.greenhouse.io/spacex/jobs/9004073002?gh_jid=9004073002) | Hawthorne, CA | Regular / Corporate - Finance & Accounting / Corporate | dropped: no-intern-word |
+| 2026-12-31 | SpaceX | [Travel Combo Welder](https://boards.greenhouse.io/spacex/jobs/9004187002?gh_jid=9004187002) | Cape Canaveral, FL | Regular / Manufacturing - Welding / Starship | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Account Manager II, Eats Enterprise (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303219) | Buenos Aires, Argentina |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Account Manager II, Eats Enterprise (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304256) | Taipei City, Taiwan |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Account Manager II, Eats Franchise Global (Sales Plan)](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304291) | Mexico |  | dropped: no-intern-word |
@@ -114,10 +116,10 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-30 | SpaceX | [Sr. Materials Engineer, Packaging (Starmind)](https://boards.greenhouse.io/spacex/jobs/8999411002?gh_jid=8999411002) | Bastrop, TX | Regular / Engineering - Materials / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Sr. Network Edge Engineer (Starlink)](https://boards.greenhouse.io/spacex/jobs/9004075002?gh_jid=9004075002) | Palo Alto, CA | Regular / Engineering - Network / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Sr. Reliability Engineer (Starmind)](https://boards.greenhouse.io/spacex/jobs/9001240002?gh_jid=9001240002) | Bastrop, TX | Regular / Engineering - Aerospace & Mechanical / Starlink | dropped: no-intern-word |
-| 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001179002?gh_jid=9001179002) | Austin, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
-| 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001178002?gh_jid=9001178002) | Washington, DC | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001181002?gh_jid=9001181002) | New York City, NY | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
+| 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001178002?gh_jid=9001178002) | Washington, DC | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001169002?gh_jid=9001169002) | Palo Alto, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
+| 2026-12-30 | SpaceX | [Sr. Security Engineer, GRC Fintech & Financial Services](https://boards.greenhouse.io/spacex/jobs/9001179002?gh_jid=9001179002) | Austin, TX | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Sr. Software Engineer (Starlink Regulatory)](https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002) | Bastrop, TX | Regular / Engineering - Software & Analytics / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Supervisor, Tool & Die Machining (Starlink) - 2nd Shift](https://boards.greenhouse.io/spacex/jobs/8997837002?gh_jid=8997837002) | Bastrop, TX | Regular / Manufacturing - Machining / Starlink | dropped: no-intern-word |
 | 2026-12-30 | SpaceX | [Supervisor, Transportation & Logistics (Materials Management) - 3rd Shift](https://boards.greenhouse.io/spacex/jobs/9003106002?gh_jid=9003106002) | Cape Canaveral, FL | Regular / Supply Chain & Logistics - Materials Management & Warehouse / Starship | dropped: no-intern-word |
@@ -270,7 +272,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-28 | Waymo | [Lead Noise, Vibration, and Harshness (NVH) Engineer](https://careers.withwaymo.com/jobs?gh_jid=8517664) | Mountain View, California, USA | Vehicle (75W) / Hardware Engineering / 6 / https://docs.google.com/document/d/1U | dropped: no-intern-word |
 | 2026-12-28 | Waymo | [Staff ML Accelerator Architect](https://careers.withwaymo.com/jobs?gh_jid=8517668) | Mountain View, CA, USA; New York, New York, USA | Compute (7LR) / Hardware Engineering / 6 / https://docs.google.com/document/d/1x | dropped: no-intern-word |
 | 2026-12-28 | Waymo | [Staff Systems Engineer, Vehicle Security](https://careers.withwaymo.com/jobs?gh_jid=8518007) | Mountain View, CA, USA | HW Systems (7SH) / Systems Engineering / 5, 6 / https://docs.google.com/document | dropped: no-intern-word |
-| 2026-12-27 | Stripe | [Fraud Operations Associate SDC](https://stripe.com/jobs/search?gh_jid=8158943) | Bengaluru | 4378 SDC - Fraud Operations | dropped: no-intern-word |
 | 2026-12-27 | LinkedIn | [Senior Associate, Sales Analytics](https://jobs.smartrecruiters.com/LinkedIn3/744000169044579) | San Francisco, CA, us |  | dropped: no-intern-word |
 | 2026-12-27 | Scale AI | [Strategic Projects Lead, Engineering / Design / Architecture Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767076005) | San Francisco, CA; New York, NY | Gen AI Operations / Operations | dropped: no-intern-word |
 | 2026-12-27 | Scale AI | [Strategic Projects Lead, Finance Superintelligence](https://job-boards.greenhouse.io/scaleai/jobs/4767072005) | San Francisco, CA; New York, NY | Gen AI Operations / Operations | dropped: no-intern-word |
