@@ -4420,6 +4420,26 @@
       "alert_why": "small health hackathon, prizes not announced",
       "end_date": "2027-01-22",
       "conflict": "personal calendar"
+    },
+    {
+      "id": "microsoft-research-intern-azure-research-systems",
+      "name": "Microsoft: Research Intern, Azure Research - Systems",
+      "type": "internship",
+      "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+      "apply_url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+      "event_date": null,
+      "deadline": null,
+      "location": "Redmond, WA",
+      "format": "in-person",
+      "season": "rolling",
+      "travel": "check posting",
+      "prizes": "",
+      "perks": "$5,690-$11,210 per month, 12 weeks",
+      "eligibility": "Required: currently enrolled in a bachelor's program in Computer Science or a related STEM field. Preferred: master's or doctorate enrollment, 1+ year of research with a peer-reviewed publication. Needs two reference letters, a cover letter and work or research samples.",
+      "notes": "Judge 2026-12-31: TERM NOT STATED, most likely Summer 2027 (posted December 2026; the posting says internships run year-round but typically begin in summer). Confirm a Fall 2027 or later start before applying. Bachelor's enrollment meets the requirement, but the description says the team is seeking doctorate interns, so odds are low. Rolling: open at least 5 days, then until filled. Work covers systems for AI and AI for cloud systems.",
+      "pipeline": true,
+      "alert": "quiet",
+      "alert_why": "term not stated, team mainly wants doctorate students"
     }
   ]
 }
