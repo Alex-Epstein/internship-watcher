@@ -22825,12 +22825,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 117,
+    "n": 118,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 117,
+    "n": 118,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23397,7 +23397,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 25,
+    "n": 26,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23427,7 +23427,7 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 8
+    "n": 9
   },
   "pw::https://www.treehacks.com/::#95e50b518355f504": {
     "title": "Page changed - check Hackathon: TreeHacks (Stanford) (may mean applications opened)",
@@ -23657,15 +23657,8 @@
     "title": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
     "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x"
   },
-  "alert::push_pending": {
-    "items": [
-      [
-        "CAN'T SEE: NVIDIA",
-        "Their job boards stopped loading: NVIDIA (since 2026-12-30). Check their careers pages by hand until I say they're back.",
-        "https://github.com/Alex-Epstein/internship-watcher/blob/main/NEW_AT_TOP_FIRMS.md",
-        "high",
-        "rotating_light"
-      ]
-    ]
+  "alert::blind::peak6": {
+    "since": "2026-12-31",
+    "n": 1
   }
 }
