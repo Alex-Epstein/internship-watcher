@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-31 05:25 UTC. 278 posting(s): 277 not pushed, 1 pushed.
+_Last changed: 2026-12-31 06:25 UTC. 279 posting(s): 278 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (277)
+## Not pushed: judge these (278)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -42,6 +42,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-31 | Uber | [Partner Manager, Uber Advertising](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303828) | Taipei City, Taiwan |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Sales Manager](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/302832) | Tokyo, Japan |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Sales Manager, Eats](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304537) | Panama City, Panama |  | dropped: no-intern-word |
+| 2026-12-31 | Uber | [Sales Manager, Uber Eats - Midwest](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305224) | Chicago, IL, United States |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Senior Client Partner, Non endemic, Uber Advertising, DACH](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304008) | Berlin, Germany |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Senior Enterprise Account Manager, Uber Eats VRs](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303498) | Tokyo, Japan |  | dropped: no-intern-word |
 | 2026-12-31 | Uber | [Sr. Implementation Lead, U4B](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303767) | New York City, NY, United States; Chicago, IL, United States |  | dropped: no-intern-word |
