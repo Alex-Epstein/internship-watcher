@@ -22838,12 +22838,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 123,
+    "n": 124,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 123,
+    "n": 124,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23410,7 +23410,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 31,
+    "n": 32,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23665,10 +23665,6 @@
   "opp::nsf-quantum-x-challenge-2027": {
     "title": "NSF Quantum+X Grand Research Challenge, Phase 1 (quantum algorithms, online)",
     "url": "https://www.nsf.gov/funding/initiatives/grand-research-challenges/quantum-x"
-  },
-  "alert::blind::peak6": {
-    "since": "2026-12-31",
-    "n": 6
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557168603": {
     "title": "Microsoft (US interns): Research Intern - Large Language Model Foundations",
