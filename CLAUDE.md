@@ -498,6 +498,20 @@ TRACKER LIVE" once. Then add that repo as a source.
 - *Program names.* `discover` joined `PROGRAM_TITLE_RE`; `title_require_any` gained STEP, Explore, Propel, STAR, Meta
   University and first/second-year wording. A posting the tracker marks applied / dismissed never pushes (`_settled_keys`).
 
+**Loud vs quiet (2026-12-30): "clogged up, I'm going to stop looking" + "I'd rather know absolutely everything".**
+- 40 of the 49 alerts in two weeks were scouted hackathons, events and off-target jobs, all sent as urgent.
+- *Loud* = its own buzz: roles, firm programs, DUE reminders and new entries that `_opp_is_loud()` says yes to, pages of
+  top firms (tier < 3), GT events by a tier-1 quant firm, blind firms.
+- *Quiet* = one line in the 9am heartbeat push ("Watcher is alive, 4 smaller things new") and one email with the links:
+  hackathons, other events and pages, quiet entries. Kept as `alert::quiet::<key>`, one record per item (a list would lose
+  items when two runs save at once), marked `sent` only after ntfy accepts the push. Nothing is dropped.
+- **Judged by reading, not by name.** Every `opportunities.json` entry carries `alert` ("loud" / "quiet") and `alert_why`,
+  written by whoever read the page (the scheduled tasks and curators). `validate_opportunities` refuses an entry without
+  it. The name rules in `_opp_is_loud` are only the fallback: they read "Virtual" as the Virtus lookalike and hid a SIG
+  event. Wide filters gather, a reader sorts. `alert_why` is public: about the opportunity only.
+- GitHub Models (free AI inside Actions) was retired 2026-07-30, so the reading happens in the scheduled tasks. Doing it
+  in the hourly run would need a paid API key as a repo secret.
+
 **Alerts loop (2026-12-12).** GitHub fired 31 of ~504 scheduled slots in a
 week (~6%, `recruiting/SOURCE-AUDIT-2026-12-10.md`), so the twice-hourly cron
 polled 2-4 times a day. The poll now runs as a self-chaining loop: job
@@ -920,7 +934,7 @@ Read the Actions log to see which sources actually resolved.
 
 ## Robustness layer (2026-10-29) — how the system defends itself
 
-- **Tests + CI.** `tests/test_core.py` (155 tests, pure functions, no
+- **Tests + CI.** `tests/test_core.py` (211 tests, pure functions, no
   network) and `tests/test_smoke_digest.py` (builds the real digest in DRY_RUN
   against live feeds; asserts sections, <102 KB, .ics). The `test` job runs
   both on every push touching `watcher.py` / `config.json` /

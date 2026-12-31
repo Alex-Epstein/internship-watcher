@@ -1628,7 +1628,7 @@ def test_due_reminder_is_never_batched_behind_new_roles(monkeypatch):
     pushed, emails = _alert_env(monkeypatch)
     due = (dt.date.today() + dt.timedelta(days=1)).isoformat()
     monkeypatch.setattr(w, "_load_opps", lambda: [{"id": "z", "name": "Zeta Hackathon", "deadline": due,
-                                                    "url": "https://z.example", "location": "Online", "format": "online"}])
+                                                    "type": "trading-competition", "url": "https://z.example", "location": "Online", "format": "online"}])
     cfg = {"alerts": {"max_per_run": 6}, "firms": []}
     state = {"alertbase::role::sweep": {"at": "2026-12-07"}, "alertbase::rolekey2::sweep": {"at": "2026-12-07"},
              "alert::opp::z": {"title": "Zeta Hackathon"}}
@@ -1777,7 +1777,7 @@ def test_excluded_programs_and_opportunities_never_push(monkeypatch):
     due = (dt.date.today() + dt.timedelta(days=1)).isoformat()
     monkeypatch.setattr(w, "_load_opps", lambda: [
         {"id": "p1", "name": "Palantir Builders Fellowship", "deadline": due, "url": "https://p.example", "location": "NYC"},
-        {"id": "z1", "name": "Zeta Quant Challenge", "url": "https://z.example", "location": "New York, NY"}])
+        {"id": "z1", "name": "Zeta Quant Challenge", "type": "trading-competition", "url": "https://z.example", "location": "New York, NY"}])
     state = {"alert::opp::old": {"title": "x"}}
     w.run_alerts({"alerts": {}, "firms": []}, FILTERS, state, roles=[])
     assert [t for t, _ in pushed] == ["NEW: Zeta Quant Challenge"] and "alert::due1::p1" not in state
@@ -2381,10 +2381,66 @@ def test_heartbeat_once_a_day_after_nine(monkeypatch):
     state = {"alert::blind::sig": {"told": "2027-01-03"}}
     assert not w.send_heartbeat(state, {}, 9, 10)
     at["t"] = dt.datetime(2027, 1, 4, 9, 5)
-    assert w.send_heartbeat(state, {}, 9, 10) and not w.send_heartbeat(state, {}, 9, 10)
+    assert w.send_heartbeat(state, {}, 9, 10) == [] and w.send_heartbeat(state, {}, 9, 10) is None
     assert len(got) == 1 and "sig" in got[0][0] and got[0][1] == "low"
     at["t"] = dt.datetime(2027, 1, 10, 9, 5)                                   # Sunday: Discord is tested too
-    assert w.send_heartbeat(state, {}, 9, 10) and got[-1] == "discord"
+    assert w.send_heartbeat(state, {}, 9, 10) == [] and got[-1] == "discord"
+
+
+def test_only_what_matters_buzzes_and_the_rest_comes_once_at_nine(monkeypatch):
+    """2026-12-30: "getting clogged up and I'm going to stop looking" plus "I'd
+    rather know absolutely everything": small things wait for one daily bundle."""
+    pushed, emails = _alert_env(monkeypatch)
+    discord, at = [], {"t": dt.datetime(2027, 1, 4, 8, 0)}
+    monkeypatch.setattr(w, "_discord_alerts", lambda a, b: discord.extend(x[1] for x in a + b))
+    monkeypatch.setattr(w, "_local_now", lambda f: (None, at["t"], -5))
+    monkeypatch.setattr(w, "alerts_role_check", lambda *a, **k: [])
+    monkeypatch.setattr(w, "check_blind_firms", lambda *a: ([], []))
+    monkeypatch.setattr(w, "_role_boards", lambda c: [{"ats": "greenhouse", "token": "x"}])
+    due = (dt.date.today() + dt.timedelta(days=3)).isoformat()
+    o = lambda i, name, kind, **k: dict({"id": i, "name": name, "type": kind, "url": f"https://o/{i}", "location": "Online"}, **k)  # noqa: E731
+    monkeypatch.setattr(w, "_load_opps", lambda: [
+        o("a", "Warsaw AI Hackathon", "hackathon", deadline=due),
+        o("b", "NVIDIA: Technical Marketing Intern", "internship", pipeline=True),
+        o("c", "Citadel Securities: Trading Invitational", "firm-program", pipeline=True)])
+    state, cfg = {"alert::opp::old": {"title": "x"}}, {"alerts": {}, "firms": []}
+    w.run_alerts(cfg, FILTERS, state)
+    assert [t for t, _ in pushed] == ["NEW: Citadel Securities: Trading Invitational"] == discord
+    assert len(emails) == 1 and "Warsaw" not in emails[0].as_string()
+    at["t"] = dt.datetime(2027, 1, 4, 9, 5)
+    w.run_alerts(cfg, FILTERS, state)
+    w.run_alerts(cfg, FILTERS, state)
+    assert [t for t, _ in pushed[1:]] == ["Watcher is alive, 3 smaller things new"] and len(emails) == 2
+    assert not w._quiet_waiting(state)                                         # new + due hackathon, marketing role
+    sent = [v for k, v in state.items() if k.startswith(w.QUIET_PREFIX)]
+    assert len(sent) == 3 and all(v["sent"] == "2027-01-04" and v["emailed"] for v in sent)
+
+
+@pytest.mark.parametrize("name,kind,loud", [
+    ("SIG Discovery Event: First + Second Year College Students (Virtual, May 2027)", "firm-program", True),
+    ("G-Research Spring into Quant Finance 2027", "firm-program", True),
+    ("OpenAI: Software Engineer Intern", "internship", True),
+    ("Blackstone: Investment Data Science Summer Analyst", "internship", False),
+    ("Amazon: Business Intelligence Engineer Internship 2027", "internship", False),
+    ("MATS Summer 2027", "fellowship", False), ("ETH Quantum Hackathon 2027", "hackathon", False)])
+def test_opp_is_loud(name, kind, loud):
+    assert w._opp_is_loud({"name": name, "type": kind}) is loud
+
+
+def test_the_label_from_reading_beats_the_name_rules():
+    assert w._opp_is_loud({"name": "Blackstone thing", "type": "event", "alert": "loud"})
+    assert not w._opp_is_loud({"name": "Jane Street: Sales Intern", "type": "firm-program", "alert": "quiet"})
+    o = {"id": "x", "name": "X", "url": "https://x"}
+    assert any("alert" in p for p in w.validate_opportunities([o]))
+    assert w.validate_opportunities([dict(o, alert="quiet")]) == []
+
+
+def test_bundle_waits_when_the_push_fails(monkeypatch):
+    monkeypatch.setattr(w, "_local_now", lambda f: (None, dt.datetime(2027, 1, 4, 9, 5), -5))
+    monkeypatch.setattr(w, "notify", lambda *a, **k: False)
+    state = {}
+    w._hold_quiet(state, [(1, "HACKATHON: X", "b", "https://x", "alert::hack::1")], "2027-01-04")
+    assert w.send_heartbeat(state, {}, 9, 10) is None and len(w._quiet_waiting(state)) == 1
 
 
 @pytest.mark.parametrize("title", [

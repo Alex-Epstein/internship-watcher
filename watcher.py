@@ -3913,6 +3913,9 @@ def validate_opportunities(opps):
                     probs.append(f"{oid}: {k} not ISO date: {v!r}")
         if o.get("format") not in (None, "", "in-person", "online", "hybrid"):
             probs.append(f"{oid}: bad format {o.get('format')!r}")
+        # judged by whoever read the page, never guessed later from the name
+        if o.get("alert") not in ("loud", "quiet"):
+            probs.append(f"{oid}: set \"alert\" to \"loud\" or \"quiet\" and say why in \"alert_why\"")
     return probs
 
 
@@ -5387,6 +5390,47 @@ def _names_new_term(rec, j, silent):
 PUSH_PENDING = "alert::push_pending"
 
 
+# ---- the daily bundle (2026-12-30) ----
+# "My notifications are getting clogged up and I'm going to stop looking", and
+# in the same message "I'd rather know absolutely everything". 40 of the 49
+# alerts in two weeks were hackathons, events and odd jobs. So only what must be
+# acted on today buzzes by itself; the rest is one line each in the 9am push and
+# one email. Nothing is dropped. One record per item (never a list), so two runs
+# that save at the same time cannot lose one.
+QUIET_PREFIX = "alert::quiet::"
+_OFF_TARGET_RE = re.compile(r"\b(marketing|business intelligence|business analyst|consult\w*|sales|"
+                            r"investment|wealth|recruit\w*|human resources)\b", re.I)
+
+
+def _opp_is_loud(o):
+    """Does this curated entry deserve its own buzz? Whoever added it read the
+    page and said so ("alert": "loud" or "quiet"): that answer wins. The rules
+    below are only the safety net for an entry with no label, because name
+    lists keep misreading names ("Virtual" once hid a SIG event). A trading competition,
+    anything a tier-1 quant firm runs, a quant program anywhere, or a role or
+    program at any other top firm. Marketing, sales and the like never do."""
+    if o.get("alert") in ("loud", "quiet"):
+        return o["alert"] == "loud"
+    name, kind = o.get("name") or "", o.get("type")
+    if _OFF_TARGET_RE.search(name):
+        return False
+    # the part before ":" or "(" too: "SIG Discovery Event: ... (Virtual, May)"
+    # lost its firm to the "virtu" lookalike list
+    tier = min(firm_tier(name), firm_tier(re.split(r"[:(]", name)[0]))
+    job = bool(o.get("pipeline")) or kind in ("firm-program", "internship")
+    return (kind == "trading-competition" or tier == 0 or (job and tier < 3)
+            or (kind == "firm-program" and bool(re.search(r"\bquant|\btrading\b", name, re.I))))
+
+
+def _hold_quiet(state, items, today_iso):
+    for _, title, body, url, key in (it[:5] for it in items):
+        state[QUIET_PREFIX + key] = {"t": title, "b": body, "u": url or "", "at": today_iso}
+
+
+def _quiet_waiting(state):
+    return sorted((v["at"], k) for k, v in state.items() if k.startswith(QUIET_PREFIX) and not v.get("sent"))
+
+
 def _push_or_hold(state, title, body, url, priority, tags, filters):
     """notify(), and when ntfy refuses it, hold it for the next run. Before
     this the item was already recorded as alerted, so a failed push was lost."""
@@ -5453,20 +5497,33 @@ def check_blind_firms(boards, ok_ids, state, today):
 def send_heartbeat(state, filters, n_ok, n_boards):
     """One quiet push a day, first poll after 9am local. Its absence is the
     alarm: a dead loop, a changed ntfy topic or a muted app all look like
-    "nothing new" otherwise. Sundays it also tests the Discord channel."""
+    "nothing new" otherwise. It carries the daily bundle: everything new that
+    did not deserve its own buzz. Sundays it also tests the Discord channel.
+    Returns the bundled items (queue tuples) for the email, or None if not sent."""
+    import datetime as _dt
     _, local, _ = _local_now(filters)
     day = local.date().isoformat()
     if not n_boards or local.hour < 9 or (state.get("alertbase::heartbeat") or {}).get("at") == day:
-        return False
+        return None
     down = sorted(k.split("::", 2)[2] for k, v in state.items() if k.startswith("alert::blind::") and v.get("told"))
     body = f"{n_ok} of {n_boards} job boards loaded." + (f" Not loading: {', '.join(down)}." if down else "") \
         + " You get this every morning. If it's missing by noon, the watcher is broken."
-    if not notify("Watcher is alive", body, priority="low", tags="white_check_mark", filters=filters):
-        return False
+    keys = [k for _, k in _quiet_waiting(state)]
+    title = "Watcher is alive"
+    if keys:
+        title += f", {len(keys)} smaller thing{'s' * (len(keys) > 1)} new"
+        body = "; ".join(state[k]["t"] for k in keys)[:700] + ". Links are in today's email. " + body
+    if not notify(title, body, priority="low", tags="white_check_mark", filters=filters):
+        return None
     if local.weekday() == 6:
         send_discord(discord_payload("Watcher is alive (Sunday test of this channel)", body))
     state["alertbase::heartbeat"] = {"at": day}
-    return True
+    old = (local.date() - _dt.timedelta(days=30)).isoformat()
+    for k in [k for k, v in state.items() if k.startswith(QUIET_PREFIX) and (v.get("sent") or day) < old]:
+        del state[k]
+    for k in keys:
+        state[k]["sent"] = day
+    return [(2, state[k]["t"], state[k]["b"], state[k]["u"], k) for k in keys]
 
 
 def run_alerts(config, filters, state, new_roles=None, roles=None):
@@ -5493,7 +5550,9 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
         return checked
     cap = int(cfg.get("max_per_run", 6))
     today = _dt.date.today()
-    queue = []   # (priority_rank, title, body, url, key)
+    queue = []   # (priority_rank, title, body, url, key): each buzzes by itself
+    calm = []    # same tuples, for the 9am bundle (see _opp_is_loud)
+    bundled = []
     # Within a rank: DUE reminders, then new this run, then firm tier,
     # location, cycle (alert_priority). Keyed by the alert key; items with no
     # entry (pages, hackathons, local events, trackers) count as new and keep
@@ -5580,7 +5639,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             continue
         dl = f" Due {o['deadline']}." if o.get("deadline") else ""
         rank = 0 if o.get("pipeline") or o.get("type") in ("firm-program", "hackathon", "trading-competition") else 2
-        queue.append((rank, f"NEW: {o['name'][:60]}", f"{(o.get('location') or '')[:50]}.{dl} "
+        (queue if _opp_is_loud(o) else calm).append((rank, f"NEW: {o['name'][:60]}", f"{(o.get('location') or '')[:50]}.{dl} "
                       f"{(o.get('travel') or '')[:60]}".strip(), o.get("apply_url") or o.get("url"), key))
         prio[key] = alert_priority({"location": o.get("location"), "title": o.get("name")}, True, o.get("name") or "")
 
@@ -5606,12 +5665,13 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
             # Inside the cooldown keep the OLD fingerprint, so the change still
             # pushes when it ends. Saving the new one lost it for good: a typo
             # fix Monday hid "applications open" Thursday (2026-12-26 audit).
-            quiet = 2 if firm_tier(re.sub(r"^[^:]+:\s*", "", f.get("name", ""))) == 0 else 7
+            tier = firm_tier(re.sub(r"^[^:]+:\s*", "", f.get("name", "")))
+            quiet = 2 if tier == 0 else 7
             if last and (today - _dt.date.fromisoformat(last)).days < quiet:
                 state[k]["h"] = old
                 continue
             state[k]["sent"] = today.isoformat()
-            queue.append((1, f"Page changed: {re.sub(r'^[^:]+:\\s*', '', f['name'])[:50]}",
+            (queue if tier < 3 else calm).append((1, f"Page changed: {re.sub(r'^[^:]+:\\s*', '', f['name'])[:50]}",
                           "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
                           f["url"], k))
 
@@ -5646,7 +5706,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 continue
             state[key] = {"title": title, "url": url}
             if not first:
-                queue.append((1, f"HACKATHON: {title[:55]}", body + ". Apps fill fast.", url, key))
+                calm.append((1, f"HACKATHON: {title[:55]}", body + ". Apps fill fast.", url, key))
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: hackathon check failed: {e}")
 
@@ -5668,7 +5728,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 continue
             state[key] = {"title": e["title"], "url": e["url"]}
             if not first:
-                queue.append((1, f"Near you: {e['title'][:55]}", f"{e.get('starts_full','')[:16].replace('T',' ')}Z at {e.get('location','')[:40]}.", e["url"], key))
+                (queue if firm_tier(e["title"]) == 0 else calm).append((1, f"Near you: {e['title'][:55]}", f"{e.get('starts_full','')[:16].replace('T',' ')}Z at {e.get('location','')[:40]}.", e["url"], key))
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: local events check failed: {e}")
 
@@ -5687,7 +5747,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 if key not in state:
                     state[key] = {"title": o["name"]}
                     when = "TODAY" if d == 0 else ("tomorrow" if d == 1 else f"in {d} days")
-                    queue.append((0, f"DUE {when}: {o['name'][:55]}", f"Deadline {o['deadline']}. Not marked applied yet.",
+                    (queue if _opp_is_loud(o) else calm).append((0, f"DUE {when}: {o['name'][:55]}", f"Deadline {o['deadline']}. Not marked applied yet.",
                                   o.get("apply_url") or o.get("url"), key))
                     # A due date is the most apply-now item there is, and a DUE key
                     # fires once: lead rank 0 so it never lands in the "+N more" batch.
@@ -5826,6 +5886,8 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: tracker probe failed: {e}")
 
+    _hold_quiet(state, calm, today.isoformat())
+
     # 7. a firm we can no longer see, and the daily sign of life (fast poll only)
     try:
         if checked["roles"] is not None:
@@ -5841,14 +5903,14 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
                 queue.append((1, f"BACK UP: {', '.join(back)}"[:90],
                               "Their job boards load again. Anything you were waiting to apply to there can go in now.",
                               link, "alert::backmsg"))
-            send_heartbeat(state, filters, sum(_board_id(f) in _BOARD_OK for f in boards), len(boards))
+            bundled = send_heartbeat(state, filters, sum(_board_id(f) in _BOARD_OK for f in boards), len(boards)) or []
     except Exception as e:  # noqa: BLE001
         print(f"  x alerts: health check failed: {type(e).__name__}: {e}")
 
     if not queue:
         print("Alerts: nothing new.")
         _sms_alerts(state, filters, [])   # still deliver texts held overnight
-        _email_alerts(state, [])          # and an email a failed send held
+        _email_alerts(state, bundled)     # the daily bundle, and an email a failed send held
         return checked
     # abroad last of all (after every US item, whatever its urgency), then
     # urgency, then the ranking (alert_priority)
@@ -5877,7 +5939,7 @@ def run_alerts(config, filters, state, new_roles=None, roles=None):
     except Exception as e:  # noqa: BLE001 -- never lose the state save; type only (no URL)
         print(f"  ! discord alerts failed: {type(e).__name__}")
     # the email: every item of this run's queue, batched ones included, any hour
-    emailed = _email_alerts(state, queue, today.isoformat())
+    emailed = _email_alerts(state, queue + bundled, today.isoformat())
     print(f"Alerts: {len(send)} sent" + (f", {len(rest)} batched" if rest else "")
           + (f", {len(queue)} emailed" if emailed else ""))
     return checked

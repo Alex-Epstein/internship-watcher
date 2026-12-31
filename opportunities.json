@@ -15,7 +15,8 @@
       "prizes": "$8,750 cash to top 3 teams",
       "perks": "welcome party + happy hour Fri Nov 13 6-8pm; teams build/demo an AI eval / synthetic data / multimodal solution in one day",
       "eligibility": "SWE/AI-ML builders, technical students + recent grads",
-      "notes": "Sat Nov 14, 9am-5pm. 'Apply to join' = rolling, no deadline posted -- apply now. Added 2026-10-29."
+      "notes": "Sat Nov 14, 9am-5pm. 'Apply to join' = rolling, no deadline posted -- apply now. Added 2026-10-29.",
+      "alert": "quiet"
     },
     {
       "id": "five-rings-link-2027",
@@ -36,7 +37,8 @@
       "applied_on": "2026-11-05",
       "conflict": "personal calendar (Jan session only; Aug session is separate)",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "alert": "loud"
     },
     {
       "id": "cornell-trading-2026",
@@ -52,7 +54,8 @@
       "prizes": "$12,000 total, overall + per-case winners",
       "perks": "breakfast + lunch, networking lunch with recruiters from 13 sponsors",
       "eligibility": "undergrad + masters, North America; teams up to 4 (mixed schools ok) or solo + matched; no experience needed",
-      "notes": "Rolling acceptances, so apply early. Decisions by 9/27. Case packets 2 weeks before. Found via a student club Discord. cornellquantfund@gmail.com"
+      "notes": "Rolling acceptances, so apply early. Decisions by 9/27. Case packets 2 weeks before. Found via a student club Discord. cornellquantfund@gmail.com",
+      "alert": "loud"
     },
     {
       "id": "citadel-stock-pitch-2026",
@@ -68,7 +71,8 @@
       "prizes": "see page",
       "perks": "pitch to Citadel investors",
       "eligibility": "teams of 2-4 undergrads; long/short pitch",
-      "notes": "Fundamental (not quant) but all-expenses-paid. Event Oct 22-24. Deadline not captured yet, check the page."
+      "notes": "Fundamental (not quant) but all-expenses-paid. Event Oct 22-24. Deadline not captured yet, check the page.",
+      "alert": "loud"
     },
     {
       "id": "stevens-hftc-2026",
@@ -84,7 +88,9 @@
       "prizes": "see page",
       "perks": "",
       "eligibility": "any enrolled undergrad/grad worldwide",
-      "notes": "Dates/deadline not yet captured. 20 min from NYC."
+      "notes": "Dates/deadline not yet captured. 20 min from NYC.",
+      "alert": "quiet",
+      "alert_why": "2026 trading competition, dates not captured, likely past"
     },
     {
       "id": "ibm-z-datathon-2026",
@@ -100,7 +106,9 @@
       "prizes": "$50K+ pool",
       "perks": "",
       "eligibility": "enrolled undergrad/postgrad, global",
-      "notes": "Dates not yet captured; verify URL."
+      "notes": "Dates not yet captured; verify URL.",
+      "alert": "quiet",
+      "alert_why": "datathon, hybrid, general"
     },
     {
       "id": "uchicago-midwest-trading-2027",
@@ -118,7 +126,8 @@
       "eligibility": "\"restricted to freshmen and sophomores\"; undergraduates at any college; teams of three to four, at least one member who programs in Python. Priority to teams with no prior trading work experience.",
       "notes": "Updated 2026-12-10 from tradingcompetition.uchicago.edu: 15th annual, Friday Apr 9 to Saturday Apr 10, 2027; applications open, deadline 11:59 PM Jan 15, 2027. Needs a team of 3 to 4 first- or second-years. Travel and prize figures are from the 2026 edition. Hidden by the whereabouts calendar (spring).",
       "apply_url": "https://tradingcompetition.uchicago.edu/application",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "traders-at-mit-spring-2027",
@@ -134,7 +143,8 @@
       "prizes": "$20,000+",
       "perks": "~120 students, sponsor networking",
       "eligibility": "Students, compete individually",
-      "notes": "Organizer page 2026-12-27: Mar 6-7, 2027; applications closed Dec 6, 2026."
+      "notes": "Organizer page 2026-12-27: Mar 6-7, 2027; applications closed Dec 6, 2026.",
+      "alert": "loud"
     },
     {
       "id": "berkeley-trading-2027",
@@ -150,7 +160,9 @@
       "prizes": "$20,000",
       "perks": "recruiters from Citadel, Jane Street, Optiver, Jump",
       "eligibility": "undergrad + grad",
-      "notes": "2026 was Feb 28-Mar 1; 2027 estimate. Hidden: spring."
+      "notes": "2026 was Feb 28-Mar 1; 2027 estimate. Hidden: spring.",
+      "alert": "loud",
+      "alert_why": "undergrad trading competition, $20,000 prize, Feb 2027 estimate"
     },
     {
       "id": "mig-quant-conference-2027",
@@ -166,7 +178,9 @@
       "prizes": "$6,000+ (2026)",
       "perks": "quant games, workshops; sponsors IMC/Optiver/Jane Street/Citadel/HRT",
       "eligibility": "",
-      "notes": "Estimate based on 2026 date. Hidden: spring."
+      "notes": "Estimate based on 2026 date. Hidden: spring.",
+      "alert": "loud",
+      "alert_why": "student program or competition at a quant firm"
     },
     {
       "id": "rice-datathon-2027",
@@ -183,7 +197,9 @@
       "perks": "",
       "eligibility": "",
       "notes": "Estimate based on 2026 (Jan 23-25). Hidden: spring.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "general datathon in Houston"
     },
     {
       "id": "advent-of-code-2026",
@@ -199,7 +215,8 @@
       "prizes": "leaderboard glory",
       "perks": "daily puzzles Dec 1-25, doable from anywhere",
       "eligibility": "anyone",
-      "notes": "Fixed date every year; no application. A good online daily habit."
+      "notes": "Fixed date every year; no application. A good online daily habit.",
+      "alert": "quiet"
     },
     {
       "id": "point72-academy-case-comp-2026",
@@ -216,7 +233,8 @@
       "perks": "present to Point72 investors",
       "eligibility": "team from your university (check page for class years)",
       "notes": "Register by Oct 1 -> case sent Oct 2 -> submit deck by Oct 12 -> finalists named Oct 26 -> final deck Nov 9 -> finals NYC Nov 12-13. Fundamental stock pitch, not quant. Caught by the new firm-board sweep.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet"
     },
     {
       "id": "imc-chess-academy-2027",
@@ -232,7 +250,9 @@
       "prizes": "",
       "perks": "IMC-hosted chess program for students",
       "eligibility": "students",
-      "notes": "Interest form only right now; details TBA. Fun + IMC network."
+      "notes": "Interest form only right now; details TBA. Fun + IMC network.",
+      "alert": "quiet",
+      "alert_why": "fun chess event from IMC, interest form only"
     },
     {
       "id": "anthropic-fellows-2026",
@@ -248,7 +268,9 @@
       "prizes": "$3,850/week stipend, 4 months full-time",
       "perks": "direct mentorship from Anthropic researchers; strong performers considered for full-time",
       "eligibility": "full-time 4-month commitment (40h/wk) -- realistically a gap term or post-grad, not alongside classes",
-      "notes": "Listed for awareness; timing doesn't fit a school semester. Three workstreams posted."
+      "notes": "Listed for awareness; timing doesn't fit a school semester. Three workstreams posted.",
+      "alert": "quiet",
+      "alert_why": "full-time 4-month fellowship, clashes with a school semester"
     },
     {
       "id": "optiver-career-kickstarter-tech",
@@ -264,7 +286,8 @@
       "prizes": "top performers get a direct Graduate SWE offer",
       "perks": "5-day program building trading systems with Optiver engineers; AI-amplified dev workflow",
       "eligibility": "NOT ELIGIBLE this round: grad window May 2025-Aug 2027",
-      "notes": "Next editions expected SPRING 2027 in Amsterdam, and the grad window should roll forward. Register interest on the page. Note Optiver's 8-month lockout applies once you sit an assessment. Trading edition is Europe-students-only. Scout 2026-11-16: spring edition posted (May 10-14, 2027, deadline Feb 7) but grad window is May 2025-Feb 2028, so still NOT eligible."
+      "notes": "Next editions expected SPRING 2027 in Amsterdam, and the grad window should roll forward. Register interest on the page. Note Optiver's 8-month lockout applies once you sit an assessment. Trading edition is Europe-students-only. Scout 2026-11-16: spring edition posted (May 10-14, 2027, deadline Feb 7) but grad window is May 2025-Feb 2028, so still NOT eligible.",
+      "alert": "loud"
     },
     {
       "id": "start-hack-2027",
@@ -281,7 +304,9 @@
       "perks": "Europe's biggest student hackathon; short flight within Europe",
       "eligibility": "students",
       "notes": "Mar 17-19, 2027. Scout find 2026-10-29. Update 2026-12-25: registration is open on the START Hack League page and closes Feb 28; CHF 10,000 for the overall winner, teams of 2 to 4.",
-      "apply_url": "https://app.hackleague.org/events/start-hack-2027"
+      "apply_url": "https://app.hackleague.org/events/start-hack-2027",
+      "alert": "quiet",
+      "alert_why": "general 36-hour hackathon in Switzerland"
     },
     {
       "id": "ise-hackathon-barcelona-2027",
@@ -297,7 +322,9 @@
       "prizes": "see page",
       "perks": "60 students selected via pre-assessment; sustainability/innovation/cyber challenges",
       "eligibility": "students, pre-selection assessment",
-      "notes": "Feb 2-5, 2027. Scout find."
+      "notes": "Feb 2-5, 2027. Scout find.",
+      "alert": "quiet",
+      "alert_why": "general hackathon at a trade show"
     },
     {
       "id": "barcelona-hackathon-feb-2027",
@@ -313,7 +340,9 @@
       "prizes": "€10,000+",
       "perks": "",
       "eligibility": "",
-      "notes": "Feb 12-14, 2027. Third-party listing -- VERIFY organizer before planning."
+      "notes": "Feb 12-14, 2027. Third-party listing -- VERIFY organizer before planning.",
+      "alert": "quiet",
+      "alert_why": "general 48-hour hackathon, organizer unverified"
     },
     {
       "id": "hackudc-2027",
@@ -329,7 +358,9 @@
       "prizes": "see page",
       "perks": "Spanish university hackathon",
       "eligibility": "students",
-      "notes": "Feb 26-28, 2027. Checked 2026-12-15 on hackudc.com: sold out and the waitlist is closed. Only mentor or sponsor spots remain."
+      "notes": "Feb 26-28, 2027. Checked 2026-12-15 on hackudc.com: sold out and the waitlist is closed. Only mentor or sponsor spots remain.",
+      "alert": "quiet",
+      "alert_why": "general hackathon, sold out"
     },
     {
       "id": "developerweek-ny-hack-2027",
@@ -345,7 +376,9 @@
       "prizes": "$12,500 cash + products",
       "perks": "1,000+ attendee hackathon co-located with AI DevWorld NY",
       "eligibility": "open; pro-oriented, not student-specific",
-      "notes": "Online May 31-Jun 17; in-person Jun 15-17, 2027 (evenings/weekend)."
+      "notes": "Online May 31-Jun 17; in-person Jun 15-17, 2027 (evenings/weekend).",
+      "alert": "quiet",
+      "alert_why": "general pro hackathon, June 2027"
     },
     {
       "id": "cornell-ai-hackathon-2027",
@@ -361,7 +394,9 @@
       "prizes": "see page",
       "perks": "~150 students",
       "eligibility": "students",
-      "notes": "Mar 12-14, 2027 -- hidden by the whereabouts calendar. Kept for next year."
+      "notes": "Mar 12-14, 2027 -- hidden by the whereabouts calendar. Kept for next year.",
+      "alert": "quiet",
+      "alert_why": "general AI hackathon in NYC"
     },
     {
       "id": "nyc-agent-a-thon-2027",
@@ -377,7 +412,9 @@
       "prizes": "see page",
       "perks": "AI agents on public environmental data; CUNY/SUNY/Columbia/Cornell students",
       "eligibility": "students",
-      "notes": "Feb 20, 2027 -- hidden by the whereabouts calendar."
+      "notes": "Feb 20, 2027 -- hidden by the whereabouts calendar.",
+      "alert": "quiet",
+      "alert_why": "general environmental hackathon"
     },
     {
       "id": "atl-ai-hackathon-nov-2026",
@@ -393,7 +430,8 @@
       "prizes": "see page",
       "perks": "",
       "eligibility": "",
-      "notes": "Nov 7, 2026, per aggregator -- verify organizer page. Local to GT."
+      "notes": "Nov 7, 2026, per aggregator -- verify organizer page. Local to GT.",
+      "alert": "quiet"
     },
     {
       "id": "ai-summit-ny-hackathon-2026",
@@ -411,7 +449,8 @@
       "perks": "build an AI app live on the AI Summit NY show floor; winners announced Dec 10",
       "eligibility": "current US-based university students (undergrad/master's/PhD) or early-career pros, 18+; must be available in person Dec 9, 10 and 11",
       "notes": "Scout find 2026-11-02: WebSearch, verified on organizer page. Applications 'will be open soon', no deadline posted yet. Check the finals schedule.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet"
     },
     {
       "id": "yutc-2027",
@@ -430,7 +469,8 @@
       "notes": "Apps close Dec 4 11:59pm ET (yutc.org, checked 12/4; was Nov 20). Presented by HRT + Jump. Apr 3-4 2027, hidden by the whereabouts calendar.",
       "always_show": true,
       "status": "applied",
-      "applied_on": "2026-12-04"
+      "applied_on": "2026-12-04",
+      "alert": "loud"
     },
     {
       "id": "good-judgment-open",
@@ -446,7 +486,9 @@
       "prizes": "leaderboard / superforecaster track",
       "perks": "",
       "eligibility": "anyone",
-      "notes": "Rolling. Metaculus blocks bots; check metaculus.com/tournaments manually."
+      "notes": "Rolling. Metaculus blocks bots; check metaculus.com/tournaments manually.",
+      "alert": "quiet",
+      "alert_why": "online forecasting tournaments, not firm recruiting"
     },
     {
       "id": "yc-startup-school",
@@ -462,7 +504,9 @@
       "prizes": "",
       "perks": "",
       "eligibility": "anyone",
-      "notes": "Rolling."
+      "notes": "Rolling.",
+      "alert": "quiet",
+      "alert_why": "free online startup course"
     },
     {
       "id": "emory-hacks-2026",
@@ -480,7 +524,8 @@
       "perks": "free; food and swag provided",
       "eligibility": "any undergraduate or graduate student; teams up to 4; rolling registration",
       "notes": "Scout find 2026-11-09: hackathonradar.com/discover/atlanta, verified on emoryhacks.com. Tracks: healthcare, entertainment, security, rogue. Nov 13-15.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet"
     },
     {
       "id": "optiver-futurefocus-quants-2027",
@@ -499,7 +544,8 @@
       "eligibility": "graduating 2029 (matches); must be studying at a university in UK/Ireland/Europe. EU week May 10 (EU deadline Feb 1, 2027); UK/IE weeks Apr 5 and Apr 12 (deadline Dec 6, 2026). Eligibility for exchange students is UNCLEAR, worth emailing Optiver.",
       "notes": "Scout find 2026-11-09: web search, verified on optiver.com. Class-year match is exact (2029 grads). REOPENED 2026-12-14: Alex asked the Optiver US recruiter on his FutureFocus Tech screen whether his UC3M exchange makes him eligible; she is checking. Apply before Feb 1 if yes (or if no answer by Jan 8, ask again).",
       "status": "dismissed",
-      "applied_on": "2026-12-23"
+      "applied_on": "2026-12-23",
+      "alert": "loud"
     },
     {
       "id": "gsa-insight-programme-2027",
@@ -518,7 +564,8 @@
       "eligibility": "first-year STEM students from ANY university worldwide; second-years considered case by case (second-years: say why in the app)",
       "notes": "GENERAL programme, not the women-only one (I had conflated them). Rolling review, so apply early. Spring 2027 in London. Verified via reposts of GSA's listing 2026-12-04.",
       "pipeline": true,
-      "status": "applied"
+      "status": "applied",
+      "alert": "loud"
     },
     {
       "id": "citadel-securities-spark-2027",
@@ -538,7 +585,8 @@
       "notes": "Scout find 2026-11-16: citadelsecurities.com Spark page. Cohorts: U.S. March 9-11, 16-18 or 23-25, 2027 (apply by Feb 9); London March 30-April 1, 2027 (apply by Feb 19). Rolling review, technical interviews start January 2027, so apply early.",
       "pipeline": true,
       "always_show": true,
-      "status": "applied"
+      "status": "applied",
+      "alert": "loud"
     },
     {
       "id": "nwhacks-2027",
@@ -555,7 +603,9 @@
       "perks": "Western Canada's largest student hackathon, 12th edition",
       "eligibility": "page says everyone is welcome; applications not open yet (interest form only)",
       "notes": "Scout find 2026-11-16: nwhacks.io. Jan 16-17, 2027. Prizes and travel not posted yet.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "general hackathon, Vancouver"
     },
     {
       "id": "deltahacks-13",
@@ -573,7 +623,9 @@
       "perks": "free; food, workshops, mentors provided",
       "eligibility": "all university students (any school or country) welcome; applications open closer to the event",
       "notes": "Scout find 2026-11-16: deltahacks.com. Jan 9-10, 2027.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "general hackathon, Ontario"
     },
     {
       "id": "jane-street-bridge-london-2027",
@@ -591,7 +643,8 @@
       "perks": "meals, housing and social events; tracks: Strategy and Product or Institutional Sales and Trading",
       "eligibility": "first and second year students who will graduate in 2029",
       "notes": "First/second-years, 2029 grads, travel + housing, due Jan 3. Business side (Strategy & Product / Institutional S&T).",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "discover-citadel-securities-emea-2027",
@@ -611,7 +664,8 @@
       "notes": "Eligibility: residing in Europe (official page), grad Dec 2028-Jun 2030, due Jan 29, notified Feb 5, London end of March.",
       "pipeline": true,
       "status": "applied",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "hack-nation-global-ai-hackathon-8-2027",
@@ -628,7 +682,9 @@
       "prizes": "$30k+ in cash prizes and API credits across about 6-8 challenges (per-prize amounts TBA)",
       "perks": "top 1% of teams go to the Venture Lab ($1M+ in startup benefits); finalist pitches and awards Sat Mar 6, 2027 (virtual)",
       "eligibility": "no restriction stated; hub spots are application-only with host approval, no walk-ins",
-      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early. Re-checked 2026-12-09: hub list now includes Madrid. Re-checked 2026-12-23: the Madrid hub has its own page (focusaccelerator.com/hack-nation) and sign-up (luma.com/hack-k5jo), Feb 27 18:00 to Feb 28 15:00 Madrid time, free, approved in batches, so earlier is better."
+      "notes": "Scout find 2026-11-30: hack-nation.ai + Luma event page. Feb 27-28, 2027, 24-hour build, global kickoff 12pm ET Sat, submissions due 9am ET Sun Feb 28. No registration deadline posted; hub spots limited, so register early. Re-checked 2026-12-09: hub list now includes Madrid. Re-checked 2026-12-23: the Madrid hub has its own page (focusaccelerator.com/hack-nation) and sign-up (luma.com/hack-k5jo), Feb 27 18:00 to Feb 28 15:00 Madrid time, free, approved in batches, so earlier is better.",
+      "alert": "quiet",
+      "alert_why": "general global AI hackathon with hubs"
     },
     {
       "id": "discover-citadel-us-2027",
@@ -648,7 +704,8 @@
       "notes": "Citadel: European-based applicants are only considered for the Europe event.",
       "pipeline": true,
       "always_show": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "imc-launchpad-swe-2027",
@@ -668,7 +725,8 @@
       "status": "applied",
       "notes": "Via a student trading club's IMC partner link (12/3). Jan 8 = apply AND finish the assessment. Clashes with Spark London and Jane Street Bridge if all accept.",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "alert": "loud"
     },
     {
       "id": "optiver-futurefocus-quants-chicago-2027",
@@ -689,7 +747,8 @@
       "pipeline": true,
       "always_show": true,
       "status": "dismissed",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "sig-ml-discovery-summit-2027",
@@ -708,7 +767,8 @@
       "eligibility": "Bachelor's/Master's/PhD in CS/ML/EE/math/physics/stats; wants hands-on ML + research",
       "notes": "Found 12/3. Review begins early 2027. Dates not posted.",
       "status": "applied",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "sig-capital-markets-discovery-2027",
@@ -725,7 +785,9 @@
       "prizes": "see page",
       "perks": "sell-side research, derivatives sales, ETF sales; trading games",
       "eligibility": "grads winter 2028 or spring 2029",
-      "notes": "Found 12/3. Not quant trading (sales/research side). Lower priority."
+      "notes": "Found 12/3. Not quant trading (sales/research side). Lower priority.",
+      "alert": "loud",
+      "alert_why": "student program or competition at a quant firm"
     },
     {
       "id": "five-rings-qt-connect-2027",
@@ -745,7 +807,8 @@
       "eligibility": "graduating Dec 2028 or spring/summer 2029; STEM; no finance experience needed",
       "notes": "Sessions Mar 11-12 OR Apr 1-2, 2027 (Apr 1 clashes with Spark London Mar 30-Apr 1, so pick Mar 11-12). Transcript upload required. Found 2026-12-03 by firm-board sweep.",
       "status": "applied",
-      "applied_on": "2026-12-04"
+      "applied_on": "2026-12-04",
+      "alert": "loud"
     },
     {
       "id": "sig-discovery-qt-qsd-europe-2027",
@@ -764,7 +827,8 @@
       "eligibility": "second year of a 3- or 4-year degree AND available for Summer 2028 internships. Online maths assessment after resume.",
       "notes": "Posting closes Mar 1, 2027. Pathway is most likely to SIG's Dublin/London internships, ask whether it can route to Bala Cynwyd/NYC.",
       "status": "applied",
-      "applied_on": "2026-12-07"
+      "applied_on": "2026-12-07",
+      "alert": "loud"
     },
     {
       "id": "optiver-futurefocus-tech-chicago-2027",
@@ -784,7 +848,8 @@
       "eligibility": "graduating Winter 2028 to Spring 2029",
       "notes": "Sessions Mar 8-12, Mar 15-19, Apr 5-9. Pick ONE of FutureFocus Tech or Quants. CHECK the Optiver 8-month lockout first (July 2026 OA) before applying to the Tech track.",
       "status": "applied",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "jane-street-portal-2027",
@@ -802,7 +867,9 @@
       "prizes": "",
       "perks": "Trading & Research or Software Engineering track; mock trading, lectures, games",
       "eligibility": "university students; no finance knowledge required",
-      "notes": "NOT OPEN YET (Resume Maker live check 2026-12-04: no apply button / 'accepting applications' on the page). Jane Street's programs index said accepting, the Portal page itself doesn't. Watching."
+      "notes": "NOT OPEN YET (Resume Maker live check 2026-12-04: no apply button / 'accepting applications' on the page). Jane Street's programs index said accepting, the Portal page itself doesn't. Watching.",
+      "alert": "loud",
+      "alert_why": "Jane Street weekend program, not open yet"
     },
     {
       "id": "explore-hrt-2027",
@@ -823,7 +890,8 @@
       "eligibility": "full-time students in their first 1-2 years; Maths/CS/Stats/Physics; high proficiency in C++ or Python",
       "notes": "OPEN since 2026-12-11 (Greenhouse wehrtyou 8447676), rolling, no deadline posted. Dates: Singapore Mar 17-19, London Mar 30-Apr 1, Mumbai Apr 4-6, NYC Apr 12-14. May fast-track internships. London is a short hop from Madrid (clashes with IMC Launchpad SWE and Spark London, same dates, only if more than one says yes). Missed by the watcher until 2026-12-13 (title had no program word; fixed).",
       "status": "applied",
-      "applied_on": "2026-12-13"
+      "applied_on": "2026-12-13",
+      "alert": "loud"
     },
     {
       "id": "aqr-discovery-2027",
@@ -842,7 +910,8 @@
       "eligibility": "current undergraduate sophomores graduating Dec 2028 or Spring 2029 in a quantitative field",
       "notes": "Posted 2026-12-11 (Greenhouse aqr 8477645), no deadline posted; selected students notified after Feb 4. Watcher pushed it 12-11 as a program; added here 12-13 from the LinkedIn scan. Feb 26 falls in the Madrid semester (a transatlantic trip, travel not stated as covered), so weigh before accepting; applying costs nothing.",
       "status": "applied",
-      "applied_on": "2026-12-13"
+      "applied_on": "2026-12-13",
+      "alert": "loud"
     },
     {
       "id": "meet-millennium-2027",
@@ -860,7 +929,9 @@
       "prizes": "",
       "perks": "market + tech deep dives, simulations, mentoring",
       "eligibility": "undergrad + master's",
-      "notes": "mlp.com (checked 2026-12-09): applications for the 2026 Meet Millennium program were open throughout February 2026, so expect the 2027 window around February 2027. The program is an insight into Millennium's summer internship program. Watched by the config pagewatch 'Program: Meet Millennium' (this page) and the Millennium campus Eightfold board (polled with the firm boards)."
+      "notes": "mlp.com (checked 2026-12-09): applications for the 2026 Meet Millennium program were open throughout February 2026, so expect the 2027 window around February 2027. The program is an insight into Millennium's summer internship program. Watched by the config pagewatch 'Program: Meet Millennium' (this page) and the Millennium campus Eightfold board (polled with the firm boards).",
+      "alert": "loud",
+      "alert_why": "Millennium insight program in NYC, Feb window"
     },
     {
       "id": "o4u-business-2027",
@@ -878,7 +949,9 @@
       "prizes": "",
       "perks": "LGBTQ+ undergrads; career fair with 80+ firms incl. trading/finance; lands right in Summer 2028 recruiting",
       "eligibility": "LGBTQ+ undergraduates, historically rising juniors/seniors (per program page)",
-      "notes": "Sep 9-11, 2027. Apps historically open ~March with rolling rounds (2025: Mar 31 / Apr 28 / May 19), so watch from Feb. Also check O4U Tech + Engineering conferences."
+      "notes": "Sep 9-11, 2027. Apps historically open ~March with rolling rounds (2025: Mar 31 / Apr 28 / May 19), so watch from Feb. Also check O4U Tech + Engineering conferences.",
+      "alert": "quiet",
+      "alert_why": "LGBTQ+ undergrad business conference"
     },
     {
       "id": "o4u-tech-2027",
@@ -896,7 +969,9 @@
       "prizes": "",
       "perks": "LGBTQ+ undergrads; big tech + AI + quant sponsors",
       "eligibility": "LGBTQ+ undergraduates (per program page)",
-      "notes": "2027 dates not posted yet. Apps historically open in spring. Watch."
+      "notes": "2027 dates not posted yet. Apps historically open in spring. Watch.",
+      "alert": "quiet",
+      "alert_why": "LGBTQ+ undergrad tech conference, dates TBA"
     },
     {
       "id": "de-shaw-momentum-2027",
@@ -914,7 +989,9 @@
       "prizes": "",
       "perks": "3 days: case studies, seminars by visiting professors; fellows often fast-tracked to internship interviews",
       "eligibility": "LGBTQ+ second-year full-time undergraduates at a US college (per program page)",
-      "notes": "Past cycles closed ~mid-November for January sessions, and no application was live as of Nov 6 or 12/4. Email D. E. Shaw campus recruiting (subject containing 'Campus') to ask whether a 2027 cohort is still taking applications."
+      "notes": "Past cycles closed ~mid-November for January sessions, and no application was live as of Nov 6 or 12/4. Email D. E. Shaw campus recruiting (subject containing 'Campus') to ask whether a 2027 cohort is still taking applications.",
+      "alert": "quiet",
+      "alert_why": "LGBTQ+ only fellowship, no open application"
     },
     {
       "id": "citadel-fi-macro-central-bank-challenge-nyc-2027",
@@ -934,7 +1011,8 @@
       "notes": "Deep scout 2026-12-05: citadel.com program page (read live). Competition Feb 25-27, 2027; teams of four write a monetary policy recommendation. Selected attendees notified week of Jan 18. Citadel pays travel.",
       "pipeline": true,
       "always_show": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "citadel-fi-macro-central-bank-challenge-london-2027",
@@ -955,7 +1033,8 @@
       "pipeline": true,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "citadel-swe-forum-2027",
@@ -976,7 +1055,8 @@
       "pipeline": true,
       "always_show": true,
       "status": "applied",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "inside-hrt-2027",
@@ -997,7 +1077,8 @@
       "pipeline": true,
       "always_show": true,
       "status": "applied",
-      "applied_on": "2026-12-06"
+      "applied_on": "2026-12-06",
+      "alert": "loud"
     },
     {
       "id": "optiver-quantfocus-performance-research-2027",
@@ -1017,7 +1098,8 @@
       "notes": "Deep scout 2026-12-05: Optiver posting (Greenhouse 8948242002). Program Feb 18-19, 2027. Take-home project must be submitted by Jan 22, 2027, 11:59pm local. Feeds 2027 roles, so it is not a Summer 2028 pipeline item.",
       "pipeline": false,
       "always_show": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "two-sigma-new-seekers-summit-2027",
@@ -1037,7 +1119,9 @@
       "notes": "Deep scout 2026-12-05: twosigma.com/new-seekers-summit. Checked 2026-12-09: the page has no apply link and no 2027 dates yet. A Two Sigma careers snippet said the 2026 application ran until April 1. Virtual, for first- and second-year undergraduates. Contact: m&tcampus@twosigma.com. Watched by the config pagewatch 'Program: Two Sigma New Seekers Summit', which pushes when the page's apply/date wording changes.",
       "pipeline": true,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "Two Sigma insight summit for first and second years"
     },
     {
       "id": "g-research-spring-into-quant-finance-2027",
@@ -1057,7 +1141,9 @@
       "notes": "APPLICATIONS OPEN (checked 2026-12-25 on gresearch.com; new apply link). Jan 31 deadline is from the Higherin listing, which says it may close early. Deep scout 2026-12-05: gresearch.com page: 2027 details were pending then. Aggregator quantvault.org says French Riviera, not on G-Research's page. High value. Planner 12/5: Sun Apr 4 - Fri Apr 9, may close early. Clashes with Optiver FutureFocus Apr 5-9.",
       "pipeline": true,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "funded quant residential in France, April 2027"
     },
     {
       "id": "jane-street-see-london-2027",
@@ -1079,7 +1165,8 @@
       "always_show": false,
       "quiet_add": true,
       "status": "applied",
-      "applied_on": "2026-12-07"
+      "applied_on": "2026-12-07",
+      "alert": "loud"
     },
     {
       "id": "palantir-american-tech-fellowship-2027",
@@ -1101,7 +1188,8 @@
       "always_show": false,
       "quiet_add": true,
       "status": "dismissed",
-      "dismissed_reason": "not interested (2026-12-09)"
+      "dismissed_reason": "not interested (2026-12-09)",
+      "alert": "quiet"
     },
     {
       "id": "citadel-conference-travel-grant",
@@ -1121,7 +1209,9 @@
       "notes": "Deep scout 2026-12-05: citadel.com page. Currently lists only NeurIPS 2026 (Sydney, closed). Watch for ICML 2027 / other conferences being added; there is a 'let us know' link to request a conference.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "conference travel grant, needs a paper"
     },
     {
       "id": "spar-spring-2027",
@@ -1140,7 +1230,9 @@
       "eligibility": "Open to undergrads, grad students and professionals worldwide, any experience level. Fully remote.",
       "notes": "Deep scout 2026-12-05: sparai.org. Applications Dec 16, 2026 to Jan 13, 2027 (AoE); decisions Feb 1; projects Feb 8 to May 10. Unpaid volunteer program. Good bridge toward Anthropic/OpenAI-style research.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "remote unpaid AI safety research mentorship"
     },
     {
       "id": "arena-10-2027",
@@ -1161,7 +1253,8 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "neo-scholars-2027",
@@ -1181,7 +1274,9 @@
       "notes": "Deep scout 2026-12-05: neo.com/scholars FAQ timeline: May + June online application and technical assessment, June + July live interview, July + August finalists, September selection.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "scholars program with grant, not a major firm"
     },
     {
       "id": "z-fellows",
@@ -1201,7 +1296,9 @@
       "notes": "Deep scout 2026-12-05: zfellows.com. No deadline posted (rolling). Best timed for a week in SF.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "rolling founder fellowship, $10k, side projects"
     },
     {
       "id": "emergent-ventures",
@@ -1221,7 +1318,9 @@
       "notes": "Deep scout 2026-12-05: mercatus.org. No deadlines listed. Page says submissions using AI for anything beyond proofreading are rejected, so write it yourself.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "rolling grant for ambitious projects"
     },
     {
       "id": "1517-medici-grant",
@@ -1241,7 +1340,9 @@
       "notes": "Deep scout 2026-12-05: 1517fund.com/medici. Rolling. Small money, but a quick yes for a startup or side-project push.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "small $1k grant for side projects"
     },
     {
       "id": "out-to-innovate-scholarship-2027",
@@ -1261,7 +1362,9 @@
       "notes": "Deep scout 2026-12-05: outtoinnovate.org. Next cycle opens Spring 2027 (no date yet); last cycle closed June 30. Needs two references, one faculty.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "LGBTQ+ STEM scholarship, spring cycle"
     },
     {
       "id": "goldwater-scholarship-2027",
@@ -1281,7 +1384,9 @@
       "notes": "Deep scout 2026-12-05: goldwaterscholarship.gov: national deadline is the last Friday in January, 5pm CT (Jan 29, 2027). Campus deadlines come first and GT's may already be past; email GT Prestigious Fellowships (Georgia Brunner) right away. Only worth it for a research-career plan.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "research scholarship, campus nomination, Jan deadline"
     },
     {
       "id": "nsa-codebreaker-2026",
@@ -1301,7 +1406,9 @@
       "notes": "Deep scout 2026-12-05: nsa-codebreaker.org: runs Sep 25, 2026 to Jan 20, 2027. Still open; tasks are self-paced.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online cyber challenge, not quant or SWE recruiting"
     },
     {
       "id": "mitre-ectf-2027",
@@ -1322,7 +1429,8 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "kaggle-physical-engineerings-last-exam",
@@ -1342,7 +1450,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle competition API: final deadline 2027-01-05 23:59 UTC. Biggest pool on Kaggle right now; one month left.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle agent competition, $400k pool"
     },
     {
       "id": "kaggle-nfl-big-data-bowl-2027",
@@ -1362,7 +1472,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API deadline 2027-01-06 23:59 UTC; nfl.com announcement confirms the student track and Combine presentation.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "sports analytics Kaggle competition"
     },
     {
       "id": "kaggle-name-that-llm",
@@ -1382,7 +1494,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-01-14 23:59 UTC. Kaggle entry/merger deadlines are usually a week earlier; check the Timeline tab.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle ML competition, $50k"
     },
     {
       "id": "kaggle-google-quantum-circuit-compilation",
@@ -1402,7 +1516,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-01-20 23:59 UTC.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle quantum competition, $150k"
     },
     {
       "id": "kaggle-santa-2026",
@@ -1422,7 +1538,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-01-28 23:59 UTC.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle optimization puzzle, $50k"
     },
     {
       "id": "kaggle-generalist-gaming-agent",
@@ -1442,7 +1560,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-03-01 23:59 UTC. Host: Generalist Agent Research Collective.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle RL competition, $50k"
     },
     {
       "id": "kaggle-squares-in-squares",
@@ -1462,7 +1582,9 @@
       "notes": "Deep scout 2026-12-05: Kaggle API final deadline 2027-07-18 23:59 UTC. Staged prizes mean an early strong entry can pay before the end.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Kaggle packing math contest, staged prizes"
     },
     {
       "id": "metaculus-futureeval-bot-fall-2026",
@@ -1482,7 +1604,9 @@
       "notes": "Deep scout 2026-12-05: metaculus.com tournament page (238 questions live). End date not shown on the page; the biweekly MiniBench gives fast feedback.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Metaculus forecasting bot tournament"
     },
     {
       "id": "metaculus-labor-automation-tournament",
@@ -1502,7 +1626,9 @@
       "notes": "Deep scout 2026-12-05: metaculus.com, 45 questions live. Dates not shown on the page.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Metaculus forecasting tournament"
     },
     {
       "id": "acx-metaculus-2027",
@@ -1522,7 +1648,9 @@
       "notes": "Deep scout 2026-12-05: ACX post: contest opens early 2027 on Metaculus (question suggestions closed Nov 30). Last year's forecasts were due Jan 31; expect a short window.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "forecasting contest, early 2027"
     },
     {
       "id": "imc-prosperity-5",
@@ -1542,7 +1670,9 @@
       "notes": "Deep scout 2026-12-05: imc.com/us/prosperity says 'Stay notified for Prosperity 5' with no dates. Prosperity 4 started Apr 14, 2026 and ran 16 days, so expect spring 2027, online. Sign up for the notification.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "IMC online trading challenge, spring 2027 expected"
     },
     {
       "id": "worldquant-iqc-2027",
@@ -1562,7 +1692,9 @@
       "notes": "Deep scout 2026-12-05: worldquant.com/iqc still shows the 2026 edition (Stage 1 Mar 17 to May 18, 2026). 2027 not announced; pattern suggests a March 2027 start, online.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "WorldQuant online quant championship, March 2027 expected"
     },
     {
       "id": "apart-agent-attribution-hackathon-2026",
@@ -1582,7 +1714,8 @@
       "notes": "Deep scout 2026-12-05: apartresearch.com sprint page. Dec 11-13, 2026; submissions close Dec 13 11:59pm AoE. Apart runs these monthly; check /sprints for later ones.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet"
     },
     {
       "id": "hackupc-2027",
@@ -1602,7 +1735,9 @@
       "notes": "Deep scout 2026-12-05: hackupc.com still shows the 2026 edition (Apr 24-26, 2026); past editions ran late April or early May. 2027 dates not announced, so watch for apps opening.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "large general hackathon in Barcelona"
     },
     {
       "id": "talent-arena-2027",
@@ -1622,7 +1757,9 @@
       "notes": "Deep scout 2026-12-05: MWC Barcelona Talent Arena page (dates, venue) plus a Corresponsables report on the 2027 program (hackathon count). Runs Mar 1-3, 2027. Check talentarena.tech for hackathon sign-ups.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "MWC event with hackathons, general"
     },
     {
       "id": "etherlaken-sprints-ai-2027",
@@ -1641,7 +1778,9 @@
       "notes": "Scout find 2026-12-05: hackathonhub.eu 2027 list, confirmed on sprintd organizer page. Jan 22-24, 2027, doors 17:00 CET. Same venue runs Longevity (Mar 12), Tourism (Apr 16) and Future City (May 21) editions.",
       "pipeline": false,
       "always_show": false,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "general AI hackathon in Switzerland"
     },
     {
       "id": "hack-winterthur-2027",
@@ -1660,7 +1799,9 @@
       "eligibility": "No restriction stated; form asks student or company. Event language listed as German.",
       "notes": "Scout find 2026-12-05: hackathonhub.eu, confirmed on ZHAW entrepreneurship page. Feb 12-14, 2027.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "general 48-hour hackathon near Zurich"
     },
     {
       "id": "codeburg-hackathon-2027",
@@ -1678,7 +1819,9 @@
       "eligibility": "Developers, students and anyone creative; no university or nationality restriction stated. Challenges TBA.",
       "notes": "Scout find 2026-12-05: hackathonhub.eu, confirmed on organizer Eventbrite (Zukunft.Coburg.Digital). Apr 23-24, 2027. Only worth it combined with a Germany trip.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "general hackathon in Germany"
     },
     {
       "id": "tech-riders-league-final-madrid-2027",
@@ -1696,7 +1839,9 @@
       "eligibility": "No restriction stated; pitched at beginners. Spanish-language event.",
       "notes": "Scout find 2026-12-05: hackathonhub.eu; organizer Luma page shows venue and prizes but not the date in text, date from the listing (May 8, 2027). Low stakes.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "beginner hackathon final, Spanish language"
     },
     {
       "id": "developerweek-2027-hackathon",
@@ -1715,7 +1860,9 @@
       "eligibility": "Open to everyone; Devpost pre-registration required.",
       "notes": "Scout find 2026-12-05: developerweek.com hackathon page (Devpost page returned 403, not verified there). Online Jan 25 - Feb 11, 2027. Different event from developerweek-ny-hack-2027.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "online hackathon, general"
     },
     {
       "id": "citadel-securities-emea-quant-invitational-2027",
@@ -1735,7 +1882,9 @@
       "unconfirmed": "both pages gone since 2026-12-14, ask the firm if it still runs",
       "notes": "Scout find 2026-12-07: citadelsecurities.com Quant Invitational page + EMEA apply page (both loaded). Calendar Apr 10-20 has only recurring items. 2026-12-14: both pages now 404 and the program is gone from the Programs & Events list (checked in Chrome). May be pulled or moving; ask Citadel Securities campus recruiting whether it runs in 2027.",
       "pipeline": true,
-      "always_show": false
+      "always_show": false,
+      "alert": "loud",
+      "alert_why": "Citadel quant invitational, page may be pulled"
     },
     {
       "id": "sig-discovery-tse-dublin-2027",
@@ -1755,7 +1904,8 @@
       "notes": "Scout find 2026-12-07: careers.sig.com posting 14291 (Discovery Program 2027). European counterpart of the Bala Cynwyd TSE Discovery (US deadline was Nov 16).",
       "pipeline": true,
       "always_show": false,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "seven-research-spring-camp-2027",
@@ -1775,7 +1925,8 @@
       "eligibility": "Full-time Bachelor's students in computationally rigorous fields (CS, applied math, statistics, physics), graduating in 2028 or later.",
       "notes": "Program hunt 2026-12-09: Greenhouse posting read in full. Deadline Dec 17, 2026 11:59 PM ET, reviewed on a rolling basis. Needs resume, transcript and a written response (up to 300 words); then a short non-technical recruiter call. Invitations sent by Jan 31, 2027. Smaller NYC quant firm.",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "alert": "loud"
     },
     {
       "id": "jane-street-preview",
@@ -1794,7 +1945,9 @@
       "eligibility": "Students at any point in their academic career (undergraduate, graduate, PhD). No finance knowledge required.",
       "notes": "Program hunt 2026-12-09: janestreet.com Preview page. No session dates posted; the page has a sign-up form to be notified about upcoming sessions. The programs index lists it as accepting applications.",
       "pipeline": true,
-      "always_show": true
+      "always_show": true,
+      "alert": "loud",
+      "alert_why": "Jane Street day program, sessions TBA"
     },
     {
       "id": "bridgewater-hackathon-immersion-2027",
@@ -1815,7 +1968,8 @@
       "pipeline": true,
       "always_show": false,
       "quiet_add": true,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "apple-swift-student-challenge-2027",
@@ -1835,7 +1989,9 @@
       "notes": "Program hunt 2026-12-09: developer.apple.com. Submissions open February 8-28, 2027. Must run offline and be experienced within three minutes. No interview fast-track stated.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Apple Swift coding challenge, solo, Feb 2027"
     },
     {
       "id": "bluedot-technical-ai-safety-jan-2027",
@@ -1857,7 +2013,8 @@
       "always_show": false,
       "quiet_add": true,
       "status": "applied",
-      "applied_on": "2026-12-24"
+      "applied_on": "2026-12-24",
+      "alert": "quiet"
     },
     {
       "id": "mlh-fellowship-spring-2027",
@@ -1877,7 +2034,9 @@
       "notes": "Program hunt 2026-12-09: fellowship.mlh.com. Spring 2027 batch Jan 25 to Apr 16, 2027, Monday / Wednesday / Friday, business hours in ET, PT, GMT or IST. Deadline Jan 4, 2027 per the application form, processed on a rolling basis.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "remote open source fellowship, 12 weeks"
     },
     {
       "id": "pear-prime-2027",
@@ -1898,7 +2057,9 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "status": "prepared"
+      "status": "prepared",
+      "alert": "quiet",
+      "alert_why": "VC talent network, small cohort"
     },
     {
       "id": "cursor-campus-leads-2027",
@@ -1918,7 +2079,9 @@
       "notes": "Program hunt 2026-12-09: cursor.com/campus-leads says applications will open again in January. Involves running events on the home campus, so the fall 2027 cohort is the practical one.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "campus event role at an AI coding company"
     },
     {
       "id": "claude-builder-club-2027",
@@ -1938,7 +2101,9 @@
       "notes": "Program hunt 2026-12-09: claude.com/programs/campus. Closed for Fall 2026; this cycle's applications opened September 1 and closed September 12, so expect early September 2027.",
       "pipeline": false,
       "always_show": true,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "campus club lead role, applications Sept 2027"
     },
     {
       "id": "dorm-room-fund-partner",
@@ -1958,7 +2123,9 @@
       "notes": "Program hunt 2026-12-09: dormroomfund.com/join says applications are open on a rolling basis; this cycle's regional deadlines were Sep 16 and Oct 1, 2026, so the next intake is likely fall 2027.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "venture fund campus partner role"
     },
     {
       "id": "gt-virtual-career-fair-spring-2027",
@@ -1978,7 +2145,9 @@
       "notes": "Program hunt 2026-12-09: careerfair.gatech.edu. The in-person All-Majors fair is Jan 25-26, 2027 and the GT Computing Career Fair is Feb 9, 2027; this is the online one.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online career fair for Georgia Tech"
     },
     {
       "id": "hacklytics-2027",
@@ -1995,7 +2164,9 @@
       "prizes": "tracks and prizes listed on the page (not captured)",
       "perks": "free; meals and swag covered",
       "eligibility": "not captured from page",
-      "notes": "Scout find 2026-12-09: hacklytics.io. 36-hour data science + AI hackathon run by Data Science @ GT, Feb 26-28, 2027; applications close Jan 20, 2027. The user is in Madrid that weekend, so only worth it if plans change."
+      "notes": "Scout find 2026-12-09: hacklytics.io. 36-hour data science + AI hackathon run by Data Science @ GT, Feb 26-28, 2027; applications close Jan 20, 2027. The user is in Madrid that weekend, so only worth it if plans change.",
+      "alert": "quiet",
+      "alert_why": "general data science hackathon at GT"
     },
     {
       "id": "stevens-hftc-2027",
@@ -2011,7 +2182,9 @@
       "prizes": "$4,800 pool: $1,800 / $1,200 / $900 / $600 / $300 for top 5 teams",
       "perks": "",
       "eligibility": "undergrad + grad students at accredited universities worldwide; teams of 1-4, cross-university OK; all members must know Python + GitHub; $250/team fee if selected",
-      "notes": "Scout find 2026-12-09: fsc.stevens.edu/hftc. Competition days Apr 2, 9, 16, 23, 30, 2027; awards May 7. Apply by Feb 15, notified Mar 3, register by Mar 8. Format inferred: page lists no venue, trading runs on the SHIFT platform; confirm before relying on remote participation. Doable from Madrid if remote."
+      "notes": "Scout find 2026-12-09: fsc.stevens.edu/hftc. Competition days Apr 2, 9, 16, 23, 30, 2027; awards May 7. Apply by Feb 15, notified Mar 3, register by Mar 8. Format inferred: page lists no venue, trading runs on the SHIFT platform; confirm before relying on remote participation. Doable from Madrid if remote.",
+      "alert": "loud",
+      "alert_why": "online trading competition, $4,800 pool, April 2027"
     },
     {
       "id": "sair-susquehanna-understanding-challenge-s1",
@@ -2031,7 +2204,8 @@
       "eligibility": "\"Anyone, alone or in a team of up to four.\" Worldwide, no class-year or student rule.",
       "notes": "Hunt 2026-12-10 (the 'SIG understand challenge' from LinkedIn; SIG's posts call it both the Understand Challenge and the Understanding Challenge). Read: SAIR competition page, the rules in github.com/SAIRcompetition/understanding-challenge-season1, SIG's LinkedIn posts of Dec 5 and Dec 9, press release Dec 9. Timeline: registration Dec 10, 2026 to Jan 10, 2027; problem list published Jan 10; teams and problem choice final Jan 20 (at most five teams per result); submissions due Mar 5; judging Mar 5 to 26; results Mar 31. No recruiting language anywhere; the value is a SIG and Tao-branded math result on a resume. The Mar 5 submission date falls inside the Feb 28 to Mar 14 no-travel window, so finish before Feb 27.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "loud"
     },
     {
       "id": "imc-eu-campus-programmes-2027",
@@ -2050,7 +2224,9 @@
       "eligibility": "Form is open to anyone; each programme's own rules are not posted yet. An aggregator (QuantVault, Dec 7) lists Launchpad Europe for pre-penultimate-year STEM students at EU/UK universities and Accelerate for penultimate or final years at Belgian, Dutch or German universities: unverified.",
       "notes": "Hunt 2026-12-10: IMC EU Greenhouse posting 4940448101 read. Not an application: a two-minute form, \"We'll let you know as soon as applications open\". Applications are not open yet (aggregators expect January). The US Launchpad SWE track is already applied to; the Amsterdam Launchpad is a second shot as an exchange student at a Spanish university, if IMC accepts that. The IMC board is polled, so the real posting will push when it appears.",
       "pipeline": true,
-      "always_show": false
+      "always_show": false,
+      "alert": "loud",
+      "alert_why": "IMC Amsterdam campus programs, applications not open"
     },
     {
       "id": "imc-eu-chess-academy-2027",
@@ -2070,7 +2246,9 @@
       "notes": "Hunt 2026-12-10: IMC EU Greenhouse posting 4981180101 read. Interest form only: \"we'll be in touch in January when applications open\". Dates not posted. The US edition is tracked as imc-chess-academy-2027.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "fun chess event from IMC, interest form only"
     },
     {
       "id": "retro-open-season-1-2027",
@@ -2090,7 +2268,9 @@
       "notes": "Hunt 2026-12-10: retrotrading.app/open read. Winner is the biggest dollar gain, subject to two consistency rules (no day more than half the profit; one profitable day each full week), so it rewards risk taking more than skill. Run by a startup (Retro); Susquehanna, Alpaca and Jane Street are sponsors, with no recruiting promise on the page. No registration deadline shown; open a floor before Feb 1.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "online algo trading competition, $9,500 prize"
     },
     {
       "id": "fullhouse-hackathon-2027",
@@ -2110,7 +2290,9 @@
       "notes": "Hunt 2026-12-10: fullhousehackathon.com read. Registration is open but dates, sponsors and rules for 2027 are not posted. Munich in Q2 is the reachable one from Madrid (after May 20 or on a weekend). Page watcher added.",
       "pipeline": false,
       "always_show": false,
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "poker bot hackathon, dates not posted"
     },
     {
       "id": "imc-launchpad-quant-trading-2027",
@@ -2131,7 +2313,8 @@
       "pipeline": true,
       "always_show": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "raise-27-rutgers",
@@ -2151,7 +2334,9 @@
       "notes": "Scout find 2026-12-11: sites.rutgers.edu/raise. Theme: AI value creation vs illusions and bubbles. Priority registration Dec 16, 2026; final registration Jan 7, 2027; virtual submissions Jan 16, 2027. Finalists must attend the April 16 final in person, while he is in Madrid, so only worth it for the virtual round plus a flight if he makes finals. Info session Dec 15 noon ET.",
       "pipeline": false,
       "always_show": false,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "AI competition, in-person finals in NJ"
     },
     {
       "id": "lemanic-life-sciences-hackathon-2027",
@@ -2171,7 +2356,9 @@
       "notes": "Scout find 2026-12-11: epfl.ch. April 8-10, 2027; registration opens January 2027, student deadline March 8. Weaker fit: life-sciences data, small prize, no travel support, eligibility unclear. Madrid to Lausanne is a cheap flight.",
       "pipeline": false,
       "always_show": false,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "life sciences hackathon in Switzerland"
     },
     {
       "id": "public-ai-student-leaders-2027",
@@ -2191,7 +2378,8 @@
       "notes": "Gateway-like backup found 2026-12-12. Organizer inferred from the form's Aspen Digital branding. Public-interest AI focus, not safety. The chapter is at your institution, so a co-lead on campus is needed during a semester abroad.",
       "pipeline": false,
       "always_show": false,
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "yai-singapore-youth-ai-hackathon-2027",
@@ -2210,7 +2398,9 @@
       "eligibility": "University Division: ages 18-24, full-time at a university up to first-degree level, any country. S$68 registration fee per student.",
       "notes": "Scout find 2026-12-13: web search, verified on the Internshala listing (organizer YCESS Singapore; no organizer site linked). Project due 2027-01-09, screening Jan 10-12, finalists Jan 13, online demo weekend and awards Jan 31. Might be weak: youth-education organizer, paid entry, listing is on a third-party site.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "online youth AI hackathon, paid entry"
     },
     {
       "id": "qube-security-engineer-internship-hk-2027",
@@ -2228,7 +2418,9 @@
       "perks": "3-6 month internship starting in 2027; may lead to a full-time graduate role",
       "eligibility": "Penultimate or final-year students pursuing a Bachelor's or Master's in a STEM discipline (cyber security, informatics, computing or related)",
       "notes": "Judge 2026-12-14: Qube Greenhouse 8749942002. Penultimate-year eligible, so a Fall 2027 start could fit; the posting only says 'starting in 2027' with no exact dates and no deadline, so confirm a Fall 2027 start is offered. Abroad and not a tier-1 firm, so low priority. Applications appear rolling.",
-      "pipeline": true
+      "pipeline": true,
+      "alert": "loud",
+      "alert_why": "quant firm security internship in Hong Kong"
     },
     {
       "id": "citadel-securities-trading-invitational",
@@ -2247,7 +2439,9 @@
       "eligibility": "First- and second-year undergraduate students with a passion for the markets and quantitative trading",
       "notes": "Chrome check 2026-12-14: new page on citadelsecurities.com programs-and-events. Simulated quant trading scenario, winners get prizes. No dates, location or apply link posted yet; recheck the page for the application.",
       "pipeline": true,
-      "always_show": false
+      "always_show": false,
+      "alert": "loud",
+      "alert_why": "Citadel Securities trading simulation, in person"
     },
     {
       "type": "firm-program",
@@ -2267,7 +2461,8 @@
       "eligibility": "Pursuing CS, CompE, ML, math, statistics, physics or related; expected graduation Dec 2028 to Jun 2029; enrolled at a U.S. university; C++, Python or Java",
       "notes": "Judge 2026-12-14: oddly named sophomore program (no intern word), caught on DRW's board. Apr 5-7 2027 in Chicago, apply by Jan 22 2027. Selective small cohort; fast track to 2028 SWE internship. Check the event dates against spring plans.",
       "status": "applied",
-      "applied_on": "2026-12-14"
+      "applied_on": "2026-12-14",
+      "alert": "loud"
     },
     {
       "type": "firm-program",
@@ -2287,7 +2482,8 @@
       "eligibility": "Pursuing math, statistics, physics, CS or related; expected graduation Dec 2028 to Jun 2029; enrolled at a U.S. university",
       "notes": "Judge 2026-12-14: sophomore quant trading program on DRW's board. Two sessions: Mar 4-6 or Apr 1-3 2027, Chicago. Apply by Jan 22 2027. Fast track to 2028 internship. Check the event dates against spring plans.",
       "status": "applied",
-      "applied_on": "2026-12-14"
+      "applied_on": "2026-12-14",
+      "alert": "loud"
     },
     {
       "type": "firm-program",
@@ -2307,7 +2503,8 @@
       "eligibility": "Pursuing math, statistics, economics, engineering or related; expected graduation Dec 2028 to Jun 2029; enrolled at a UK or European university",
       "notes": "Judge 2026-12-14: London edition, April 2027 (exact dates TBC), apply by Jan 22 2027. UNCERTAIN fit: requires enrollment at a UK or European university; unclear whether an exchange semester at a European university counts. The Chicago editions are the safe bet.",
       "status": "applied",
-      "applied_on": "2026-12-14"
+      "applied_on": "2026-12-14",
+      "alert": "loud"
     },
     {
       "id": "hackbridge-nexus-ai-hackathon-2027",
@@ -2324,7 +2521,9 @@
       "prizes": "Not announced yet",
       "perks": "Free entry; tracks: World Model AI, AI for Science, AI x Business, Personal Agent; demo to judges from industry, research and investment",
       "eligibility": "Students and graduates of every discipline; each member screened individually, then teams of 2 to 4",
-      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Two rounds: individual application, then a registered team. Priority review if a team has 2 members by Dec 20 (UK time); teams hear by Jan 5. Very competitive (770+ applications from 68+ universities)."
+      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Two rounds: individual application, then a registered team. Priority review if a team has 2 members by Dec 20 (UK time); teams hear by Jan 5. Very competitive (770+ applications from 68+ universities).",
+      "alert": "quiet",
+      "alert_why": "competitive AI hackathon in Cambridge"
     },
     {
       "id": "beyondcode-hackathon-urjc-2027",
@@ -2341,7 +2540,9 @@
       "prizes": "Prizes mentioned, amounts not stated",
       "perks": "Free; AI, cybersecurity, robotics and computer vision challenges; meet companies and research groups; teams up to 5",
       "eligibility": "Students; page states no university restriction",
-      "notes": "Scout find 2026-12-15: organizer site and https://luma.com/6hfklip9. Feb 8-12, Monday to Friday, so it overlaps class days. Site is in Spanish."
+      "notes": "Scout find 2026-12-15: organizer site and https://luma.com/6hfklip9. Feb 8-12, Monday to Friday, so it overlaps class days. Site is in Spanish.",
+      "alert": "quiet",
+      "alert_why": "general hackathon in Madrid"
     },
     {
       "id": "london-aerospace-hackathon-2027",
@@ -2358,7 +2559,9 @@
       "prizes": "Not stated",
       "perks": "Free; open flight data and simulators; tracks for autonomy, air traffic, maintenance, travel agents and satellite data",
       "eligibility": "By application, open to anyone who builds; teams up to 4 or matched",
-      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Civil aviation and space tracks. Same weekend as the Cambridge Hackbridge hackathon, so pick one."
+      "notes": "Scout find 2026-12-15: organizer Luma page. Jan 23-24. Civil aviation and space tracks. Same weekend as the Cambridge Hackbridge hackathon, so pick one.",
+      "alert": "quiet",
+      "alert_why": "aerospace AI hackathon in London"
     },
     {
       "id": "ai-hackathon-greece-2027",
@@ -2376,7 +2579,9 @@
       "perks": "Free; meals, mentors and workspace provided; sponsor challenges or your own idea; 350+ hackers",
       "eligibility": "Developers, students and professionals, solo or team",
       "notes": "Scout find 2026-12-15: organizer site. Mar 19-21. Applications Nov 27 to Feb 7, results mid-February. Run by ACE, the Athens University of Economics and Business incubator. City (Spata) is from hackathonhub.eu; the organizer page says Athens.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "general AI hackathon in Athens area"
     },
     {
       "id": "hacklab-ai-robotics-berlin-2027",
@@ -2395,7 +2600,8 @@
       "eligibility": "By application; limited spots",
       "notes": "Scout find 2026-12-15: organizer Luma page. Mar 13-14. Tracks and partners not announced yet.",
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "hacklab-geia-physical-ai-munich-2027",
@@ -2413,7 +2619,9 @@
       "perks": "Real robots and hardware from partner companies; meals; overnight hacking; job and internship leads from partners",
       "eligibility": "By application; limited spots",
       "notes": "Scout find 2026-12-15: organizer Luma page. May 13-14, Thursday and Friday. Near the end of the semester.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "physical AI hackathon in Munich"
     },
     {
       "id": "utrecht-longevity-ai-hackathon-2027",
@@ -2432,7 +2640,9 @@
       "eligibility": "Students and professionals; solo is fine, teams matched",
       "notes": "Scout find 2026-12-15: organizer Luma page. Mar 5-7. Possible to join online. Weaker fit: biology and health focus, first-time organizer.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "longevity AI hackathon, health focus"
     },
     {
       "id": "draki-pink-hackathon-milan-2027",
@@ -2452,7 +2662,8 @@
       "notes": "Scout find 2026-12-15: organizer Luma page. Mar 6, 10:00 to 18:00. The cash share of the $10k is not stated. Weaker: small startup host, one day.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "music-tech-hackathon-paris-2027",
@@ -2472,7 +2683,8 @@
       "notes": "Scout find 2026-12-15: organizer site. Mar 6-7. EUR 50 ticket, refundable up to 7 days before. Weaker: paid entry, sponsors not confirmed.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "ai4life-drug-discovery-hackathon-2027",
@@ -2490,7 +2702,8 @@
       "perks": "Free; free compute for qualified teams; teams up to 4; about an hour to apply",
       "eligibility": "Anyone; undergraduates named; no drug-design experience needed",
       "notes": "Scout find 2026-12-15: organizer site. 48-hour build Jan 13-14 (weekdays). Needs a written plan and one job run on a free Vecura account by Dec 27. Weaker: medicinal chemistry, prize amount not confirmed.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet"
     },
     {
       "id": "hackeurope-2027",
@@ -2508,7 +2721,9 @@
       "perks": "2026 backers included Anthropic, Google DeepMind and Stripe; 1,000 students, 30 hours",
       "eligibility": "Students; next edition not open yet",
       "notes": "Scout find 2026-12-15: organizer site. Next edition is being built, dates and cities not announced. The 2026 edition ran Feb 21-22. Page is now watched, so a change will alert.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "large student hackathon, dates TBA"
     },
     {
       "id": "microsoft-security-research-internship-spear",
@@ -2526,7 +2741,9 @@
       "perks": "$5,690-$11,210 per month",
       "eligibility": "Currently pursuing a Bachelor's in Statistics, Mathematics, Computer Science or related field, with at least one quarter/semester of school left after the internship. Master's preferred. Background check and citizenship / export-control verification.",
       "notes": "Judge 2026-12-16: TERM NOT STATED in the posting, and it is most likely Summer 2027 (posted December 2026; applications and offers run September-April). Confirm the term before applying; it only fits if a Fall 2027 or later start is offered. Bachelor's students are eligible. Rolling: open at least 5 days from 2026-12-16, then until filled. Work covers malware analysis, threat intelligence and detection code.",
-      "pipeline": true
+      "pipeline": true,
+      "alert": "loud",
+      "alert_why": "Microsoft security research internship, term not stated"
     },
     {
       "id": "sig-discovery-virtual-first-second-year-may-2027",
@@ -2544,7 +2761,9 @@
       "perks": "Intro to quantitative trading at Susquehanna; a way to get on SIG's radar before internship applications",
       "eligibility": "Open to first and second year college students and high school students of any grad year (posting title says 'High School + First Year' but the body includes second-years).",
       "notes": "Scout find 2026-12-17: QuantVault early insight tracker, confirmed on SIG's careers API (req 11571, posted 2026-12-07). Sessions run December 2026 and May 2027; the December one is effectively past, so this is for the May 2027 session. No exact date or deadline posted. Low effort, online, possibly weak value since it is aimed at very early students.",
-      "pipeline": true
+      "pipeline": true,
+      "alert": "loud",
+      "alert_why": "SIG virtual early insight program, May 2027"
     },
     {
       "id": "balyasny-data-scientist-systematic-summer-intern",
@@ -2562,7 +2781,9 @@
       "perks": "",
       "eligibility": "Currently pursuing a degree in CS, Math, Physics, Statistics, Financial Engineering or a related quantitative field; Master's preferred, not required. Python + SQL.",
       "notes": "Chrome check 2026-12-17: REQ8883 posted 2026-12-16 on Balyasny's careers site (not polled by the watcher). Title and JD name no year; likely Summer 2027, worth applying anyway. Data science for systematic PMs (dataset evaluation, signal research). $20k/month.",
-      "pipeline": true
+      "pipeline": true,
+      "alert": "loud",
+      "alert_why": "quant fund data science summer internship, NYC"
     },
     {
       "id": "impacthack-2027",
@@ -2579,7 +2800,9 @@
       "prizes": "",
       "perks": "Free; all meals provided; 24h venue with sleeping space; mentors; sponsors.",
       "eligibility": "Students and recent graduates from any country, 18+. Solo sign-up OK, teams up to 4.",
-      "notes": "Scout find 2026-12-19: hackathonhub.eu. 24h, Feb 13-14 2027, ~500 students across Bristol and Mumbai, run by Bristol Data Science & AI Society. Pre-register now; tickets go live 2027-01-11. Prize pool not stated. Cheap flight from Madrid."
+      "notes": "Scout find 2026-12-19: hackathonhub.eu. 24h, Feb 13-14 2027, ~500 students across Bristol and Mumbai, run by Bristol Data Science & AI Society. Pre-register now; tickets go live 2027-01-11. Prize pool not stated. Cheap flight from Madrid.",
+      "alert": "quiet",
+      "alert_why": "general hackathon in Bristol"
     },
     {
       "id": "hack-apertus-davos-2027",
@@ -2597,7 +2820,8 @@
       "perks": "Free; food, drinks and mattresses provided.",
       "eligibility": "Open to all (technical students explicitly welcome). Teams of 2-5, no solo entries. 80 hackers.",
       "notes": "Scout find 2026-12-19: hackathonhub.eu. 2 days building on Apertus (Swiss open LLM), 3 partner challenges. Apply via Luma. Flight Madrid to Zurich then train.",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "open-gateway-hackathon-2027",
@@ -2616,7 +2840,9 @@
       "eligibility": "Register for Talent Arena and pick 'Hackathon' as an interest, then apply as a team when the official call opens. No student, age or residency limits stated.",
       "notes": "Scout find 2026-12-21: hackathonhub.eu + talentarena.tech. Mar 2 (8:30-19:00) and Mar 3 (morning, finals 16:00). Organizer page mixes 2026 and 2027 years in places; hackathonhub and the page footer say Mar 2027. Separate from the general talent-arena-2027 entry because of the prize pool. Madrid to Barcelona by AVE.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "telecom hackathon at MWC, prize pool"
     },
     {
       "id": "buildarena-stockholm-2027",
@@ -2633,7 +2859,9 @@
       "prizes": "Not stated on the page",
       "perks": "12-hour build inside Techarena; three company tracks (Sinch, Lovable, Nordea); lunch and dinner; finals pitched on the Arena Stage.",
       "eligibility": "Open to apply, solo or team of up to 4; 100+ builders selected. No student or residency limit stated.",
-      "notes": "Scout find 2026-12-23: organizer Luma page. Feb 3-4 (Wed-Thu, class days). Applications close Jan 10, 23:59 Swedish time; answers Jan 14."
+      "notes": "Scout find 2026-12-23: organizer Luma page. Feb 3-4 (Wed-Thu, class days). Applications close Jan 10, 23:59 Swedish time; answers Jan 14.",
+      "alert": "quiet",
+      "alert_why": "general hackathon in Stockholm"
     },
     {
       "id": "postman-claude-hackathon-london-2027",
@@ -2650,7 +2878,9 @@
       "prizes": "GBP 11,700 cash: 6,600 / 3,300 / 1,800, plus a one-year Postman Team plan per winning team",
       "perks": "Mentoring from Anthropic and Postman engineers; Claude Code plugin; breakfast and lunch.",
       "eligibility": "18+, host approval, teams of 2 to 4. Aimed at AI engineers, technical founders and product teams; students not mentioned either way.",
-      "notes": "Scout find 2026-12-23: organizer Luma page. One day, 9:30 to 19:00. Same weekend as the Hack-Nation Madrid hub, so pick one."
+      "notes": "Scout find 2026-12-23: organizer Luma page. One day, 9:30 to 19:00. Same weekend as the Hack-Nation Madrid hub, so pick one.",
+      "alert": "quiet",
+      "alert_why": "one-day AI engineering hackathon, London"
     },
     {
       "id": "cloudfest-hackathon-2027",
@@ -2669,7 +2899,8 @@
       "eligibility": "By application; individuals from across open source, fluent with AI tools. No student limit stated.",
       "notes": "Scout find 2026-12-23: organizer site. Mar 12-14. One public application window, Dec 7 to Jan 10; first answers mid-January.",
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "speed-demon-2-online-2027",
@@ -2686,7 +2917,9 @@
       "prizes": "$2,000 in cash prizes, plus partner credits for every team",
       "perks": "Make slow languages (Lua, Perl, Tcl and 33 more) fast with no JIT; 48-hour live race; AI coding tools welcome. Performance work, a good story for low-latency roles.",
       "eligibility": "Teams of 1 to 4; free. No student limit stated.",
-      "notes": "Scout find 2026-12-23: organizer site. Jan 29 15:00 UTC to Feb 1. 500 team slots, 398 taken on Dec 23. The $621k headline on the site is mostly partner credits, not cash."
+      "notes": "Scout find 2026-12-23: organizer site. Jan 29 15:00 UTC to Feb 1. 500 team slots, 398 taken on Dec 23. The $621k headline on the site is mostly partner credits, not cash.",
+      "alert": "quiet",
+      "alert_why": "online code optimization race"
     },
     {
       "id": "pytorch-conference-europe-2027",
@@ -2704,7 +2937,9 @@
       "perks": "Free registration pass through the scholarship (apply by Mar 17, 2027); vLLM, DeepSpeed, Ray talks; poster sessions; talk proposals due Jan 10.",
       "eligibility": "Open registration; scholarships by need and impact, for open source community members.",
       "notes": "Scout find 2026-12-23: organizer site. Apr 8-9. The deadline shown is the travel fund, the earlier of the two.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "open source ML conference, Amsterdam"
     },
     {
       "id": "ai-london-encode-2027",
@@ -2724,7 +2959,8 @@
       "notes": "Scout find 2026-12-23: organizer Luma page. Mar 12-14.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "draki-pink-hackathon-london-2027",
@@ -2742,7 +2978,9 @@
       "perks": "Lunch; OpenAI sponsor; meet YC and EF founders.",
       "eligibility": "Host approval; founders, developers and designers.",
       "notes": "Scout find 2026-12-23: organizer Luma page. Feb 20, 10:00 to 18:00. Cash share not stated. Weaker: small startup host, one day.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "one-day mobile app hackathon"
     },
     {
       "id": "draki-pink-hackathon-berlin-2027",
@@ -2760,7 +2998,9 @@
       "perks": "Lunch; OpenAI sponsor.",
       "eligibility": "Host approval; founders, developers and designers.",
       "notes": "Scout find 2026-12-23: organizer Luma page. DATE UNCLEAR: the text says Feb 27, the Luma date field says Feb 26. Clashes with the Hack-Nation Madrid hub. Weaker: small startup host.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "one-day mobile app hackathon, date unclear"
     },
     {
       "id": "startup-weekend-valencia-2027",
@@ -2778,7 +3018,9 @@
       "perks": "54 hours from idea to pitch, in English; mentors and investor judges.",
       "eligibility": "Open to anyone, no experience needed.",
       "notes": "Scout find 2026-12-23: organizer site. Feb 19-21. EUR 65 ticket when pre-registered. In Spain, so an easy trip from Madrid. Weaker: paid, more startup than code.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "paid startup weekend in Valencia"
     },
     {
       "id": "wearables-hackathon-berlin-2027",
@@ -2796,7 +3038,9 @@
       "perks": "Every builder keeps a smart ring; food and drinks; mentors.",
       "eligibility": "Open to anyone with a ticket.",
       "notes": "Scout find 2026-12-23: organizer Luma page. Feb 6, 10:00 to 16:00. EUR 99 early bird until Jan 10, then EUR 125. Weaker: paid, six hours.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "paid six-hour wearables hackathon"
     },
     {
       "id": "oxford-hardware-hackathon-2-2027",
@@ -2814,7 +3058,9 @@
       "perks": "Build a small robot from a kit, or use PILGRIMS walking robots; Codex and RS Components are partners.",
       "eligibility": "All levels, host approval, 50 hackers; teams of 4 to 5 or matched.",
       "notes": "Scout find 2026-12-23: organizer Luma page. Jan 23-24. Weaker for timing: first days of the Madrid semester.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "hardware hackathon in Oxford"
     },
     {
       "id": "etherlaken-sprints-tourism-2027",
@@ -2832,7 +3078,9 @@
       "perks": "Weekend build in the Alps, about 200 builders, company cases, jury demos Sunday; free.",
       "eligibility": "18+; teams up to 4, matchmaking before the event.",
       "notes": "Scout find 2026-12-23: organizer page. Apr 16-18.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "tourism hackathon in Switzerland"
     },
     {
       "id": "kenthackit-2027",
@@ -2850,7 +3098,9 @@
       "perks": "24 hours; MLH and GitHub Copilot workshops; meals.",
       "eligibility": "Students and recent graduates 18+ from any university.",
       "notes": "Scout find 2026-12-23: organizer site. Apr 17-18. Interest form only so far. Weaker: small UK student event.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "small UK student hackathon"
     },
     {
       "id": "hackuc3m-2027",
@@ -2868,7 +3118,9 @@
       "perks": "300 builders, six company tracks with real industry challenges, meals on the schedule",
       "eligibility": "University students, teams of 3 to 5",
       "notes": "Scout find 2026-12-25: organizer site. Feb 19-20. Pre-registration is open and gives priority when registration opens; it does not confirm a spot. Site is in Spanish.",
-      "status": "prepared"
+      "status": "prepared",
+      "alert": "quiet",
+      "alert_why": "university hackathon, Madrid, Feb 2027"
     },
     {
       "id": "preply-openai-aws-hackathon-barcelona-2027",
@@ -2885,7 +3137,9 @@
       "prizes": "EUR 12,000 pool: EUR 8,000 + fast-track interview with Preply, EUR 2,500, EUR 1,500",
       "perks": "OpenAI API credits, mentors from Preply, OpenAI and AWS, meals provided",
       "eligibility": "Names university students with strong technical fundamentals and an AI focus; about 100 spots, reviewed by hand, teams of 3 to 5",
-      "notes": "Scout find 2026-12-25: organizer Luma page. Feb 12 (5 PM) to Feb 13. Same weekend as Barcelona Hackathon."
+      "notes": "Scout find 2026-12-25: organizer Luma page. Feb 12 (5 PM) to Feb 13. Same weekend as Barcelona Hackathon.",
+      "alert": "quiet",
+      "alert_why": "language-learning company hackathon, Barcelona"
     },
     {
       "id": "algothon-2027",
@@ -2904,7 +3158,8 @@
       "eligibility": "Students from any university; selected by CV, organizers say apply early",
       "notes": "Scout find 2026-12-25: organizer page. Mar 5-7, provisional dates. Applications open; use the \"other universities\" button.",
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "hackasturias-2027",
@@ -2922,7 +3177,9 @@
       "perks": "Free, food all day, two company challenges, 72 spots; sponsors include ArcelorMittal and Indra",
       "eligibility": "University students of any degree, 18+; basic programming; teams of 4 formed by the organizers; CV in PDF required",
       "notes": "Scout find 2026-12-25: organizer site and FAQ. One day, about 9:00 to 20:00. Pre-registration open, registration opens soon and is reviewed in order of arrival. Site is in Spanish.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "one-day AI hackathon in Oviedo"
     },
     {
       "id": "hsil-hackathon-madrid-2027",
@@ -2940,7 +3197,9 @@
       "perks": "AI for health systems, two days, mentors and judges at the hub",
       "eligibility": "Open to all; apply alone or as a team, each person applies; hub picks participants",
       "notes": "Scout find 2026-12-25: Harvard HSIL page. Apr 16-17. Hub list includes Madrid Hub and Valencia. The todothon.es listing says Universidad Complutense, not confirmed by HSIL.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Harvard health hackathon, Madrid hub"
     },
     {
       "id": "start-hack-league-barcelona-2027",
@@ -2958,7 +3217,9 @@
       "perks": "A stop on the START Hack League season that ends at START Hack in St. Gallen",
       "eligibility": "Not posted yet",
       "notes": "Scout find 2026-12-25: organizer site. Feb 20-21. Event page says coming soon; one league account covers every event. Overlaps HackUC3M (Feb 19-20).",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "hackathon, details not posted"
     },
     {
       "id": "start-hack-league-lausanne-2027",
@@ -2976,7 +3237,9 @@
       "perks": "A stop on the START Hack League season, held at EPFL",
       "eligibility": "Not posted yet",
       "notes": "Scout find 2026-12-25: organizer site. Feb 26-28. Event page says coming soon.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "hackathon, details not posted"
     },
     {
       "id": "hackon-urjc-2027",
@@ -2994,7 +3257,9 @@
       "perks": "Talks, workshops and a team CTF run by cybersecurity students",
       "eligibility": "Open to everyone, all levels",
       "notes": "Scout find 2026-12-25: organizer site. Feb 19-20. Weaker: same two days as HackUC3M, which is the better pick. Site is in Spanish.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "security talks and CTF in Madrid"
     },
     {
       "id": "growic-prediction-markets-hackathon-2027",
@@ -3012,7 +3277,9 @@
       "perks": "Tracks: market infrastructure, market making, AI trading, data and oracles, consumer apps; mentor hours; investor demo",
       "eligibility": "Builders anywhere, solo or team",
       "notes": "Scout find 2026-12-25: organizer page. Feb 22-24, Monday to Wednesday; code freeze Feb 24 5 PM ET, demo Feb 25. Possible weakness: new organizer.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online prediction markets hackathon, new organizer"
     },
     {
       "id": "iicpc-codefest-2027",
@@ -3030,7 +3297,9 @@
       "perks": "3-hour, 7-problem algorithm paper in C++, Java, Python or JS; regionals Mar 7",
       "eligibility": "Undergraduates and master's students at accredited universities worldwide; region goes by your university (US: 2 finals seats)",
       "notes": "Scout find 2026-12-25: organizer site and FAQ. Prelims Jan 31 (IST). Good algorithm practice; finals are a long shot.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "competitive programming contest, not a firm"
     },
     {
       "id": "drivendata-social-science-prediction-league-2027",
@@ -3048,7 +3317,9 @@
       "perks": "Forecast results of upcoming randomized trials; training corpus of 1,600+ papers; ML forecasting project for the resume",
       "eligibility": "Read the official rules before joining; eligibility not checked",
       "notes": "Scout find 2026-12-25: organizer page. Submissions open late January 2027; Mar 1 is the first lock date, then three rounds to Nov 2027. Winners early 2028.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "social science prediction contest"
     },
     {
       "id": "aicd-global-hackathon-2027",
@@ -3066,7 +3337,9 @@
       "perks": "Country, continental and global rounds with live demos; global final Apr 24",
       "eligibility": "Students and professionals, teams of 2 to 5, no fee; apply with an idea",
       "notes": "Scout find 2026-12-25: organizer site. Call for teams Dec 1 to Jan 5; building starts Jan 16. Weaker: no cash.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online hackathon, no cash prize"
     },
     {
       "id": "deploy-rl-street-fighter-london-2027",
@@ -3084,7 +3357,9 @@
       "perks": "Train an RL agent in DIAMBRA Arena and fight other teams live; pitched as a hiring event",
       "eligibility": "Aimed at reinforcement learning engineers; no student rule stated",
       "notes": "Scout find 2026-12-25: organizer Luma page. Jan 23-24. Three days after the Madrid move, so tight.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "reinforcement learning hackathon, London"
     },
     {
       "id": "hackception-lovable-london-2027",
@@ -3102,7 +3377,9 @@
       "perks": "One-day creative hack hosted by Lovable; 100 spots; solo or teams up to 3",
       "eligibility": "Technical builders, growth and forward deployed engineers; by application",
       "notes": "Scout find 2026-12-25: organizer Luma page. Feb 6. Weaker: concept and pitch focused, prizes unannounced.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "concept-focused hackathon, London"
     },
     {
       "id": "etherlaken-sprints-longevity-2027",
@@ -3122,7 +3399,8 @@
       "notes": "Scout find 2026-12-25: organizer page; the Mar 5 closing date is from hackathonhub.eu. Mar 12-14.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "black-forest-hackathon-energy-2027",
@@ -3142,7 +3420,8 @@
       "notes": "Scout find 2026-12-25: organizer page. Mar 12-14; 55 of 110 spots left on Dec 25.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "sotonhack-2027",
@@ -3162,7 +3441,8 @@
       "notes": "Scout find 2026-12-25: organizer site. Mar 13-14 (hackathonhub.eu wrongly says Mar 20-21). Interest form only so far.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "exehacks-2027",
@@ -3182,7 +3462,8 @@
       "notes": "Scout find 2026-12-25: organizer site. Mar 6-7. Pre-registration open. Weaker: small UK student event.",
       "quiet_add": true,
       "conflict": "personal calendar",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "hacking-health-camp-strasbourg-2027",
@@ -3201,7 +3482,9 @@
       "eligibility": "Engineers, developers, designers, health workers; student ticket EUR 40",
       "notes": "Scout find 2026-12-25: organizer site. Mar 19-21. Ticket sales not open yet. Weaker: paid entry and health-only.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "paid health hackathon in France"
     },
     {
       "id": "hackathon-movilidad-madrid-2027",
@@ -3220,7 +3503,9 @@
       "eligibility": "Not stated",
       "notes": "Scout find 2026-12-25: organizer page. Mar 12-14. Weaker: details unpublished, 3 people signed up on Dec 25.",
       "quiet_add": true,
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "mobility hackathon, details unpublished"
     },
     {
       "id": "ethglobal-cannes-2027",
@@ -3238,7 +3523,9 @@
       "perks": "Large international crypto hackathon",
       "eligibility": "By application",
       "notes": "Scout find 2026-12-25: ethglobal.com/events list (the event page itself returned an error). Apr 14-16, Wednesday to Friday, so it hits class days.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Ethereum hackathon in Cannes"
     },
     {
       "id": "ethglobal-new-york-2027",
@@ -3256,7 +3543,9 @@
       "perks": "Large international crypto hackathon, next to ETHConf",
       "eligibility": "By application",
       "notes": "Scout find 2026-12-25: ethglobal.com/events list (the event page itself returned an error). Jun 14-16, Monday to Wednesday, so it overlaps work days.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Ethereum hackathon in NYC, June"
     },
     {
       "id": "jane-street-protocol-emulator-asic-2027",
@@ -3275,7 +3564,9 @@
       "eligibility": "\"Students and professionals are both welcome.\" Alone or in a team of any size (teams recommended), one entry per team.",
       "notes": "LinkedIn scan 2026-12-25 (from a QuantCrest roundup), read on Jane Street's blog. Submissions due Jan 18, 2027, 11:59pm AoE; winners planned for early February; targets the March 2027 shuttle. The submission form is emailed to people who fill in the sign-up form on the blog post, so sign up first. A big hardware project: Verilog template, up to 8x4 Tiny Tapeout tiles. No recruiting language on the page.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "loud",
+      "alert_why": "Jane Street chip design contest, due Jan 18"
     },
     {
       "id": "drw-discover-trading-singapore-2027",
@@ -3285,7 +3576,8 @@
       "format": "in-person",
       "location": "Singapore",
       "eligibility": "Students enrolled at Asia-Pacific universities",
-      "status": "dismissed"
+      "status": "dismissed",
+      "alert": "loud"
     },
     {
       "id": "eth-quantum-hackathon-2027",
@@ -3302,7 +3594,9 @@
       "prizes": "Prizes not specified yet",
       "perks": "24h of hacking, lab tours, intro quantum lecture, welcome party, food and drinks; 2026 had 6 company challenges and 175+ students from 500+ applications",
       "eligibility": "\"Students from all universities are welcome\"; beginner friendly, teams of 4, on-site only",
-      "notes": "Scout find 2026-12-27: organizer page. May 7-9, 2027. Fee 10 CHF. No application deadline seen on the page yet. Selective: about a third got in for 2026."
+      "notes": "Scout find 2026-12-27: organizer page. May 7-9, 2027. Fee 10 CHF. No application deadline seen on the page yet. Selective: about a third got in for 2026.",
+      "alert": "quiet",
+      "alert_why": "quantum hackathon in Zurich, May 2027"
     },
     {
       "id": "interactive-cinema-hackathon-london-2027",
@@ -3319,7 +3613,9 @@
       "prizes": "Two creators go to the Cannes Film Festival in May: flights, accommodation, accreditation and parties",
       "perks": "Build a film the audience steers by phone or facial expression; mentors both days, finalists screen to a live audience",
       "eligibility": "No restriction stated; free, host approval, needs a Big Screen Hack profile with your latest work",
-      "notes": "Scout find 2026-12-27: organizer Luma page. Kickoff Fri Feb 5, build Feb 6-7, finalists' dinner Feb 10, screening Feb 11 (midweek, so finalists need a second trip or a longer stay). Creative and film leaning."
+      "notes": "Scout find 2026-12-27: organizer Luma page. Kickoff Fri Feb 5, build Feb 6-7, finalists' dinner Feb 10, screening Feb 11 (midweek, so finalists need a second trip or a longer stay). Creative and film leaning.",
+      "alert": "quiet",
+      "alert_why": "film and AI hackathon in London"
     },
     {
       "id": "builders-rooftop-atlanta-jan-2027",
@@ -3336,7 +3632,9 @@
       "prizes": "N/A",
       "perks": "Dinner and demos with industry builders and a small group of student builders",
       "eligibility": "Industry builders and students in tech; host approval",
-      "notes": "Scout find 2026-12-27: organizer Luma page. Wed Jan 13, 6-8pm ET, free. The page showed 1 spot remaining on Dec 27, so request right away."
+      "notes": "Scout find 2026-12-27: organizer Luma page. Wed Jan 13, 6-8pm ET, free. The page showed 1 spot remaining on Dec 27, so request right away.",
+      "alert": "quiet",
+      "alert_why": "Atlanta builder dinner and demos"
     },
     {
       "id": "europe-tech-hackathon-vienna-2027",
@@ -3354,7 +3652,9 @@
       "perks": "Company challenges, AI focus, 100+ participants, official warm-up of the ViennaUP startup festival",
       "eligibility": "Invites students, developers, engineers, founders and startups",
       "notes": "Scout find 2026-12-27: organizer page. May 7-8, 2027. Registration not open yet, only a notify form. Same weekend as the ETH Quantum Hackathon.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "general hackathon in Vienna"
     },
     {
       "id": "algotrade-hackathon-zagreb-2027",
@@ -3373,7 +3673,9 @@
       "eligibility": "Teams of 3 or 4; 2027 rules not published yet",
       "notes": "Scout find 2026-12-27: organizer page. May 21-23, 2027. Applications open Jan 11 and close Mar 1, rolling review. Lectures May 17-21 are online and open to everyone.",
       "conflict": "personal calendar",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "loud",
+      "alert_why": "algorithmic trading hackathon, EUR 10,000 prize"
     },
     {
       "id": "tech-venture-challenge-upc-2027",
@@ -3392,7 +3694,9 @@
       "eligibility": "Technical or business profiles, solo or team; no university restriction stated",
       "notes": "Scout find 2026-12-27: organizer Luma page (in Catalan). Mar 5-7, 2027, free.",
       "conflict": "personal calendar",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "startup and tech hackathon in Barcelona"
     },
     {
       "id": "global-game-jam-2027-ucm-madrid",
@@ -3410,7 +3714,9 @@
       "perks": "Make a game in a team over a weekend; groups form at the start",
       "eligibility": "18+; the form has an option for students of other universities; limited places, admission by email",
       "notes": "Scout find 2026-12-27: organizer's sign-up form (site, free entry, eligibility). Jan 29-31 and the Jan 15 closing date come from todothon.es, not the form. The form asks for a DNI/NIE number.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "game jam in Madrid"
     },
     {
       "id": "human-ai-madrid-2027",
@@ -3428,7 +3734,9 @@
       "perks": "Mixed teams prototype AI for culture, health, education and social impact, with mentors",
       "eligibility": "Ages 18 to 35, any discipline, 75 places (per todothon.es)",
       "notes": "Scout find 2026-12-27: organizer form (Fundacion Banco Sabadell + Solsticio). Feb 25-26, both days required (Thu-Fri). The form is now a waitlist, called in sign-up order. Feb 18 deadline and age range are from todothon.es. In Spanish.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "Madrid AI hackathon, waitlist"
     },
     {
       "id": "wtc-buildathon-amsterdam-feb-2027",
@@ -3446,7 +3754,9 @@
       "perks": "Overnight AI build with team matching, workshops and sponsored meals",
       "eligibility": "Anyone building who knows LLMs, RAG and agents; host approval",
       "notes": "Scout find 2026-12-27: organizer Luma page. Starts Thu Feb 11, 10:45am; the agenda runs overnight into a second day. Donation ticket (EUR 5, minimum 1). Weak spot: midweek and a flight.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "overnight AI buildathon in Amsterdam"
     },
     {
       "id": "etsiidia-sevilla-2027",
@@ -3464,7 +3774,9 @@
       "perks": "AI talks, workshops and networking, then a solo hackathon sponsored by Lovable, n8n and Clouding",
       "eligibility": "No restriction stated; 50 hackathon places",
       "notes": "Scout find 2026-12-27: organizer page. Mon Jan 25 from 9:00, hackathon 16:30-20:00, free. Weak spot: short and on a Monday.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "one-day vibe-coding hackathon in Seville"
     },
     {
       "id": "nebius-ai-builder-hackathon-2027",
@@ -3482,7 +3794,9 @@
       "perks": "$25 Token Factory + $25 AI Cloud + $25 Tavily credits for joining the builder program",
       "eligibility": "Age of majority in an eligible country (see Official Rules); solo or team, students welcome",
       "notes": "Scout find 2026-12-27: Devpost page. Dec 18 to Mar 11, 2027. Existing projects may be updated. Barcelona build evening: luma.com/builders-2hbd (Tue Feb 23, 18:30).",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online AI hackathon, $50,000 prizes"
     },
     {
       "id": "google-agents-for-impact-digital-2027",
@@ -3500,7 +3814,9 @@
       "perks": "Verified badge and 35 free monthly learning credits; build at your own pace with ADK and Gemini",
       "eligibility": "Individuals submit; no other restriction seen (the sign-up form asks for a business email and company)",
       "notes": "Scout find 2026-12-27: Google Cloud page + Google Developer forum post. Runs January to March 2027, submissions rolling; exact dates not posted.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online Google Cloud hackathon, rolling"
     },
     {
       "id": "apart-capability-progress-hackathon-2027",
@@ -3518,7 +3834,9 @@
       "perks": "Weekend research sprint on measuring AI progress, run with a UK AI Security Institute workstream; good statistics + ML resume line",
       "eligibility": "Open to anyone; undergraduates and no prior AI safety experience are options on the form",
       "notes": "Scout find 2026-12-27: organizer page. Jan 15-17, 2027, free. Submissions close Sun Jan 17, 11:59pm AoE.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online AI safety hackathon"
     },
     {
       "id": "callin-io-hackathon-jan-2027",
@@ -3536,7 +3854,9 @@
       "perks": "Interview with Callin.io for the winner; a new edition about every 60 days",
       "eligibility": "18+, students welcome, solo or teams up to 4",
       "notes": "Scout find 2026-12-27: organizer page. Jan 8-10, 2027, registration closes Jan 7, 23:59 Rome time. Weak spot: small company, one cash prize.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "online phone-agent hackathon, small company"
     },
     {
       "id": "felicis-ai-fellows-2027",
@@ -3554,7 +3874,9 @@
       "perks": "Week with the Felicis team and investors, for undergrads turning an AI problem into a startup idea",
       "eligibility": "ML and computer engineering undergraduates from around the country",
       "notes": "Scout find 2026-12-27: organizer page. Summer 2026 admissions are closed and no 2027 AI Fellows dates are posted; there is an interest form. The separate VC Fellows program says 2027 registration is opening soon.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "VC undergrad week in SF, dates not posted"
     },
     {
       "id": "inventure-prize-2027",
@@ -3572,7 +3894,9 @@
       "perks": "First place gets automatic entry to CREATE-X Startup Launch ($4,000 seed funding); other finalists are guaranteed an interview. Prototype awards up to $500.",
       "eligibility": "Current Georgia Tech undergraduates, solo or team; software is eligible; teams over $100,000 in revenue or funding are not",
       "notes": "Scout find 2026-12-29: organizer schedule, rules and prizes pages. Register by Jan 13. Preliminary round Jan 19, semifinal Feb 4, finals Mar 24, all in Atlanta. Registering commits you to compete. The pages do not say a remote pitch is allowed, so a teammate in Atlanta would have to present each round.",
-      "conflict": "personal calendar"
+      "conflict": "personal calendar",
+      "alert": "quiet",
+      "alert_why": "Georgia Tech startup prize, Atlanta finals"
     },
     {
       "id": "create-x-info-session-jan-2027",
@@ -3589,7 +3913,9 @@
       "prizes": "N/A",
       "perks": "Overview of Georgia Tech's startup courses, funding and Startup Launch",
       "eligibility": "Georgia Tech students, faculty and staff",
-      "notes": "Scout find 2026-12-29: Georgia Tech calendar page. Mon Jan 11, 6:30 to 7:30pm. CREATE-X lists its Idea to Prototype kickoff the same day at 5pm."
+      "notes": "Scout find 2026-12-29: Georgia Tech calendar page. Mon Jan 11, 6:30 to 7:30pm. CREATE-X lists its Idea to Prototype kickoff the same day at 5pm.",
+      "alert": "quiet",
+      "alert_why": "GT startup info session"
     },
     {
       "id": "wednesdai-atlanta-tech-village-jan-13-2027",
@@ -3608,7 +3934,9 @@
       "eligibility": "Free and open to all",
       "notes": "Scout find 2026-12-29: organizer page. Wed Jan 13, doors 8:30am, speaker 9:00 to 9:30am. Runs weekly. Weak spot: a small weekday morning meetup.",
       "conflict": "personal calendar",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "weekday AI meetup in Atlanta"
     },
     {
       "id": "ai-tinkerers-hackathon-warsaw-jan-2027",
@@ -3625,7 +3953,9 @@
       "prizes": "Not announced yet",
       "perks": "One-day, code-first build with 150 AI builders",
       "eligibility": "Open application, organizer approval; include an email, LinkedIn, X or GitHub in the RSVP profile",
-      "notes": "Scout find 2026-12-29: organizer page. Sat Jan 30, 2027, 9:00 to 20:00, free. Theme, judges and prizes are not posted yet."
+      "notes": "Scout find 2026-12-29: organizer page. Sat Jan 30, 2027, 9:00 to 20:00, free. Theme, judges and prizes are not posted yet.",
+      "alert": "quiet",
+      "alert_why": "AI hackathon in Warsaw, prizes TBA"
     },
     {
       "id": "built-in-a-day-health-hackathon-milan-2027",
@@ -3642,7 +3972,9 @@
       "prizes": "EUR 1,000 for the winning team",
       "perks": "Lunch and aperitivo, masterclass on building a research agent and prototype, written feedback from an investor or sponsor panel",
       "eligibility": "Application, 24 places; people from science, business and build backgrounds; in English",
-      "notes": "Scout find 2026-12-29: organizer Luma page. Sat Jan 30, 09:30 to 21:00, free. Apply by Fri Jan 15; the 100-word answer on the form matters most. Weak spot: venture-idea focus more than coding."
+      "notes": "Scout find 2026-12-29: organizer Luma page. Sat Jan 30, 09:30 to 21:00, free. Apply by Fri Jan 15; the 100-word answer on the form matters most. Weak spot: venture-idea focus more than coding.",
+      "alert": "quiet",
+      "alert_why": "health venture hackathon in Milan"
     },
     {
       "id": "industrial-ai-hackathon-munich-2027",
@@ -3660,7 +3992,9 @@
       "perks": "GPU supercomputer access, edge AI hardware, expert help; tracks include fine-tuning a small language model",
       "eligibility": "Software developers from academia, industry or public administration in EU or EuroHPC member countries; register with an institutional email",
       "notes": "Scout find 2026-12-29: organizer page. Feb 16-17, 2027 (Tue-Wed), free, teams of about 3 or get matched. Unsure on eligibility: the page does not mention exchange students. No-shows are blocked from later events.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "industrial AI hackathon, eligibility unclear"
     },
     {
       "id": "wehack-marseille-2027",
@@ -3678,7 +4012,9 @@
       "perks": "Two-day team build with a closing demo",
       "eligibility": "18+, solo or team, first-timers welcome; host approval",
       "notes": "Scout find 2026-12-29: organizer Luma page (in French). Feb 19-20, 2027, free. Challenge not announced. Weak spot: a first edition, in French, on the same dates as HackUC3M.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "first-edition hackathon in Marseille"
     },
     {
       "id": "cslabs-hackathon-namur-2027",
@@ -3697,7 +4033,9 @@
       "eligibility": "Open to everyone, 18+ or with parental permission",
       "notes": "Scout find 2026-12-29: organizer pages (in French). Mar 19-21, 2027. EUR 20 deposit, refunded if you attend. Weak spot: small student event, in French.",
       "conflict": "personal calendar",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "AI for good hackathon in Namur"
     },
     {
       "id": "twente-hackathon-ai-in-education-2027",
@@ -3715,7 +4053,9 @@
       "perks": "Three days building an AI tool for education with expert help",
       "eligibility": "Students, pupils, teachers and other interested people, in teams of 6 to 8; selection if oversubscribed",
       "notes": "Scout find 2026-12-29: organizer page. Apr 14-16, 2027 (Wed-Fri). Sign up before Mar 31. Weak spot: weekdays, needs a team of 6 to 8, no prize listed.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "AI in education hackathon, team of 6 to 8"
     },
     {
       "id": "uchicago-ai-enabled-investing-2027",
@@ -3733,7 +4073,9 @@
       "perks": "Build investment models with AI tools and present live to senior finance practitioners",
       "eligibility": "Form takes any university, graduation years 2027 to 2030; teams of 2 to 4 or individuals",
       "notes": "Scout find 2026-12-29: organizer page and registration form. Finals Sep 17, 2027. Resume required, and the form makes you commit to being in New York that day. No registration deadline posted. Weak spot: no cash prize.",
-      "quiet_add": true
+      "quiet_add": true,
+      "alert": "quiet",
+      "alert_why": "AI investing competition, no cash prize"
     },
     {
       "id": "nvidia-physical-ai-tme-intern-fall-2027",
@@ -3750,8 +4092,10 @@
       "prizes": "",
       "perks": "",
       "eligibility": "Pursuing a BS, MS or PhD in Computer Science, Engineering, Robotics or equivalent. Python, plus robotics or AI fundamentals (simulation, computer vision, deep learning or generative AI) from coursework or projects. No graduation date stated.",
-      "notes": "Chrome check 2026-12-29: JR2028152, posted 2026-12-28. The posting says applications are accepted 'at least until January 1, 2027'. Builds and tests robotics / physical AI demos (Cosmos, Isaac Sim, Isaac Lab) for events and developer workshops, with some event planning and logistics. $20-94/hour. The watcher's title filter dropped it on the word 'marketing'.",
-      "pipeline": true
+      "notes": "Chrome check 2026-12-29: JR2028152, posted 2026-12-28. The posting says applications are accepted 'at least until January 1, 2027'. Builds and tests robotics / physical AI demos (Cosmos, Isaac Sim, Isaac Lab) for events and developer workshops, with some event planning and logistics. $20-94/hour. The watcher's title filter dropped it on the word 'marketing'. Dismissed 2026-12-30: marketing and events role.",
+      "pipeline": true,
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "blackstone-investment-data-science-summer-2028",
@@ -3767,9 +4111,11 @@
       "prizes": "",
       "perks": "10-week in-person program; $110,000 annualized base; own one ML / data project end to end",
       "eligibility": "Undergraduates graduating Fall 2028 to Spring 2029. Python required, SQL preferred; statistics, probability, ML and LLM tools. No finance experience required.",
-      "notes": "LinkedIn scan 2026-12-29: req 46788, posted 2026-12-28 on Blackstone's campus Workday board (not polled by the watcher). Due Jan 15, 2027 at 12:00 pm ET (noon), reviewed on a rolling basis. Resume must be a PDF showing graduation month/year and GPA; the posting says an AI tool helps screen resumes. The work is data science (BXDS team) in support of deal teams.",
+      "notes": "LinkedIn scan 2026-12-29: req 46788, posted 2026-12-28 on Blackstone's campus Workday board (not polled by the watcher). Due Jan 15, 2027 at 12:00 pm ET (noon), reviewed on a rolling basis. Resume must be a PDF showing graduation month/year and GPA; the posting says an AI tool helps screen resumes. The work is data science (BXDS team) in support of deal teams. Dismissed 2026-12-30: outside the target (trading, SWE).",
       "pipeline": true,
-      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788"
+      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "blackstone-future-innovators-2027",
@@ -3785,9 +4131,11 @@
       "prizes": "",
       "perks": "One day (10am-5pm) with Blackstone Technology & Innovations: tech seminars, networking, skill-building, intro to the technology Summer Analyst program",
       "eligibility": "Undergraduate sophomores graduating Fall 2028 to Spring 2029, interested in technology careers",
-      "notes": "LinkedIn scan 2026-12-29: posted 2026-12-28. Two sessions, one day each: Thu Mar 18 (req 47037) or Fri Mar 19 (req 47038, https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-2--March-19-_47038). Due Feb 12, 2027, 11:59 pm EST. Travel support is not mentioned, so ask before accepting. The posting says attending does not guarantee an interview.",
+      "notes": "LinkedIn scan 2026-12-29: posted 2026-12-28. Two sessions, one day each: Thu Mar 18 (req 47037) or Fri Mar 19 (req 47038, https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-2--March-19-_47038). Due Feb 12, 2027, 11:59 pm EST. Travel support is not mentioned, so ask before accepting. The posting says attending does not guarantee an interview. Dismissed 2026-12-30: needs a transatlantic flight.",
       "pipeline": true,
-      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037"
+      "apply_url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Miami/XMLNAME-2027-Blackstone-Future-Innovators-Program--Session-1--March-18-_47037",
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "amazon-bie-intern-fall-2027",
@@ -3804,8 +4152,10 @@
       "prizes": "",
       "perks": "",
       "eligibility": "Working towards a Bachelor's in statistics, computer science, computer engineering or an equivalent technical discipline, degree conferral October 2027 to December 2030, at least one term left after the internship. SQL, basic ETL / data models, a visualization tool and statistical methods.",
-      "notes": "Chrome check 2026-12-30: job 10553765, posted 2026-09-18, found today. Start dates offered: January/February, May/June or August/September 2027; you give a start date preference when applying. Data role (SQL, dashboards, statistics, some code), not software engineering. The watcher had not listed it.",
-      "pipeline": true
+      "notes": "Chrome check 2026-12-30: job 10553765, posted 2026-09-18, found today. Start dates offered: January/February, May/June or August/September 2027; you give a start date preference when applying. Data role (SQL, dashboards, statistics, some code), not software engineering. The watcher had not listed it. Dismissed 2026-12-30: business intelligence role, outside the target.",
+      "pipeline": true,
+      "status": "dismissed",
+      "alert": "quiet"
     },
     {
       "id": "nsf-quantum-x-challenge-2027",
@@ -3824,7 +4174,9 @@
       "eligibility": "Students named as eligible. Individuals: U.S. citizen or permanent resident, 18+, solo or on a team, one application per person. Employees of the eight industry partners cannot apply.",
       "notes": "Found on LinkedIn 2026-12-30, read on nsf.gov the same day. Written application, no quantum hardware run needed, but it must describe a new quantum algorithm with early benchmarks against classical methods, so it is research-level work. Finance topics: portfolio optimization, Monte Carlo risk, derivative pricing. Free online info session Jan 27, 2027, 12pm ET. Due Apr 9 11:59pm ET.",
       "pipeline": false,
-      "always_show": false
+      "always_show": false,
+      "alert": "quiet",
+      "alert_why": "quantum research challenge, research-level work"
     }
   ]
 }
