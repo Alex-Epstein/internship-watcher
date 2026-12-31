@@ -2,17 +2,20 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2026-12-31 09:25 UTC. 279 posting(s): 278 not pushed, 1 pushed.
+_Last changed: 2026-12-31 10:25 UTC. 282 posting(s): 281 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (278)
+## Not pushed: judge these (281)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
 | 2026-12-31 | Jane Street | [Cybersecurity Engineer - Vulnerability Management](https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002) | London, England, United Kingdom | Cybersecurity / Full-Time: Experienced / Permanent / Cybersecurity Engineer | dropped: no-intern-word |
 | 2026-12-31 | Microsoft | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-31 | Databricks | [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Remote - India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
+| 2026-12-31 | Mistral | [Infrastructure Solution Architect, Amsterdam](https://jobs.ashbyhq.com/mistral.ai/905b0c5d-9016-445e-8786-5fa0e28d03cd) | Amsterdam |  | dropped: no-intern-word |
+| 2026-12-31 | Mistral | [Infrastructure Solution Architect, Montreal](https://jobs.ashbyhq.com/mistral.ai/b70211bb-1941-4e9b-87fc-004bf045cf4b) | Montreal |  | dropped: no-intern-word |
+| 2026-12-31 | Mistral | [Infrastructure Solution Architect, Singapore](https://jobs.ashbyhq.com/mistral.ai/5ce95c64-845f-4d9c-ae8e-488c94654663) | Singapore |  | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Cyber Assurance Analyst - GRC / Third Party Risk Management (TPRM)](https://boards.greenhouse.io/spacex/jobs/8973362002?gh_jid=8973362002) | Palo Alto, CA | Regular / Engineering - Security / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Food Services Specialist - Restaurants](https://boards.greenhouse.io/spacex/jobs/9002838002?gh_jid=9002838002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
 | 2026-12-31 | SpaceX | [Food Services Specialist - Stocking](https://boards.greenhouse.io/spacex/jobs/9002849002?gh_jid=9002849002) | Hawthorne, CA | Regular / Operations - Food Services / Corporate | dropped: no-intern-word |
