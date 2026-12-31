@@ -17253,7 +17253,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-30"
+    "at": "2026-12-31"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18601,7 +18601,7 @@
     "terms": []
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-30"
+    "at": "2026-12-31"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -23679,5 +23679,9 @@
     "last": "2026-12-31",
     "terms": [],
     "held": "undated"
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557168603": {
+    "title": "Research Intern - Large Language Model Foundations",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
   }
 }
