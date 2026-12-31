@@ -8110,6 +8110,41 @@
       ],
       "verified": true,
       "note": "2026-12-31 scout: page says no open student roles. Fires when one is listed. Its own Workday board is polled too. Not on the top-firm lists, so its board alone never pushes; this does (quiet list)."
+    },
+    {
+      "name": "Event: Sarao (AI events and hackathons in Madrid)",
+      "ats": "pagewatch",
+      "url": "https://saraoia.com/",
+      "digest": true,
+      "watch_keywords": [
+        "hackathon"
+      ],
+      "watch_counts": true,
+      "note": "2026-12-31 scout: Spanish AI event list; the count of 'hackathon' moves when one is added or passes."
+    },
+    {
+      "name": "Event: Hackathon Hub (Spain list)",
+      "ats": "pagewatch",
+      "url": "https://hackathonhub.eu/hackathons/spain",
+      "digest": true,
+      "watch_keywords": [
+        "upcoming hackathons:"
+      ],
+      "note": "2026-12-31 scout: European hackathon directory, one page per country."
+    },
+    {
+      "name": "Event: UK AI Agents Lab hackathon (Mathathon)",
+      "ats": "pagewatch",
+      "url": "https://www.aiagentslab.uk/hackathon/ep6",
+      "digest": true,
+      "watch_keywords": [
+        "prize",
+        "bounty",
+        "remote",
+        "online"
+      ],
+      "watch_counts": true,
+      "note": "2026-12-31 scout: prizes and challenge briefs to come."
     }
   ],
   "alerts": {
