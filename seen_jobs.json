@@ -20871,9 +20871,11 @@
   },
   "seen7::avature:https://careers.twosigma.com/careers/openroles": {
     "base": "0174596a 0194f03d 04ccd39f 0606483b 0f7e8e91 131ab4bd 15adc5c9 18110462 192e6043 24173264 24424b78 24c0a43e 27cc050e 27d4430a 288483dc 2a602fcb 2f741e93 3064c16b 3182fb79 33009c31 3817162f 38620d31 3ace6aba 3b264d05 3d8ef7e8 415f20f0 42f59a4c 464d94eb 4aa55eba 4ff1e768 53aa0b64 5719cc22 5d198def 64d1152a 6a7b6b1c 6e155abc 7021b469 755cfcd2 75eb50e0 7a2a2ea6 7b728fa4 7dc44419 7e79b44d 7ebe1326 83eb80c7 85b54919 91f2db1e 923df3c9 9a68e152 9bb30561 9c0f1aee 9db0da81 a5c8f67b aa8f970a aaf2482c b24e845c b54e5f7e baf5b83d c1223fa8 c7281b89 ca645f37 cf00cc51 d1d596c4 d2dd6649 d525b2e8 d79921ac d7c2fe20 de573d71 e11a1f8d e34fbac0 e76d618a eee1dfd4 f0263998 f3957211 f4276731 f433e5d3 f800ef94 f859d5ba",
-    "new": {},
+    "new": {
+      "b383801a": "2026-12-31"
+    },
     "n": 75,
-    "at": "2026-12-27"
+    "at": "2026-12-31"
   },
   "seen7::google_careers:big tech: google (careers search, us interns)": {
     "base": "06a590ab 09990e6e 20f5924b 22513061 376895d9 438030ce ab11aadf b756c83a ba281f96 bb73ca36 dc7a1c13",
@@ -22843,12 +22845,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 135,
+    "n": 136,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 135,
+    "n": 136,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23415,7 +23417,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 43,
+    "n": 44,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23683,10 +23685,6 @@
     "title": "Research Intern - Large Language Model Foundations",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
   },
-  "alert::blind::arrowstreet": {
-    "since": "2026-12-31",
-    "n": 8
-  },
   "alert::opp::robotrader-2027-upm-madrid": {
     "title": "ROBOTRADER 2027: algorithmic trading competition (UPM Madrid, live markets, $1M simulated account)",
     "url": "https://blogs.upm.es/robotrader/xvii-edicion-2027/"
@@ -23892,6 +23890,6 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 1
+    "n": 2
   }
 }
