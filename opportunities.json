@@ -161,8 +161,8 @@
       "perks": "recruiters from Citadel, Jane Street, Optiver, Jump",
       "eligibility": "undergrad + grad",
       "notes": "2026 was Feb 28-Mar 1; 2027 estimate. Hidden: spring.",
-      "alert": "loud",
-      "alert_why": "undergrad trading competition, $20,000 prize, Feb 2027 estimate"
+      "alert": "quiet",
+      "alert_why": "in-person competition in California, late February"
     },
     {
       "id": "mig-quant-conference-2027",
@@ -179,8 +179,8 @@
       "perks": "quant games, workshops; sponsors IMC/Optiver/Jane Street/Citadel/HRT",
       "eligibility": "",
       "notes": "Estimate based on 2026 date. Hidden: spring.",
-      "alert": "loud",
-      "alert_why": "student program or competition at a quant firm"
+      "alert": "quiet",
+      "alert_why": "in-person student conference in Michigan, March"
     },
     {
       "id": "rice-datathon-2027",
@@ -786,8 +786,8 @@
       "perks": "sell-side research, derivatives sales, ETF sales; trading games",
       "eligibility": "grads winter 2028 or spring 2029",
       "notes": "Found 12/3. Not quant trading (sales/research side). Lower priority.",
-      "alert": "loud",
-      "alert_why": "student program or competition at a quant firm"
+      "alert": "quiet",
+      "alert_why": "capital markets and sales side"
     },
     {
       "id": "five-rings-qt-connect-2027",
@@ -2183,8 +2183,8 @@
       "perks": "",
       "eligibility": "undergrad + grad students at accredited universities worldwide; teams of 1-4, cross-university OK; all members must know Python + GitHub; $250/team fee if selected",
       "notes": "Scout find 2026-12-09: fsc.stevens.edu/hftc. Competition days Apr 2, 9, 16, 23, 30, 2027; awards May 7. Apply by Feb 15, notified Mar 3, register by Mar 8. Format inferred: page lists no venue, trading runs on the SHIFT platform; confirm before relying on remote participation. Doable from Madrid if remote.",
-      "alert": "loud",
-      "alert_why": "online trading competition, $4,800 pool, April 2027"
+      "alert": "quiet",
+      "alert_why": "small online trading competition"
     },
     {
       "id": "sair-susquehanna-understanding-challenge-s1",
@@ -2269,8 +2269,8 @@
       "pipeline": false,
       "always_show": false,
       "quiet_add": true,
-      "alert": "loud",
-      "alert_why": "online algo trading competition, $9,500 prize"
+      "alert": "quiet",
+      "alert_why": "small online trading competition"
     },
     {
       "id": "fullhouse-hackathon-2027",
@@ -2419,8 +2419,8 @@
       "eligibility": "Penultimate or final-year students pursuing a Bachelor's or Master's in a STEM discipline (cyber security, informatics, computing or related)",
       "notes": "Judge 2026-12-14: Qube Greenhouse 8749942002. Penultimate-year eligible, so a Fall 2027 start could fit; the posting only says 'starting in 2027' with no exact dates and no deadline, so confirm a Fall 2027 start is offered. Abroad and not a tier-1 firm, so low priority. Applications appear rolling.",
       "pipeline": true,
-      "alert": "loud",
-      "alert_why": "quant firm security internship in Hong Kong"
+      "alert": "quiet",
+      "alert_why": "security role in Hong Kong, 2027 term"
     },
     {
       "id": "citadel-securities-trading-invitational",
@@ -2742,8 +2742,8 @@
       "eligibility": "Currently pursuing a Bachelor's in Statistics, Mathematics, Computer Science or related field, with at least one quarter/semester of school left after the internship. Master's preferred. Background check and citizenship / export-control verification.",
       "notes": "Judge 2026-12-16: TERM NOT STATED in the posting, and it is most likely Summer 2027 (posted December 2026; applications and offers run September-April). Confirm the term before applying; it only fits if a Fall 2027 or later start is offered. Bachelor's students are eligible. Rolling: open at least 5 days from 2026-12-16, then until filled. Work covers malware analysis, threat intelligence and detection code.",
       "pipeline": true,
-      "alert": "loud",
-      "alert_why": "Microsoft security research internship, term not stated"
+      "alert": "quiet",
+      "alert_why": "security research role, term not stated"
     },
     {
       "id": "sig-discovery-virtual-first-second-year-may-2027",
@@ -3565,8 +3565,8 @@
       "notes": "LinkedIn scan 2026-12-25 (from a QuantCrest roundup), read on Jane Street's blog. Submissions due Jan 18, 2027, 11:59pm AoE; winners planned for early February; targets the March 2027 shuttle. The submission form is emailed to people who fill in the sign-up form on the blog post, so sign up first. A big hardware project: Verilog template, up to 8x4 Tiny Tapeout tiles. No recruiting language on the page.",
       "pipeline": false,
       "always_show": false,
-      "alert": "loud",
-      "alert_why": "Jane Street chip design contest, due Jan 18"
+      "alert": "quiet",
+      "alert_why": "chip design contest, not trading"
     },
     {
       "id": "drw-discover-trading-singapore-2027",
@@ -3674,8 +3674,8 @@
       "notes": "Scout find 2026-12-27: organizer page. May 21-23, 2027. Applications open Jan 11 and close Mar 1, rolling review. Lectures May 17-21 are online and open to everyone.",
       "conflict": "personal calendar",
       "quiet_add": true,
-      "alert": "loud",
-      "alert_why": "algorithmic trading hackathon, EUR 10,000 prize"
+      "alert": "quiet",
+      "alert_why": "student trading hackathon, 2027 rules not posted"
     },
     {
       "id": "tech-venture-challenge-upc-2027",

@@ -509,6 +509,9 @@ TRACKER LIVE" once. Then add that repo as a source.
   written by whoever read the page (the scheduled tasks and curators). `validate_opportunities` refuses an entry without
   it. The name rules in `_opp_is_loud` are only the fallback: they read "Virtual" as the Virtus lookalike and hid a SIG
   event. Wide filters gather, a reader sorts. `alert_why` is public: about the opportunity only.
+- **The loud bar (tightened 2026-12-31):** eligible and open now or about to be; trading, quant, SWE or ML; and a top quant
+  firm, AI lab, big tech or a famous name with cooler work. Strict for summer roles, looser for fall / off-cycle. Banks,
+  small trading competitions and hackathons are quiet. The full wording lives in the scheduled tasks' prompts.
 - GitHub Models (free AI inside Actions) was retired 2026-07-30, so the reading happens in the scheduled tasks. Doing it
   in the hourly run would need a paid API key as a repo secret.
 
