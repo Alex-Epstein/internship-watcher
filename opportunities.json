@@ -4440,6 +4440,26 @@
       "pipeline": true,
       "alert": "quiet",
       "alert_why": "term not stated, team mainly wants doctorate students"
+    },
+    {
+      "id": "optiver-qr-intern-2028-eoi-amsterdam-london",
+      "name": "Optiver: Quantitative Research Internship 2028, Expression of Interest (Amsterdam or London)",
+      "type": "internship",
+      "url": "https://job-boards.greenhouse.io/optiverneurips/jobs/8925004002",
+      "apply_url": "https://job-boards.greenhouse.io/optiverneurips/jobs/8925004002",
+      "event_date": null,
+      "deadline": null,
+      "location": "Amsterdam, Netherlands or London, UK",
+      "format": "in-person",
+      "season": "summer",
+      "travel": "flights and city-centre accommodation covered for the internship",
+      "prizes": "",
+      "perks": "10-week internship: research project, simulated trading, possible full-time offer",
+      "eligibility": "Penultimate-year student in Mathematics, Statistics, Computer Science, Physics or related STEM, able to work full time upon graduation in 2029. Strong maths, probability and statistics, any programming language, independent research experience.",
+      "notes": "Chrome check 2026-12-31. Expression of interest only: the posting says it is not a job application and does not start an assessment process. Posted 2026-10-30, no deadline stated. Short form: resume, office preference (Amsterdam, London or both).",
+      "pipeline": true,
+      "alert": "loud",
+      "alert_why": "Summer 2028 quant research at a top firm, interest form open"
     }
   ]
 }
