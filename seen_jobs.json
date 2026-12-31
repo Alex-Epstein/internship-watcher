@@ -20580,9 +20580,18 @@
       "27c5825a": "2026-12-31",
       "aae61aaf": "2026-12-31",
       "4910d845": "2026-12-31",
-      "776e39bf": "2026-12-31"
+      "776e39bf": "2026-12-31",
+      "7d190c2b": "2026-12-31",
+      "f18176d6": "2026-12-31",
+      "a7c7990f": "2026-12-31",
+      "db30af25": "2026-12-31",
+      "33b3ad1e": "2026-12-31",
+      "c1f9976f": "2026-12-31",
+      "097752b5": "2026-12-31",
+      "901baf80": "2026-12-31",
+      "77576c44": "2026-12-31"
     },
-    "n": 3649,
+    "n": 3657,
     "at": "2026-12-31"
   },
   "seen7::greenhouse:figureai": {
@@ -20940,7 +20949,8 @@
   "seen7::eightfold:apply.careers.microsoft.com": {
     "base": "0023a127 01f02e99 04e0fa88 0849bfa3 0d61fe5d 0f929c82 17cb472f 1851b02e 1fe9bd60 21b2603b 265e0a1f 27d76e36 2b2cfed4 2caed970 2e6ff263 33e38a70 35aa09f4 3ba617f7 3f4094b0 42d2194c 42e333c0 46b616cd 4a23f981 4b9330ea 4fa7991e 568fcaf9 57f44ace 66d20acf 67d73473 69785976 6c19feb6 7057dd11 73dfe8c0 757a7901 779cec00 7812b50c 7aede546 7ba0804a 859a588d 8645d7e7 8c724747 8cb00885 8edb7370 90e969b8 91ca12bb 947354e8 95773e5c 972d2296 9c53a29e a04f8f51 a58f97d2 aa99cb9a af523056 b004012c b42a9d95 b60eeb49 b91d59a8 ba3426c3 bc2ec6a2 bc9654ae bd29089a bd54d437 bfd3690b c169dca5 c8abf85b ca3ddd7f cadc4de8 cf454344 d16959ca d663c015 da6826c0 dbac7af3 e11847a5 e89fa1dc e8c01f2d eb175d94 eb2d61ad eb5da7fa edcb2d5c edd7e30a f0a20c72 f19a7438 f271c82b f330cba3 f4c3f264 f4ea5061",
     "new": {
-      "0bbf6ced": "2026-12-28"
+      "0bbf6ced": "2026-12-28",
+      "a8731a12": "2026-12-31"
     },
     "n": 77,
     "at": "2026-12-31"
@@ -22825,12 +22835,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 118,
+    "n": 119,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 118,
+    "n": 119,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23397,7 +23407,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 26,
+    "n": 27,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23427,7 +23437,7 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 9
+    "n": 10
   },
   "pw::https://www.treehacks.com/::#95e50b518355f504": {
     "title": "Page changed - check Hackathon: TreeHacks (Stanford) (may mean applications opened)",
@@ -23659,6 +23669,14 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 1
+    "n": 2
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557168603": {
+    "title": "Microsoft (US interns): Research Intern - Large Language Model Foundations",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+    "seen": "2026-12-31",
+    "last": "2026-12-31",
+    "terms": [],
+    "held": "undated"
   }
 }
