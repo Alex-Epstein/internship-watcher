@@ -19967,7 +19967,8 @@
   "seen7::greenhouse:drweng": {
     "base": "0105d9d7 01589f30 02f5a499 03117b75 03f77f94 05646bfc 06ad934b 0793a718 0a2b9df2 0b0dbeed 0b54f8fa 0c79c531 0ceab231 0d7a56df 0de1f355 10796c58 117dc6a2 13a79994 1419b040 141e7fd9 14dff6ad 15eba6c7 1a43adf8 1d627673 1eb0f63e 1f60852a 1fe0c3f1 1fe4d8b0 2015ec4e 20451d76 20b351b5 210272f6 21094307 257d4556 2855910d 28e9024c 29f92b9c 2af22cac 303e59d5 31012302 3423c843 34ae8896 35a946cb 361e1207 380d02f7 3966a9be 3b5ec6ef 3d609ea1 40228791 42ffc226 45329cee 47cb7d58 484fceb7 48ca6ba7 4a335b33 4b0b6d11 4c7949c7 4e30cc25 4fdc4fcd 56d51f04 5763b6cc 59b1505a 5b067031 5b51d40b 5be72698 5c86410e 5d56d221 60c2ca80 61931cd3 628fc385 64e5ff1a 662ee941 67e50066 6ac21f87 6b576214 716e2578 73153ec0 74cd9183 75da76b1 78414442 7a7da533 7f5188dd 8129c2c8 813b8b76 84f9fcab 86b0a3e4 876c3ca7 8d62ee8d 8e11183b 8eb71602 8f2bd464 9225cc40 981ae19b 983d93ab 98639477 98fcc210 9bde990a 9c4f0ac1 9dbfedc3 9deaa081 a53fc411 a6ba77ed a70b17a8 a8ed497b a96b531e ac5fef5b ac8ca465 acfd550d ae9f20bc b165fb13 b1f097cd b31d4697 b3680b75 b69f5787 b94c5f38 b979b647 babb9899 bc1f0b9e c0a73441 c1b1301e c31a23f3 c7c2e1e4 c84e0234 ca9a3d50 cc7f7043 ce489e17 cea6daf3 cf3700d4 cf8db828 d1d50c6d d20883ad d2b12ab0 d31d2b31 d330263a d3ecb08d d6fbf73b d7a86528 d93eb15b da2aa51f de6c96d7 dec3db41 e055d2a0 e10c4288 e4ba1e5e e4d5cd1e e520befa e749505a e780927a e88f9d95 e8ec3825 eb7d114b eb8b3e87 eff6aa14 f283d760 f57b4c6c f6011236 f6bd266c f8704b47",
     "new": {
-      "eb273b7e": "2026-12-29"
+      "eb273b7e": "2026-12-29",
+      "22d14a4a": "2026-12-31"
     },
     "n": 149,
     "at": "2026-12-31"
@@ -20592,7 +20593,8 @@
       "097752b5": "2026-12-31",
       "901baf80": "2026-12-31",
       "77576c44": "2026-12-31",
-      "4a528a6d": "2026-12-31"
+      "4a528a6d": "2026-12-31",
+      "64fcf03b": "2026-12-31"
     },
     "n": 3657,
     "at": "2026-12-31"
@@ -20872,7 +20874,11 @@
   "seen7::avature:https://careers.twosigma.com/careers/openroles": {
     "base": "0174596a 0194f03d 04ccd39f 0606483b 0f7e8e91 131ab4bd 15adc5c9 18110462 192e6043 24173264 24424b78 24c0a43e 27cc050e 27d4430a 288483dc 2a602fcb 2f741e93 3064c16b 3182fb79 33009c31 3817162f 38620d31 3ace6aba 3b264d05 3d8ef7e8 415f20f0 42f59a4c 464d94eb 4aa55eba 4ff1e768 53aa0b64 5719cc22 5d198def 64d1152a 6a7b6b1c 6e155abc 7021b469 755cfcd2 75eb50e0 7a2a2ea6 7b728fa4 7dc44419 7e79b44d 7ebe1326 83eb80c7 85b54919 91f2db1e 923df3c9 9a68e152 9bb30561 9c0f1aee 9db0da81 a5c8f67b aa8f970a aaf2482c b24e845c b54e5f7e baf5b83d c1223fa8 c7281b89 ca645f37 cf00cc51 d1d596c4 d2dd6649 d525b2e8 d79921ac d7c2fe20 de573d71 e11a1f8d e34fbac0 e76d618a eee1dfd4 f0263998 f3957211 f4276731 f433e5d3 f800ef94 f859d5ba",
     "new": {
-      "b383801a": "2026-12-31"
+      "b383801a": "2026-12-31",
+      "72d39b48": "2026-12-31",
+      "dd68c94a": "2026-12-31",
+      "52299968": "2026-12-31",
+      "a574622e": "2026-12-31"
     },
     "n": 75,
     "at": "2026-12-31"
@@ -22845,12 +22851,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 136,
+    "n": 137,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 136,
+    "n": 137,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23417,7 +23423,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 44,
+    "n": 45,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23890,6 +23896,29 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 2
+    "n": 3
+  },
+  "alert::opp::microsoft-research-intern-azure-research-systems": {
+    "title": "Microsoft: Research Intern, Azure Research - Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499"
+  },
+  "alert::opp::optiver-qr-intern-2028-eoi-amsterdam-london": {
+    "title": "Optiver: Quantitative Research Internship 2028, Expression of Interest (Amsterdam or London)",
+    "url": "https://job-boards.greenhouse.io/optiverneurips/jobs/8925004002",
+    "emailed": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::microsoft-research-intern-azure-research-systems": {
+    "t": "NEW: Microsoft: Research Intern, Azure Research - Systems",
+    "b": "Redmond, WA. check posting",
+    "u": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "at": "2026-12-31"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2026-12-31",
+    "n": 1
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-31",
+    "n": 1
   }
 }
