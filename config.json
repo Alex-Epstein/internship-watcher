@@ -8128,9 +8128,10 @@
       "url": "https://hackathonhub.eu/hackathons/spain",
       "digest": true,
       "watch_keywords": [
-        "upcoming hackathons:"
+        "2027-"
       ],
-      "note": "2026-12-31 scout: European hackathon directory, one page per country."
+      "note": "2026-12-31 scout: European hackathon directory, one page per country.",
+      "watch_counts": true
     },
     {
       "name": "Event: UK AI Agents Lab hackathon (Mathathon)",
