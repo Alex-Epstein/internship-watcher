@@ -20957,9 +20957,10 @@
     "base": "0023a127 01f02e99 04e0fa88 0849bfa3 0d61fe5d 0f929c82 17cb472f 1851b02e 1fe9bd60 21b2603b 265e0a1f 27d76e36 2b2cfed4 2caed970 2e6ff263 33e38a70 35aa09f4 3ba617f7 3f4094b0 42d2194c 42e333c0 46b616cd 4a23f981 4b9330ea 4fa7991e 568fcaf9 57f44ace 66d20acf 67d73473 69785976 6c19feb6 7057dd11 73dfe8c0 757a7901 779cec00 7812b50c 7aede546 7ba0804a 859a588d 8645d7e7 8c724747 8cb00885 8edb7370 90e969b8 91ca12bb 947354e8 95773e5c 972d2296 9c53a29e a04f8f51 a58f97d2 aa99cb9a af523056 b004012c b42a9d95 b60eeb49 b91d59a8 ba3426c3 bc2ec6a2 bc9654ae bd29089a bd54d437 bfd3690b c169dca5 c8abf85b ca3ddd7f cadc4de8 cf454344 d16959ca d663c015 da6826c0 dbac7af3 e11847a5 e89fa1dc e8c01f2d eb175d94 eb2d61ad eb5da7fa edcb2d5c edd7e30a f0a20c72 f19a7438 f271c82b f330cba3 f4c3f264 f4ea5061",
     "new": {
       "0bbf6ced": "2026-12-28",
-      "a8731a12": "2026-12-31"
+      "a8731a12": "2026-12-31",
+      "07d41c87": "2026-12-31"
     },
-    "n": 77,
+    "n": 78,
     "at": "2026-12-31"
   },
   "alert::opp::yai-singapore-youth-ai-hackathon-2027": {
@@ -22842,12 +22843,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 134,
+    "n": 135,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 134,
+    "n": 135,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23414,7 +23415,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 42,
+    "n": 43,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23684,9 +23685,212 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-31",
-    "n": 7
+    "n": 8
   },
-  "alert::blind::microsoft": {
+  "alert::opp::robotrader-2027-upm-madrid": {
+    "title": "ROBOTRADER 2027: algorithmic trading competition (UPM Madrid, live markets, $1M simulated account)",
+    "url": "https://blogs.upm.es/robotrader/xvii-edicion-2027/"
+  },
+  "alert::opp::spring-school-of-ai-2027-czechia": {
+    "title": "Spring School of AI 2027 (Charles University, Krkonose mountains, room and meals covered)",
+    "url": "https://springai.ktiml.mff.cuni.cz/"
+  },
+  "alert::opp::mathathon-ai-agents-imperial-2027": {
+    "title": "Mathathon: AI agents for math, science and trading (Imperial College London, one week)",
+    "url": "https://www.aiagentslab.uk/hackathon/ep6"
+  },
+  "alert::opp::clickhouse-data-for-good-work-2027": {
+    "title": "Data for Good Work: ClickHouse, AWS and Langfuse online hackathon (5 weeks)",
+    "url": "https://globalhackathon.clickhouse.com"
+  },
+  "alert::opp::engineering-grand-prix-kcl-2027": {
+    "title": "The Engineering Grand Prix 2027 (King's College London, motorsport-themed medtech hackathon)",
+    "url": "https://luma.com/6khi3g5k"
+  },
+  "alert::opp::physical-ai-hackathon-arts-et-metiers-paris-2027": {
+    "title": "Hackathon Physical AI (Arts et Metiers, Paris, EUR 10,000)",
+    "url": "https://amje.fr/pip"
+  },
+  "alert::opp::up-partners-fellowship-2027": {
+    "title": "Up Partners Fellowship 2027 (hard-tech venture capital, virtual, ends with a California trip)",
+    "url": "https://fellowship.up.partners/"
+  },
+  "alert::opp::bnb-chain-privacy-hackathon-2027": {
+    "title": "BNB Chain Privacy Hackathon (online, $65,000)",
+    "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon"
+  },
+  "alert::opp::arbitrum-open-house-sao-paulo-online-2027": {
+    "title": "Arbitrum Open House Sao Paulo: online buildathon ($100,000)",
+    "url": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon"
+  },
+  "alert::opp::bittensor-global-hackathon-2026": {
+    "title": "2026 Bittensor Global Hackathon (online, decentralized AI, $17,000)",
+    "url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
+  },
+  "alert::opp::3-day-startup-whu-2027": {
+    "title": "3 Day Startup at WHU 2027 (Vallendar, Germany, EUR 35 with a bed)",
+    "url": "https://3dsgermany.com"
+  },
+  "alert::opp::cancer-pulse-hackathon-stockholm-2027": {
+    "title": "Cancer Pulse Hackathon (Stockholm, 150 people, 2 days)",
+    "url": "https://luma.com/tpucw5lg"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/blackedgecapital/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Blackedge Capital internships (Chicago)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/aquaticcapitalmanagement/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Aquatic Capital internships"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/sevenresearch/jobs": {
+    "h": "1743411b9c2793bb",
+    "sent": "",
+    "title": "Program: Seven Research internships (NYC)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/engineersgate/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Engineers Gate internships (NYC)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/voloridgeinvestmentmanagement/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Voloridge 2028 internships"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/mwinternshipprogram/jobs": {
+    "h": "bd732730bd39834d",
+    "sent": "",
+    "title": "Program: Marshall Wace internships (New York / 2028)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/togetherai/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Together AI internships (San Francisco)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/thinkingmachines": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Thinking Machines Lab internships"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/reflectionai": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Reflection AI internships"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/decagon": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Decagon internships (San Francisco)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/baseten": {
+    "h": "b648a33cac35b841",
+    "sent": "",
+    "title": "Program: Baseten internships (San Francisco)"
+  },
+  "alertpw::https://quantroles.com/firms/jain-global/": {
+    "h": "49430ec0305af8b4",
+    "sent": "",
+    "title": "Program: Jain Global internships (via Quant Roles)"
+  },
+  "alertpw::https://saraoia.com/": {
+    "h": "bae243ca49006cf8",
+    "sent": "",
+    "title": "Event: Sarao (AI events and hackathons in Madrid)"
+  },
+  "alertpw::https://hackathonhub.eu/hackathons/spain": {
+    "h": "6c5f436efd06f08a",
+    "sent": "",
+    "title": "Event: Hackathon Hub (Spain list)"
+  },
+  "alertpw::https://www.aiagentslab.uk/hackathon/ep6": {
+    "h": "719754606a4cb299",
+    "sent": "",
+    "title": "Event: UK AI Agents Lab hackathon (Mathathon)"
+  },
+  "alert::role::apply.careers.microsoft.com/careers/job/1970393557168499": {
+    "title": "Microsoft (US interns): Research Intern - Azure Research - Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
+    "seen": "2026-12-31",
+    "last": "2026-12-31",
+    "terms": [],
+    "held": "undated"
+  },
+  "alert::quiet::alert::opp::robotrader-2027-upm-madrid": {
+    "t": "NEW: ROBOTRADER 2027: algorithmic trading competition (UPM Madrid",
+    "b": "ETSI Telecomunicacion, UPM, Madrid, Spain (talks o. Due 2027-02-08. Local to Madrid; talks also on Zoom",
+    "u": "https://blogs.upm.es/robotrader/xvii-edicion-2027/",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::spring-school-of-ai-2027-czechia": {
+    "t": "NEW: Spring School of AI 2027 (Charles University, Krkonose mount",
+    "b": "Patejdlova bouda, Krkonose, Czechia (bus from Prag. Due 2027-01-31. Bus from and back to Prague covered; the trip to Prague is n",
+    "u": "https://springai.ktiml.mff.cuni.cz/",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::mathathon-ai-agents-imperial-2027": {
+    "t": "NEW: Mathathon: AI agents for math, science and trading (Imperial",
+    "b": "Blackett Laboratory, Imperial College London, UK. Not mentioned",
+    "u": "https://luma.com/ukai-9pfg",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::clickhouse-data-for-good-work-2027": {
+    "t": "NEW: Data for Good Work: ClickHouse, AWS and Langfuse online hack",
+    "b": "Online. Due 2027-02-05. Regional winners: paid trip to an AWS Summit in their region",
+    "u": "https://globalhackathon.clickhouse.com",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::engineering-grand-prix-kcl-2027": {
+    "t": "NEW: The Engineering Grand Prix 2027 (King's College London, moto",
+    "b": "King's College London, Strand, London, UK. Not mentioned",
+    "u": "https://luma.com/6khi3g5k",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::physical-ai-hackathon-arts-et-metiers-paris-2027": {
+    "t": "NEW: Hackathon Physical AI (Arts et Metiers, Paris, EUR 10,000)",
+    "b": "Arts et Metiers, 151 boulevard de l'Hopital, Paris. Due 2027-01-13. Not mentioned",
+    "u": "https://amje.fr/pip",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::up-partners-fellowship-2027": {
+    "t": "NEW: Up Partners Fellowship 2027 (hard-tech venture capital, virt",
+    "b": "Virtual; closing trip to California. Due 2027-01-15. California trip at the end; who pays is not stated",
+    "u": "https://fellowship.up.partners/",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::bnb-chain-privacy-hackathon-2027": {
+    "t": "NEW: BNB Chain Privacy Hackathon (online, $65,000)",
+    "b": "Online. Due 2027-01-15. N/A",
+    "u": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::arbitrum-open-house-sao-paulo-online-2027": {
+    "t": "NEW: Arbitrum Open House Sao Paulo: online buildathon ($100,000)",
+    "b": "Online; Founder House in Sao Paulo for the top 3. Due 2027-02-28. Travel to Sao Paulo is not mentioned",
+    "u": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::bittensor-global-hackathon-2026": {
+    "t": "NEW: 2026 Bittensor Global Hackathon (online, decentralized AI, $",
+    "b": "Online. Due 2027-01-19. N/A",
+    "u": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::3-day-startup-whu-2027": {
+    "t": "NEW: 3 Day Startup at WHU 2027 (Vallendar, Germany, EUR 35 with a",
+    "b": "WHU Campus, Vallendar, Germany. Due 2027-01-17. Not covered",
+    "u": "https://luma.com/gbdz2b32",
+    "at": "2026-12-31"
+  },
+  "alert::quiet::alert::opp::cancer-pulse-hackathon-stockholm-2027": {
+    "t": "NEW: Cancer Pulse Hackathon (Stockholm, 150 people, 2 days)",
+    "b": "Regeringsgatan 25, Stockholm, Sweden. Not mentioned",
+    "u": "https://luma.com/tpucw5lg",
+    "at": "2026-12-31"
+  },
+  "alert::blind::peak6": {
     "since": "2026-12-31",
     "n": 1
   }
