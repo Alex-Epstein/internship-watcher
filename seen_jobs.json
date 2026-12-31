@@ -22838,12 +22838,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 121,
+    "n": 122,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 121,
+    "n": 122,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23410,7 +23410,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 29,
+    "n": 30,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23440,7 +23440,7 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2026-12-30",
-    "n": 12
+    "n": 13
   },
   "pw::https://www.treehacks.com/::#95e50b518355f504": {
     "title": "Page changed - check Hackathon: TreeHacks (Stanford) (may mean applications opened)",
@@ -23672,7 +23672,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 4
+    "n": 5
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557168603": {
     "title": "Microsoft (US interns): Research Intern - Large Language Model Foundations",
@@ -23685,5 +23685,9 @@
   "https://apply.careers.microsoft.com/careers/job/1970393557168603": {
     "title": "Research Intern - Large Language Model Foundations",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557168603"
+  },
+  "alert::blind::microsoft": {
+    "since": "2026-12-31",
+    "n": 1
   }
 }
