@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2027-01-01 18:45 UTC. 327 posting(s): 326 not pushed, 1 pushed.
+_Last changed: 2027-01-01 20:44 UTC. 326 posting(s): 325 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (326)
+## Not pushed: judge these (325)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -205,7 +205,6 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-29 | Mistral | [Procurement Category Manager, GPU as a Service](https://jobs.ashbyhq.com/mistral.ai/9f640e4c-0834-49da-a30f-38fe368474ab) | Paris |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Engineering Manager (Agent Engine)](https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836) | San Francisco |  | dropped: no-intern-word |
 | 2026-12-29 | Perplexity | [Member of Technical Staff (AI Software Engineer, Agent Engine)](https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4) | San Francisco |  | dropped: no-intern-word |
-| 2026-12-29 | Roblox | [Senior Software Engineer, Data Infrastructure](https://careers.roblox.com/jobs/8042572?gh_jid=8042572) | San Mateo, CA, United States | Software Engineering / Senior Software Engineer / Salaried Employee / Full Time | dropped: no-intern-word |
 | 2026-12-29 | Snap | [Machine Learning Engineer, Consumer Gen AI](https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/London-United-Kingdom/Machine-Learning-Engineer--Snapchat_R0047890) | London, United Kingdom |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [District Manager, CONOSUR](https://jobs.ashbyhq.com/snowflake/974ceb10-89da-480e-89f2-5d6a2e76ee00) | CL-Chile-Remote |  | dropped: no-intern-word |
 | 2026-12-29 | Snowflake | [Senior Solution Engineer](https://jobs.ashbyhq.com/snowflake/38c3c584-a906-496a-baad-18001788a44a) | IL-Tel Aviv-MSO |  | dropped: no-intern-word |
