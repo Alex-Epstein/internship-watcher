@@ -24060,5 +24060,17 @@
     "b": "New York, NY.",
     "u": "https://higher.gs.com/roles/189893",
     "at": "2027-01-01"
+  },
+  "pw::https://www.mavensecurities.com/careers/::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Maven Securities (may mean applications opened)",
+    "url": "https://www.mavensecurities.com/careers/",
+    "changed": "2027-01-01",
+    "page": "Maven Securities"
+  },
+  "pw::https://www.hudsonbaycapital.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Hudson Bay Capital (may mean applications opened)",
+    "url": "https://www.hudsonbaycapital.com/careers",
+    "changed": "2027-01-01",
+    "page": "Hudson Bay Capital"
   }
 }
