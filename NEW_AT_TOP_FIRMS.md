@@ -2,11 +2,11 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2027-01-01 15:42 UTC. 325 posting(s): 324 not pushed, 1 pushed.
+_Last changed: 2027-01-01 16:42 UTC. 327 posting(s): 326 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, NVIDIA, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
-## Not pushed: judge these (324)
+## Not pushed: judge these (326)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
@@ -14,6 +14,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2027-01-01 | NVIDIA | [Deep Learning Algorithms Engineer Intern, ACOT - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Deep-Learning-Algorithms-Engineer-Intern--ACOT---2027_JR2031561) | 2 Locations |  | dropped: not-target-cycle:title-year |
 | 2027-01-01 | NVIDIA | [Software Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744) | 2 Locations |  | dropped: not-target-cycle:title-year |
 | 2027-01-01 | DoorDash | [Site Manager, DashMart](https://job-boards.greenhouse.io/doordashusa/jobs/8523069) | Charlotte, NC | 113 Order Fulfillment Management / 2026-12-31 / 2026-12-31 / Marketplace / Corpo | dropped: no-intern-word |
+| 2027-01-01 | Pinterest | [Sr. Client Partner, Mid-Market](https://www.pinterestcareers.com/jobs/?gh_jid=8510423) | Sydney, AU | SMB Sales / Regular / Individual Contributor / Sales | dropped: no-intern-word |
 | 2026-12-31 | Jane Street | [Cybersecurity Engineer - Vulnerability Management](https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002) | London, England, United Kingdom | Cybersecurity / Full-Time: Experienced / Permanent / Cybersecurity Engineer | dropped: no-intern-word |
 | 2026-12-31 | Optiver | [Quantitative Researcher - SVT](https://job-boards.greenhouse.io/optiverneurips/jobs/8979378002) | Chicago, Illinois, United States | Quantitative Research / Experienced / Experienced / {name: Daniel Smyth, email: | dropped: no-intern-word |
 | 2026-12-31 | Optiver | [Quantitative Researcher - SVT](https://www.optiver.com/join-us/jobs/8979377002/?gh_jid=8979377002) | Chicago, Illinois, United States | Quantitative Research / Experienced / Experienced / {name: Daniel Smyth, email: | dropped: no-intern-word |
@@ -40,6 +41,7 @@ Boards not polled this run (their rows are carried over from the previous run): 
 | 2026-12-31 | Amazon | [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027) | Seattle, Washington, USA |  | dropped: not-target-cycle:title-term |
 | 2026-12-31 | Anthropic | [SOX Lead, Technical Accounting](https://job-boards.greenhouse.io/anthropic/jobs/5514304008) | San Francisco, CA | Finance / On-Site | dropped: no-intern-word |
 | 2026-12-31 | Microsoft | [Research Intern - Azure Research - Systems](https://apply.careers.microsoft.com/careers/job/1970393557168499) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
+| 2026-12-31 | Microsoft | [Research Intern - Large Language Model Foundations](https://apply.careers.microsoft.com/careers/job/1970393557168603) | United States, Washington, Redmond |  | held (undated), listed in OPEN_ROLES.md |
 | 2026-12-31 | Databricks | [Manager - FDE (Forward Deployed Engineering)](https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002) | Remote - India | Professional Services Operations / Databricks India Private Limited / Forward De | dropped: no-intern-word |
 | 2026-12-31 | Databricks | [Revenue Operations Manager](https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002) | Bellevue, Washington; Mountain View, California; San Francis | Finance / Databricks, Inc. / Finance | dropped: no-intern-word |
 | 2026-12-31 | Mistral | [Infrastructure Solution Architect, Amsterdam](https://jobs.ashbyhq.com/mistral.ai/905b0c5d-9016-445e-8786-5fa0e28d03cd) | Amsterdam |  | dropped: no-intern-word |

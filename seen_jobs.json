@@ -20270,7 +20270,8 @@
       "72525d7c": "2026-12-24",
       "7f99fb32": "2026-12-24",
       "846d6d36": "2026-12-24",
-      "022d68d7": "2026-12-24"
+      "022d68d7": "2026-12-24",
+      "cd036542": "2027-01-01"
     },
     "n": 139,
     "at": "2027-01-01"
@@ -22724,12 +22725,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 164,
+    "n": 165,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 164,
+    "n": 165,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23880,7 +23881,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 10
+    "n": 11
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -24047,6 +24048,20 @@
     "at": "2027-01-01"
   },
   "alert::blind::peak6": {
+    "since": "2027-01-01",
+    "n": 2
+  },
+  "alert::opp::goldman-sachs-qis-summer-2028": {
+    "title": "Goldman Sachs: Quantitative Investing & Solutions Summer Analyst (Summer 2028, NYC)",
+    "url": "https://higher.gs.com/roles/189893"
+  },
+  "alert::quiet::alert::opp::goldman-sachs-qis-summer-2028": {
+    "t": "NEW: Goldman Sachs: Quantitative Investing & Solutions Summer Ana",
+    "b": "New York, NY.",
+    "u": "https://higher.gs.com/roles/189893",
+    "at": "2027-01-01"
+  },
+  "alert::blind::arrowstreet": {
     "since": "2027-01-01",
     "n": 1
   }
