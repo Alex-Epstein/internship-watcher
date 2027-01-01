@@ -22724,12 +22724,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 154,
+    "n": 155,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 154,
+    "n": 155,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23837,5 +23837,13 @@
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition",
     "at": "2027-01-01"
+  },
+  "alert::blind::nvidia": {
+    "since": "2027-01-01",
+    "n": 1
+  },
+  "alert::blind::peak6": {
+    "since": "2027-01-01",
+    "n": 1
   }
 }
