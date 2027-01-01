@@ -20519,7 +20519,8 @@
       "6f104fb7": "2026-12-31",
       "16b1999f": "2026-12-31",
       "bef881fb": "2026-12-31",
-      "5216cda9": "2026-12-31"
+      "5216cda9": "2026-12-31",
+      "d18070b7": "2027-01-01"
     },
     "n": 3657,
     "at": "2027-01-01"
@@ -22725,12 +22726,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 173,
+    "n": 174,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 173,
+    "n": 174,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23881,7 +23882,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 19
+    "n": 20
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -24071,16 +24072,12 @@
   },
   "alert::blind::peak6": {
     "since": "2027-01-01",
-    "n": 6
+    "n": 7
   },
   "alert::quiet::alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
     "t": "Page changed: Program: Bank and fund quant roles for 2029 grads ",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://raw.githubusercontent.com/sifterfinance/finance-internships/main/README.md?watch=quant-2029",
     "at": "2027-01-01"
-  },
-  "alert::blind::arrowstreet": {
-    "since": "2027-01-01",
-    "n": 2
   }
 }
