@@ -22720,12 +22720,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 148,
+    "n": 149,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 148,
+    "n": 149,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23292,7 +23292,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 56,
+    "n": 57,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23780,7 +23780,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 9
+    "n": 10
   },
   "alert::due3::mlh-fellowship-spring-2027": {
     "title": "MLH Fellowship Spring 2027 (remote, 12 weeks)"
@@ -23821,10 +23821,6 @@
     "u": "https://fellowship.mlh.com/programs/software-engineering",
     "at": "2027-01-01"
   },
-  "alert::blind::microsoft": {
-    "since": "2027-01-01",
-    "n": 3
-  },
   "https://apply.careers.microsoft.com/careers/job/1970393557168499": {
     "title": "Research Intern - Azure Research, Systems",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499"
@@ -23849,6 +23845,6 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2027-01-01",
-    "n": 2
+    "n": 3
   }
 }
