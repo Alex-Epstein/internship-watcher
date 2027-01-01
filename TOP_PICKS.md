@@ -1,6 +1,6 @@
 # Top picks (auto-generated)
 
-_Quant / SWE / ML roles in target cities. 132 of 214 open roles. Rebuilt every sweep: 2026-12-31 18:56 UTC._
+_Quant / SWE / ML roles in target cities. 132 of 214 open roles. Rebuilt every sweep: 2027-01-01 00:49 UTC._
 
 Ranked: NYC quant first, Chicago quant second, then quant elsewhere, then other SWE/ML. Within each, sweet-spot firms before elite.
 

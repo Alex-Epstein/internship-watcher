@@ -13517,8 +13517,7 @@
   "alertpw::https://www.anthropic.com/careers": {
     "h": "4ea9ad3f6e07f093",
     "sent": "2027-01-01",
-    "title": "Program: Anthropic careers",
-    "emailed": "2027-01-01"
+    "title": "Program: Anthropic careers"
   },
   "alertpw::https://deepmind.google/about/careers/": {
     "h": "5833e8409d166b36",
@@ -13638,14 +13637,12 @@
   "alertpw::https://akunacapital.com/careers": {
     "h": "eea1a13aec727b36",
     "sent": "2027-01-01",
-    "title": "Event: Akuna careers/events",
-    "emailed": "2027-01-01"
+    "title": "Event: Akuna careers/events"
   },
   "alertpw::https://www.oldmissioncapital.com/careers": {
     "h": "fdacdfbf20d49fcc",
     "sent": "2027-01-01",
-    "title": "Event: Old Mission careers/events",
-    "emailed": "2027-01-01"
+    "title": "Event: Old Mission careers/events"
   },
   "alertpw::https://www.belvederetrading.com/careers": {
     "h": "97a5e41b45ddd2b2",
@@ -17256,7 +17253,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2026-12-31"
+    "at": "2027-01-01"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18604,7 +18601,7 @@
     "terms": []
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2026-12-31"
+    "at": "2027-01-01"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -18710,8 +18707,7 @@
   "alertpw::https://www.twosigma.com/new-seekers-summit/": {
     "h": "45fca77f9d934183",
     "sent": "2027-01-01",
-    "title": "Program: Two Sigma New Seekers Summit",
-    "emailed": "2027-01-01"
+    "title": "Program: Two Sigma New Seekers Summit"
   },
   "alertpw::https://www.mlp.com/life-at-millennium/inside-meet-millennium/": {
     "h": "a6b220cce5b00d2f",
@@ -23828,5 +23824,21 @@
   "alert::blind::microsoft": {
     "since": "2027-01-01",
     "n": 1
+  },
+  "https://apply.careers.microsoft.com/careers/job/1970393557168499": {
+    "title": "Research Intern - Azure Research, Systems",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557168499"
+  },
+  "pw::https://www.bamfunds.com/careers/internships::#80eb45de99b05744": {
+    "title": "Page changed - check Quant SPA: Balyasny (may mean applications opened)",
+    "url": "https://www.bamfunds.com/careers/internships",
+    "changed": "2027-01-01",
+    "page": "Balyasny"
+  },
+  "pw::https://cursor.com/careers::#5313e5bf17148de8": {
+    "title": "Page changed - check Page: Cursor careers (may mean applications opened)",
+    "url": "https://cursor.com/careers",
+    "changed": "2027-01-01",
+    "page": "Cursor"
   }
 }
