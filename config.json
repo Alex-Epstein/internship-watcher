@@ -7362,6 +7362,12 @@
       "digest": true
     },
     {
+      "name": "Event: Madrid AI Builders (Luma)",
+      "ats": "pagewatch",
+      "url": "https://luma.com/MadridAIBuilders",
+      "digest": true
+    },
+    {
       "name": "Event: PyTorch Madrid meetups",
       "ats": "pagewatch",
       "url": "https://madrid.pytorch.es/",
