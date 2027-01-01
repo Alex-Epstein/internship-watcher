@@ -13555,8 +13555,8 @@
     "title": "Event: Cornell Quant Fund (home)"
   },
   "alertpw::https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition": {
-    "h": "94e6c4cd0e2b70e6",
-    "sent": "",
+    "h": "4ab23ce925af41ec",
+    "sent": "2027-01-01",
     "title": "Event: Stevens HFT Competition"
   },
   "alertpw::https://traders.mit.edu/competition": {
@@ -13625,9 +13625,10 @@
     "title": "Event: DRW students (Discover DRW)"
   },
   "alertpw::https://careers.twosigma.com/": {
-    "h": "b8e1f80bd70ae078",
-    "sent": "",
-    "title": "Event: Two Sigma events"
+    "h": "fdacdfbf20d49fcc",
+    "sent": "2027-01-01",
+    "title": "Event: Two Sigma events",
+    "emailed": "2027-01-01"
   },
   "alertpw::https://campus.deshaw.com/fellowships": {
     "h": "45fca77f9d934183",
@@ -22720,12 +22721,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 146,
+    "n": 147,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 146,
+    "n": 147,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23292,7 +23293,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 54,
+    "n": 55,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23780,7 +23781,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 7
+    "n": 8
   },
   "alert::due3::mlh-fellowship-spring-2027": {
     "title": "MLH Fellowship Spring 2027 (remote, 12 weeks)"
@@ -23823,7 +23824,7 @@
   },
   "alert::blind::microsoft": {
     "since": "2027-01-01",
-    "n": 1
+    "n": 2
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557168499": {
     "title": "Research Intern - Azure Research, Systems",
@@ -23840,5 +23841,15 @@
     "url": "https://cursor.com/careers",
     "changed": "2027-01-01",
     "page": "Cursor"
+  },
+  "alert::quiet::alertpw::https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition": {
+    "t": "Page changed: Event: Stevens HFT Competition",
+    "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
+    "u": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition",
+    "at": "2027-01-01"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2027-01-01",
+    "n": 1
   }
 }
