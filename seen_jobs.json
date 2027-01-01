@@ -22721,12 +22721,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 151,
+    "n": 152,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 151,
+    "n": 152,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23293,7 +23293,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 59,
+    "n": 60,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23839,9 +23839,5 @@
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition",
     "at": "2027-01-01"
-  },
-  "alert::blind::microsoft": {
-    "since": "2027-01-01",
-    "n": 2
   }
 }
