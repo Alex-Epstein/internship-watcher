@@ -22724,12 +22724,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 163,
+    "n": 164,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 163,
+    "n": 164,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23880,7 +23880,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 9
+    "n": 10
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -23945,5 +23945,109 @@
     "h": "e3b0c44298fc1c14",
     "sent": "",
     "title": "Program: Abridge internships (NYC / San Francisco)"
+  },
+  "alert::opp::gemini-new-year-virtual-hackathon-2027": {
+    "title": "Gemini API New Year Virtual Hackathon (Google DeepMind + Cerebral Valley)",
+    "url": "https://cerebralvalley.ai/e/gemini-new-year-hackathon"
+  },
+  "alert::opp::jane-street-bridge-nyc-2027": {
+    "title": "Jane Street Bridge (New York, first/second-year program)",
+    "url": "https://www.janestreet.com/join-jane-street/programs-and-events/bridge/"
+  },
+  "alert::opp::ea-summit-barcelona-2027": {
+    "title": "EA Summit Barcelona (effective altruism, one day)",
+    "url": "https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027"
+  },
+  "alert::opp::product-build-day-madrid-jan-2027": {
+    "title": "Product Build Day Madrid (3-hour evening build with Lovable)",
+    "url": "https://luma.com/sukzz7h5"
+  },
+  "alert::opp::ai-builders-in-the-park-madrid-jan-2027": {
+    "title": "AI Builders in the Park (Madrid, casual meetup)",
+    "url": "https://luma.com/fwla2kr6"
+  },
+  "alert::opp::grok-build-hackathon-alicante-2027": {
+    "title": "Grok Build Hackathon Alicante",
+    "url": "https://luma.com/spacexai-yc1v"
+  },
+  "alert::opp::solve-for-london-lovable-2027": {
+    "title": "Solve for London: civic build day (Lovable, Islington Council)",
+    "url": "https://luma.com/l8pnvun2"
+  },
+  "alert::opp::future-founders-hackathon-london-2027": {
+    "title": "Future Founders Hackathon (London)",
+    "url": "https://luma.com/rz1yrw27"
+  },
+  "alert::opp::delta-build-hackathon-tartu-2027": {
+    "title": "Delta Build (University of Tartu startup hackathon)",
+    "url": "https://luma.com/aoharias"
+  },
+  "alert::opp::omv-hackathon-copenhagen-jan-2027": {
+    "title": "OMV Hackathon Vol. 1 (Copenhagen, launch a product in a weekend)",
+    "url": "https://luma.com/r4nqy5f9"
+  },
+  "alert::quiet::alert::opp::gemini-new-year-virtual-hackathon-2027": {
+    "t": "NEW: Gemini API New Year Virtual Hackathon (Google DeepMind + Cer",
+    "b": "Online. Due 2027-01-10. N/A",
+    "u": "https://cerebralvalley.ai/e/gemini-new-year-hackathon",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::jane-street-bridge-nyc-2027": {
+    "t": "NEW: Jane Street Bridge (New York, first/second-year program)",
+    "b": "Jane Street office, New York, NY. Jane Street provides travel to and from the program, plus ho",
+    "u": "https://www.janestreet.com/apply-bridge-nyc/",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::ea-summit-barcelona-2027": {
+    "t": "NEW: EA Summit Barcelona (effective altruism, one day)",
+    "b": "Espai L'Idem, Poblenou, Barcelona, Spain. Not stated; reachable by train from Madrid",
+    "u": "https://www.effectivealtruism.org/ea-global/events/ea-summit-barcelona-2027",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::product-build-day-madrid-jan-2027": {
+    "t": "NEW: Product Build Day Madrid (3-hour evening build with Lovable)",
+    "b": "Imaguru, Paseo del Marques de Monistrol 5, Madrid,. none needed (Madrid)",
+    "u": "https://luma.com/sukzz7h5",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::ai-builders-in-the-park-madrid-jan-2027": {
+    "t": "NEW: AI Builders in the Park (Madrid, casual meetup)",
+    "b": "El Retiro Park, Madrid, Spain. none needed (Madrid)",
+    "u": "https://luma.com/fwla2kr6",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::grok-build-hackathon-alicante-2027": {
+    "t": "NEW: Grok Build Hackathon Alicante",
+    "b": "ULab, Plaza San Cristobal 14, Alicante, Spain. Not stated; reachable by train from Madrid",
+    "u": "https://luma.com/spacexai-yc1v",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::solve-for-london-lovable-2027": {
+    "t": "NEW: Solve for London: civic build day (Lovable, Islington Counci",
+    "b": "The Mills Fabrica, Kings Cross, London, UK. Not stated",
+    "u": "https://luma.com/l8pnvun2",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::future-founders-hackathon-london-2027": {
+    "t": "NEW: Future Founders Hackathon (London)",
+    "b": "Corgi Cafe, 74 Great Eastern St, London, UK. Not stated",
+    "u": "https://luma.com/rz1yrw27",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::delta-build-hackathon-tartu-2027": {
+    "t": "NEW: Delta Build (University of Tartu startup hackathon)",
+    "b": "Delta Centre, University of Tartu, Estonia. Not stated",
+    "u": "https://luma.com/aoharias",
+    "at": "2027-01-01"
+  },
+  "alert::quiet::alert::opp::omv-hackathon-copenhagen-jan-2027": {
+    "t": "NEW: OMV Hackathon Vol. 1 (Copenhagen, launch a product in a week",
+    "b": "OnlineMinds Ventures, Pilestraede 41, Copenhagen, . Not stated",
+    "u": "https://luma.com/r4nqy5f9",
+    "at": "2027-01-01"
+  },
+  "alert::blind::peak6": {
+    "since": "2027-01-01",
+    "n": 1
   }
 }
