@@ -22724,12 +22724,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 159,
+    "n": 160,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 159,
+    "n": 160,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23840,11 +23840,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 5
-  },
-  "alert::blind::peak6": {
-    "since": "2027-01-01",
-    "n": 5
+    "n": 6
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -23869,9 +23865,5 @@
     "url": "https://www.rentec.com/Careers.action?jobs=true",
     "changed": "2027-01-01",
     "page": "Renaissance"
-  },
-  "alert::blind::arrowstreet": {
-    "since": "2027-01-01",
-    "n": 3
   }
 }
