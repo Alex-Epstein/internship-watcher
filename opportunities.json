@@ -4656,6 +4656,26 @@
       "conflict": "personal calendar",
       "alert": "quiet",
       "alert_why": "weekend product launch hackathon in Copenhagen"
+    },
+    {
+      "id": "goldman-sachs-qis-summer-2028",
+      "name": "Goldman Sachs: Quantitative Investing & Solutions Summer Analyst (Summer 2028, NYC)",
+      "type": "internship",
+      "url": "https://higher.gs.com/roles/189893",
+      "event_date": null,
+      "deadline": null,
+      "location": "New York, NY",
+      "format": "in-person",
+      "season": "summer",
+      "travel": "",
+      "prizes": "",
+      "perks": "9 to 10 week program; $90,000 to $110,000 annualized base",
+      "eligibility": "Students pursuing a bachelor's or graduate degree; the posting names no graduation window.",
+      "notes": "Read on Goldman's own role page 2027-01-01: status POSTED, applications on (it was SCHEDULED on Dec 31). No deadline is stated. At most 4 business / location applications per recruiting year. Teams named: Quantitative Investment Strategies, Multi-Asset Solutions, Investment Strategy Group and others.",
+      "pipeline": true,
+      "apply_url": "https://higher.gs.com/roles/189893",
+      "alert": "quiet",
+      "alert_why": "bank quant summer internship, opened January 1"
     }
   ]
 }
