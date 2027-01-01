@@ -13475,9 +13475,10 @@
     "title": "Program: Jane Street programs & events (INSIGHT/AMP/ETC)"
   },
   "alertpw::https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
-    "h": "7809def9801c9553",
-    "sent": "",
-    "title": "Program: NVIDIA Ignite (2-week Oct window!)"
+    "h": "940354905fc44bc6",
+    "sent": "2027-01-01",
+    "title": "Program: NVIDIA Ignite (2-week Oct window!)",
+    "emailed": "2027-01-01"
   },
   "alertpw::https://www.google.com/about/careers/applications/students/": {
     "h": "cf519777c02e1c53",
@@ -22724,12 +22725,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 160,
+    "n": 161,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 160,
+    "n": 161,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23840,7 +23841,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 6
+    "n": 7
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -23865,5 +23866,13 @@
     "url": "https://www.rentec.com/Careers.action?jobs=true",
     "changed": "2027-01-01",
     "page": "Renaissance"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2027-01-01",
+    "n": 1
+  },
+  "alert::blind::peak6": {
+    "since": "2027-01-01",
+    "n": 1
   }
 }
