@@ -22724,16 +22724,16 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 162,
+    "n": 163,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 162,
+    "n": 163,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
-    "at": "2026-12-31"
+    "at": "2027-01-01"
   },
   "alertbase::terms::sweep": {
     "at": "2026-12-27"
@@ -23694,73 +23694,97 @@
     "t": "NEW: ROBOTRADER 2027: algorithmic trading competition (UPM Madrid",
     "b": "ETSI Telecomunicacion, UPM, Madrid, Spain (talks o. Due 2027-02-08. Local to Madrid; talks also on Zoom",
     "u": "https://blogs.upm.es/robotrader/xvii-edicion-2027/",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::spring-school-of-ai-2027-czechia": {
     "t": "NEW: Spring School of AI 2027 (Charles University, Krkonose mount",
     "b": "Patejdlova bouda, Krkonose, Czechia (bus from Prag. Due 2027-01-31. Bus from and back to Prague covered; the trip to Prague is n",
     "u": "https://springai.ktiml.mff.cuni.cz/",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::mathathon-ai-agents-imperial-2027": {
     "t": "NEW: Mathathon: AI agents for math, science and trading (Imperial",
     "b": "Blackett Laboratory, Imperial College London, UK. Not mentioned",
     "u": "https://luma.com/ukai-9pfg",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::clickhouse-data-for-good-work-2027": {
     "t": "NEW: Data for Good Work: ClickHouse, AWS and Langfuse online hack",
     "b": "Online. Due 2027-02-05. Regional winners: paid trip to an AWS Summit in their region",
     "u": "https://globalhackathon.clickhouse.com",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::engineering-grand-prix-kcl-2027": {
     "t": "NEW: The Engineering Grand Prix 2027 (King's College London, moto",
     "b": "King's College London, Strand, London, UK. Not mentioned",
     "u": "https://luma.com/6khi3g5k",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::physical-ai-hackathon-arts-et-metiers-paris-2027": {
     "t": "NEW: Hackathon Physical AI (Arts et Metiers, Paris, EUR 10,000)",
     "b": "Arts et Metiers, 151 boulevard de l'Hopital, Paris. Due 2027-01-13. Not mentioned",
     "u": "https://amje.fr/pip",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::up-partners-fellowship-2027": {
     "t": "NEW: Up Partners Fellowship 2027 (hard-tech venture capital, virt",
     "b": "Virtual; closing trip to California. Due 2027-01-15. California trip at the end; who pays is not stated",
     "u": "https://fellowship.up.partners/",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::bnb-chain-privacy-hackathon-2027": {
     "t": "NEW: BNB Chain Privacy Hackathon (online, $65,000)",
     "b": "Online. Due 2027-01-15. N/A",
     "u": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::arbitrum-open-house-sao-paulo-online-2027": {
     "t": "NEW: Arbitrum Open House Sao Paulo: online buildathon ($100,000)",
     "b": "Online; Founder House in Sao Paulo for the top 3. Due 2027-02-28. Travel to Sao Paulo is not mentioned",
     "u": "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::bittensor-global-hackathon-2026": {
     "t": "NEW: 2026 Bittensor Global Hackathon (online, decentralized AI, $",
     "b": "Online. Due 2027-01-19. N/A",
     "u": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::3-day-startup-whu-2027": {
     "t": "NEW: 3 Day Startup at WHU 2027 (Vallendar, Germany, EUR 35 with a",
     "b": "WHU Campus, Vallendar, Germany. Due 2027-01-17. Not covered",
     "u": "https://luma.com/gbdz2b32",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::opp::cancer-pulse-hackathon-stockholm-2027": {
     "t": "NEW: Cancer Pulse Hackathon (Stockholm, 150 people, 2 days)",
     "b": "Regeringsgatan 25, Stockholm, Sweden. Not mentioned",
     "u": "https://luma.com/tpucw5lg",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::opp::microsoft-research-intern-azure-research-systems": {
     "title": "Microsoft: Research Intern, Azure Research - Systems",
@@ -23775,7 +23799,9 @@
     "t": "NEW: Microsoft: Research Intern, Azure Research - Systems",
     "b": "Redmond, WA. check posting",
     "u": "https://apply.careers.microsoft.com/careers/job/1970393557168499",
-    "at": "2026-12-31"
+    "at": "2026-12-31",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::due3::mlh-fellowship-spring-2027": {
     "title": "MLH Fellowship Spring 2027 (remote, 12 weeks)"
@@ -23784,37 +23810,49 @@
     "t": "Page changed: Program: Cohere careers",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://cohere.com/careers",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alertpw::https://crc.gatech.edu/orgt": {
     "t": "Page changed: Event: ORGT outdoor trips",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://crc.gatech.edu/orgt",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alertpw::https://atlanta.aitinkerers.org/": {
     "t": "Page changed: Event: AI Tinkerers Atlanta",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://atlanta.aitinkerers.org/",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alertpw::https://high.org/events/": {
     "t": "Page changed: Event: High Museum",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://high.org/events/",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alertpw::https://www.effectivealtruism.org/ea-global": {
     "t": "Page changed: Event: EA Global conferences (travel support)",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://www.effectivealtruism.org/ea-global",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::quiet::alert::due3::mlh-fellowship-spring-2027": {
     "t": "DUE in 3 days: MLH Fellowship Spring 2027 (remote, 12 weeks)",
     "b": "Deadline 2027-01-04. Not marked applied yet.",
     "u": "https://fellowship.mlh.com/programs/software-engineering",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557168499": {
     "title": "Research Intern - Azure Research, Systems",
@@ -23836,11 +23874,13 @@
     "t": "Page changed: Event: Stevens HFT Competition",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition",
-    "at": "2027-01-01"
+    "at": "2027-01-01",
+    "sent": "2027-01-01",
+    "emailed": "2027-01-01"
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 8
+    "n": 9
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -23865,10 +23905,6 @@
     "url": "https://www.rentec.com/Careers.action?jobs=true",
     "changed": "2027-01-01",
     "page": "Renaissance"
-  },
-  "alert::blind::arrowstreet": {
-    "since": "2027-01-01",
-    "n": 2
   },
   "alertpw::https://api.ashbyhq.com/posting-api/job-board/brainco": {
     "h": "e3b0c44298fc1c14",
@@ -23909,9 +23945,5 @@
     "h": "e3b0c44298fc1c14",
     "sent": "",
     "title": "Program: Abridge internships (NYC / San Francisco)"
-  },
-  "alert::blind::microsoft": {
-    "since": "2027-01-01",
-    "n": 1
   }
 }
