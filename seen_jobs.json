@@ -22725,12 +22725,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 170,
+    "n": 171,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 170,
+    "n": 171,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23301,8 +23301,8 @@
     "emailed": "2026-12-30"
   },
   "alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
-    "h": "0ad593dde9e9cd51",
-    "sent": "",
+    "h": "14c8adff962d145c",
+    "sent": "2027-01-01",
     "title": "Program: Bank and fund quant roles for 2029 grads (via sifterfinance)"
   },
   "alertpw::https://the-trackr.com/blog/us-finance-summer-2028-timeline/?watch=set2": {
@@ -23881,7 +23881,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 16
+    "n": 17
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -24069,12 +24069,14 @@
     "changed": "2027-01-01",
     "page": "Hudson Bay Capital"
   },
-  "alert::blind::arrowstreet": {
+  "alert::blind::peak6": {
     "since": "2027-01-01",
     "n": 4
   },
-  "alert::blind::peak6": {
-    "since": "2027-01-01",
-    "n": 3
+  "alert::quiet::alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
+    "t": "Page changed: Program: Bank and fund quant roles for 2029 grads ",
+    "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
+    "u": "https://raw.githubusercontent.com/sifterfinance/finance-internships/main/README.md?watch=quant-2029",
+    "at": "2027-01-01"
   }
 }
