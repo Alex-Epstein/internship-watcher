@@ -23845,5 +23845,29 @@
   "alert::blind::peak6": {
     "since": "2027-01-01",
     "n": 1
+  },
+  "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
+    "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
+    "url": "https://www.wolve.com/careers",
+    "changed": "2027-01-01",
+    "page": "Wolverine"
+  },
+  "pw::https://www.wolve.com/open-positions::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
+    "url": "https://www.wolve.com/open-positions",
+    "changed": "2027-01-01",
+    "page": "Wolverine"
+  },
+  "pw::https://www.verition.com/::#5fecf29568bc90fe": {
+    "title": "Page changed - check Quant SPA: Verition Fund Management (may mean applications opened)",
+    "url": "https://www.verition.com/",
+    "changed": "2027-01-01",
+    "page": "Verition"
+  },
+  "pw::https://www.rentec.com/careers.action?jobs=true::#5313e5bf17148de8": {
+    "title": "Page changed - check Quant SPA: Renaissance Technologies (may mean applications opened)",
+    "url": "https://www.rentec.com/Careers.action?jobs=true",
+    "changed": "2027-01-01",
+    "page": "Renaissance"
   }
 }
