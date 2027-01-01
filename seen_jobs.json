@@ -13477,8 +13477,7 @@
   "alertpw::https://www.nvidia.com/en-us/about-nvidia/careers/university-recruiting/": {
     "h": "940354905fc44bc6",
     "sent": "2027-01-01",
-    "title": "Program: NVIDIA Ignite (2-week Oct window!)",
-    "emailed": "2027-01-01"
+    "title": "Program: NVIDIA Ignite (2-week Oct window!)"
   },
   "alertpw::https://www.google.com/about/careers/applications/students/": {
     "h": "cf519777c02e1c53",
@@ -22725,12 +22724,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 161,
+    "n": 162,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 161,
+    "n": 162,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23841,7 +23840,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 7
+    "n": 8
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -23869,9 +23868,49 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2027-01-01",
-    "n": 1
+    "n": 2
   },
-  "alert::blind::peak6": {
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/brainco": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Brain Co. internships (San Francisco)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/dedalus-labs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Dedalus Labs internships (San Francisco)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Glean internships (San Francisco)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/mercury/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Mercury internships (San Francisco / NYC)"
+  },
+  "alertpw::https://boards-api.greenhouse.io/v1/boards/thetradedesk/jobs": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: The Trade Desk internships (off-season)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/seqholdings": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Sequence Holdings internships (NYC)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/winklevosscapital": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Winklevoss Capital internships (NYC)"
+  },
+  "alertpw::https://api.ashbyhq.com/posting-api/job-board/abridge": {
+    "h": "e3b0c44298fc1c14",
+    "sent": "",
+    "title": "Program: Abridge internships (NYC / San Francisco)"
+  },
+  "alert::blind::microsoft": {
     "since": "2027-01-01",
     "n": 1
   }
