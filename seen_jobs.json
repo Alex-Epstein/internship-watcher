@@ -22669,10 +22669,13 @@
       "decdf8ae": "2026-12-30",
       "f3571055": "2026-12-30",
       "034164f8": "2026-12-30",
-      "ea431e0f": "2026-12-30"
+      "ea431e0f": "2026-12-30",
+      "8bdd6896": "2027-01-01",
+      "0e676b11": "2027-01-01",
+      "c157eb3c": "2027-01-01"
     },
     "n": 241,
-    "at": "2026-12-30"
+    "at": "2027-01-01"
   },
   "alertpw::https://waddlestreet.com/programs/citadel/2027-citadel-securities-trading-invitational": {
     "h": "c7a44ede0cacb826",
@@ -22721,12 +22724,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 153,
+    "n": 154,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 153,
+    "n": 154,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23291,11 +23294,6 @@
     "title": "YAI Singapore Youth AI Hackathon 2026-27 (University Division)",
     "emailed": "2026-12-30"
   },
-  "alert::blind::nvidia": {
-    "since": "2026-12-30",
-    "n": 61,
-    "told": "2026-12-30"
-  },
   "alert::hack::dp::32360": {
     "title": "Students in AI Build Challenge",
     "url": "https://students-in-ai-build-challenge.devpost.com/",
@@ -23839,9 +23837,5 @@
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://www.stevens.edu/school-business/2026-stevens-high-frequency-trading-competition",
     "at": "2027-01-01"
-  },
-  "alert::blind::microsoft": {
-    "since": "2027-01-01",
-    "n": 1
   }
 }
