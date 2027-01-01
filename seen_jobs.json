@@ -24079,5 +24079,9 @@
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
     "u": "https://raw.githubusercontent.com/sifterfinance/finance-internships/main/README.md?watch=quant-2029",
     "at": "2027-01-01"
+  },
+  "alert::blind::arrowstreet": {
+    "since": "2027-01-01",
+    "n": 2
   }
 }
