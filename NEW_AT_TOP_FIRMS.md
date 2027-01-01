@@ -2,14 +2,15 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2027-01-01 03:36 UTC. 322 posting(s): 321 not pushed, 1 pushed.
+_Last changed: 2027-01-01 04:36 UTC. 323 posting(s): 322 not pushed, 1 pushed.
 
 Boards not polled this run (their rows are carried over from the previous run): Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
 
-## Not pushed: judge these (321)
+## Not pushed: judge these (322)
 
 | First seen | Firm | Title | Location | Board labels | Watcher |
 |---|---|---|---|---|---|
+| 2027-01-01 | DoorDash | [Site Manager, DashMart](https://job-boards.greenhouse.io/doordashusa/jobs/8523069) | Charlotte, NC | 113 Order Fulfillment Management / 2026-12-31 / 2026-12-31 / Marketplace / Corpo | dropped: no-intern-word |
 | 2026-12-31 | Jane Street | [Cybersecurity Engineer - Vulnerability Management](https://www.janestreet.com/join-jane-street/apply/8633246002?gh_jid=8633246002) | London, England, United Kingdom | Cybersecurity / Full-Time: Experienced / Permanent / Cybersecurity Engineer | dropped: no-intern-word |
 | 2026-12-31 | Optiver | [Quantitative Researcher - SVT](https://job-boards.greenhouse.io/optiverneurips/jobs/8979378002) | Chicago, Illinois, United States | Quantitative Research / Experienced / Experienced / {name: Daniel Smyth, email: | dropped: no-intern-word |
 | 2026-12-31 | Optiver | [Quantitative Researcher - SVT](https://www.optiver.com/join-us/jobs/8979377002/?gh_jid=8979377002) | Chicago, Illinois, United States | Quantitative Research / Experienced / Experienced / {name: Daniel Smyth, email: | dropped: no-intern-word |
