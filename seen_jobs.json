@@ -13627,8 +13627,7 @@
   "alertpw::https://careers.twosigma.com/": {
     "h": "fdacdfbf20d49fcc",
     "sent": "2027-01-01",
-    "title": "Event: Two Sigma events",
-    "emailed": "2027-01-01"
+    "title": "Event: Two Sigma events"
   },
   "alertpw::https://campus.deshaw.com/fellowships": {
     "h": "45fca77f9d934183",
@@ -22721,12 +22720,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 147,
+    "n": 148,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 147,
+    "n": 148,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23293,7 +23292,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2026-12-30",
-    "n": 55,
+    "n": 56,
     "told": "2026-12-30"
   },
   "alert::hack::dp::32360": {
@@ -23781,7 +23780,7 @@
   },
   "alert::blind::peak6": {
     "since": "2026-12-31",
-    "n": 8
+    "n": 9
   },
   "alert::due3::mlh-fellowship-spring-2027": {
     "title": "MLH Fellowship Spring 2027 (remote, 12 weeks)"
@@ -23824,7 +23823,7 @@
   },
   "alert::blind::microsoft": {
     "since": "2027-01-01",
-    "n": 2
+    "n": 3
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557168499": {
     "title": "Research Intern - Azure Research, Systems",
@@ -23850,6 +23849,6 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2027-01-01",
-    "n": 1
+    "n": 2
   }
 }
