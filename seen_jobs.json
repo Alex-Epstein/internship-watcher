@@ -22725,12 +22725,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 168,
+    "n": 169,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 168,
+    "n": 169,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23881,7 +23881,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 14
+    "n": 15
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -24071,10 +24071,10 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2027-01-01",
-    "n": 2
+    "n": 3
   },
   "alert::blind::peak6": {
     "since": "2027-01-01",
-    "n": 1
+    "n": 2
   }
 }
