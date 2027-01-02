@@ -20700,7 +20700,8 @@
       "4d57f172": "2027-01-02",
       "6a68882b": "2027-01-02",
       "9cbc0d4e": "2027-01-02",
-      "5a24c4b5": "2027-01-02"
+      "5a24c4b5": "2027-01-02",
+      "4b06ce1b": "2027-01-02"
     },
     "n": 200,
     "at": "2027-01-02"
@@ -22674,12 +22675,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 175,
+    "n": 176,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 175,
+    "n": 176,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23830,7 +23831,7 @@
   },
   "alert::blind::nvidia": {
     "since": "2027-01-01",
-    "n": 21
+    "n": 22
   },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
@@ -24018,10 +24019,6 @@
     "changed": "2027-01-01",
     "page": "Hudson Bay Capital"
   },
-  "alert::blind::peak6": {
-    "since": "2027-01-01",
-    "n": 8
-  },
   "alert::quiet::alertpw::https://raw.githubusercontent.com/sifterfinance/finance-internships/main/readme.md?watch=quant-2029": {
     "t": "Page changed: Program: Bank and fund quant roles for 2029 grads ",
     "b": "Its apply/deadline wording changed, so it may have just opened. Worth a 1-minute look.",
@@ -24030,7 +24027,7 @@
   },
   "alert::blind::arrowstreet": {
     "since": "2027-01-01",
-    "n": 3
+    "n": 4
   },
   "alert::due3::kaggle-physical-engineerings-last-exam": {
     "title": "Google: Agent Harness on Physical-Engineering's Last Exam (Kaggle, $400k)"
@@ -24049,5 +24046,9 @@
     "b": "Deadline 2027-01-05. Not marked applied yet.",
     "u": "https://aicommunitydays.ai/cfp/aicd-global-hackathon-2027/submit",
     "at": "2027-01-02"
+  },
+  "alert::blind::microsoft": {
+    "since": "2027-01-02",
+    "n": 1
   }
 }
