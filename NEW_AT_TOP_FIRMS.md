@@ -2,9 +2,9 @@
 
 Every posting first seen in the last 7 days on a top-firm job board the watcher polls (quant + big tech), whatever the keyword gates decided. The watcher only pushes what its gates recognize; odd names ("Explore HRT", gotcha #18) slip through them, so the rows that were NOT pushed are read by a scheduled Claude judge. Titles and links are public postings.
 
-_Last changed: 2027-01-02 02:49 UTC. 327 posting(s): 326 not pushed, 1 pushed.
+_Last changed: 2027-01-02 03:50 UTC. 327 posting(s): 326 not pushed, 1 pushed.
 
-Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Big Tech: Microsoft (US interns), NVIDIA, Quant: GTS, Quant: SIG (careers API).
+Boards not polled this run (their rows are carried over from the previous run): Arrowstreet Capital, Quant: GTS, Quant: Peak6, Quant: SIG (careers API).
 
 ## Not pushed: judge these (326)
 

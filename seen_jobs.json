@@ -22675,12 +22675,12 @@
   },
   "alert::blind::gts": {
     "since": "2026-12-26",
-    "n": 178,
+    "n": 179,
     "told": "2026-12-27"
   },
   "alert::blind::sig": {
     "since": "2026-12-26",
-    "n": 178,
+    "n": 179,
     "told": "2026-12-27"
   },
   "alertbase::heartbeat": {
@@ -23829,11 +23829,6 @@
     "sent": "2027-01-01",
     "emailed": "2027-01-01"
   },
-  "alert::blind::nvidia": {
-    "since": "2027-01-01",
-    "n": 24,
-    "told": "2027-01-02"
-  },
   "pw::https://www.wolve.com/careers::#80eb45de99b05744": {
     "title": "Page changed - check Quant SPA: Wolverine Trading (may mean applications opened)",
     "url": "https://www.wolve.com/careers",
@@ -24044,11 +24039,11 @@
     "u": "https://aicommunitydays.ai/cfp/aicd-global-hackathon-2027/submit",
     "at": "2027-01-02"
   },
-  "alert::blind::microsoft": {
-    "since": "2027-01-02",
-    "n": 3
-  },
   "alert::blind::arrowstreet": {
+    "since": "2027-01-02",
+    "n": 2
+  },
+  "alert::blind::peak6": {
     "since": "2027-01-02",
     "n": 1
   }
