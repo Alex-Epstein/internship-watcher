@@ -17253,7 +17253,7 @@
     "url": ""
   },
   "alertbase::role::sweep": {
-    "at": "2027-01-01"
+    "at": "2027-01-02"
   },
   "alert::role::boards.greenhouse.io/artefactlinkedin/jobs/7306842002": {
     "title": "artefactlinkedin: Intern Data Engineer Brazil",
@@ -18601,7 +18601,7 @@
     "terms": []
   },
   "alertbase::rolekey2::sweep": {
-    "at": "2027-01-01"
+    "at": "2027-01-02"
   },
   "https://apply.careers.microsoft.com/careers/job/1970393557114188": {
     "title": "UX Research INTERN",
@@ -18630,7 +18630,7 @@
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
     "seen": "2026-12-08",
     "held": "undated",
-    "last": "2026-12-26",
+    "last": "2027-01-02",
     "terms": []
   },
   "alert::role::apply.careers.microsoft.com/careers/job/1970393557027378": {
